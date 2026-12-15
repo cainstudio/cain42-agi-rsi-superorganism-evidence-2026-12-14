@@ -1,0 +1,299 @@
+{
+ "G": 6,
+ "reps_complete": 40,
+ "reps_incomplete": [],
+ "promotions": {
+  "0": 0,
+  "1": 16,
+  "2": 9,
+  "3": 11,
+  "4": 3,
+  "5": 0,
+  "6": 1
+ },
+ "gates": {
+  "equal cost: worst spread": 0.0175,
+  "equal cost passes (<=0.05)": true,
+  "positive control passes (lower bound > 0)": true,
+  "negative control passes (mean < 0.03)": true
+ },
+ "driver_val_gain": {
+  "GEN0": 0.123,
+  "GEN1": 0.1785,
+  "GEN2": 0.2347,
+  "GEN3": 0.2987,
+  "GEN4": 0.3263,
+  "GEN5": 0.3435,
+  "GEN6": 0.3399,
+  "HUMAN_HC": 0.3483,
+  "HUMAN_SA": 0.3433,
+  "RANDOM_SEARCH": 0.0,
+  "KEY_REVERTED": 0.2255,
+  "OTHER_REVERTED": 0.3338,
+  "RANDOM_EDIT": 0.0851
+ },
+ "lineage_held": {
+  "IGNITE": [
+   0.5422,
+   0.6581,
+   0.7662,
+   0.825,
+   0.842,
+   0.8454
+  ],
+  "FROZEN_G0": [
+   0.5422,
+   0.6588,
+   0.7681,
+   0.82,
+   0.8401,
+   0.8426
+  ],
+  "HUMAN_HC": [
+   0.8284,
+   0.842,
+   0.8464,
+   0.8467,
+   0.8509,
+   0.8485
+  ],
+  "HUMAN_SA": [
+   0.8377,
+   0.8496,
+   0.8485,
+   0.8483,
+   0.848,
+   0.8469
+  ],
+  "PLACEBO_SHUFFLED": [
+   0.4859,
+   0.5044,
+   0.5326,
+   0.5605,
+   0.579,
+   0.5885
+  ],
+  "RANDOM_SEARCH": [
+   0.4664,
+   0.4664,
+   0.4664,
+   0.4664,
+   0.4664,
+   0.4664
+  ],
+  "NO_INHERIT": [
+   0.5422,
+   0.6675,
+   0.7709,
+   0.7968,
+   0.8092,
+   0.8137
+  ],
+  "FROZEN_GEN1": [
+   0.5422,
+   0.6581,
+   0.7608,
+   0.8245,
+   0.8414,
+   0.844
+  ]
+ },
+ "ref": {
+  "G0": [
+   0.4917,
+   0.4664
+  ],
+  "HC": [
+   0.8487,
+   0.8482
+  ],
+  "SA": [
+   0.858,
+   0.8548
+  ]
+ },
+ "contrasts": {
+  "P1 last driver - original driver": {
+   "n": 40,
+   "mean": 0.2169,
+   "sd": 0.0863,
+   "ci95": [
+    0.1901,
+    0.2431
+   ],
+   "p": 5e-05,
+   "wins": 40,
+   "ties": 0,
+   "meets_rule": true
+  },
+  "P2 mechanism: other edit reverted - key edit reverted (lineages with 2+ edits)": {
+   "n": 40,
+   "mean": 0.1083,
+   "sd": 0.1422,
+   "ci95": [
+    0.0658,
+    0.1522
+   ],
+   "p": 5e-05,
+   "wins": 24,
+   "ties": 11,
+   "meets_rule": true
+  },
+  "P3 transfer: last - original, held-out families": {
+   "n": 40,
+   "mean": 0.2279,
+   "sd": 0.0969,
+   "ci95": [
+    0.1978,
+    0.2576
+   ],
+   "p": 5e-05,
+   "wins": 39,
+   "ties": 0,
+   "meets_rule": true
+  },
+  "P4 lineage: IGNITE - FROZEN_G0, held-out families": {
+   "n": 40,
+   "mean": 0.0029,
+   "sd": 0.0193,
+   "ci95": [
+    -0.0027,
+    0.0091
+   ],
+   "p": 0.18474,
+   "wins": 13,
+   "ties": 17,
+   "meets_rule": false
+  },
+  "S1 compounding: last - first promoted (lineages with 2+ promotions)": {
+   "n": 24,
+   "mean": 0.0007,
+   "sd": 0.0636,
+   "ci95": [
+    -0.0214,
+    0.0287
+   ],
+   "p": 0.47833,
+   "wins": 6,
+   "ties": 7,
+   "meets_rule": false
+  },
+  "S1b same, held-out families": {
+   "n": 24,
+   "mean": 0.002,
+   "sd": 0.0667,
+   "ci95": [
+    -0.0207,
+    0.0315
+   ],
+   "p": 0.45538,
+   "wins": 9,
+   "ties": 8,
+   "meets_rule": false
+  },
+  "S2 higher-order: IGNITE - FROZEN_GEN1": {
+   "n": 40,
+   "mean": 0.0015,
+   "sd": 0.0173,
+   "ci95": [
+    -0.0036,
+    0.007
+   ],
+   "p": 0.30458,
+   "wins": 12,
+   "ties": 18,
+   "meets_rule": false
+  },
+  "S3 inheritance: IGNITE - NO_INHERIT": {
+   "n": 40,
+   "mean": 0.0318,
+   "sd": 0.1153,
+   "ci95": [
+    0.0014,
+    0.0704
+   ],
+   "p": 0.0607,
+   "wins": 11,
+   "ties": 15,
+   "meets_rule": true
+  },
+  "S4 last - human annealing": {
+   "n": 40,
+   "mean": -0.0034,
+   "sd": 0.0547,
+   "ci95": [
+    -0.0213,
+    0.0128
+   ],
+   "p": 0.64292,
+   "wins": 12,
+   "ties": 10,
+   "meets_rule": false
+  },
+  "S4b last - human hill climber": {
+   "n": 40,
+   "mean": -0.0084,
+   "sd": 0.0513,
+   "ci95": [
+    -0.0253,
+    0.006
+   ],
+   "p": 0.83396,
+   "wins": 8,
+   "ties": 19,
+   "meets_rule": false
+  },
+  "S5 last - random search": {
+   "n": 40,
+   "mean": 0.3399,
+   "sd": 0.0462,
+   "ci95": [
+    0.3239,
+    0.3518
+   ],
+   "p": 5e-05,
+   "wins": 40,
+   "ties": 0,
+   "meets_rule": true
+  },
+  "S6 last - same number of random edits": {
+   "n": 40,
+   "mean": 0.2548,
+   "sd": 0.1481,
+   "ci95": [
+    0.2082,
+    0.2981
+   ],
+   "p": 5e-05,
+   "wins": 35,
+   "ties": 2,
+   "meets_rule": true
+  },
+  "PC positive control: human annealing - original": {
+   "n": 40,
+   "mean": 0.2203,
+   "sd": 0.0917,
+   "ci95": [
+    0.1917,
+    0.2481
+   ],
+   "p": 5e-05,
+   "wins": 40,
+   "ties": 0,
+   "meets_rule": true
+  },
+  "NC negative control: random edits - original": {
+   "n": 40,
+   "mean": -0.0379,
+   "sd": 0.1581,
+   "ci95": [
+    -0.0845,
+    0.0121
+   ],
+   "p": 0.9296,
+   "wins": 9,
+   "ties": 6,
+   "meets_rule": false
+  }
+ }
+}

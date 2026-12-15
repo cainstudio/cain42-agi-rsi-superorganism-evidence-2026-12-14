@@ -231,7 +231,7 @@ Every stage has a result that would count as failure. "Owner" means the project 
 | --- | --- | --- | --- | --- | --- | --- |
 | Day 30 (14 January 2027) | Publish corrections; align the banner | Owner approves, agent prepares | Owner approval; website access | Banner and evidence repository agree | Conflict remains | Public issue list |
 | Day 30 | Review, freeze and run IGNITION-1 | Outside reviewer, then a separate administrator | Design review | Verdict published under the fixed rules | Positive control fails | The reviewer adds a held-out family |
-| Day 30 | Run LIB-2 under its existing rules | Agent | Not before 22 December; Amendment 0; 20 GB free | Verdict published | No inheritance effect | Same reviewer |
+| Day 30 | Run LIB-2 under its existing rules | Agent | **On hold until an outside review** ([hold notice](../NEXT_EXPERIMENT_HOLD_2026-12-15.md)); Amendment 0; 20 GB free | Verdict published | No inheritance effect | Same reviewer |
 | Day 90 (15 March 2027) | First unaffiliated replication, any outcome | Outside group | Frozen kit | Signed class 4 or 5 report | Nobody completes one | That is the check |
 | Day 90 | First external benchmark score | Agent | Test sandbox account and model budget, both needing approval | Hidden-test score published | Below a plain single agent | Benchmark owner's grader |
 | Day 90 | Governed pipeline trial in a test environment | Agent and owner | No production changes | 100% of five attack types refused | Any one gets through | Outside security review |
@@ -265,7 +265,7 @@ Before day 90, add a separate research machine of about 8 cores, 32 GB of memory
 ## 14. Work not completed
 
 - IGNITION-1 is not frozen, and the confirmatory experiment has not run.
-- LIB-2 has not run. Its own rules forbid it before 22 December unless it is independently reviewed first.
+- LIB-2 has not run. It is on hold until an outside review, even after 22 December ([hold notice](../NEXT_EXPERIMENT_HOLD_2026-12-15.md)).
 - No external benchmark has been attempted.
 - The governed pipeline trial, transfer generator and other roadmap items are designs only.
 - HO-7, HDA-1 and the primitive-composition studies were not recomputed from raw rows.
