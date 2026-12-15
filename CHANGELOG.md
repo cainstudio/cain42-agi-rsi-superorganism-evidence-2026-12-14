@@ -2,6 +2,13 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## Unreleased — leadership audit, 2026-12-15
+
+- Added [`leadership-2026-12-15/`](leadership-2026-12-15/README.md): standing, competitor matrix, 14-dimension scorecard, ranked portfolio and roadmap. No status changes.
+- Added eight [corrections and clarifications](leadership-2026-12-15/CORRECTIONS.md), including EXTBENCH-RSI-1 H2, the RSI-SO-2 unseen domain and the RSI-SO-4 interpretation. Original files are unchanged.
+- Added a draft preregistration, engine and replication kit for IGNITION-1. **Not frozen, not run.**
+- Added an issue form for replication reports.
+
 ## v1.0.0 — 2026-12-15
 
 First release. Evidence cutoff: 2026-12-14.
