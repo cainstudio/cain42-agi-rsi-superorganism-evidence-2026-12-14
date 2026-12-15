@@ -2,6 +2,13 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## IGNITION-1 v2 and website corrections — 2026-12-15
+
+- Added the second IGNITION-1 development pilot under `leadership-2026-12-15/ignition1/v2/`. The first pilot's files are unchanged.
+- The strong-start pilot was not run: tuned annealing did not beat the hill climber as a driver at any of four settings, so the test had no working positive control.
+- Recorded website wording corrections and the endpoint results of the 8-generation study (2 of 4 passed).
+- The leadership roadmap now shows LIB-2 on hold until an outside review.
+
 ## LIB-2 on hold — 2026-12-15
 
 - LIB-2 will not run until an outside review, even after 22 December. See the timestamped [hold note](NEXT_EXPERIMENT_HOLD_2026-12-15.md). The frozen protocol is unedited.
