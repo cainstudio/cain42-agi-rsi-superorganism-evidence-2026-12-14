@@ -2,6 +2,10 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## LIB-2 on hold — 2026-12-15
+
+- LIB-2 will not run until an outside review, even after 22 December. See the timestamped [hold note](NEXT_EXPERIMENT_HOLD_2026-12-15.md). The frozen protocol is unedited.
+
 ## Leadership audit — 2026-12-15
 
 - Added [`leadership-2026-12-15/`](leadership-2026-12-15/README.md): standing, competitor matrix, 14-dimension scorecard, ranked portfolio and roadmap. No status changes.
