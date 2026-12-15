@@ -2,6 +2,10 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## Ninth correction — 2026-12-15
+
+- Added an ["everything switched on" control](corrections-2026-12-15/all-options-on/README.md) for nine recursive studies, RSI-SO-2 to RSI-HO-10. The fixed engine wins eight and ties one. Recorded results and status are unchanged.
+
 ## LIB-2 on hold — 2026-12-15
 
 - LIB-2 will not run until an outside review, even after 22 December. See the timestamped [hold note](NEXT_EXPERIMENT_HOLD_2026-12-15.md). The frozen protocol is unedited.
