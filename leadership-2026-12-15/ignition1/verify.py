@@ -64,21 +64,22 @@ def check(d, res, quiet=False):
     if not complete:
         return fails + ["no complete replicates"]
 
-    worst = 0.0
+    worst = {"lineage": (0.0, ""), "ignition test": (0.0, "")}
     same_start = promoted_ok = True
     for k in complete:
         lin, ign = index(reps[k])
         for g in range(1, G + 1):
-            c = [lin[(a, g)]["cost"] for a in LIN]
-            worst = max(worst, max(c) / min(c) - 1)
-        c = [ign[x]["cost"] for x in drivers]
-        worst = max(worst, max(c) / min(c) - 1)
+            c = {a: lin[(a, g)]["cost"] for a in LIN}
+            worst["lineage"] = max(worst["lineage"], (max(c.values()) / min(c.values()) - 1, "cheapest: " + min(c, key=c.get)))
+        c = {x: ign[x]["cost"] for x in drivers}
+        worst["ignition test"] = max(worst["ignition test"], (max(c.values()) / min(c.values()) - 1, "cheapest: " + min(c, key=c.get)))
         # generation 1: IGNITE, FROZEN_G0, NO_INHERIT and FROZEN_GEN1 are the same computation
         first = {lin[(a, 1)]["prog"] for a in ("IGNITE", "FROZEN_G0", "NO_INHERIT", "FROZEN_GEN1")}
         same_start &= len(first) == 1
         for r in lin.values():
             promoted_ok &= (r["promoted"] == 1) == (r["val_gain"] > 0)
-    ck("equal-cost gate (max spread <= 5%)", worst <= COST_TOLERANCE, "worst %.2f%%" % (100 * worst))
+    for part, (w, who) in worst.items():
+        ck("equal-cost gate, %s (max spread <= 5%%)" % part, w <= COST_TOLERANCE, "worst %.2f%%, %s" % (100 * w, who))
     ck("arms are identical before they can differ", same_start)
     ck("promotion rule was followed", promoted_ok)
 
@@ -111,7 +112,8 @@ def check(d, res, quiet=False):
 
 
 def tamper(d, res):
-    """Each edit must make check() fail."""
+    """Each edit must cause a failure that the untouched data does not have."""
+    before = set(check(d, res, quiet=True))
     files = sorted(glob.glob(os.path.join(d, "rep_*.jsonl")))
     last = "GEN%d" % json.load(open(res))["G"]
 
@@ -143,7 +145,7 @@ def tamper(d, res):
         fn(rows)
         with open(p, "w") as fh:
             fh.writelines(json.dumps(r) + "\n" for r in rows)
-        caught = bool(check(t, res, quiet=True))
+        caught = bool(set(check(t, res, quiet=True)) - before)
         print(("PASS " if caught else "FAIL ") + "tamper detected: " + name)
         bad += not caught
         shutil.rmtree(t)

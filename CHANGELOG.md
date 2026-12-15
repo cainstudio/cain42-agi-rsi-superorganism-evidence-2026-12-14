@@ -6,7 +6,8 @@ Corrections are added as new entries and releases. Published history is never re
 
 - Added [`leadership-2026-12-15/`](leadership-2026-12-15/README.md): standing, competitor matrix, 14-dimension scorecard, ranked portfolio and roadmap. No status changes.
 - Added eight [corrections and clarifications](leadership-2026-12-15/CORRECTIONS.md), including EXTBENCH-RSI-1 H2, the RSI-SO-2 unseen domain and the RSI-SO-4 interpretation. Original files are unchanged.
-- Added a draft preregistration, engine and replication kit for IGNITION-1. **Not frozen, not run.**
+- Added a draft preregistration, engine and replication kit for IGNITION-1. The 24-lineage dev-only pilot is included; it failed its equal-cost gate and shows no evidence of compounding. **The confirmatory experiment is not frozen and not run.**
+- Added the evaluator output of an internal live re-run of KSR-81R (14 of 14 primary claims). Not an independent replication.
 - Added an issue form for replication reports.
 
 ## v1.0.0 — 2026-12-15

@@ -6,7 +6,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Indepen
 
 CAIN-42 is not the leading RSI platform today. It has no independent replication, and others show self-improvement on real software tasks. Its realistic opening is a question the field has left unresolved: whether a self-improved improver is better at improving.
 
-**Not finished yet:** the IGNITION-1 dev-only pilot is still running. Its results, the sample size and the final preregistration will be added here. The confirmatory experiment has **not** been run.
+**IGNITION-1 is a pilot only.** It is not frozen, and the confirmatory experiment has not been run.
 
 ## 1. Current standing
 
@@ -38,6 +38,7 @@ Everything here is internal checking. None of it counts as independent replicati
 
 - **Evidence is intact.** All 10,404 baseline files are present and 10,392 are byte-identical. The other 12 are explained: 9 belong to a README commit made at 03:27 UTC on 15 December, and 3 are live databases.
 - **Verifiers pass.** SO-2/SO-3 (17/17), HO-7 (17/17), EXTBENCH (13/13), KSR-81R frozen files (10/10), and all SO-4 verifiers.
+- **KSR-81R reproduces on a live re-run.** All 40 seeds were re-executed and 14 of 14 primary claims passed ([evaluator output](evidence/ksr81r_internal_rerun_evaluation.json)). This was an internal run.
 - **One verifier fails, for a packaging reason.** The HDA-1 repository scores 15/16 because its preregistration file is missing. A copy in another CAIN repository verifies, timestamped 11 December 20:57 UTC.
 - **Headline numbers reproduce from raw rows** for SO-2, SO-4 and EXTBENCH.
 
@@ -145,7 +146,29 @@ Compute and time are estimates for a small 2-core machine. Probabilities are the
 
 ## 7. The decisive experiment: IGNITION-1
 
-Read the [draft preregistration](ignition1/PREREGISTRATION_DRAFT.md). It is not frozen and not run. Every improver starts from the same program with the same tasks, seeds and compute; only the improver differs. If the last self-improved improver does no better than the original, the verdict is "search, not RSI".
+**The pilot found one step of improver improvement, but no evidence of compounding, and the design is not ready to freeze.** This was an unregistered pilot on development families (24 lineages). It is not a confirmatory result and must not be cited as one.
+
+In the test, every improver starts from the same weak program with the same tasks, seeds and compute cap. Only the improver differs. Scores run from 0 (random) to 1 (long annealing reference).
+
+| Question | Pilot result | Reading |
+| --- | --- | --- |
+| Does the last self-improved improver beat the original? | +0.161 [0.109, 0.213] | Yes, in this pilot. The starting improver was deliberately weak |
+| Does that carry to two families not used in the search? | +0.173 [0.116, 0.229] | Yes, in this pilot |
+| Does it beat random search at equal cost? | +0.292 [0.256, 0.324] | Yes |
+| Does it beat a tuned human design? | −0.048 [−0.079, −0.022] | **No, it loses** |
+| Does using the improved improver make the lineage itself better? | +0.001 [−0.001, 0.003] | **No** |
+| Does a second improvement add to the first? | +0.026 average over 5 lineages, mixed signs | **Unknown.** Only 5 of 24 lineages improved twice |
+| Positive control: can the test detect a better improver? | +0.209 [0.166, 0.253] | Yes |
+
+Three problems must be fixed before freezing:
+
+1. **The equal-cost gate failed as written.** In 3 of 96 rows a scrambled control program stopped early and used about an eighth of the budget. No contrast above uses that arm, and costs in the improver test itself matched within 1.5%. The gate still counts as failed.
+2. **The scrambled control is too strong.** It beat random search in 12 of 24 lineages, so it cannot show that the specific mechanism matters.
+3. **"Last versus first generation" does not measure compounding.** The first generation was unchanged from the original in 15 of 24 lineages. The test must compare with the first version that actually improved.
+
+A properly powered compounding test would need about 1,260 lineages, roughly 16 hours on one processor core. That estimate rests on only 5 lineages, so it is rough. Under the draft's own rules this pilot would have been INVALID because of problem 1.
+
+See the [draft preregistration](ignition1/PREREGISTRATION_DRAFT.md), [all pilot rows](ignition1/pilot_rows/) and [analysis output](ignition1/pilot_results.json).
 
 ## 8. Technical roadmap
 
@@ -173,7 +196,7 @@ A self-modification becomes active only after a separate evaluator passes it, an
 
 ## 9. Independent replication campaign
 
-The [IGNITION-1 kit](ignition1/) is a draft for review: one command, a verifier that imports no CAIN code, tamper tests, a report form and a public issue template.
+The [IGNITION-1 kit](ignition1/) is a draft for review: one command, raw pilot rows, a verifier that imports no CAIN code, tamper tests, a report form and a public issue template.
 
 Five kinds of check are counted separately. Only the last counts as scientific replication.
 
@@ -227,3 +250,43 @@ This server can run the small experiments and nothing larger.
 | This mission's files | Under 150 MB | No concern |
 
 Before day 90, add a separate research machine of about 8 cores, 32 GB of memory and 200 GB of disk. Evidence should also be kept in a second, write-once location.
+
+## 13. Work completed
+
+- Re-hashed the 10,404-file evidence baseline: nothing missing, 12 explained changes.
+- Re-ran the public verifiers and recomputed SO-2, SO-4 and EXTBENCH from raw rows.
+- Re-ran the KSR-81R engine on all 40 seeds. Its evaluator returned REPRODUCED: 14 of 14 primary claims, 0 mismatches across 15 fixed arms, and 6 disclosed deviations in one secondary control. **This was an internal run, so it does not count as independent replication.**
+- Reviewed 14 competitor groups and scored 14 leadership dimensions.
+- Built the IGNITION-1 engine, analysis, verifier, tamper tests and replication kit, and ran a 24-lineage pilot.
+- Wrote eight corrections, a 16-claim evidence matrix and a replication report form.
+
+## 14. Work not completed
+
+- IGNITION-1 is not frozen, and the confirmatory experiment has not run.
+- LIB-2 has not run. Its own rules forbid it before 22 December unless it is independently reviewed first.
+- No external benchmark has been attempted.
+- The governed pipeline trial, transfer generator and other roadmap items are designs only.
+- HO-7, HDA-1 and the primitive-composition studies were not recomputed from raw rows.
+- The website wording has not been changed.
+- No outside researcher has been contacted.
+
+## 15. Blockers and uncertainties
+
+- **Outside people:** independence cannot be produced internally. A reviewer and a replicating group are the main blocker.
+- **Hardware:** the available machine suits small experiments only.
+- **Approvals needed:** website changes, any paid model use, outreach, and freezing IGNITION-1.
+- **Competitor facts** from company pages are self-reported and may change.
+- **The scorecard and probabilities** are judgements, not measurements.
+- **The same project designed, ran and checked** everything here. Errors shared by all three steps could remain.
+
+## What must CAIN-42 demonstrate, with independent evidence, to lead?
+
+Five things, all confirmed by people with no stake in the result:
+
+1. **A better improver.** A self-improved improver beats the one that made it, at equal compute.
+2. **The cause.** Removing or scrambling the discovered mechanism removes the gain.
+3. **Compounding.** A later improver beats the *first improved* one, not just a weak original.
+4. **Transfer that matters.** The gain holds on unfamiliar problems chosen by outsiders, and beats strong human designs on a public benchmark rivals also use.
+5. **Replication.** At least two unaffiliated groups reproduce it with their own seeds, and one uses its own implementation.
+
+Today CAIN has pilot-level evidence for the first and none that meets the bar for the other four. No rival found has publicly settled the third, which is why it is the place to compete.

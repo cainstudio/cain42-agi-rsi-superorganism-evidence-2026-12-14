@@ -101,4 +101,29 @@ This run does not touch LIB-2, whose frozen preregistration and waiting period s
 
 ## 11. Pilot v5 estimates and sample size
 
-PENDING: the pilot is still running. No sample size is set.
+**Not ready to freeze. No sample size is set.** 24 lineages, unregistered, dev and pilot-transfer families only. "Held-out" below means the pilot-transfer families, never the confirm families.
+
+| Contrast | Mean [95% interval] | Wins / ties of 24 |
+|---|---|---|
+| P1 GEN4 − GEN0 | +0.161 [0.109, 0.213] | 17 / 6 |
+| P2 GEN4 − shuffled | +0.152 [0.083, 0.218] | 17 / 2 |
+| P3 GEN4 − GEN0, held-out | +0.173 [0.116, 0.229] | 17 / 6 |
+| P4 IGNITE − FROZEN_G0, held-out | +0.001 [−0.001, 0.003] | 3 / 18 |
+| S1 GEN4 − GEN1 | +0.096 [0.042, 0.153] | 10 / 12 |
+| S2 IGNITE − FROZEN_GEN1 | +0.000 [−0.001, 0.002] | 1 / 22 |
+| S3 IGNITE − NO_INHERIT | +0.054 [0.006, 0.112] | 6 / 13 |
+| S4 GEN4 − HUMAN_SA | −0.048 [−0.079, −0.022] | 3 / 4 |
+| S5 GEN4 − RANDOM_SEARCH | +0.292 [0.256, 0.324] | 24 / 0 |
+| Positive control HUMAN_SA − GEN0 | +0.209 [0.166, 0.253] | 23 / 0 |
+| Negative control shuffled − random | +0.140 [0.079, 0.204] | 12 / 12 |
+
+Gates: equal cost **FAILED** in the lineage table (3 of 96 PLACEBO_SHUFFLED rows stopped early at about 1/8 of the budget; the ignition test matched within 1.5%). Positive control passed. Negative control **FAILED**. Under section 7 this would be INVALID.
+
+Changes required before freezing. The success thresholds in section 5 do not move:
+
+1. **S1 measures the wrong thing.** GEN1 was still the original program in 15 of 24 lineages, so S1 mostly repeats P1. Replace its baseline with the first *promoted* version. In the 5 lineages with two or more promotions that contrast averages +0.026 (SD 0.126). At that SD, two-sided 1% error and 90% power for 0.03 needs about 262 such lineages, or about 1,260 in total (about 16 core-hours). Five lineages give a very rough SD.
+2. **Control that stops early.** Make every driver spend its full budget, so the cost gate can pass by construction.
+3. **Weak placebo.** Replace instruction shuffling with removal of the specific evolved instructions, matched by removal of random ones.
+4. **P4 is likely to fail.** It stays primary. Dropping it because the pilot was flat would be choosing the question to fit the answer.
+5. **Stronger start.** Repeat with the hill climber as GEN0, so success cannot come only from a weak starting point.
+

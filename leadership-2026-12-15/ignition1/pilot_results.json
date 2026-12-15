@@ -1,0 +1,344 @@
+{
+ "reps_complete": 24,
+ "reps_incomplete": [],
+ "G": 4,
+ "means": {
+  "ignition_val_gain": {
+   "GEN0": 0.1306,
+   "GEN1": 0.1959,
+   "GEN2": 0.2417,
+   "GEN3": 0.2677,
+   "GEN4": 0.2917,
+   "HUMAN_HC": 0.3224,
+   "HUMAN_SA": 0.3399,
+   "RANDOM_SEARCH": 0.0,
+   "GENLAST_SHUFFLED": 0.14
+  },
+  "ignition_held_family": {
+   "GEN0": 0.6086,
+   "GEN1": 0.6758,
+   "GEN2": 0.7268,
+   "GEN3": 0.7556,
+   "GEN4": 0.7813,
+   "HUMAN_HC": 0.8103,
+   "HUMAN_SA": 0.8278,
+   "RANDOM_SEARCH": 0.4661,
+   "GENLAST_SHUFFLED": 0.6178
+  },
+  "ignition_cost": {
+   "GEN0": 1306630,
+   "GEN1": 1307398,
+   "GEN2": 1307445,
+   "GEN3": 1307672,
+   "GEN4": 1307443,
+   "HUMAN_HC": 1309031,
+   "HUMAN_SA": 1307662,
+   "RANDOM_SEARCH": 1304250,
+   "GENLAST_SHUFFLED": 1307203
+  },
+  "lineage_held_family": {
+   "IGNITE": [
+    0.5938,
+    0.6727,
+    0.703,
+    0.7467
+   ],
+   "FROZEN_G0": [
+    0.5938,
+    0.6893,
+    0.7199,
+    0.746
+   ],
+   "HUMAN_HC": [
+    0.8291,
+    0.8494,
+    0.8494,
+    0.8492
+   ],
+   "HUMAN_SA": [
+    0.8436,
+    0.8489,
+    0.8485,
+    0.8486
+   ],
+   "PLACEBO_SHUFFLED": [
+    0.499,
+    0.5154,
+    0.5317,
+    0.5468
+   ],
+   "RANDOM_SEARCH": [
+    0.4661,
+    0.4661,
+    0.4661,
+    0.4661
+   ],
+   "NO_INHERIT": [
+    0.5938,
+    0.6715,
+    0.6761,
+    0.6926
+   ],
+   "FROZEN_GEN1": [
+    0.5938,
+    0.6727,
+    0.7034,
+    0.7463
+   ]
+  },
+  "ref": {
+   "G0": [
+    0.4941,
+    0.4661
+   ],
+   "HC": [
+    0.851,
+    0.8472
+   ],
+   "SA": [
+    0.8609,
+    0.8537
+   ]
+  }
+ },
+ "contrasts": {
+  "H1 ignition: last-gen driver > original driver": {
+   "n": 24,
+   "mean": 0.1611,
+   "sd": 0.1329,
+   "ci95": [
+    0.1093,
+    0.2131
+   ],
+   "p": 0.0001,
+   "wins": 17,
+   "ties": 6,
+   "n_for_90pct_power_at_observed": 11,
+   "mde_n64": 0.0641
+  },
+  "H2 lineage: self-driven > frozen-driver (held-out families)": {
+   "n": 24,
+   "mean": 0.0008,
+   "sd": 0.0047,
+   "ci95": [
+    -0.0008,
+    0.0029
+   ],
+   "p": 0.31398,
+   "wins": 3,
+   "ties": 18,
+   "n_for_90pct_power_at_observed": 514,
+   "mde_n64": 0.0023
+  },
+  "H3 second step: last-gen driver > GEN1 driver": {
+   "n": 24,
+   "mean": 0.0959,
+   "sd": 0.1427,
+   "ci95": [
+    0.0424,
+    0.1529
+   ],
+   "p": 0.0019,
+   "wins": 10,
+   "ties": 12,
+   "n_for_90pct_power_at_observed": 33,
+   "mde_n64": 0.0688
+  },
+  "H4 specificity: last-gen > shuffled last-gen driver": {
+   "n": 24,
+   "mean": 0.1517,
+   "sd": 0.1723,
+   "ci95": [
+    0.0826,
+    0.2175
+   ],
+   "p": 0.0001,
+   "wins": 17,
+   "ties": 2,
+   "n_for_90pct_power_at_observed": 20,
+   "mde_n64": 0.0831
+  },
+  "H5 vs human hill-climb driver": {
+   "n": 24,
+   "mean": -0.0307,
+   "sd": 0.0961,
+   "ci95": [
+    -0.0695,
+    0.0051
+   ],
+   "p": 0.9309,
+   "wins": 6,
+   "ties": 7,
+   "n_for_90pct_power_at_observed": 146,
+   "mde_n64": 0.0463
+  },
+  "H6 vs human annealing driver": {
+   "n": 24,
+   "mean": -0.0482,
+   "sd": 0.0738,
+   "ci95": [
+    -0.0785,
+    -0.0216
+   ],
+   "p": 0.999,
+   "wins": 3,
+   "ties": 4,
+   "n_for_90pct_power_at_observed": 35,
+   "mde_n64": 0.0356
+  },
+  "H7 lineage: self-driven > human hill-climb-driven (held-out)": {
+   "n": 24,
+   "mean": -0.1024,
+   "sd": 0.1662,
+   "ci95": [
+    -0.1714,
+    -0.0417
+   ],
+   "p": 0.99785,
+   "wins": 5,
+   "ties": 6,
+   "n_for_90pct_power_at_observed": 40,
+   "mde_n64": 0.0801
+  },
+  "H8 vs random-search driver at equal cost": {
+   "n": 24,
+   "mean": 0.2917,
+   "sd": 0.0866,
+   "ci95": [
+    0.2558,
+    0.3236
+   ],
+   "p": 5e-05,
+   "wins": 24,
+   "ties": 0,
+   "n_for_90pct_power_at_observed": 2,
+   "mde_n64": 0.0418
+  },
+  "H9 lineage: inherit > no-inherit (held-out)": {
+   "n": 24,
+   "mean": 0.0541,
+   "sd": 0.1366,
+   "ci95": [
+    0.0064,
+    0.1122
+   ],
+   "p": 0.0424,
+   "wins": 6,
+   "ties": 13,
+   "n_for_90pct_power_at_observed": 95,
+   "mde_n64": 0.0659
+  },
+  "H10 lineage: continued self-updating > driver frozen at GEN1 (held-out)": {
+   "n": 24,
+   "mean": 0.0004,
+   "sd": 0.0043,
+   "ci95": [
+    -0.001,
+    0.0023
+   ],
+   "p": 0.50012,
+   "wins": 1,
+   "ties": 22,
+   "n_for_90pct_power_at_observed": 1721,
+   "mde_n64": 0.0021
+  },
+  "H1b transfer: last-gen driver > original, product on held-out families": {
+   "n": 24,
+   "mean": 0.1727,
+   "sd": 0.1443,
+   "ci95": [
+    0.1163,
+    0.2291
+   ],
+   "p": 0.0001,
+   "wins": 17,
+   "ties": 6,
+   "n_for_90pct_power_at_observed": 11,
+   "mde_n64": 0.0696
+  },
+  "H3b transfer: last-gen > GEN1, held-out families": {
+   "n": 24,
+   "mean": 0.1055,
+   "sd": 0.1559,
+   "ci95": [
+    0.0471,
+    0.1679
+   ],
+   "p": 0.0012,
+   "wins": 11,
+   "ties": 12,
+   "n_for_90pct_power_at_observed": 33,
+   "mde_n64": 0.0752
+  },
+  "H8b vs random search, held-out": {
+   "n": 24,
+   "mean": 0.3152,
+   "sd": 0.095,
+   "ci95": [
+    0.2761,
+    0.3505
+   ],
+   "p": 5e-05,
+   "wins": 24,
+   "ties": 0,
+   "n_for_90pct_power_at_observed": 2,
+   "mde_n64": 0.0458
+  },
+  "PC positive control: human annealing > G0 driver": {
+   "n": 24,
+   "mean": 0.2093,
+   "sd": 0.1097,
+   "ci95": [
+    0.1664,
+    0.2527
+   ],
+   "p": 5e-05,
+   "wins": 23,
+   "ties": 0,
+   "n_for_90pct_power_at_observed": 5,
+   "mde_n64": 0.0529
+  },
+  "NC negative control: shuffled vs random": {
+   "n": 24,
+   "mean": 0.14,
+   "sd": 0.1598,
+   "ci95": [
+    0.0786,
+    0.2035
+   ],
+   "p": 0.0003,
+   "wins": 12,
+   "ties": 12,
+   "n_for_90pct_power_at_observed": 20,
+   "mde_n64": 0.0771
+  },
+  "D1 slope of driver quality over gens 0..G": {
+   "n": 24,
+   "mean": 0.0394,
+   "sd": 0.0351,
+   "ci95": [
+    0.0259,
+    0.0532
+   ],
+   "p": 0.0001,
+   "wins": 17,
+   "ties": 6,
+   "n_for_90pct_power_at_observed": 12,
+   "mde_n64": 0.0169
+  },
+  "D2 slope over gens 1..G (compounding after first jump)": {
+   "n": 24,
+   "mean": 0.0314,
+   "sd": 0.0475,
+   "ci95": [
+    0.0139,
+    0.0506
+   ],
+   "p": 0.0019,
+   "wins": 10,
+   "ties": 12,
+   "n_for_90pct_power_at_observed": 35,
+   "mde_n64": 0.0229
+  }
+ }
+}
