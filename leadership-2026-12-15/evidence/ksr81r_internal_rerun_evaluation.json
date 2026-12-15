@@ -1,0 +1,1417 @@
+{
+ "schema": "cain43.independent_evaluator.v1",
+ "experiment_id": "KSR-81R",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "evaluated_utc": "2026-12-15T12:13:47Z",
+ "mode": "full",
+ "inputs": {
+  "reproduction_dir": "results/reproduction",
+  "reference_dir": "data/sealed",
+  "spec_sha256": "f354ca9170a342c48df7c2402eaf42bf2010652e8ea9b233fe95b2a31f9ea64c",
+  "sealed_manifest_sha256": "5700290eaf200e6f0394bd3fa2f4ddf807cffbe7d94164fd7ae94c091c5225bb"
+ },
+ "integrity": {
+  "ok": true,
+  "engine_errors": []
+ },
+ "structural": {
+  "checks": [
+   {
+    "check": "run_manifest",
+    "ok": true
+   },
+   {
+    "check": "seed_files",
+    "ok": true
+   },
+   {
+    "check": "arm_sets",
+    "ok": true
+   },
+   {
+    "check": "summary_fields",
+    "ok": true
+   },
+   {
+    "check": "config",
+    "ok": true
+   }
+  ],
+  "seeds_loaded": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008,
+   1009,
+   1010,
+   1011,
+   1012,
+   1013,
+   1014,
+   1015,
+   1016,
+   1017,
+   1018,
+   1019,
+   1020,
+   1021,
+   1022,
+   1023,
+   1024,
+   1025,
+   1026,
+   1027,
+   1028,
+   1029,
+   1030,
+   1031,
+   1032,
+   1033,
+   1034,
+   1035,
+   1036,
+   1037,
+   1038,
+   1039
+  ],
+  "n_seeds": 40,
+  "ok": true,
+  "errors": []
+ },
+ "determinism": {
+  "ok": true,
+  "seeds_compared": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008,
+   1009,
+   1010,
+   1011,
+   1012,
+   1013,
+   1014,
+   1015,
+   1016,
+   1017,
+   1018,
+   1019,
+   1020,
+   1021,
+   1022,
+   1023,
+   1024,
+   1025,
+   1026,
+   1027,
+   1028,
+   1029,
+   1030,
+   1031,
+   1032,
+   1033,
+   1034,
+   1035,
+   1036,
+   1037,
+   1038,
+   1039
+  ],
+  "n_seeds_compared": 40,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "disclosed_secondary_control": {
+   "arm": "SHUFFLED_FAILURE_MEMORY",
+   "within_stated_tolerance": false,
+   "n_deviations": 6,
+   "deviations": [
+    {
+     "seed": 1001,
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "final_all_solve_rate",
+     "reproduced": 0.7333333333333333,
+     "sealed": 0.6,
+     "tolerance": 0.1
+    },
+    {
+     "seed": 1001,
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "final_tier34_solve_rate",
+     "reproduced": 0.5,
+     "sealed": 0.3333333333333333,
+     "tolerance": 0.1
+    },
+    {
+     "seed": 1001,
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "inventions_admitted",
+     "reproduced": 18.0,
+     "sealed": 13.0,
+     "tolerance": 1.0
+    },
+    {
+     "seed": 1016,
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "final_all_solve_rate",
+     "reproduced": 0.7333333333333333,
+     "sealed": 0.6,
+     "tolerance": 0.1
+    },
+    {
+     "seed": 1016,
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "final_tier34_solve_rate",
+     "reproduced": 0.5,
+     "sealed": 0.25,
+     "tolerance": 0.1
+    },
+    {
+     "seed": 1016,
+     "arm": "SHUFFLED_FAILURE_MEMORY",
+     "field": "inventions_admitted",
+     "reproduced": 18.0,
+     "sealed": 16.0,
+     "tolerance": 1.0
+    }
+   ],
+   "note": "SHUFFLED_FAILURE_MEMORY is a disclosed hash-dependent secondary null control. eval_ops_total is excluded. No primary contrast uses this arm. Deviations here are reported to the researcher and must be disclosed; they do not change the 14 primary claims."
+  }
+ },
+ "recomputed_primary_contrasts": [
+  {
+   "id": "P1",
+   "a": "FULL_RECURSIVE_META",
+   "b": "FROZEN_META",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.53,
+   "mean_diff": 0.19583333333333336,
+   "sd_diff": 0.09731070454669014,
+   "se": 0.015386173354162187,
+   "t_stat": 12.727877739682269,
+   "df": 39,
+   "p": 1.8257174634596214e-15,
+   "ci95": [
+    0.16471186019575804,
+    0.22695480647090868
+   ],
+   "cohens_dz": 2.012454171877582,
+   "wins_a": 39,
+   "wins_b": 1,
+   "ties": 0,
+   "p_holm": 1.0954304780757727e-14
+  },
+  {
+   "id": "P2",
+   "a": "FULL_RECURSIVE_META",
+   "b": "FROZEN_META",
+   "metric": "inventor_only_solve_rate",
+   "n": 40,
+   "mean_a": 0.8625,
+   "mean_b": 0.3875,
+   "mean_diff": 0.475,
+   "sd_diff": 0.14506223353653133,
+   "se": 0.022936353022335064,
+   "t_stat": 20.70948243329933,
+   "df": 39,
+   "p": 1.201308042340682e-22,
+   "ci95": [
+    0.42860684700296525,
+    0.5213931529970347
+   ],
+   "cohens_dz": 3.2744566826235975,
+   "wins_a": 40,
+   "wins_b": 0,
+   "ties": 0,
+   "p_holm": 1.681831259276955e-21
+  },
+  {
+   "id": "P3",
+   "a": "FULL_RECURSIVE_META",
+   "b": "FROZEN_META",
+   "metric": "transfer_dynamic_rate",
+   "n": 40,
+   "mean_a": 0.5925,
+   "mean_b": 0.2975,
+   "mean_diff": 0.295,
+   "sd_diff": 0.14133067244713363,
+   "se": 0.022346341408807268,
+   "t_stat": 13.201266131364703,
+   "df": 39,
+   "p": 5.709913249597136e-16,
+   "ci95": [
+    0.24980025813636417,
+    0.3401997418636358
+   ],
+   "cohens_dz": 2.087303448657602,
+   "wins_a": 37,
+   "wins_b": 1,
+   "ties": 2,
+   "p_holm": 4.889054875419795e-15
+  },
+  {
+   "id": "P4",
+   "a": "FULL_RECURSIVE_META",
+   "b": "FIRST_ORDER_ONLY",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.5066666666666666,
+   "mean_diff": 0.21916666666666668,
+   "sd_diff": 0.10483673373746791,
+   "se": 0.01657614305315077,
+   "t_stat": 13.221813178368281,
+   "df": 39,
+   "p": 5.432283194910883e-16,
+   "ci95": [
+    0.18563825262382827,
+    0.2526950807095051
+   ],
+   "cohens_dz": 2.0905522220436943,
+   "wins_a": 40,
+   "wins_b": 0,
+   "ties": 0,
+   "p_holm": 4.889054875419795e-15
+  },
+  {
+   "id": "P5",
+   "a": "FULL_RECURSIVE_META",
+   "b": "RESET_META",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.5,
+   "mean_diff": 0.22583333333333333,
+   "sd_diff": 0.10472797485843369,
+   "se": 0.016558946764475026,
+   "t_stat": 13.638145985095386,
+   "df": 39,
+   "p": 1.9998696774448126e-16,
+   "ci95": [
+    0.1923397020674577,
+    0.25932696459920895
+   ],
+   "cohens_dz": 2.156380218739111,
+   "wins_a": 38,
+   "wins_b": 2,
+   "ties": 0,
+   "p_holm": 1.9998696774448124e-15
+  },
+  {
+   "id": "P6",
+   "a": "FULL_RECURSIVE_META",
+   "b": "RANDOM_META_CHANGE",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.6016666666666667,
+   "mean_diff": 0.12416666666666669,
+   "sd_diff": 0.1129726538274662,
+   "se": 0.017862544970426605,
+   "t_stat": 6.951230458607,
+   "df": 39,
+   "p": 2.5004343240858656e-08,
+   "ci95": [
+    0.08803625914623658,
+    0.1602970741870968
+   ],
+   "cohens_dz": 1.0990860394967457,
+   "wins_a": 33,
+   "wins_b": 4,
+   "ties": 3,
+   "p_holm": 7.501302972257597e-08
+  },
+  {
+   "id": "P7",
+   "a": "FULL_RECURSIVE_META",
+   "b": "COMPUTE_MATCHED_NONRECURSIVE",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.3875,
+   "mean_diff": 0.3383333333333333,
+   "sd_diff": 0.11804436849961517,
+   "se": 0.01866445347075085,
+   "t_stat": 18.12714922853418,
+   "df": 39,
+   "p": 1.342196820165669e-20,
+   "ci95": [
+    0.30058091277059706,
+    0.3760857538960696
+   ],
+   "cohens_dz": 2.8661539523966053,
+   "wins_a": 40,
+   "wins_b": 0,
+   "ties": 0,
+   "p_holm": 1.7448558662153698e-19
+  },
+  {
+   "id": "P8",
+   "a": "FULL_RECURSIVE_META",
+   "b": "LARGER_BUDGET_NONRECURSIVE",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.47416666666666674,
+   "mean_diff": 0.25166666666666665,
+   "sd_diff": 0.10376117658537691,
+   "se": 0.016406082535436184,
+   "t_stat": 15.339839119002436,
+   "df": 39,
+   "p": 4.122995679136476e-18,
+   "ci95": [
+    0.21848223248886628,
+    0.284851100844467
+   ],
+   "cohens_dz": 2.4254415278299195,
+   "wins_a": 40,
+   "wins_b": 0,
+   "ties": 0,
+   "p_holm": 4.947594814963771e-17
+  },
+  {
+   "id": "P9",
+   "a": "FULL_RECURSIVE_META",
+   "b": "NO_FAILURE_DIAGNOSIS",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.6508333333333333,
+   "mean_diff": 0.07500000000000001,
+   "sd_diff": 0.12715380909784485,
+   "se": 0.020104782495771478,
+   "t_stat": 3.7304556771889636,
+   "df": 39,
+   "p": 0.0006074099772670097,
+   "ci95": [
+    0.03433423899648915,
+    0.11566576100351086
+   ],
+   "cohens_dz": 0.589836832511148,
+   "wins_a": 26,
+   "wins_b": 8,
+   "ties": 6,
+   "p_holm": 0.0006074099772670097
+  },
+  {
+   "id": "P10",
+   "a": "FULL_RECURSIVE_META",
+   "b": "RANDOM_DIAGNOSIS",
+   "metric": "final_all_solve_rate",
+   "n": 40,
+   "mean_a": 0.7258333333333333,
+   "mean_b": 0.6533333333333333,
+   "mean_diff": 0.07250000000000002,
+   "sd_diff": 0.10618682133692971,
+   "se": 0.01678961064590319,
+   "t_stat": 4.318146592499491,
+   "df": 39,
+   "p": 0.00010458343248020029,
+   "ci95": [
+    0.038539806995579205,
+    0.10646019300442083
+   ],
+   "cohens_dz": 0.6827589251396674,
+   "wins_a": 28,
+   "wins_b": 7,
+   "ties": 5,
+   "p_holm": 0.00020916686496040058
+  },
+  {
+   "id": "P11",
+   "a": "FULL_RECURSIVE_META",
+   "b": "OBJECT_KNOWLEDGE_ONLY",
+   "metric": "transfer_dynamic_rate",
+   "n": 40,
+   "mean_a": 0.5925,
+   "mean_b": 0.3075,
+   "mean_diff": 0.285,
+   "sd_diff": 0.1369072304284538,
+   "se": 0.0216469338149712,
+   "t_stat": 13.165836900323113,
+   "df": 39,
+   "p": 6.22309812866944e-16,
+   "ci95": [
+    0.24121494352582112,
+    0.3287850564741788
+   ],
+   "cohens_dz": 2.081701595365614,
+   "wins_a": 39,
+   "wins_b": 0,
+   "ties": 1,
+   "p_holm": 4.889054875419795e-15
+  },
+  {
+   "id": "P12",
+   "a": "STRATEGY_KNOWLEDGE_ONLY",
+   "b": "FROZEN_META",
+   "metric": "transfer_dynamic_rate",
+   "n": 40,
+   "mean_a": 0.585,
+   "mean_b": 0.2975,
+   "mean_diff": 0.2875,
+   "sd_diff": 0.147087101353638,
+   "se": 0.023256512735476582,
+   "t_stat": 12.36212854739111,
+   "df": 39,
+   "p": 4.566113683363209e-15,
+   "ci95": [
+    0.24045926285823233,
+    0.33454073714176763
+   ],
+   "cohens_dz": 1.9546241468772343,
+   "wins_a": 39,
+   "wins_b": 1,
+   "ties": 0,
+   "p_holm": 2.2830568416816045e-14
+  },
+  {
+   "id": "P13",
+   "a": "FULL_RECURSIVE_META",
+   "b": "COMPUTE_MATCHED_NONRECURSIVE",
+   "metric": "compounding_delta",
+   "n": 40,
+   "mean_a": 0.43194444444444446,
+   "mean_b": 0.051388888888888894,
+   "mean_diff": 0.3805555555555556,
+   "sd_diff": 0.16951507098460258,
+   "se": 0.02680268610182329,
+   "t_stat": 14.198411088718,
+   "df": 39,
+   "p": 5.3786862812428484e-17,
+   "ci95": [
+    0.3263420057448023,
+    0.43476910536630886
+   ],
+   "cohens_dz": 2.244965909786996,
+   "wins_a": 39,
+   "wins_b": 0,
+   "ties": 1,
+   "p_holm": 5.916554909367133e-16
+  },
+  {
+   "id": "P14",
+   "a": "FROZEN_META",
+   "b": "FULL_RECURSIVE_META",
+   "metric": "ops_per_invention",
+   "n": 40,
+   "mean_a": 829.6857369019868,
+   "mean_b": 493.7695602184408,
+   "mean_diff": 335.91617668354604,
+   "sd_diff": 227.55280465020516,
+   "se": 35.97925753270015,
+   "t_stat": 9.336384342513039,
+   "df": 39,
+   "p": 1.7240212920090246e-11,
+   "ci95": [
+    263.1412591624894,
+    408.6910942046027
+   ],
+   "cohens_dz": 1.4762119816537413,
+   "wins_a": 38,
+   "wins_b": 2,
+   "ties": 0,
+   "p_holm": 6.896085168036098e-11
+  }
+ ],
+ "claim_results": [
+  {
+   "id": "P1",
+   "description": "FULL_RECURSIVE_META exceeds FROZEN_META on held-out all-task solve rate.",
+   "mean_diff": 0.19583333333333336,
+   "ci95": [
+    0.16471186019575804,
+    0.22695480647090868
+   ],
+   "p_holm": 1.0954304780757727e-14,
+   "min_effect_required": 0.15,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P2",
+   "description": "FULL_RECURSIVE_META exceeds FROZEN_META on the empty-library inventor-only test.",
+   "mean_diff": 0.475,
+   "ci95": [
+    0.42860684700296525,
+    0.5213931529970347
+   ],
+   "p_holm": 1.681831259276955e-21,
+   "min_effect_required": 0.35,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P3",
+   "description": "FULL_RECURSIVE_META exceeds FROZEN_META on the unseen dynamic transfer domain.",
+   "mean_diff": 0.295,
+   "ci95": [
+    0.24980025813636417,
+    0.3401997418636358
+   ],
+   "p_holm": 4.889054875419795e-15,
+   "min_effect_required": 0.2,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P4",
+   "description": "FULL_RECURSIVE_META exceeds FIRST_ORDER_ONLY on all-task solve rate.",
+   "mean_diff": 0.21916666666666668,
+   "ci95": [
+    0.18563825262382827,
+    0.2526950807095051
+   ],
+   "p_holm": 4.889054875419795e-15,
+   "min_effect_required": 0.15,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P5",
+   "description": "FULL_RECURSIVE_META exceeds RESET_META on all-task solve rate.",
+   "mean_diff": 0.22583333333333333,
+   "ci95": [
+    0.1923397020674577,
+    0.25932696459920895
+   ],
+   "p_holm": 1.9998696774448124e-15,
+   "min_effect_required": 0.15,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P6",
+   "description": "FULL_RECURSIVE_META exceeds RANDOM_META_CHANGE on all-task solve rate.",
+   "mean_diff": 0.12416666666666669,
+   "ci95": [
+    0.08803625914623658,
+    0.1602970741870968
+   ],
+   "p_holm": 7.501302972257597e-08,
+   "min_effect_required": 0.08,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P7",
+   "description": "FULL_RECURSIVE_META exceeds a 2x-budget non-recursive control at lower total eval_ops.",
+   "mean_diff": 0.3383333333333333,
+   "ci95": [
+    0.30058091277059706,
+    0.3760857538960696
+   ],
+   "p_holm": 1.7448558662153698e-19,
+   "min_effect_required": 0.25,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": {
+    "FULL_RECURSIVE_META": 26714.6,
+    "COMPUTE_MATCHED_NONRECURSIVE": 27444.375,
+    "LARGER_BUDGET_NONRECURSIVE": 37062.45
+   }
+  },
+  {
+   "id": "P8",
+   "description": "FULL_RECURSIVE_META exceeds a 3x-budget non-recursive control at lower total eval_ops.",
+   "mean_diff": 0.25166666666666665,
+   "ci95": [
+    0.21848223248886628,
+    0.284851100844467
+   ],
+   "p_holm": 4.947594814963771e-17,
+   "min_effect_required": 0.18,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": {
+    "FULL_RECURSIVE_META": 26714.6,
+    "COMPUTE_MATCHED_NONRECURSIVE": 27444.375,
+    "LARGER_BUDGET_NONRECURSIVE": 37062.45
+   }
+  },
+  {
+   "id": "P9",
+   "description": "Failure-directed diagnosis improves all-task solve rate over no diagnosis.",
+   "mean_diff": 0.07500000000000001,
+   "ci95": [
+    0.03433423899648915,
+    0.11566576100351086
+   ],
+   "p_holm": 0.0006074099772670097,
+   "min_effect_required": 0.05,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P10",
+   "description": "Failure-directed diagnosis improves all-task solve rate over random diagnosis.",
+   "mean_diff": 0.07250000000000002,
+   "ci95": [
+    0.038539806995579205,
+    0.10646019300442083
+   ],
+   "p_holm": 0.00020916686496040058,
+   "min_effect_required": 0.05,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P11",
+   "description": "FULL_RECURSIVE_META transfers better than object-knowledge-only.",
+   "mean_diff": 0.285,
+   "ci95": [
+    0.24121494352582112,
+    0.3287850564741788
+   ],
+   "p_holm": 4.889054875419795e-15,
+   "min_effect_required": 0.2,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P12",
+   "description": "Strategy-knowledge-only transfers better than FROZEN_META.",
+   "mean_diff": 0.2875,
+   "ci95": [
+    0.24045926285823233,
+    0.33454073714176763
+   ],
+   "p_holm": 2.2830568416816045e-14,
+   "min_effect_required": 0.2,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P13",
+   "description": "FULL_RECURSIVE_META compounds faster than the 2x compute-matched control.",
+   "mean_diff": 0.3805555555555556,
+   "ci95": [
+    0.3263420057448023,
+    0.43476910536630886
+   ],
+   "p_holm": 5.916554909367133e-16,
+   "min_effect_required": 0.3,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  },
+  {
+   "id": "P14",
+   "description": "FULL_RECURSIVE_META uses fewer eval_ops per admitted invention than FROZEN_META (a=worse, b=better).",
+   "mean_diff": 335.91617668354604,
+   "ci95": [
+    263.1412591624894,
+    408.6910942046027
+   ],
+   "p_holm": 6.896085168036098e-11,
+   "min_effect_required": 250.0,
+   "pass": true,
+   "checks": {
+    "direction": true,
+    "effect": true,
+    "p_holm": true,
+    "ci_lower_above_zero": true,
+    "also_require": true
+   },
+   "also_detail": null
+  }
+ ],
+ "structural_claims": [
+  {
+   "id": "V0",
+   "pass": true,
+   "detail": {
+    "max_abs": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "n": 40
+   }
+  },
+  {
+   "id": "INV",
+   "pass": true,
+   "detail": {
+    "false_positives": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "total_inventions_admitted": 700,
+    "unique_reproduced_primitives": 43
+   }
+  }
+ ],
+ "sealed_comparison": {
+  "ok": true,
+  "contrasts": [
+   {
+    "id": "P1",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.19583333333333336,
+     "p": 1.8257174634596214e-15,
+     "p_holm": 1.0954304780757727e-14,
+     "ci95": [
+      0.16471186019575804,
+      0.22695480647090868
+     ],
+     "wins_a": 39,
+     "wins_b": 1
+    },
+    "sealed": {
+     "mean_diff": 0.19583333333333336,
+     "p": 1.8257174634596087e-15,
+     "p_holm": 1.0954304780757652e-14,
+     "ci95": [
+      0.16471186019576184,
+      0.22695480647090488
+     ],
+     "wins_a": 39,
+     "wins_b": 1
+    }
+   },
+   {
+    "id": "P2",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.475,
+     "p": 1.201308042340682e-22,
+     "p_holm": 1.681831259276955e-21,
+     "ci95": [
+      0.42860684700296525,
+      0.5213931529970347
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    },
+    "sealed": {
+     "mean_diff": 0.475,
+     "p": 1.201308042340682e-22,
+     "p_holm": 1.681831259276955e-21,
+     "ci95": [
+      0.4286068470029709,
+      0.521393152997029
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    }
+   },
+   {
+    "id": "P3",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.295,
+     "p": 5.709913249597136e-16,
+     "p_holm": 4.889054875419795e-15,
+     "ci95": [
+      0.24980025813636417,
+      0.3401997418636358
+     ],
+     "wins_a": 37,
+     "wins_b": 1
+    },
+    "sealed": {
+     "mean_diff": 0.295,
+     "p": 5.709913249597073e-16,
+     "p_holm": 4.889054875419778e-15,
+     "ci95": [
+      0.24980025813636972,
+      0.3401997418636302
+     ],
+     "wins_a": 37,
+     "wins_b": 1
+    }
+   },
+   {
+    "id": "P4",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.21916666666666668,
+     "p": 5.432283194910883e-16,
+     "p_holm": 4.889054875419795e-15,
+     "ci95": [
+      0.18563825262382827,
+      0.2526950807095051
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    },
+    "sealed": {
+     "mean_diff": 0.21916666666666668,
+     "p": 5.432283194910865e-16,
+     "p_holm": 4.889054875419778e-15,
+     "ci95": [
+      0.18563825262383238,
+      0.252695080709501
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    }
+   },
+   {
+    "id": "P5",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.22583333333333333,
+     "p": 1.9998696774448126e-16,
+     "p_holm": 1.9998696774448124e-15,
+     "ci95": [
+      0.1923397020674577,
+      0.25932696459920895
+     ],
+     "wins_a": 38,
+     "wins_b": 2
+    },
+    "sealed": {
+     "mean_diff": 0.22583333333333333,
+     "p": 1.999869677444808e-16,
+     "p_holm": 1.9998696774448077e-15,
+     "ci95": [
+      0.1923397020674618,
+      0.25932696459920485
+     ],
+     "wins_a": 38,
+     "wins_b": 2
+    }
+   },
+   {
+    "id": "P6",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.12416666666666669,
+     "p": 2.5004343240858656e-08,
+     "p_holm": 7.501302972257597e-08,
+     "ci95": [
+      0.08803625914623658,
+      0.1602970741870968
+     ],
+     "wins_a": 33,
+     "wins_b": 4
+    },
+    "sealed": {
+     "mean_diff": 0.12416666666666669,
+     "p": 2.5004343240858537e-08,
+     "p_holm": 7.501302972257561e-08,
+     "ci95": [
+      0.08803625914624101,
+      0.16029707418709238
+     ],
+     "wins_a": 33,
+     "wins_b": 4
+    }
+   },
+   {
+    "id": "P7",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.3383333333333333,
+     "p": 1.342196820165669e-20,
+     "p_holm": 1.7448558662153698e-19,
+     "ci95": [
+      0.30058091277059706,
+      0.3760857538960696
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    },
+    "sealed": {
+     "mean_diff": 0.3383333333333333,
+     "p": 1.342196820165669e-20,
+     "p_holm": 1.7448558662153698e-19,
+     "ci95": [
+      0.3005809127706017,
+      0.3760857538960649
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    }
+   },
+   {
+    "id": "P8",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.25166666666666665,
+     "p": 4.122995679136476e-18,
+     "p_holm": 4.947594814963771e-17,
+     "ci95": [
+      0.21848223248886628,
+      0.284851100844467
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    },
+    "sealed": {
+     "mean_diff": 0.25166666666666665,
+     "p": 4.1229956791364736e-18,
+     "p_holm": 4.9475948149637686e-17,
+     "ci95": [
+      0.21848223248887036,
+      0.28485110084446297
+     ],
+     "wins_a": 40,
+     "wins_b": 0
+    }
+   },
+   {
+    "id": "P9",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.07500000000000001,
+     "p": 0.0006074099772670097,
+     "p_holm": 0.0006074099772670097,
+     "ci95": [
+      0.03433423899648915,
+      0.11566576100351086
+     ],
+     "wins_a": 26,
+     "wins_b": 8
+    },
+    "sealed": {
+     "mean_diff": 0.07500000000000001,
+     "p": 0.0006074099772668747,
+     "p_holm": 0.0006074099772668747,
+     "ci95": [
+      0.03433423899649413,
+      0.1156657610035059
+     ],
+     "wins_a": 26,
+     "wins_b": 8
+    }
+   },
+   {
+    "id": "P10",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.07250000000000002,
+     "p": 0.00010458343248020029,
+     "p_holm": 0.00020916686496040058,
+     "ci95": [
+      0.038539806995579205,
+      0.10646019300442083
+     ],
+     "wins_a": 28,
+     "wins_b": 7
+    },
+    "sealed": {
+     "mean_diff": 0.07250000000000002,
+     "p": 0.00010458343248018808,
+     "p_holm": 0.00020916686496037616,
+     "ci95": [
+      0.03853980699558336,
+      0.10646019300441668
+     ],
+     "wins_a": 28,
+     "wins_b": 7
+    }
+   },
+   {
+    "id": "P11",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.285,
+     "p": 6.22309812866944e-16,
+     "p_holm": 4.889054875419795e-15,
+     "ci95": [
+      0.24121494352582112,
+      0.3287850564741788
+     ],
+     "wins_a": 39,
+     "wins_b": 0
+    },
+    "sealed": {
+     "mean_diff": 0.285,
+     "p": 6.223098128669417e-16,
+     "p_holm": 4.889054875419778e-15,
+     "ci95": [
+      0.2412149435258265,
+      0.32878505647417344
+     ],
+     "wins_a": 39,
+     "wins_b": 0
+    }
+   },
+   {
+    "id": "P12",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.2875,
+     "p": 4.566113683363209e-15,
+     "p_holm": 2.2830568416816045e-14,
+     "ci95": [
+      0.24045926285823233,
+      0.33454073714176763
+     ],
+     "wins_a": 39,
+     "wins_b": 1
+    },
+    "sealed": {
+     "mean_diff": 0.2875,
+     "p": 4.566113683363161e-15,
+     "p_holm": 2.2830568416815802e-14,
+     "ci95": [
+      0.2404592628582381,
+      0.33454073714176186
+     ],
+     "wins_a": 39,
+     "wins_b": 1
+    }
+   },
+   {
+    "id": "P13",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 0.3805555555555556,
+     "p": 5.3786862812428484e-17,
+     "p_holm": 5.916554909367133e-16,
+     "ci95": [
+      0.3263420057448023,
+      0.43476910536630886
+     ],
+     "wins_a": 39,
+     "wins_b": 0
+    },
+    "sealed": {
+     "mean_diff": 0.3805555555555556,
+     "p": 5.378686281242842e-17,
+     "p_holm": 5.916554909367126e-16,
+     "ci95": [
+      0.3263420057448089,
+      0.43476910536630226
+     ],
+     "wins_a": 39,
+     "wins_b": 0
+    }
+   },
+   {
+    "id": "P14",
+    "ok": true,
+    "checks": {
+     "mean_diff": true,
+     "p_holm": true,
+     "ci_low": true,
+     "ci_high": true,
+     "wins": true
+    },
+    "reproduced": {
+     "mean_diff": 335.91617668354604,
+     "p": 1.7240212920090246e-11,
+     "p_holm": 6.896085168036098e-11,
+     "ci95": [
+      263.1412591624894,
+      408.6910942046027
+     ],
+     "wins_a": 38,
+     "wins_b": 2
+    },
+    "sealed": {
+     "mean_diff": 335.91617668354604,
+     "p": 1.72402129200902e-11,
+     "p_holm": 6.89608516803608e-11,
+     "ci95": [
+      263.14125916249833,
+      408.69109420459375
+     ],
+     "wins_a": 38,
+     "wins_b": 2
+    }
+   }
+  ],
+  "errors": []
+ },
+ "verdict": "REPRODUCED",
+ "verdict_reason": "All 14 preregistered primary claims pass in independently generated raw data; the 15 deterministic arms are bit-identical to the sealed record; the 16th hash-dependent null control is disclosed with 6 secondary-control deviation(s) that are reported but not used in any primary claim; recomputed statistics match the sealed statistics within preregistered tolerance.",
+ "counters": {
+  "independent_live_engine_reproductions": 0,
+  "note": "This evaluator is a tool. A live reproduction counter increments only after an identifiable unaffiliated researcher executes the engine and publishes a signed attestation that this evaluator verifies. An internal or vendor run never increments it."
+ },
+ "disclosed_secondary_control": {
+  "arm": "SHUFFLED_FAILURE_MEMORY",
+  "within_stated_tolerance": false,
+  "n_deviations": 6,
+  "deviations": [
+   {
+    "seed": 1001,
+    "arm": "SHUFFLED_FAILURE_MEMORY",
+    "field": "final_all_solve_rate",
+    "reproduced": 0.7333333333333333,
+    "sealed": 0.6,
+    "tolerance": 0.1
+   },
+   {
+    "seed": 1001,
+    "arm": "SHUFFLED_FAILURE_MEMORY",
+    "field": "final_tier34_solve_rate",
+    "reproduced": 0.5,
+    "sealed": 0.3333333333333333,
+    "tolerance": 0.1
+   },
+   {
+    "seed": 1001,
+    "arm": "SHUFFLED_FAILURE_MEMORY",
+    "field": "inventions_admitted",
+    "reproduced": 18.0,
+    "sealed": 13.0,
+    "tolerance": 1.0
+   },
+   {
+    "seed": 1016,
+    "arm": "SHUFFLED_FAILURE_MEMORY",
+    "field": "final_all_solve_rate",
+    "reproduced": 0.7333333333333333,
+    "sealed": 0.6,
+    "tolerance": 0.1
+   },
+   {
+    "seed": 1016,
+    "arm": "SHUFFLED_FAILURE_MEMORY",
+    "field": "final_tier34_solve_rate",
+    "reproduced": 0.5,
+    "sealed": 0.25,
+    "tolerance": 0.1
+   },
+   {
+    "seed": 1016,
+    "arm": "SHUFFLED_FAILURE_MEMORY",
+    "field": "inventions_admitted",
+    "reproduced": 18.0,
+    "sealed": 16.0,
+    "tolerance": 1.0
+   }
+  ],
+  "note": "SHUFFLED_FAILURE_MEMORY is a disclosed hash-dependent secondary null control. eval_ops_total is excluded. No primary contrast uses this arm. Deviations here are reported to the researcher and must be disclosed; they do not change the 14 primary claims."
+ },
+ "verdict_scope": "A REPRODUCED verdict means the frozen engine, executed by the holder of this output, regenerated the sealed raw result within the specified tolerances. It does not by itself constitute an independent reproduction until an unaffiliated researcher signs and publishes the attestation.",
+ "run_note": "Internal re-run by the project on 2026-12-15. NOT an independent replication. Only the two input directory paths were shortened."
+}

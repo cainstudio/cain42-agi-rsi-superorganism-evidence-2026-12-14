@@ -35,6 +35,7 @@ Every number on this page links to the package that produced it.
 | 🛰️ | [**Frontier: December 14, 2026**](FRONTIER_2026-12-14.md) | The 12-hour mission, E153, E154 and E155, each checked against its own records |
 | ⚙️ | [**Autonomous operations**](SUPERORGANISM_OPERATIONS.md) | A real proposal → review → evaluation → decision trace; also [autonomous research](AUTONOMOUS_RESEARCH.md) and [long-horizon runs](LONG_HORIZON_RESEARCH.md) |
 | 🗄️ | [**Evidence vault**](vault/) | The 249 original packages, with [MANIFEST.sha256](MANIFEST.sha256), [the verifier](verifier/) and the [reproduction guide](REPRODUCTION_GUIDE.md) |
+| 🧪 | [**Leadership audit, 15 December 2026**](leadership-2026-12-15/README.md) | Where CAIN-42 stands against other groups (not leading), eight [corrections](leadership-2026-12-15/CORRECTIONS.md), and the draft [IGNITION-1](leadership-2026-12-15/ignition1/) experiment |
 | ❌ | [**Negative results**](NEGATIVE_RESULTS.md) | 64 not-supported or null results, kept and linked. Development-only results are in [DEVELOPMENT_RESULTS](DEVELOPMENT_RESULTS.md) |
 | 🧭 | [**Scientific roadmap**](FINAL_REPORT.md) | The final scientific report, [limitations](SCIENTIFIC_LIMITATIONS.md) and the [preregistered next experiment](NEXT_EXPERIMENT_PREREGISTRATION.md) |
 

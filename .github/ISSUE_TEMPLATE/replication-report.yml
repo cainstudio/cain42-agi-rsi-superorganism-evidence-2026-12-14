@@ -1,0 +1,24 @@
+name: Replication report
+description: Report a check or replication, successful or failed
+labels: [replication]
+body:
+  - type: dropdown
+    id: class
+    attributes: {label: "What kind of check was this?", options: ["1 artifact verification", "2 statistical recomputation", "3 source-level reproduction", "4 live run with my own seeds", "5 independent scientific replication"]}
+    validations: {required: true}
+  - type: dropdown
+    id: outcome
+    attributes: {label: Outcome, options: ["matched", "did not match", "could not run it"]}
+    validations: {required: true}
+  - type: input
+    id: study
+    attributes: {label: Study and commit}
+    validations: {required: true}
+  - type: textarea
+    id: relationship
+    attributes: {label: Relationship with the project, description: "Payment, employment, family or other ties. Write none only if true."}
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes: {label: Commands, environment, results and deviations}
+    validations: {required: true}
