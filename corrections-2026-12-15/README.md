@@ -12,6 +12,7 @@ Six additive items. No original evidence file, recorded result or status has cha
 | 4 | Missing HDA-1 timestamp files | [below](#4-hda-1-timestamp-files) |
 | 5 | Evidence-level table and preflight gate | [evidence-levels](evidence-levels/README.md), [preflight](preflight/README.md) |
 | 6 | One replication target to start with | [START_HERE.md](START_HERE.md) |
+| Added later the same day | Ninth correction: recursive studies compared with every supplied option switched on | [all-options-on](all-options-on/README.md) |
 
 ## 2. EXTBENCH-RSI-1 H2
 

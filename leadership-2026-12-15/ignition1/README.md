@@ -1,5 +1,7 @@
 # CAIN-42 replication kit: IGNITION-1
 
+> **Second pilot:** [results and data](v2/README.md). The improver improved once; no compounding was found.
+
 **Status: the confirmatory run has not happened, and the design is not frozen.** This kit reproduces the dev-only pilot (rows 200 to 223). Reproducing a pilot is a software check, not a scientific replication. `verify.py check` on the pilot reports one expected FAIL: the equal-cost gate, explained in section 11 of the draft.
 
 Needs: gcc, Python 3.9+, any Linux or macOS machine. No network, credentials, GPU or CAIN software.

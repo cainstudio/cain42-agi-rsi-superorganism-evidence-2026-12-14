@@ -5,9 +5,14 @@ Corrections are added as new entries and releases. Published history is never re
 ## IGNITION-1 v2 and website corrections — 2026-12-15
 
 - Added the second IGNITION-1 development pilot under `leadership-2026-12-15/ignition1/v2/`. The first pilot's files are unchanged.
+- Result: evolved improvers beat the weak original (+0.217), but using them inside the lineage added nothing (+0.003) and gains did not compound (+0.001). They only reached about the level of simple human designs.
 - The strong-start pilot was not run: tuned annealing did not beat the hill climber as a driver at any of four settings, so the test had no working positive control.
 - Recorded website wording corrections and the endpoint results of the 8-generation study (2 of 4 passed).
 - The leadership roadmap now shows LIB-2 on hold until an outside review.
+
+## Ninth correction — 2026-12-15
+
+- Added an ["everything switched on" control](corrections-2026-12-15/all-options-on/README.md) for nine recursive studies, RSI-SO-2 to RSI-HO-10. The fixed engine wins eight and ties one. Recorded results and status are unchanged.
 
 ## LIB-2 on hold — 2026-12-15
 

@@ -13,6 +13,11 @@
 
 ---
 
+> ## Central evidence hub
+> **Start with [AGI_RSI_EVIDENCE_HUB.md](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** for a single GitHub entry point to the public research HQ, audit snapshot, decisive study families, negative results, reproduction kits, and verifiers.
+>
+> Current **RSI leadership qualification: NOT ACHIEVED** ([eight-gate matrix](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/qualification-2026-12-15/README.md)). Negative and null results stay beside positive results.
+
 This repository is the first single place where the whole CAIN-42 research record, up to the December 14, 2026 cutoff, can be read, checked and challenged. It is built from the original artifacts:
 
 - **249 sealed RSI study packages** from the private research monorepo, 3,704 files in total. 195 of them were never listed in the public master index, and only 27 had been published anywhere before (20 on Hugging Face, 7 through GitHub repositories). **222 are published here for the first time.**
@@ -22,7 +27,7 @@ This repository is the first single place where the whole CAIN-42 research recor
 
 Every number on this page links to the package that produced it.
 
-> **Corrections, 15 December 2026.** KSR-81R shows no second-order gain at equal compute, EXTBENCH-RSI-1 H2 is inconclusive, and the 22 unpassed bundle checks are explained. [Read them](corrections-2026-12-15/README.md). Want to test us? [Start here](corrections-2026-12-15/START_HERE.md).
+> **Corrections, 15 December 2026.** KSR-81R shows no second-order gain at equal compute, EXTBENCH-RSI-1 H2 is inconclusive, and the 22 unpassed bundle checks are explained. In RSI-SO-2 to RSI-HO-10, a fixed engine with every supplied option on matches or beats the recursive system at lower cost ([ninth correction](corrections-2026-12-15/all-options-on/README.md)). [Read them](corrections-2026-12-15/README.md). Want to test us? [Start here](corrections-2026-12-15/START_HERE.md).
 
 ## Navigate
 
