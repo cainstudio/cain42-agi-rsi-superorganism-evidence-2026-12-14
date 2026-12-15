@@ -45,7 +45,7 @@ Everything here is internal checking. None of it counts as independent replicati
 The recomputation also found problems that the public pages do not state:
 
 1. EXTBENCH's second hypothesis is labelled SUPPORTED, but its interval includes zero. With datasets as the unit, p = 0.15.
-2. The SO-2 win over the human design used 2.38× the compute. The SO-4 gains reproduce, but they come from switching on primitive families already written in the source, not from the system inventing them.
+2. The SO-2 win over the human design used 2.38× the compute. In KSR-81R the human design scored higher (0.767 against 0.726) with about a quarter of the compute, as CAIN has [already disclosed](https://github.com/cainstudio/cain42-public-disclosure/blob/main/EXPERIMENTAL_FAILURES_AND_NULL_RESULTS.md). The SO-4 gains reproduce, but they come from switching on primitive families already written in the source, not from the system inventing them.
 3. There are **303 distinct preregistration timestamps in four days, with a median gap of 1.8 minutes**. Nothing corrects for testing that many ideas, and outside reviewers will notice.
 4. The website banner headlines "eight-generation compounding" and calls CAIN "the world's largest publisher of RSI evidence". The first conflicts with CAIN's own evidence repository, and no source was found for the second.
 
