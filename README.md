@@ -20,7 +20,7 @@
 >
 > **[V9 control study (15 Dec 2026)](https://github.com/cainstudio/cain42-v9-control-study)**: Frozen controls for V9 on 20 fresh seed batches: random clues, no clues, V8's human clues and a larger budget. Internal, not an external replication.
 >
-> **[Superorganism V8, release 1 (15 Dec 2026)](https://github.com/cainstudio/cain42-superorganism-v8-autonomous-scientific-evolution)**: A search that teaches itself where to look beat the strongest handwritten baseline by +0.042 [0.030, 0.055] at an equal operation budget (3 synthetic domains, 34,560 evaluations, 4 of 4 preregistered tests). One long self-improvement run gave no significant gain (+0.009). Recursion and outside-task tests are still running. Internal development evidence.
+> **[Superorganism V8, release 2 (15 Dec 2026)](https://github.com/cainstudio/cain42-superorganism-v8-autonomous-scientific-evolution)**: A search that teaches itself where to look beat the strongest handwritten baseline by +0.042 [0.030, 0.055] at an equal operation budget (3 synthetic domains, 34,560 evaluations, 4 of 4 preregistered tests). One long self-improvement run gave no significant gain (+0.009). Final results: improving the improver did not help (−0.002), and the gain did not carry over to tasks written outside the project. Internal development evidence.
 >
 > **[Audit of V6 and V7 (15 Dec 2026)](https://github.com/cainstudio/cain42-superorganism-v6-v7-audit-2026-12-15)**: **Correction: V7 passed 4 of 18 primary tests, not 9, and 1 of 6 in bit vectors, not 5 of 6** ([notice](https://github.com/cainstudio/cain42-superorganism-v7-recursive-evolution/blob/main/CORRECTION_2026-12-15.md)). V6 results reproduce. Includes a census of 911 public repositories.
 >
