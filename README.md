@@ -13,6 +13,11 @@
 
 ---
 
+> ## Central evidence hub
+> **Start with [AGI_RSI_EVIDENCE_HUB.md](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** for a single GitHub entry point to the public research HQ, audit snapshot, decisive study families, negative results, reproduction kits, and verifiers.
+>
+> Current **RSI leadership qualification: NOT ACHIEVED** ([eight-gate matrix](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/qualification-2026-12-15/README.md)). Negative and null results stay beside positive results.
+
 This repository is the first single place where the whole CAIN-42 research record, up to the December 14, 2026 cutoff, can be read, checked and challenged. It is built from the original artifacts:
 
 - **249 sealed RSI study packages** from the private research monorepo, 3,704 files in total. 195 of them were never listed in the public master index, and only 27 had been published anywhere before (20 on Hugging Face, 7 through GitHub repositories). **222 are published here for the first time.**
