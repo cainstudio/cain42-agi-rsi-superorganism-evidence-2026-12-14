@@ -16,7 +16,9 @@
 > ## Central evidence hub
 > **Start with [AGI_RSI_EVIDENCE_HUB.md](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** for a single GitHub entry point to the public research HQ, audit snapshot, decisive study families, negative results, reproduction kits, and verifiers.
 >
-> **[Superorganism V9 (15 Dec 2026, latest)](https://github.com/cainstudio/cain42-superorganism-v9-clue-invention-evolution)**: V9 beat G3, the engine it builds on, by 9.0 points (14,080 evaluations, 4 small synthetic languages), and the gain replicated on fresh seeds. **Clue selection does not explain it**: random clues did about as well, and G3 with 2.5x the budget solved far more (69.1% against 54.8%). The two-stage gate did not help. Builds on the [V8 best-first branch](https://github.com/cainstudio/cain42-superorganism-v8-rep-bestfirst-evolution). Internal development evidence.
+> **[Superorganism V10 (15 Dec 2026, latest)](https://github.com/cainstudio/cain42-superorganism-v10-equal-time-study)**: With clue scoring counted as time, **search clues made the engine worse**: at about 60 ms per task, best-first search with no clues solved 83.1% and V9's selected clues 74.0% (fresh synthetic tasks). More search beats clues here. Internal development evidence.
+>
+> **[Superorganism V9 (15 Dec 2026)](https://github.com/cainstudio/cain42-superorganism-v9-clue-invention-evolution)**: V9 beat G3, the engine it builds on, by 9.0 points (14,080 evaluations, 4 small synthetic languages), and the gain replicated on fresh seeds. **Clue selection does not explain it**: random clues did about as well, and G3 with 2.5x the budget solved far more (69.1% against 54.8%). The two-stage gate did not help. Builds on the [V8 best-first branch](https://github.com/cainstudio/cain42-superorganism-v8-rep-bestfirst-evolution). Internal development evidence.
 >
 > **[V9 control study (15 Dec 2026)](https://github.com/cainstudio/cain42-v9-control-study)**: Frozen controls for V9 on 20 fresh seed batches: random clues, no clues, V8's human clues and a larger budget. Internal, not an external replication.
 >
