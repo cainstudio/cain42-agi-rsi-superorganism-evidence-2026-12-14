@@ -26,7 +26,7 @@
 >
 > **[Audit of V6 and V7 (15 Dec 2026)](https://github.com/cainstudio/cain42-superorganism-v6-v7-audit-2026-12-15)**: **Correction: V7 passed 4 of 18 primary tests, not 9, and 1 of 6 in bit vectors, not 5 of 6** ([notice](https://github.com/cainstudio/cain42-superorganism-v7-recursive-evolution/blob/main/CORRECTION_2026-12-15.md)). V6 results reproduce. Includes a census of 911 public repositories.
 >
-> **[ASCENT-1 frozen study (15 Dec 2026)](https://github.com/cainstudio/cain42-ascent-1-frozen-study)**: Frozen plan, code and outside timestamp, published before the results. Does discovery gain from its own discoveries when compute is fixed? Still running.
+> **[ASCENT-1 frozen study (15 Dec 2026)](https://github.com/cainstudio/cain42-ascent-1-frozen-study)**: Frozen plan, code and outside timestamp, published before the results. Does discovery gain from its own discoveries when compute is fixed? Result: further feedback rounds gave no meaningful gain; invented operators and a learned guide beat plain search.
 >
 > **Tools**: [Fast synthesis engine](https://github.com/cainstudio/cain42-fast-synthesis-engine) · [Governance attack suite](https://github.com/cainstudio/cain42-governance-attack-suite) · [Exact statistics](https://github.com/cainstudio/cain42-exact-statistics)
 >
