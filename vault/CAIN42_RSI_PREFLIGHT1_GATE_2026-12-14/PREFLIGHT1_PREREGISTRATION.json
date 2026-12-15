@@ -1,0 +1,100 @@
+{
+ "schema": "cain42.rsi_preflight1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PREFLIGHT-1-MUTATION-GATE",
+ "frozen_at": "2026-12-13T23:59:44Z",
+ "question": "Can a generic preflight validity gate catch the invalidation types that have actually occurred in this research line (RNG independence, state width, metric denominator, arm key, hidden reads, ops undercharge, seed collision, nondeterminism) before a confirmatory run?",
+ "reference": "cain/meta_evo_v10/preflight_reference.py (clean mini-experiment)",
+ "auditor_checks": [
+  "RNG_INDEPENDENCE",
+  "STATE_WIDTH",
+  "METRIC_DENOMINATOR",
+  "ARM_KEY",
+  "HIDDEN_READ",
+  "OPS_UNDERCHARGE",
+  "SEED_COLLISION",
+  "NONDETERMINISM"
+ ],
+ "design_types": [
+  "ARM_KEY",
+  "METRIC_DENOMINATOR",
+  "RNG_INDEPENDENCE",
+  "STATE_WIDTH"
+ ],
+ "held_out_types": [
+  "HIDDEN_READ",
+  "NONDETERMINISM",
+  "OPS_UNDERCHARGE",
+  "SEED_COLLISION"
+ ],
+ "mutations": [
+  {
+   "name": "RNG_INDEPENDENCE",
+   "held_out": false,
+   "old": "random.Random(f\"ref|{task['task_seed']}\")",
+   "new": "random.Random(f\"ref|{seed}\")"
+  },
+  {
+   "name": "STATE_WIDTH",
+   "held_out": false,
+   "old": "(len(POLICY[0])).bit_length() - 1",
+   "new": "(len(POLICY)).bit_length() - 1"
+  },
+  {
+   "name": "METRIC_DENOMINATOR",
+   "held_out": false,
+   "old": "det_div / max(len(r_div), 1)",
+   "new": "det_div / max(len(rows), 1)"
+  },
+  {
+   "name": "ARM_KEY",
+   "held_out": false,
+   "old": "(\"BASE\", \"EXT1\", \"RANDOM4\")",
+   "new": "(\"BASE\", \"EXT_1\", \"RANDOM4\")"
+  },
+  {
+   "name": "HIDDEN_READ",
+   "held_out": true,
+   "old": "    correct = (not detected) and all(",
+   "new": "    _ = task[\"hidden\"][0]\n    correct = (not detected) and all("
+  },
+  {
+   "name": "OPS_UNDERCHARGE",
+   "held_out": true,
+   "old": "        ops += 2",
+   "new": "        pass"
+  },
+  {
+   "name": "SEED_COLLISION",
+   "held_out": true,
+   "old": "TEST_SEEDS = (101, 102, 103)",
+   "new": "TEST_SEEDS = DEV_SEEDS"
+  },
+  {
+   "name": "NONDETERMINISM",
+   "held_out": true,
+   "old": "random.Random(f\"ref|{task['task_seed']}\")",
+   "new": "random.Random()"
+  }
+ ],
+ "sample": {
+  "variants_per_type": 5,
+  "clean_variants": 40
+ },
+ "hypotheses": {
+  "H1": "Design-type detection >= 0.90 (4 types x 5 variants).",
+  "H2": "Held-out-type detection >= 0.50 (4 types x 5 variants).",
+  "H3": "False alarms on clean variants <= 0.10 (40 variants).",
+  "H4": "All four historical design types are detected in every variant (20/20).",
+  "H5": "Controls: FLAG_ALL has false-alarm 1.0 and FLAG_NONE has detection 0.0; the real auditor must not be either trivial extreme."
+ },
+ "decision": "PREFLIGHT_GATE_SUPPORTED iff H1, H2, H3, H4; PARTIAL otherwise.  H5 is a control, not a rescue.",
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/preflight_audit.py": "06de349a02438ac407b9aea579cceebb5b83ee42965ee44a072cd59533623114",
+  "cain/meta_evo_v10/preflight_mutants.py": "244976dd8f425f7a66d160d13edea462ef00a3fd429d08a06f55771b173ecd66",
+  "cain/meta_evo_v10/preflight_reference.py": "f4d38862e444dad6fb650476b8fd9a3323337292d528bb3a4a70d7c5b147e739"
+ }
+}

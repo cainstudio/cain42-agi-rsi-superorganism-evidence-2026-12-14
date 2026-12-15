@@ -1,0 +1,130 @@
+{
+ "schema": "cain42.rsi_oos7.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-OOS-7",
+ "frozen_at": "2026-12-13T18:00:26Z",
+ "question": "Does the composition mechanism generalize to a third library and to pairings never seen together in development?",
+ "libraries": {
+  "A": [
+   "diff1+win3_sum",
+   "prefix_sum+square"
+  ],
+  "B": [
+   "prefix_sum+mod3",
+   "square+diff1"
+  ],
+  "C": [
+   [
+    "C11",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ],
+   [
+    "C12",
+    "diff1+win3_sum+square+diff1"
+   ],
+   [
+    "C21",
+    "prefix_sum+square+prefix_sum+mod3"
+   ],
+   [
+    "C22",
+    "prefix_sum+square+square+diff1"
+   ]
+  ],
+  "D": [
+   "abs_diff1+square",
+   "win3_sum+sign"
+  ],
+  "D_dev_solved": 12,
+  "D_counts": {
+   "abs_diff1+square": 6,
+   "win3_sum+sign": 6
+  }
+ },
+ "roles": [
+  "C11",
+  "C22",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "D1",
+  "D2",
+  "U",
+  "bin"
+ ],
+ "cross": [
+  "X1",
+  "X2",
+  "X3",
+  "X4"
+ ],
+ "controls": [
+  "C11",
+  "C22",
+  "D1",
+  "D2"
+ ],
+ "targets": {
+  "dev_d": [
+   16001,
+   16002,
+   16003,
+   16004,
+   16005,
+   16006
+  ],
+  "held": [
+   104721,
+   152990,
+   102578,
+   166584,
+   152896,
+   130545,
+   136766,
+   87068,
+   168014,
+   169748,
+   136314,
+   163241
+  ],
+  "per_seed": 10,
+  "hidden_lengths": [
+   15,
+   20
+  ],
+  "constraint": "cross targets not solvable by the A+B+C vocabulary"
+ },
+ "gate": {
+  "proposal_examples": 3,
+  "validation_examples": 10
+ },
+ "arms": [
+  "BASE",
+  "LIB_C",
+  "LIB_CD",
+  "GATE_CD"
+ ],
+ "hypotheses": {
+  "X1": "cross solve: LIB_CD>=0.90, LIB_C<=0.10, BASE<=0.10",
+  "X2": "controls solve >=0.95 with LIB_CD",
+  "X3": "GATE cross solve>=0.90 and GATE overall ops<=0.75*BASE",
+  "X4": "GATE solve >= LIB_CD solve-0.02 and GATE ops <=1.10*LIB_CD",
+  "X5": "accepted-but-hidden-wrong rate <=0.02"
+ },
+ "decision": "UNSEEN_PAIRING_COMPOSITION_SUPPORTED iff X1..X5; PARTIAL iff X1,X2,X5; NOT_SUPPORTED otherwise.",
+ "compute_limit": "12 seeds x 10 tasks x 4 arms; construction filters charged separately; every primitive application and gate probe charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725126,
+  "randomness": "561ee1edf274e2784a15f869e66bcc98a438aa55a3b75db9061e6cf857aa4ec3"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/oos7_unseen_pairings.py": "0fdb00495cd592e055aaf00a2411bd173f40b955a114d2db484dc18b003a7b3b",
+  "cain/meta_evo_v10/oos5_vocabulary_pruning.py": "05fe57a14096ce666f0434e09115af53d490a04326fa1d60a496faa548879b02",
+  "cain/meta_evo_v10/oos4_primitive_promotion.py": "f4e015c521359ae583b48d67599101d611b9b535866063747ffc9b838c75b4d8",
+  "cain/meta_evo_v10/oos3_compositional_library.py": "8083a8110cf329b8c6fab93a634699c90e9bf71a6e21b544a085179f78572a12",
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e"
+ }
+}

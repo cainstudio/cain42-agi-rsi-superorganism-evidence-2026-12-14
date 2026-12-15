@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.resid3.offline_verify.v1",
+ "checks": {
+  "prereg_payload_hash": true,
+  "h1_aggregates": true,
+  "h1_paired": true,
+  "h2_detection": true,
+  "h2_false_rejection": true,
+  "gates": true,
+  "external_zero": true
+ },
+ "errors": [],
+ "n_errors": 0,
+ "verified": true
+}
+{
+ "schema": "cain42.resid3.tamper_tests.v1",
+ "total": 4,
+ "caught": 4,
+ "all_caught": true,
+ "cases": [
+  {
+   "id": "T1_prereg_edit",
+   "caught": true
+  },
+  {
+   "id": "T2_h1_forgery",
+   "caught": true
+  },
+  {
+   "id": "T3_h2_forgery",
+   "caught": true
+  },
+  {
+   "id": "T4_forged_replication",
+   "caught": true
+  }
+ ]
+}
+RESID3 VERIFIED

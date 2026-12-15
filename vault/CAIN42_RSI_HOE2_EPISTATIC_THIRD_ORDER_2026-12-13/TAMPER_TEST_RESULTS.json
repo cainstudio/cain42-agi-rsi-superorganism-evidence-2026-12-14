@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "caught": "8/8",
+  "cases": [
+    {
+      "case": "1_prereg_1byte_edit",
+      "caught": true,
+      "sample_error": "HOE2_PREREG_TS prereg_sha256 mismatch"
+    },
+    {
+      "case": "2_flipped_hidden_correct",
+      "caught": true,
+      "sample_error": "hidden_correct mismatch on L0.THIRD_ORDER_EPISTATIC_FULL.GRID/GRID_L0_grd_hld_D2_000"
+    },
+    {
+      "case": "3_underreported_ops",
+      "caught": true,
+      "sample_error": "Ledger ops mismatch on L0.THIRD_ORDER_EPISTATIC_FULL.GRID/GRID_L0_grd_hld_D2_000"
+    },
+    {
+      "case": "4_oracle_budget_violation",
+      "caught": true,
+      "sample_error": "Ledger ops mismatch on L0.THIRD_ORDER_EPISTATIC_FULL.GRID/GRID_L0_grd_hld_D2_000"
+    },
+    {
+      "case": "5_corrupted_hidden_eval",
+      "caught": true,
+      "sample_error": "hidden_correct mismatch on L0.NONREC_CM_5X.GRID/GRID_L0_grd_hld_D2_000"
+    },
+    {
+      "case": "6_forged_external_replications",
+      "caught": true,
+      "sample_error": "external_replications must be 0"
+    },
+    {
+      "case": "7_forged_verdict",
+      "caught": true,
+      "sample_error": "Verdict/hypotheses mismatch: recomputed EPISTATIC_THIRD_ORDER_EVOLUTION_PARTIAL {'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': False, 'H7': False}"
+    },
+    {
+      "case": "8_forged_signature_or_beacon",
+      "caught": true,
+      "sample_error": "Manifest mismatch: reproduce_hoe2/README.md"
+    }
+  ]
+}

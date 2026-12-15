@@ -1,0 +1,86 @@
+{
+ "inferred_D_A1": 3,
+ "inferred_D_A4": 2,
+ "A1_schema_solve": {
+  "solve": 1.0,
+  "k": 10,
+  "n": 10,
+  "ci95": [
+   0.7225,
+   1.0
+  ],
+  "hidden_wrong": 0,
+  "ops_total": 1036,
+  "ops_mean": 103.6
+ },
+ "A4_schema_solve": {
+  "solve": 0.0,
+  "k": 0,
+  "n": 10,
+  "ci95": [
+   -0.0,
+   0.2775
+  ],
+  "hidden_wrong": 0,
+  "ops_total": 873,
+  "ops_mean": 87.3
+ },
+ "A1_term_solve": {
+  "solve": 0.0,
+  "k": 0,
+  "n": 10,
+  "ci95": [
+   -0.0,
+   0.2775
+  ],
+  "hidden_wrong": 0,
+  "ops_total": 638,
+  "ops_mean": 63.8
+ },
+ "A1_schema_examples": [
+  {
+   "solved": true,
+   "visible_fit": true,
+   "hidden_wrong": false,
+   "ops": 104,
+   "term": "len*max*min"
+  },
+  {
+   "solved": true,
+   "visible_fit": true,
+   "hidden_wrong": false,
+   "ops": 142,
+   "term": "len*max*range"
+  },
+  {
+   "solved": true,
+   "visible_fit": true,
+   "hidden_wrong": false,
+   "ops": 137,
+   "term": "len*max*sum"
+  }
+ ],
+ "A4_schema_examples": [
+  {
+   "solved": false,
+   "visible_fit": false,
+   "hidden_wrong": false,
+   "ops": 84,
+   "term": null
+  },
+  {
+   "solved": false,
+   "visible_fit": false,
+   "hidden_wrong": false,
+   "ops": 84,
+   "term": null
+  },
+  {
+   "solved": false,
+   "visible_fit": false,
+   "hidden_wrong": false,
+   "ops": 84,
+   "term": null
+  }
+ ]
+}

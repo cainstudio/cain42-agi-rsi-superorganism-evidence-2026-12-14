@@ -1,0 +1,555 @@
+{
+  "bundle": [
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+  ],
+  "n_seeds": 24,
+  "domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "arms": {
+    "ALL": {
+      "solve": 0.9486,
+      "ops": 11698,
+      "fp": 0
+    },
+    "BUNDLE": {
+      "solve": 0.8594,
+      "ops": 11204,
+      "fp": 0
+    },
+    "CM": {
+      "solve": 0.3665,
+      "ops": 39710,
+      "fp": 0
+    }
+  },
+  "bundle_vs_all": -0.089193,
+  "ci95": [
+    -0.096067,
+    -0.082319
+  ],
+  "wins": 0,
+  "ops_ratio_bundle_all": 0.9578,
+  "bundle_vs_cm": 0.492839,
+  "verdict": "BUNDLE_DOES_NOT_RECOVER",
+  "prereg_sha256": "06d9b78b157fbd00e7c8a75a6ec83a7e507d2c52a953d1e420afc616e23bea32",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "raw": [
+    {
+      "arm": "ALL",
+      "seed": 8601,
+      "solve": 0.953125,
+      "ops": 12284,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8602,
+      "solve": 0.96875,
+      "ops": 11152,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8603,
+      "solve": 0.921875,
+      "ops": 11454,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8604,
+      "solve": 0.953125,
+      "ops": 11741,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8605,
+      "solve": 0.9375,
+      "ops": 11701,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8606,
+      "solve": 0.953125,
+      "ops": 11480,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8607,
+      "solve": 0.90625,
+      "ops": 12281,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8608,
+      "solve": 0.96875,
+      "ops": 12257,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8609,
+      "solve": 0.953125,
+      "ops": 12120,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8610,
+      "solve": 0.96875,
+      "ops": 11798,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8611,
+      "solve": 0.96875,
+      "ops": 11238,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8612,
+      "solve": 0.9375,
+      "ops": 11587,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8613,
+      "solve": 0.953125,
+      "ops": 11477,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8614,
+      "solve": 0.953125,
+      "ops": 11724,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8615,
+      "solve": 0.9375,
+      "ops": 11681,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8616,
+      "solve": 0.9375,
+      "ops": 11315,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8617,
+      "solve": 0.953125,
+      "ops": 11332,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8618,
+      "solve": 0.96875,
+      "ops": 11885,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8619,
+      "solve": 0.953125,
+      "ops": 11342,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8620,
+      "solve": 0.953125,
+      "ops": 11941,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8621,
+      "solve": 0.9375,
+      "ops": 11955,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8622,
+      "solve": 0.953125,
+      "ops": 11679,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8623,
+      "solve": 0.921875,
+      "ops": 11507,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8624,
+      "solve": 0.953125,
+      "ops": 11815,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8601,
+      "solve": 0.859375,
+      "ops": 11677,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8602,
+      "solve": 0.859375,
+      "ops": 10656,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8603,
+      "solve": 0.859375,
+      "ops": 10813,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8604,
+      "solve": 0.859375,
+      "ops": 11790,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8605,
+      "solve": 0.859375,
+      "ops": 11784,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8606,
+      "solve": 0.859375,
+      "ops": 11207,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8607,
+      "solve": 0.859375,
+      "ops": 10733,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8608,
+      "solve": 0.859375,
+      "ops": 11729,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8609,
+      "solve": 0.859375,
+      "ops": 11530,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8610,
+      "solve": 0.859375,
+      "ops": 10878,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8611,
+      "solve": 0.859375,
+      "ops": 10354,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8612,
+      "solve": 0.859375,
+      "ops": 10405,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8613,
+      "solve": 0.859375,
+      "ops": 11132,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8614,
+      "solve": 0.859375,
+      "ops": 11284,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8615,
+      "solve": 0.859375,
+      "ops": 11438,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8616,
+      "solve": 0.859375,
+      "ops": 10186,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8617,
+      "solve": 0.859375,
+      "ops": 11228,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8618,
+      "solve": 0.859375,
+      "ops": 12151,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8619,
+      "solve": 0.859375,
+      "ops": 11078,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8620,
+      "solve": 0.859375,
+      "ops": 12246,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8621,
+      "solve": 0.859375,
+      "ops": 11698,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8622,
+      "solve": 0.859375,
+      "ops": 11551,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8623,
+      "solve": 0.859375,
+      "ops": 11231,
+      "fp": 0
+    },
+    {
+      "arm": "BUNDLE",
+      "seed": 8624,
+      "solve": 0.859375,
+      "ops": 10126,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8601,
+      "solve": 0.46875,
+      "ops": 36753,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8602,
+      "solve": 0.296875,
+      "ops": 42299,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8603,
+      "solve": 0.3125,
+      "ops": 41370,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8604,
+      "solve": 0.359375,
+      "ops": 38629,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8605,
+      "solve": 0.296875,
+      "ops": 39627,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8606,
+      "solve": 0.328125,
+      "ops": 41705,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8607,
+      "solve": 0.34375,
+      "ops": 40842,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8608,
+      "solve": 0.46875,
+      "ops": 37751,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8609,
+      "solve": 0.359375,
+      "ops": 37935,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8610,
+      "solve": 0.3125,
+      "ops": 38423,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8611,
+      "solve": 0.40625,
+      "ops": 39252,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8612,
+      "solve": 0.40625,
+      "ops": 38587,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8613,
+      "solve": 0.359375,
+      "ops": 39528,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8614,
+      "solve": 0.28125,
+      "ops": 42387,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8615,
+      "solve": 0.328125,
+      "ops": 41576,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8616,
+      "solve": 0.375,
+      "ops": 40029,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8617,
+      "solve": 0.390625,
+      "ops": 40243,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8618,
+      "solve": 0.34375,
+      "ops": 39717,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8619,
+      "solve": 0.328125,
+      "ops": 41272,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8620,
+      "solve": 0.34375,
+      "ops": 41104,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8621,
+      "solve": 0.359375,
+      "ops": 41011,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8622,
+      "solve": 0.484375,
+      "ops": 35691,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8623,
+      "solve": 0.4375,
+      "ops": 38058,
+      "fp": 0
+    },
+    {
+      "arm": "CM",
+      "seed": 8624,
+      "solve": 0.40625,
+      "ops": 39246,
+      "fp": 0
+    }
+  ]
+}

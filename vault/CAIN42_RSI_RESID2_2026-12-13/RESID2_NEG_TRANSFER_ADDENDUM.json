@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.resid2_neg_transfer_addendum.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "confirmatory_CN12_correction": "In frozen RESID2_LINEAGE_TRANSFER.json, the static finding string mislabeled CN12 as negative transfer; the recorded numbers honestly show 1.000 vs 0.000 solve (0.514x ops) because L1's G2 = len^2*min^2*sum^2*sum_sq^2 divided CN12 leaving max^2*range^2 (accidental partial factor-sharing transfer).",
+ "true_disjoint_negative_transfer": {
+  "target": "CN_DISJOINT = max^6 * min^2 * range^2 * sum^2 (zero len/sum_sq factors)",
+  "n": 12,
+  "l1_pool_solve_rate": 0.0,
+  "cold_base_solve_rate": 0.0,
+  "l1_mean_ops": 2434.7,
+  "cold_base_mean_ops": 2276.6,
+  "ops_bloat_ratio": 1.069
+ }
+}

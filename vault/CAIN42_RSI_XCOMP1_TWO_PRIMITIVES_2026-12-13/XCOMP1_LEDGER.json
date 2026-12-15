@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.rsi_xcomp1.ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42 AGI-RSI Superorganism",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-XCOMP-1-TWO-INVENTED-PRIMITIVES",
+ "prereg_sha256": "6b6e53e4bd31bcb486c89284258c7691d1983fc9d3c0bf9e67e165cf73608bdc",
+ "claims": [
+  {"id": "C1", "claim": "A task class requiring both invented classes is unsolvable by the engine and by either class alone", "status": "PASS", "evidence": "engine 0.000 at 1x/8x; gate-only 0.000; global-only 0.000; 128 tasks per family"},
+  {"id": "C2", "claim": "The composition solves held-out tasks", "status": "PASS", "evidence": "1.000 on X1 and X2, 0 FP"},
+  {"id": "C3", "claim": "The composition is novel against the catalog", "status": "PASS", "evidence": "0 two-stage/three-stage equivalents on every task"},
+  {"id": "C4", "claim": "The composition is causal, not a random pair", "status": "PASS", "evidence": "ablations 0.000; composed vs random 121/0 p=3.8e-37, 127/0 p=5.9e-39"},
+  {"id": "C5", "claim": "The procedure transfers across targets", "status": "PASS", "evidence": "eq01/max/sum for X1; idx_eq/max/sum for X2"},
+  {"id": "C6", "claim": "Fit cost is below 3x engine 8x", "status": "PASS", "evidence": "156-256 ops vs 1,157-1,558"},
+  {"id": "C7", "claim": "A new primitive class is invented here", "status": "NOT_TESTED", "evidence": "composes INV-1 and PRIM-2 classes"},
+  {"id": "C8", "claim": "Unaffiliated external reproduction", "status": "FAIL", "evidence": "0 external"},
+  {"id": "C9", "claim": "Positive scaling would have been a valid composition", "status": "FAIL", "evidence": "dev attempt 1: scaling preserves order/equality, so the gate was invisible; preserved"}
+ ],
+ "gate_assessment": {
+  "B": "PASS (two invented classes composed; bounded declared spaces)",
+  "C": "PASS (compositional capability, causal and novel)",
+  "G": "PASS (0 -> 1.000 at 156-256 fit ops)",
+  "J": "PASS (two targets, two programs)",
+  "K": "PARTIAL (constructed 1D families)",
+  "O": "FAIL (0 external)",
+  "I": "FAIL (prior third-order audit; not re-tested)"
+ },
+ "final_answer": "The two independently invented primitive classes compose: a length-gated sign flip plus a global-context program solves tasks that the engine and either component alone solve at 0.000, with 0 catalog equivalents, 0 false positives, and fit costs an order of magnitude below the 8x engine. The composition space is declared; inducing the space remains open.",
+ "successor_created": false,
+ "public_status_changed": false
+}

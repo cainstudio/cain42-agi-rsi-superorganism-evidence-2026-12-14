@@ -1,0 +1,57 @@
+{
+  "schema": "cain42.rsi_ho19.e8.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T15:01:39Z",
+  "hypothesis": "The static all-lever engine beats CM by >=0.15 at <=1.10x ops with 0 FP on this domain set.",
+  "domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "arms": {
+    "ALL": 1000,
+    "CM": 760
+  },
+  "n_seeds": 24,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721889,
+    "randomness": "f11a3680da5a76a611b04bd804b71a371c9237cefbfbd9aa8b88a69951139a2b"
+  },
+  "seeds": [
+    5037502,
+    5007331,
+    5037155,
+    5002404,
+    5038380,
+    5078720,
+    5003452,
+    5035884,
+    5089279,
+    5018669,
+    5030480,
+    5009345,
+    5079711,
+    5029150,
+    5031597,
+    5057026,
+    5059102,
+    5089431,
+    5022130,
+    5086195,
+    5006137,
+    5031855,
+    5003282,
+    5068617
+  ],
+  "primary": {
+    "sesoi": 0.15,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

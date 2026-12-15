@@ -1,0 +1,3143 @@
+{
+ "schema": "cain42.rsi_prim31.results.v1",
+ "study_id": "RSI-PRIM-31-COVERAGE-CONSTRAINED-THIRD-ORDER",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "f5a8c525e5d3e3f548bdc5c1753ffe9944dbf418c3d365d15cb612c153e57ffe",
+ "mode": "confirm",
+ "seeds": {
+  "confirm": [
+   771001,
+   771002,
+   771003,
+   771004,
+   771005,
+   771006,
+   771007,
+   771008,
+   771009,
+   771010,
+   771011,
+   771012
+  ],
+  "dev": [
+   661001,
+   661002,
+   661003,
+   661004,
+   661005,
+   661006
+  ],
+  "indep": [
+   991001,
+   991002,
+   991003,
+   991004,
+   991005,
+   991006
+  ],
+  "s4": [
+   992001,
+   992002,
+   992003,
+   992004,
+   992005,
+   992006
+  ]
+ },
+ "phi": {
+  "window": 16,
+  "lambda_cost": 2e-06,
+  "explore": 0.08,
+  "epsilon": 0.0,
+  "alloc_cap": 400000,
+  "max_tries": 9,
+  "enable_relation": true,
+  "enable_primitive": true,
+  "routing": "score",
+  "hysteresis": 0.0
+ },
+ "phi_score": 0.0,
+ "selection": {
+  "fallback": true,
+  "trials": [
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6448253346137581
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7256598099360084
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8411594249936841,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 0.2
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6448253346137581
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7256598099360084
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8411594159027751,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 0.2
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6448253346137581
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7256598099360084
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8411594159027751,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 0.2
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6448253346137581
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7256598099360084
+   },
+   {
+    "phi": {
+     "window": 8,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8411594159027751,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 0.2
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6245500999151202
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7401221706968405
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8342779763710523,
+    "solve": 0.8627782291520312,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5552579365079365,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5552579365079365,
+      "NOISE": 0.9880952380952381,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6227770502697302
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7372486074784498
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8283859617541683,
+    "solve": 0.8568977130496663,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5385912698412698,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5385912698412698,
+      "NOISE": 0.942857142857143,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6318070966500487
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7434311517995096
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8283952317047333,
+    "solve": 0.8568977130496663,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5385912698412698,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5385912698412698,
+      "NOISE": 0.942857142857143,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6335529056135052
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7328327799112436
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8292402464574294,
+    "solve": 0.8583858082877615,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5385912698412698,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5385912698412698,
+      "NOISE": 0.9547619047619048,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6100906194277962
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7063941360123219
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8395428394795066,
+    "solve": 0.8644999651685215,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.6185515873015873,
+      "NOISE": 0.9324404761904762,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6101970476951439
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7063941360123219
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8512568396241641
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6174348785375919
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7121925303031337
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 2e-05,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8512568396241641
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 3,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.6231227604254621
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 5,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.7083576063005101
+   },
+   {
+    "phi": {
+     "window": 32,
+     "lambda_cost": 0.0002,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8278918553208707,
+    "solve": 0.8540931711911165,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "NOISE": [
+       0.8964285714285714,
+       1.0
+      ],
+      "MIX": [
+       0.5685515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5685515873015873,
+      "NOISE": 0.8964285714285714,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.02
+    },
+    "eligible": false,
+    "score": 0.8341270660050935,
+    "solve": 0.8627782291520312,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5552579365079365,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5552579365079365,
+      "NOISE": 0.9880952380952381,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.05
+    },
+    "eligible": false,
+    "score": 0.8341270660050935,
+    "solve": 0.8627782291520312,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8888888888888888,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5552579365079365,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5552579365079365,
+      "NOISE": 0.9880952380952381,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 0.0,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.1
+    },
+    "eligible": false,
+    "score": 0.8346866307267718,
+    "solve": 0.8627782291520312,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.8666666666666667,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.5552579365079365,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.5552579365079365,
+      "NOISE": 0.9880952380952381,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": false,
+     "enable_primitive": false,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8423642232035912
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": false,
+     "enable_primitive": false,
+     "routing": "schema_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8424398890631553
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": false,
+     "enable_primitive": false,
+     "routing": "quotient_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8424398890631553
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": false,
+     "enable_primitive": true,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8423642232035912
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": false,
+     "enable_primitive": true,
+     "routing": "schema_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8424398890631553
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": false,
+     "enable_primitive": true,
+     "routing": "quotient_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "reason": "dev_solve",
+    "solve": 0.8424398890631553
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": false,
+     "routing": "score",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8419333610363059,
+    "solve": 0.8702992596984367,
+    "coverage": {
+     "disabled_unique": {
+      "PRIMITIVE": [
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL"
+      ]
+     },
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {
+      "STATEFUL": 1.0
+     },
+     "flag_violation": true,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.7777777777777778,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9742063492063492,
+      "MIX": 0.6185515873015873,
+      "NOISE": 0.9880952380952381,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": false,
+     "routing": "schema_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8617988455245378,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {
+      "PRIMITIVE": [
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL"
+      ]
+     },
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {},
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.7777777777777778,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": false,
+     "routing": "quotient_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8618212163675615,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {
+      "PRIMITIVE": [
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL",
+       "STATEFUL"
+      ]
+     },
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {},
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.7777777777777778,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "schema_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8617988455245378,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {},
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.7777777777777778,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   },
+   {
+    "phi": {
+     "window": 16,
+     "lambda_cost": 2e-06,
+     "explore": 0.08,
+     "epsilon": 0.0,
+     "alloc_cap": 400000,
+     "max_tries": 9,
+     "enable_relation": true,
+     "enable_primitive": true,
+     "routing": "quotient_first",
+     "hysteresis": 0.0
+    },
+    "eligible": false,
+    "score": 0.8618212163675615,
+    "solve": 0.8703749255580009,
+    "coverage": {
+     "disabled_unique": {},
+     "relation_needed": {
+      "UNSEEN": 0.4
+     },
+     "primitive_needed": {},
+     "flag_violation": false,
+     "probe_default": 0.8888888888888888,
+     "probe_candidate": 0.7777777777777778,
+     "regime_regressions": {
+      "UNSEEN": [
+       0.2148809523809524,
+       0.5
+      ],
+      "MIX": [
+       0.6185515873015873,
+       0.75
+      ]
+     },
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9623015873015873,
+      "MIX": 0.6185515873015873,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2148809523809524,
+      "ADV": 1.0
+     },
+     "best_fixed_per_regime": {
+      "ADD": 1.0,
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "UNSEEN": 0.5,
+      "BREAK": 1.0,
+      "ADV": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75
+     }
+    }
+   }
+  ]
+ },
+ "best_frozen_ops_dev": 194.58770821181247,
+ "budgets": {
+  "BUDGET_1X": 194,
+  "BUDGET_2X": 389,
+  "BUDGET_5X": 972
+ },
+ "aggregates": {
+  "hold": {
+   "FROZEN_EXACT_C0": {
+    "solve_rate": 0.21939957618819103,
+    "ops_per_task": 194.07325481541633,
+    "detection_delay": 12.432291666666666,
+    "recovery": 14.552083333333334,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 35.583333333333336,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 0.0,
+     "BREAK": 0.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_EXACT_C1": {
+    "solve_rate": 0.44201693356101335,
+    "ops_per_task": 203.89579862088672,
+    "detection_delay": 9.567708333333334,
+    "recovery": 9.927083333333334,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 23.375,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_EXACT_C2": {
+    "solve_rate": 0.44201693356101335,
+    "ops_per_task": 214.06819110574077,
+    "detection_delay": 9.567708333333334,
+    "recovery": 9.927083333333334,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 23.375,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_SCHEMA2": {
+    "solve_rate": 0.44201693356101335,
+    "ops_per_task": 487.85312304412446,
+    "detection_delay": 9.567708333333334,
+    "recovery": 9.927083333333334,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 23.375,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_BRQ": {
+    "solve_rate": 0.4144885480960962,
+    "ops_per_task": 2020.5013116848097,
+    "detection_delay": 4.760416666666667,
+    "recovery": 5.541666666666667,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 24.875,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 0.0,
+     "BREAK": 0.0,
+     "ADD": 0.1728670634920635,
+     "MIX": 0.585813492063492,
+     "NOISE": 0.9916666666666667,
+     "UNSEEN": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "RANDOM": {
+    "solve_rate": 0.3363469677777989,
+    "ops_per_task": 4181.7541698708765,
+    "detection_delay": 5.578125,
+    "recovery": 12.088541666666666,
+    "false_alarm_rate": 0.8972492684107922,
+    "oracle_regret": 29.166666666666668,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 0.9063138250638251,
+     "SCHEMA": 0.37118055555555557,
+     "BREAK": 0.42802579365079363,
+     "ADD": 0.1371031746031746,
+     "MIX": 0.07375992063492064,
+     "NOISE": 0.0988095238095238,
+     "UNSEEN": 0.012896825396825398,
+     "ADV": 0.10213293650793652
+    }
+   },
+   "NONREC_ADAPTIVE": {
+    "solve_rate": 0.5250707539739886,
+    "ops_per_task": 2773.782713212391,
+    "detection_delay": 4.177083333333333,
+    "recovery": 5.541666666666667,
+    "false_alarm_rate": 0.1478417266931557,
+    "oracle_regret": 18.791666666666668,
+    "false_positives": 0.08333333333333333,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 0.9924242424242423,
+     "SCHEMA": 0.509375,
+     "BREAK": 1.0,
+     "ADD": 0.10828373015873016,
+     "MIX": 0.2980654761904762,
+     "NOISE": 0.6871527777777778,
+     "UNSEEN": 0.015625,
+     "ADV": 0.141765873015873
+    }
+   },
+   "S2_DEFAULT": {
+    "solve_rate": 0.8504824606243573,
+    "ops_per_task": 16123.5695415531,
+    "detection_delay": 0.703125,
+    "recovery": 1.0208333333333333,
+    "false_alarm_rate": 0.45499665420950913,
+    "oracle_regret": 0.9166666666666666,
+    "false_positives": 0.08333333333333333,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.9745535714285714,
+     "MIX": 0.5611111111111111,
+     "NOISE": 0.861359126984127,
+     "UNSEEN": 0.2538690476190476,
+     "ADV": 1.0
+    }
+   },
+   "T3_PRIM30": {
+    "solve_rate": 0.8673645629219947,
+    "ops_per_task": 15179.432173765084,
+    "detection_delay": 0.6458333333333334,
+    "recovery": 0.8229166666666666,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 0.0,
+    "false_positives": 0.0,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.9745535714285714,
+     "MIX": 0.585813492063492,
+     "NOISE": 0.9916666666666667,
+     "UNSEEN": 0.2538690476190476,
+     "ADV": 1.0
+    }
+   },
+   "T3C": {
+    "solve_rate": 0.8504824606243573,
+    "ops_per_task": 16123.5695415531,
+    "detection_delay": 0.703125,
+    "recovery": 1.0208333333333333,
+    "false_alarm_rate": 0.45499665420950913,
+    "oracle_regret": 0.9166666666666666,
+    "false_positives": 0.08333333333333333,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.9745535714285714,
+     "MIX": 0.5611111111111111,
+     "NOISE": 0.861359126984127,
+     "UNSEEN": 0.2538690476190476,
+     "ADV": 1.0
+    }
+   },
+   "BUDGET_1X": {
+    "solve_rate": 0.500906243272788,
+    "ops_per_task": 1913.7016743149231,
+    "detection_delay": 5.515625,
+    "recovery": 5.869791666666667,
+    "false_alarm_rate": 0.23071634177862388,
+    "oracle_regret": 20.208333333333332,
+    "false_positives": 0.08333333333333333,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 0.5829861111111111,
+     "BREAK": 1.0,
+     "ADD": 0.07708333333333334,
+     "MIX": 0.16825396825396824,
+     "NOISE": 0.6170138888888889,
+     "UNSEEN": 0.0,
+     "ADV": 0.04900793650793651
+    }
+   },
+   "BUDGET_2X": {
+    "solve_rate": 0.5788805636725974,
+    "ops_per_task": 3067.528410089459,
+    "detection_delay": 4.130208333333333,
+    "recovery": 5.296875,
+    "false_alarm_rate": 0.2528014162410583,
+    "oracle_regret": 15.875,
+    "false_positives": 0.125,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.2756448412698413,
+     "MIX": 0.1755952380952381,
+     "NOISE": 0.5675595238095238,
+     "UNSEEN": 0.03273809523809524,
+     "ADV": 0.18313492063492065
+    }
+   },
+   "BUDGET_5X": {
+    "solve_rate": 0.5703404315381038,
+    "ops_per_task": 5212.251423735895,
+    "detection_delay": 3.8125,
+    "recovery": 5.619791666666667,
+    "false_alarm_rate": 0.3316158312422369,
+    "oracle_regret": 16.333333333333332,
+    "false_positives": 0.16666666666666666,
+    "n": 24,
+    "per_regime": {
+     "EXACT": 1.0,
+     "SCHEMA": 1.0,
+     "BREAK": 1.0,
+     "ADD": 0.3984126984126984,
+     "MIX": 0.1398313492063492,
+     "NOISE": 0.551140873015873,
+     "UNSEEN": 0.008333333333333333,
+     "ADV": 0.07549603174603174
+    }
+   }
+  },
+  "indep": {
+   "FROZEN_EXACT_C0": {
+    "solve_rate": 0.09385682271173489,
+    "ops_per_task": 197.75040147266887,
+    "detection_delay": 15.770833333333334,
+    "recovery": 17.604166666666668,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 44.666666666666664,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 0.0,
+     "MIX": 0.0,
+     "EXACT": 1.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADD": 0.0,
+     "SCHEMA": 0.0,
+     "STATEFUL": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_EXACT_C1": {
+    "solve_rate": 0.2990008365089692,
+    "ops_per_task": 208.9406665995394,
+    "detection_delay": 10.854166666666666,
+    "recovery": 8.354166666666666,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 33.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 1.0,
+     "MIX": 0.0,
+     "EXACT": 1.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADD": 0.0,
+     "SCHEMA": 1.0,
+     "STATEFUL": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_EXACT_C2": {
+    "solve_rate": 0.2990008365089692,
+    "ops_per_task": 218.0216037477667,
+    "detection_delay": 10.854166666666666,
+    "recovery": 8.354166666666666,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 33.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 1.0,
+     "MIX": 0.0,
+     "EXACT": 1.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADD": 0.0,
+     "SCHEMA": 1.0,
+     "STATEFUL": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_SCHEMA2": {
+    "solve_rate": 0.2990008365089692,
+    "ops_per_task": 533.7246412564158,
+    "detection_delay": 10.854166666666666,
+    "recovery": 8.354166666666666,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 33.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 1.0,
+     "MIX": 0.0,
+     "EXACT": 1.0,
+     "NOISE": 0.0,
+     "UNSEEN": 0.0,
+     "ADD": 0.0,
+     "SCHEMA": 1.0,
+     "STATEFUL": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_BRQ": {
+    "solve_rate": 0.313419127139036,
+    "ops_per_task": 1762.714115959765,
+    "detection_delay": 8.9375,
+    "recovery": 12.4375,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 32.166666666666664,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 0.0,
+     "MIX": 0.6176587301587301,
+     "EXACT": 1.0,
+     "NOISE": 1.0,
+     "UNSEEN": 0.0,
+     "ADD": 0.264484126984127,
+     "SCHEMA": 0.0,
+     "STATEFUL": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "RANDOM": {
+    "solve_rate": 0.23404810959300226,
+    "ops_per_task": 4200.952668437793,
+    "detection_delay": 6.1875,
+    "recovery": 16.166666666666668,
+    "false_alarm_rate": 0.8886738447796914,
+    "oracle_regret": 36.666666666666664,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 0.4444444444444444,
+     "MIX": 0.10972222222222222,
+     "EXACT": 0.9666666666666667,
+     "NOISE": 0.11805555555555554,
+     "UNSEEN": 0.044642857142857144,
+     "ADD": 0.0992063492063492,
+     "SCHEMA": 0.2904761904761905,
+     "STATEFUL": 0.023809523809523808,
+     "ADV": 0.16686507936507936
+    }
+   },
+   "NONREC_ADAPTIVE": {
+    "solve_rate": 0.4854590730241348,
+    "ops_per_task": 4541.385801163883,
+    "detection_delay": 3.3958333333333335,
+    "recovery": 4.958333333333333,
+    "false_alarm_rate": 0.17466203115675671,
+    "oracle_regret": 22.333333333333332,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 0.5,
+     "MIX": 0.044642857142857144,
+     "EXACT": 1.0,
+     "NOISE": 0.8541666666666666,
+     "UNSEEN": 0.0,
+     "ADD": 0.9761904761904762,
+     "SCHEMA": 0.45714285714285713,
+     "STATEFUL": 0.09523809523809523,
+     "ADV": 0.4994047619047619
+    }
+   },
+   "S2_DEFAULT": {
+    "solve_rate": 0.8649469178259027,
+    "ops_per_task": 22865.55343188132,
+    "detection_delay": 0.5833333333333334,
+    "recovery": 1.2708333333333333,
+    "false_alarm_rate": 0.5901790761436748,
+    "oracle_regret": 0.8333333333333334,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 1.0,
+     "MIX": 0.6176587301587301,
+     "EXACT": 1.0,
+     "NOISE": 1.0,
+     "UNSEEN": 0.3607142857142857,
+     "ADD": 1.0,
+     "SCHEMA": 1.0,
+     "STATEFUL": 0.873015873015873,
+     "ADV": 1.0
+    }
+   },
+   "T3_PRIM30": {
+    "solve_rate": 0.7620888455143499,
+    "ops_per_task": 21366.853666439467,
+    "detection_delay": 1.3958333333333333,
+    "recovery": 1.9166666666666667,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 6.666666666666667,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 1.0,
+     "MIX": 0.6176587301587301,
+     "EXACT": 1.0,
+     "NOISE": 1.0,
+     "UNSEEN": 0.3607142857142857,
+     "ADD": 1.0,
+     "SCHEMA": 1.0,
+     "STATEFUL": 0.0,
+     "ADV": 1.0
+    }
+   },
+   "T3C": {
+    "solve_rate": 0.8649469178259027,
+    "ops_per_task": 22865.55343188132,
+    "detection_delay": 0.5833333333333334,
+    "recovery": 1.2708333333333333,
+    "false_alarm_rate": 0.5901790761436748,
+    "oracle_regret": 0.8333333333333334,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "BREAK": 1.0,
+     "MIX": 0.6176587301587301,
+     "EXACT": 1.0,
+     "NOISE": 1.0,
+     "UNSEEN": 0.3607142857142857,
+     "ADD": 1.0,
+     "SCHEMA": 1.0,
+     "STATEFUL": 0.873015873015873,
+     "ADV": 1.0
+    }
+   }
+  },
+  "s4": {
+   "FROZEN_EXACT_C0": {
+    "solve_rate": 0.11604068763817287,
+    "ops_per_task": 197.63041587075836,
+    "detection_delay": 17.5,
+    "recovery": 21.041666666666668,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 41.666666666666664,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.0,
+     "BREAK": 0.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "SCHEMA": 0.0,
+     "NOISE": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_EXACT_C1": {
+    "solve_rate": 0.330192686479009,
+    "ops_per_task": 208.2520303466723,
+    "detection_delay": 8.0,
+    "recovery": 5.3125,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 30.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.0,
+     "BREAK": 1.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "SCHEMA": 1.0,
+     "NOISE": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_EXACT_C2": {
+    "solve_rate": 0.330192686479009,
+    "ops_per_task": 217.48762669233986,
+    "detection_delay": 8.0,
+    "recovery": 5.3125,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 30.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.0,
+     "BREAK": 1.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "SCHEMA": 1.0,
+     "NOISE": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_SCHEMA2": {
+    "solve_rate": 0.330192686479009,
+    "ops_per_task": 526.4068007366673,
+    "detection_delay": 8.0,
+    "recovery": 5.3125,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 30.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.0,
+     "BREAK": 1.0,
+     "ADD": 0.0,
+     "MIX": 0.0,
+     "SCHEMA": 1.0,
+     "NOISE": 0.0,
+     "ADV": 0.0
+    }
+   },
+   "FROZEN_BRQ": {
+    "solve_rate": 0.30060676379040707,
+    "ops_per_task": 3049.522330488872,
+    "detection_delay": 6.791666666666667,
+    "recovery": 7.0,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 31.666666666666668,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.0,
+     "BREAK": 0.0,
+     "ADD": 0.1361111111111111,
+     "MIX": 0.5888888888888889,
+     "SCHEMA": 0.0,
+     "NOISE": 1.0,
+     "ADV": 0.0
+    }
+   },
+   "RANDOM": {
+    "solve_rate": 0.26196819255729636,
+    "ops_per_task": 7414.434423446198,
+    "detection_delay": 5.1875,
+    "recovery": 17.229166666666668,
+    "false_alarm_rate": 0.888785848050697,
+    "oracle_regret": 33.666666666666664,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.1111111111111111,
+     "EXACT": 0.9722222222222222,
+     "UNSEEN": 0.0,
+     "BREAK": 0.4466269841269841,
+     "ADD": 0.048611111111111105,
+     "MIX": 0.08888888888888889,
+     "SCHEMA": 0.4277777777777778,
+     "NOISE": 0.08492063492063491,
+     "ADV": 0.19722222222222222
+    }
+   },
+   "NONREC_ADAPTIVE": {
+    "solve_rate": 0.2703057081257507,
+    "ops_per_task": 3992.162173613415,
+    "detection_delay": 7.791666666666667,
+    "recovery": 10.75,
+    "false_alarm_rate": 0.22392490253806194,
+    "oracle_regret": 33.5,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.0,
+     "BREAK": 0.0988095238095238,
+     "ADD": 0.5263888888888889,
+     "MIX": 0.0,
+     "SCHEMA": 0.6,
+     "NOISE": 0.023809523809523808,
+     "ADV": 0.16666666666666666
+    }
+   },
+   "S2_DEFAULT": {
+    "solve_rate": 0.8551130353336349,
+    "ops_per_task": 29971.389925262218,
+    "detection_delay": 0.6458333333333334,
+    "recovery": 0.875,
+    "false_alarm_rate": 0.5855571391914679,
+    "oracle_regret": 1.3333333333333333,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.8333333333333334,
+     "EXACT": 1.0,
+     "UNSEEN": 0.31666666666666665,
+     "BREAK": 1.0,
+     "ADD": 0.9722222222222222,
+     "MIX": 0.5555555555555555,
+     "SCHEMA": 1.0,
+     "NOISE": 0.9761904761904762,
+     "ADV": 1.0
+    }
+   },
+   "T3_PRIM30": {
+    "solve_rate": 0.7695701726316235,
+    "ops_per_task": 28609.62913746908,
+    "detection_delay": 0.625,
+    "recovery": 0.7291666666666666,
+    "false_alarm_rate": 0.0,
+    "oracle_regret": 6.0,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.0,
+     "EXACT": 1.0,
+     "UNSEEN": 0.31666666666666665,
+     "BREAK": 1.0,
+     "ADD": 0.9722222222222222,
+     "MIX": 0.5888888888888889,
+     "SCHEMA": 1.0,
+     "NOISE": 1.0,
+     "ADV": 1.0
+    }
+   },
+   "T3C": {
+    "solve_rate": 0.8551130353336349,
+    "ops_per_task": 29971.389925262218,
+    "detection_delay": 0.6458333333333334,
+    "recovery": 0.875,
+    "false_alarm_rate": 0.5855571391914679,
+    "oracle_regret": 1.3333333333333333,
+    "false_positives": 0.0,
+    "n": 6,
+    "per_regime": {
+     "STATEFUL": 0.8333333333333334,
+     "EXACT": 1.0,
+     "UNSEEN": 0.31666666666666665,
+     "BREAK": 1.0,
+     "ADD": 0.9722222222222222,
+     "MIX": 0.5555555555555555,
+     "SCHEMA": 1.0,
+     "NOISE": 0.9761904761904762,
+     "ADV": 1.0
+    }
+   }
+  }
+ },
+ "paired": {
+  "hold_solve_T3C_vs_S2": {
+   "wins": 0,
+   "losses": 0,
+   "ties": 24,
+   "p_exact": 1.0,
+   "n": 24
+  },
+  "indep_solve_T3C_vs_S2": {
+   "wins": 0,
+   "losses": 0,
+   "ties": 6,
+   "p_exact": 1.0,
+   "n": 6
+  },
+  "s4_solve_T3C_vs_S2": {
+   "wins": 0,
+   "losses": 0,
+   "ties": 6,
+   "p_exact": 1.0,
+   "n": 6
+  },
+  "hold_fa_T3C_vs_S2": {
+   "wins": 0,
+   "losses": 0,
+   "ties": 24,
+   "p_exact": 1.0,
+   "n": 24
+  }
+ },
+ "sub_invention": {
+  "LIB_ONLY": {
+   "n": 48,
+   "solved": 0,
+   "solve_rate": 0.0,
+   "mean_ops": 4968.0,
+   "false_positives": 0
+  },
+  "LIB_TRIGGER": {
+   "n": 48,
+   "solved": 48,
+   "solve_rate": 1.0,
+   "mean_ops": 1009.8333333333334,
+   "false_positives": 0
+  },
+  "FLAT": {
+   "n": 48,
+   "solved": 48,
+   "solve_rate": 1.0,
+   "mean_ops": 909.9583333333334,
+   "false_positives": 0
+  }
+ },
+ "decision": {
+  "gates": {
+   "H1_preserve_S1S2": false,
+   "H2_independent_S3": false,
+   "H3_new_S4": false,
+   "H4_budget_2x": false,
+   "H5_sub_invention": true,
+   "H6_soundness": false
+  },
+  "verdict": "COVERAGE_THIRD_ORDER_NOT_SUPPORTED",
+  "aggregates": {
+   "hold": {
+    "FROZEN_EXACT_C0": {
+     "solve_rate": 0.21939957618819103,
+     "ops_per_task": 194.07325481541633,
+     "detection_delay": 12.432291666666666,
+     "recovery": 14.552083333333334,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 35.583333333333336,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 0.0,
+      "BREAK": 0.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_EXACT_C1": {
+     "solve_rate": 0.44201693356101335,
+     "ops_per_task": 203.89579862088672,
+     "detection_delay": 9.567708333333334,
+     "recovery": 9.927083333333334,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 23.375,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_EXACT_C2": {
+     "solve_rate": 0.44201693356101335,
+     "ops_per_task": 214.06819110574077,
+     "detection_delay": 9.567708333333334,
+     "recovery": 9.927083333333334,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 23.375,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_SCHEMA2": {
+     "solve_rate": 0.44201693356101335,
+     "ops_per_task": 487.85312304412446,
+     "detection_delay": 9.567708333333334,
+     "recovery": 9.927083333333334,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 23.375,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_BRQ": {
+     "solve_rate": 0.4144885480960962,
+     "ops_per_task": 2020.5013116848097,
+     "detection_delay": 4.760416666666667,
+     "recovery": 5.541666666666667,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 24.875,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 0.0,
+      "BREAK": 0.0,
+      "ADD": 0.1728670634920635,
+      "MIX": 0.585813492063492,
+      "NOISE": 0.9916666666666667,
+      "UNSEEN": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "RANDOM": {
+     "solve_rate": 0.3363469677777989,
+     "ops_per_task": 4181.7541698708765,
+     "detection_delay": 5.578125,
+     "recovery": 12.088541666666666,
+     "false_alarm_rate": 0.8972492684107922,
+     "oracle_regret": 29.166666666666668,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 0.9063138250638251,
+      "SCHEMA": 0.37118055555555557,
+      "BREAK": 0.42802579365079363,
+      "ADD": 0.1371031746031746,
+      "MIX": 0.07375992063492064,
+      "NOISE": 0.0988095238095238,
+      "UNSEEN": 0.012896825396825398,
+      "ADV": 0.10213293650793652
+     }
+    },
+    "NONREC_ADAPTIVE": {
+     "solve_rate": 0.5250707539739886,
+     "ops_per_task": 2773.782713212391,
+     "detection_delay": 4.177083333333333,
+     "recovery": 5.541666666666667,
+     "false_alarm_rate": 0.1478417266931557,
+     "oracle_regret": 18.791666666666668,
+     "false_positives": 0.08333333333333333,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 0.9924242424242423,
+      "SCHEMA": 0.509375,
+      "BREAK": 1.0,
+      "ADD": 0.10828373015873016,
+      "MIX": 0.2980654761904762,
+      "NOISE": 0.6871527777777778,
+      "UNSEEN": 0.015625,
+      "ADV": 0.141765873015873
+     }
+    },
+    "S2_DEFAULT": {
+     "solve_rate": 0.8504824606243573,
+     "ops_per_task": 16123.5695415531,
+     "detection_delay": 0.703125,
+     "recovery": 1.0208333333333333,
+     "false_alarm_rate": 0.45499665420950913,
+     "oracle_regret": 0.9166666666666666,
+     "false_positives": 0.08333333333333333,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9745535714285714,
+      "MIX": 0.5611111111111111,
+      "NOISE": 0.861359126984127,
+      "UNSEEN": 0.2538690476190476,
+      "ADV": 1.0
+     }
+    },
+    "T3_PRIM30": {
+     "solve_rate": 0.8673645629219947,
+     "ops_per_task": 15179.432173765084,
+     "detection_delay": 0.6458333333333334,
+     "recovery": 0.8229166666666666,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 0.0,
+     "false_positives": 0.0,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9745535714285714,
+      "MIX": 0.585813492063492,
+      "NOISE": 0.9916666666666667,
+      "UNSEEN": 0.2538690476190476,
+      "ADV": 1.0
+     }
+    },
+    "T3C": {
+     "solve_rate": 0.8504824606243573,
+     "ops_per_task": 16123.5695415531,
+     "detection_delay": 0.703125,
+     "recovery": 1.0208333333333333,
+     "false_alarm_rate": 0.45499665420950913,
+     "oracle_regret": 0.9166666666666666,
+     "false_positives": 0.08333333333333333,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.9745535714285714,
+      "MIX": 0.5611111111111111,
+      "NOISE": 0.861359126984127,
+      "UNSEEN": 0.2538690476190476,
+      "ADV": 1.0
+     }
+    },
+    "BUDGET_1X": {
+     "solve_rate": 0.500906243272788,
+     "ops_per_task": 1913.7016743149231,
+     "detection_delay": 5.515625,
+     "recovery": 5.869791666666667,
+     "false_alarm_rate": 0.23071634177862388,
+     "oracle_regret": 20.208333333333332,
+     "false_positives": 0.08333333333333333,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 0.5829861111111111,
+      "BREAK": 1.0,
+      "ADD": 0.07708333333333334,
+      "MIX": 0.16825396825396824,
+      "NOISE": 0.6170138888888889,
+      "UNSEEN": 0.0,
+      "ADV": 0.04900793650793651
+     }
+    },
+    "BUDGET_2X": {
+     "solve_rate": 0.5788805636725974,
+     "ops_per_task": 3067.528410089459,
+     "detection_delay": 4.130208333333333,
+     "recovery": 5.296875,
+     "false_alarm_rate": 0.2528014162410583,
+     "oracle_regret": 15.875,
+     "false_positives": 0.125,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.2756448412698413,
+      "MIX": 0.1755952380952381,
+      "NOISE": 0.5675595238095238,
+      "UNSEEN": 0.03273809523809524,
+      "ADV": 0.18313492063492065
+     }
+    },
+    "BUDGET_5X": {
+     "solve_rate": 0.5703404315381038,
+     "ops_per_task": 5212.251423735895,
+     "detection_delay": 3.8125,
+     "recovery": 5.619791666666667,
+     "false_alarm_rate": 0.3316158312422369,
+     "oracle_regret": 16.333333333333332,
+     "false_positives": 0.16666666666666666,
+     "n": 24,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.3984126984126984,
+      "MIX": 0.1398313492063492,
+      "NOISE": 0.551140873015873,
+      "UNSEEN": 0.008333333333333333,
+      "ADV": 0.07549603174603174
+     }
+    }
+   },
+   "indep": {
+    "FROZEN_EXACT_C0": {
+     "solve_rate": 0.09385682271173489,
+     "ops_per_task": 197.75040147266887,
+     "detection_delay": 15.770833333333334,
+     "recovery": 17.604166666666668,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 44.666666666666664,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 0.0,
+      "MIX": 0.0,
+      "EXACT": 1.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADD": 0.0,
+      "SCHEMA": 0.0,
+      "STATEFUL": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_EXACT_C1": {
+     "solve_rate": 0.2990008365089692,
+     "ops_per_task": 208.9406665995394,
+     "detection_delay": 10.854166666666666,
+     "recovery": 8.354166666666666,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 33.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 1.0,
+      "MIX": 0.0,
+      "EXACT": 1.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADD": 0.0,
+      "SCHEMA": 1.0,
+      "STATEFUL": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_EXACT_C2": {
+     "solve_rate": 0.2990008365089692,
+     "ops_per_task": 218.0216037477667,
+     "detection_delay": 10.854166666666666,
+     "recovery": 8.354166666666666,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 33.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 1.0,
+      "MIX": 0.0,
+      "EXACT": 1.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADD": 0.0,
+      "SCHEMA": 1.0,
+      "STATEFUL": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_SCHEMA2": {
+     "solve_rate": 0.2990008365089692,
+     "ops_per_task": 533.7246412564158,
+     "detection_delay": 10.854166666666666,
+     "recovery": 8.354166666666666,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 33.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 1.0,
+      "MIX": 0.0,
+      "EXACT": 1.0,
+      "NOISE": 0.0,
+      "UNSEEN": 0.0,
+      "ADD": 0.0,
+      "SCHEMA": 1.0,
+      "STATEFUL": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_BRQ": {
+     "solve_rate": 0.313419127139036,
+     "ops_per_task": 1762.714115959765,
+     "detection_delay": 8.9375,
+     "recovery": 12.4375,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 32.166666666666664,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 0.0,
+      "MIX": 0.6176587301587301,
+      "EXACT": 1.0,
+      "NOISE": 1.0,
+      "UNSEEN": 0.0,
+      "ADD": 0.264484126984127,
+      "SCHEMA": 0.0,
+      "STATEFUL": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "RANDOM": {
+     "solve_rate": 0.23404810959300226,
+     "ops_per_task": 4200.952668437793,
+     "detection_delay": 6.1875,
+     "recovery": 16.166666666666668,
+     "false_alarm_rate": 0.8886738447796914,
+     "oracle_regret": 36.666666666666664,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 0.4444444444444444,
+      "MIX": 0.10972222222222222,
+      "EXACT": 0.9666666666666667,
+      "NOISE": 0.11805555555555554,
+      "UNSEEN": 0.044642857142857144,
+      "ADD": 0.0992063492063492,
+      "SCHEMA": 0.2904761904761905,
+      "STATEFUL": 0.023809523809523808,
+      "ADV": 0.16686507936507936
+     }
+    },
+    "NONREC_ADAPTIVE": {
+     "solve_rate": 0.4854590730241348,
+     "ops_per_task": 4541.385801163883,
+     "detection_delay": 3.3958333333333335,
+     "recovery": 4.958333333333333,
+     "false_alarm_rate": 0.17466203115675671,
+     "oracle_regret": 22.333333333333332,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 0.5,
+      "MIX": 0.044642857142857144,
+      "EXACT": 1.0,
+      "NOISE": 0.8541666666666666,
+      "UNSEEN": 0.0,
+      "ADD": 0.9761904761904762,
+      "SCHEMA": 0.45714285714285713,
+      "STATEFUL": 0.09523809523809523,
+      "ADV": 0.4994047619047619
+     }
+    },
+    "S2_DEFAULT": {
+     "solve_rate": 0.8649469178259027,
+     "ops_per_task": 22865.55343188132,
+     "detection_delay": 0.5833333333333334,
+     "recovery": 1.2708333333333333,
+     "false_alarm_rate": 0.5901790761436748,
+     "oracle_regret": 0.8333333333333334,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 1.0,
+      "MIX": 0.6176587301587301,
+      "EXACT": 1.0,
+      "NOISE": 1.0,
+      "UNSEEN": 0.3607142857142857,
+      "ADD": 1.0,
+      "SCHEMA": 1.0,
+      "STATEFUL": 0.873015873015873,
+      "ADV": 1.0
+     }
+    },
+    "T3_PRIM30": {
+     "solve_rate": 0.7620888455143499,
+     "ops_per_task": 21366.853666439467,
+     "detection_delay": 1.3958333333333333,
+     "recovery": 1.9166666666666667,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 6.666666666666667,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 1.0,
+      "MIX": 0.6176587301587301,
+      "EXACT": 1.0,
+      "NOISE": 1.0,
+      "UNSEEN": 0.3607142857142857,
+      "ADD": 1.0,
+      "SCHEMA": 1.0,
+      "STATEFUL": 0.0,
+      "ADV": 1.0
+     }
+    },
+    "T3C": {
+     "solve_rate": 0.8649469178259027,
+     "ops_per_task": 22865.55343188132,
+     "detection_delay": 0.5833333333333334,
+     "recovery": 1.2708333333333333,
+     "false_alarm_rate": 0.5901790761436748,
+     "oracle_regret": 0.8333333333333334,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "BREAK": 1.0,
+      "MIX": 0.6176587301587301,
+      "EXACT": 1.0,
+      "NOISE": 1.0,
+      "UNSEEN": 0.3607142857142857,
+      "ADD": 1.0,
+      "SCHEMA": 1.0,
+      "STATEFUL": 0.873015873015873,
+      "ADV": 1.0
+     }
+    }
+   },
+   "s4": {
+    "FROZEN_EXACT_C0": {
+     "solve_rate": 0.11604068763817287,
+     "ops_per_task": 197.63041587075836,
+     "detection_delay": 17.5,
+     "recovery": 21.041666666666668,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 41.666666666666664,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "BREAK": 0.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "SCHEMA": 0.0,
+      "NOISE": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_EXACT_C1": {
+     "solve_rate": 0.330192686479009,
+     "ops_per_task": 208.2520303466723,
+     "detection_delay": 8.0,
+     "recovery": 5.3125,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 30.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "BREAK": 1.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "SCHEMA": 1.0,
+      "NOISE": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_EXACT_C2": {
+     "solve_rate": 0.330192686479009,
+     "ops_per_task": 217.48762669233986,
+     "detection_delay": 8.0,
+     "recovery": 5.3125,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 30.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "BREAK": 1.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "SCHEMA": 1.0,
+      "NOISE": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_SCHEMA2": {
+     "solve_rate": 0.330192686479009,
+     "ops_per_task": 526.4068007366673,
+     "detection_delay": 8.0,
+     "recovery": 5.3125,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 30.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "BREAK": 1.0,
+      "ADD": 0.0,
+      "MIX": 0.0,
+      "SCHEMA": 1.0,
+      "NOISE": 0.0,
+      "ADV": 0.0
+     }
+    },
+    "FROZEN_BRQ": {
+     "solve_rate": 0.30060676379040707,
+     "ops_per_task": 3049.522330488872,
+     "detection_delay": 6.791666666666667,
+     "recovery": 7.0,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 31.666666666666668,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "BREAK": 0.0,
+      "ADD": 0.1361111111111111,
+      "MIX": 0.5888888888888889,
+      "SCHEMA": 0.0,
+      "NOISE": 1.0,
+      "ADV": 0.0
+     }
+    },
+    "RANDOM": {
+     "solve_rate": 0.26196819255729636,
+     "ops_per_task": 7414.434423446198,
+     "detection_delay": 5.1875,
+     "recovery": 17.229166666666668,
+     "false_alarm_rate": 0.888785848050697,
+     "oracle_regret": 33.666666666666664,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.1111111111111111,
+      "EXACT": 0.9722222222222222,
+      "UNSEEN": 0.0,
+      "BREAK": 0.4466269841269841,
+      "ADD": 0.048611111111111105,
+      "MIX": 0.08888888888888889,
+      "SCHEMA": 0.4277777777777778,
+      "NOISE": 0.08492063492063491,
+      "ADV": 0.19722222222222222
+     }
+    },
+    "NONREC_ADAPTIVE": {
+     "solve_rate": 0.2703057081257507,
+     "ops_per_task": 3992.162173613415,
+     "detection_delay": 7.791666666666667,
+     "recovery": 10.75,
+     "false_alarm_rate": 0.22392490253806194,
+     "oracle_regret": 33.5,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "BREAK": 0.0988095238095238,
+      "ADD": 0.5263888888888889,
+      "MIX": 0.0,
+      "SCHEMA": 0.6,
+      "NOISE": 0.023809523809523808,
+      "ADV": 0.16666666666666666
+     }
+    },
+    "S2_DEFAULT": {
+     "solve_rate": 0.8551130353336349,
+     "ops_per_task": 29971.389925262218,
+     "detection_delay": 0.6458333333333334,
+     "recovery": 0.875,
+     "false_alarm_rate": 0.5855571391914679,
+     "oracle_regret": 1.3333333333333333,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.8333333333333334,
+      "EXACT": 1.0,
+      "UNSEEN": 0.31666666666666665,
+      "BREAK": 1.0,
+      "ADD": 0.9722222222222222,
+      "MIX": 0.5555555555555555,
+      "SCHEMA": 1.0,
+      "NOISE": 0.9761904761904762,
+      "ADV": 1.0
+     }
+    },
+    "T3_PRIM30": {
+     "solve_rate": 0.7695701726316235,
+     "ops_per_task": 28609.62913746908,
+     "detection_delay": 0.625,
+     "recovery": 0.7291666666666666,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 6.0,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.31666666666666665,
+      "BREAK": 1.0,
+      "ADD": 0.9722222222222222,
+      "MIX": 0.5888888888888889,
+      "SCHEMA": 1.0,
+      "NOISE": 1.0,
+      "ADV": 1.0
+     }
+    },
+    "T3C": {
+     "solve_rate": 0.8551130353336349,
+     "ops_per_task": 29971.389925262218,
+     "detection_delay": 0.6458333333333334,
+     "recovery": 0.875,
+     "false_alarm_rate": 0.5855571391914679,
+     "oracle_regret": 1.3333333333333333,
+     "false_positives": 0.0,
+     "n": 6,
+     "per_regime": {
+      "STATEFUL": 0.8333333333333334,
+      "EXACT": 1.0,
+      "UNSEEN": 0.31666666666666665,
+      "BREAK": 1.0,
+      "ADD": 0.9722222222222222,
+      "MIX": 0.5555555555555555,
+      "SCHEMA": 1.0,
+      "NOISE": 0.9761904761904762,
+      "ADV": 1.0
+     }
+    }
+   }
+  },
+  "best_frozen": 0.44201693356101335,
+  "best_budget": null,
+  "coverage": {}
+ },
+ "wall_seconds": 246.04387831687927,
+ "external_replications": 0,
+ "model_calls": 0
+}

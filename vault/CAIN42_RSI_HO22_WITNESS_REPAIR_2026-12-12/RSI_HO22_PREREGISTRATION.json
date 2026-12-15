@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.rsi_ho22.witness_repair.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-22-WITNESS-REPAIR",
+ "frozen_at": "2026-12-12T09:07:04Z",
+ "question": "Does equivalence-class witness search close the evaluator over-report that a fixed shift battery only halves?",
+ "seeds": [
+  17004434,
+  17051175,
+  17020833,
+  17054238,
+  17044806,
+  17014076,
+  17070838,
+  17035536,
+  17076668,
+  17034945,
+  17021879,
+  17067889
+ ],
+ "tasks": 24,
+ "k_grid": [
+  1,
+  2,
+  4,
+  8
+ ],
+ "arms": [
+  "INIT",
+  "NONE",
+  "RANDOM",
+  "WITNESS"
+ ],
+ "metrics": "survivors, over-report vs a 132-probe ground set, candidate evaluations",
+ "hypotheses": {
+  "D1": "at k=8, WITNESS over-report <= 2%",
+  "D2": "at k=8, WITNESS over-report <= RANDOM over-report - 5pp",
+  "D3": "WITNESS ops <= 2x RANDOM ops"
+ },
+ "decision": "ADE_SUPPORTED iff D1 and D2; COST_OK iff D3.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721180,
+  "randomness": "3c2b8c7c02192972f112169e37cf9c11d10ec5b270441f7f042d0e09bb328095"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

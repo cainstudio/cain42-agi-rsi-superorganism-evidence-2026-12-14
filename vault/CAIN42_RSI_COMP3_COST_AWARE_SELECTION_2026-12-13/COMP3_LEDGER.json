@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.rsi_comp3.ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42 AGI-RSI Superorganism",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-3-COST-AWARE-SELECTION",
+ "prereg_sha256": "18f5daebc1a0d5f08c6b2234dc56890bfc69c06d154652869ef77550dc841cd3",
+ "claims": [
+  {
+   "id": "C1",
+   "claim": "Cost-aware backward elimination recovers a one-lever sufficient bundle on the depth-3 family",
+   "status": "PASS",
+   "evidence": "selected {el_three_stage_pipeline_synth}; dev 1.000/303 ops vs ALL10 1.000/2,223"
+  },
+  {
+   "id": "C2",
+   "claim": "The selector declines to prune when pruning is more expensive",
+   "status": "PASS",
+   "evidence": "family B candidate 2,945 ops > ALL10 582; selected ALL10"
+  },
+  {
+   "id": "C3",
+   "claim": "Recovered bundles match static solve on held-out tasks",
+   "status": "PASS",
+   "evidence": "A/C 1.000 vs 1.000; 24 seeds; 0 FP"
+  },
+  {
+   "id": "C4",
+   "claim": "Pruning cuts total compute at equal capability",
+   "status": "PASS",
+   "evidence": "A 18,476 vs 54,807 = 0.337x; C 18,212 vs 49,268 = 0.370x, selection charged"
+  },
+  {
+   "id": "C5",
+   "claim": "Forward selection is more expensive than the selected bundle",
+   "status": "PASS",
+   "evidence": "A 2,327 vs 310 ops/seed; C 2,030 vs 312"
+  },
+  {
+   "id": "C6",
+   "claim": "The selector's decisions differ across families (not a fixed answer)",
+   "status": "PASS",
+   "evidence": "A prunes to 1, B keeps 10, C prunes to 1"
+  },
+  {
+   "id": "C7",
+   "claim": "A new primitive is invented outside the catalog",
+   "status": "NOT_TESTED",
+   "evidence": "no primitive-invention experiment here"
+  },
+  {
+   "id": "C8",
+   "claim": "Third-order RSI improvement",
+   "status": "NOT_TESTED",
+   "evidence": "prior audit: below SESOI; not re-tested"
+  },
+  {
+   "id": "C9",
+   "claim": "Unaffiliated external reproduction",
+   "status": "FAIL",
+   "evidence": "0 external replications"
+  },
+  {
+   "id": "C10",
+   "claim": "The positive pruning result is universal across family structures",
+   "status": "FAIL",
+   "evidence": "concurrent c3828a17e: on a mixed d3+d2 family forward compute-aware selection overfits dev and static ALL10 is cheaper and more capable. Pruning pays only when removed levers are pure overhead."
+  }
+ ],
+ "gate_assessment": {
+  "A": "PASS",
+  "B": "NOT_TESTED (no new primitive)",
+  "C": "PASS (composition-exposing families + recovery)",
+  "D": "PASS (composition-preserving minimal bundle recovered)",
+  "E": "PARTIAL (A/C prune, B declines, mixed family static wins; consistent boundary, no external)",
+  "F": "PARTIAL (held-out parity, constructed families)",
+  "G": "CONDITIONAL_PASS (0.337x/0.370x on homogeneous A/C; static cheaper on mixed families)",
+  "H": "CONTESTED/PARTIAL",
+  "I": "FAIL (prior third-order audit; not re-tested)",
+  "J": "PARTIAL (prior transfer results)",
+  "K": "PARTIAL (constructed families only)",
+  "L": "NOT_TESTED",
+  "M": "PARTIAL (prior KSR-17 only)",
+  "N": "PARTIAL (internal offline verifier)",
+  "O": "FAIL (0 external)",
+  "P": "PARTIAL (sealed package)"
+ },
+ "final_answer": "Selection has demonstrated value in the backward, cost-aware direction: it recovers a one-lever sufficient bundle and cuts total compute to 0.34-0.37x of static all-lever at identical solve, while correctly declining when pruning is more expensive. Static all-lever remains the best capability baseline; it is not the cheapest total-compute architecture when the sufficient bundle is small and the selector is cheap. No capability gain and no new primitive are claimed.",
+ "successor_created": false,
+ "public_status_changed": false
+}

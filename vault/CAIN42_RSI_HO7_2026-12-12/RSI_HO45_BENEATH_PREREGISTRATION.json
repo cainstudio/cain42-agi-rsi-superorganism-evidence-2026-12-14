@@ -1,0 +1,41 @@
+{
+  "schema": "cain42.rsi_ho45.beneath.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:35:00Z",
+  "hypothesis": "Adding the generic feature layer beneath the all-lever engine raises solve by >=0.02 at <=1.10x ops on the 8-domain suite.",
+  "arms": {
+    "ALL": 1000,
+    "ALL_FEAT": "engine 1000 + feature layer <=200"
+  },
+  "domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722675,
+    "randomness": "e4b8b63761c47f1569b07d7aafdc5c6784b2f8264993900adf8d12f70d94b463"
+  },
+  "seeds": [
+    8449082,
+    8463630,
+    8427838,
+    8402135,
+    8454007,
+    8470451,
+    8485770,
+    8472736
+  ],
+  "primary": {
+    "sesoi": 0.02,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

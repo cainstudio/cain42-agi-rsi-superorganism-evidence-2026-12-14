@@ -1,0 +1,5114 @@
+{
+ "schema": "cain42.rsi_comp3.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-3-COST-AWARE-SELECTION",
+ "prereg_sha256": "18f5daebc1a0d5f08c6b2234dc56890bfc69c06d154652869ef77550dc841cd3",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 5.8,
+ "confirm_seeds": [
+  8508736,
+  8551343,
+  8568049,
+  8518261,
+  8559772,
+  8588002,
+  8505484,
+  8560950,
+  8533216,
+  8570201,
+  8544044,
+  8579002,
+  8559375,
+  8578221,
+  8560173,
+  8587112,
+  8580135,
+  8589804,
+  8516185,
+  8505195,
+  8538444,
+  8503305,
+  8570597,
+  8582580
+ ],
+ "selected": {
+  "A_depth3": [
+   "el_three_stage_pipeline_synth"
+  ],
+  "B_depth2": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "C_residual": [
+   "el_three_stage_pipeline_synth"
+  ]
+ },
+ "selection_ops": {
+  "A_depth3": 11036,
+  "B_depth2": 9430,
+  "C_residual": 10724
+ },
+ "traces": {
+  "A_depth3": {
+   "probe_budget": 250,
+   "probe_seed": 9401,
+   "hard_tasks": [
+    [
+     "t1",
+     "r3"
+    ],
+    [
+     "t1",
+     "r2"
+    ]
+   ],
+   "per_task_ops": [
+    [
+     221,
+     [
+      "t1",
+      "r3"
+     ]
+    ],
+    [
+     221,
+     [
+      "t1",
+      "r2"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r8"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r7"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r6"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r5"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r4"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r1"
+     ]
+    ]
+   ],
+   "base_probe": 1.0,
+   "removal_drops": {
+    "el_adaptive_budget_allocator": 0.0,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": 0.0,
+    "el_fail_fast": 0.0,
+    "el_fixpoint_graph_grammar": 0.0,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0,
+    "el_stage1_beam_abstraction": 0.0,
+    "el_three_stage_pipeline_synth": 1.0,
+    "el_two_stage_compositional_synth": 0.0
+   },
+   "removable": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "candidate": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "candidate_dev_solve": 1.0,
+   "candidate_dev_ops": 303.0,
+   "all10_dev_solve": 1.0,
+   "all10_dev_ops": 2223.0,
+   "accepted": true,
+   "selected": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "selection_ops": 11036
+  },
+  "B_depth2": {
+   "probe_budget": 250,
+   "probe_seed": 9401,
+   "hard_tasks": [
+    [
+     "s1",
+     "r1"
+    ],
+    [
+     "s1",
+     "r6"
+    ]
+   ],
+   "per_task_ops": [
+    [
+     85,
+     [
+      "s1",
+      "r1"
+     ]
+    ],
+    [
+     84,
+     [
+      "s1",
+      "r6"
+     ]
+    ],
+    [
+     75,
+     [
+      "s1",
+      "r4"
+     ]
+    ],
+    [
+     74,
+     [
+      "s1",
+      "r2"
+     ]
+    ],
+    [
+     64,
+     [
+      "s1",
+      "r8"
+     ]
+    ],
+    [
+     59,
+     [
+      "s1",
+      "r5"
+     ]
+    ],
+    [
+     59,
+     [
+      "s1",
+      "r3"
+     ]
+    ],
+    [
+     54,
+     [
+      "s1",
+      "r7"
+     ]
+    ]
+   ],
+   "base_probe": 1.0,
+   "removal_drops": {
+    "el_adaptive_budget_allocator": 0.0,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": 0.0,
+    "el_fail_fast": 0.0,
+    "el_fixpoint_graph_grammar": 0.0,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0,
+    "el_stage1_beam_abstraction": 1.0,
+    "el_three_stage_pipeline_synth": 0.0,
+    "el_two_stage_compositional_synth": 1.0
+   },
+   "removable": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_three_stage_pipeline_synth"
+   ],
+   "candidate": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "candidate_dev_solve": 1.0,
+   "candidate_dev_ops": 2945.0,
+   "all10_dev_solve": 1.0,
+   "all10_dev_ops": 581.5,
+   "accepted": false,
+   "selected": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "selection_ops": 9430
+  },
+  "C_residual": {
+   "probe_budget": 250,
+   "probe_seed": 9401,
+   "hard_tasks": [
+    [
+     "t3",
+     "r8"
+    ],
+    [
+     "t3",
+     "r7"
+    ]
+   ],
+   "per_task_ops": [
+    [
+     225,
+     [
+      "t3",
+      "r8"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r7"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r6"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r5"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r4"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r3"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r2"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r1"
+     ]
+    ]
+   ],
+   "base_probe": 1.0,
+   "removal_drops": {
+    "el_adaptive_budget_allocator": 0.0,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": 0.0,
+    "el_fail_fast": 0.0,
+    "el_fixpoint_graph_grammar": 0.0,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0,
+    "el_stage1_beam_abstraction": 0.0,
+    "el_three_stage_pipeline_synth": 1.0,
+    "el_two_stage_compositional_synth": 0.0
+   },
+   "removable": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "candidate": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "candidate_dev_solve": 1.0,
+   "candidate_dev_ops": 315.0,
+   "all10_dev_solve": 1.0,
+   "all10_dev_ops": 2021.5,
+   "accepted": true,
+   "selected": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "selection_ops": 10724
+  }
+ },
+ "arms": {
+  "A_depth3": {
+   "ALL10": {
+    "solve": 1.0,
+    "ops": 2283.6,
+    "fp": 0,
+    "total_ops": 54807.0
+   },
+   "SELECTED": {
+    "solve": 1.0,
+    "ops": 310.0,
+    "fp": 0,
+    "selection_ops": 11036,
+    "total_ops": 18476.0
+   },
+   "FWD": {
+    "solve": 1.0,
+    "ops": 2327.3,
+    "fp": 0
+   },
+   "LODO": {
+    "solve": 0.0,
+    "ops": 2146.9,
+    "fp": 0
+   },
+   "ORACLE_MIN": {
+    "solve": 1.0,
+    "ops": 310.0,
+    "fp": 0
+   },
+   "RAND_SAME": {
+    "solve": 0.0,
+    "ops": 0.0,
+    "fp": 0
+   },
+   "CM": {
+    "solve": 0.0,
+    "ops": 6096.1,
+    "fp": 0
+   }
+  },
+  "B_depth2": {
+   "ALL10": {
+    "solve": 1.0,
+    "ops": 542.0,
+    "fp": 0,
+    "total_ops": 13009.0
+   },
+   "SELECTED": {
+    "solve": 1.0,
+    "ops": 542.0,
+    "fp": 0,
+    "selection_ops": 9430,
+    "total_ops": 22439.0
+   },
+   "FWD": {
+    "solve": 1.0,
+    "ops": 1012.2,
+    "fp": 0
+   },
+   "LODO": {
+    "solve": 1.0,
+    "ops": 1012.2,
+    "fp": 0
+   },
+   "ORACLE_MIN": {
+    "solve": 0.9635,
+    "ops": 3386.5,
+    "fp": 0
+   },
+   "RAND_SAME": {
+    "solve": 1.0,
+    "ops": 542.0,
+    "fp": 0
+   },
+   "CM": {
+    "solve": 0.6771,
+    "ops": 3792.1,
+    "fp": 2
+   }
+  },
+  "C_residual": {
+   "ALL10": {
+    "solve": 1.0,
+    "ops": 2052.8,
+    "fp": 0,
+    "total_ops": 49268.0
+   },
+   "SELECTED": {
+    "solve": 1.0,
+    "ops": 312.0,
+    "fp": 0,
+    "selection_ops": 10724,
+    "total_ops": 18212.0
+   },
+   "FWD": {
+    "solve": 1.0,
+    "ops": 2030.1,
+    "fp": 0
+   },
+   "LODO": {
+    "solve": 0.0,
+    "ops": 1855.0,
+    "fp": 0
+   },
+   "ORACLE_MIN": {
+    "solve": 1.0,
+    "ops": 312.0,
+    "fp": 0
+   },
+   "RAND_SAME": {
+    "solve": 0.0,
+    "ops": 288.0,
+    "fp": 0
+   },
+   "CM": {
+    "solve": 0.0,
+    "ops": 6096.0,
+    "fp": 0
+   }
+  }
+ },
+ "contrasts": {
+  "A_depth3": {
+   "SELECTED_vs_ALL10": {
+    "mean": 0.0,
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0,
+    "n": 24
+   },
+   "SELECTED_vs_FWD": {
+    "mean": 0.0,
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0,
+    "n": 24
+   }
+  },
+  "B_depth2": {
+   "SELECTED_vs_ALL10": {
+    "mean": 0.0,
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0,
+    "n": 24
+   },
+   "SELECTED_vs_FWD": {
+    "mean": 0.0,
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0,
+    "n": 24
+   }
+  },
+  "C_residual": {
+   "SELECTED_vs_ALL10": {
+    "mean": 0.0,
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0,
+    "n": 24
+   },
+   "SELECTED_vs_FWD": {
+    "mean": 0.0,
+    "b": 0,
+    "c": 0,
+    "p_one_sided": 1.0,
+    "n": 24
+   }
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "verdict": "COST_AWARE_SELECTION_SUPPORTED",
+ "external_replications": 0,
+ "raw_rows": [
+  {
+   "solve": 1.0,
+   "ops": 2601,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 2358,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 2062,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 2212,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 2378,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 2538,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2126,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 2328,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 2983,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 2422,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 2268,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 2073,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2014,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 2158,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 1993,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 2248,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 2183,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 2409,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 2167,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 2042,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 2378,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 1992,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 2648,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 2226,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ALL10",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 324,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 252,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 360,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 252,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 294,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 354,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 312,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 246,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 306,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 306,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 276,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 264,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 270,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 354,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "SELECTED",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 2727,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 2400,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 2096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 2247,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 2399,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 2570,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2154,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 2345,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 3165,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 2466,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 2321,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 2088,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2103,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 2184,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 2011,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 2255,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 2197,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 2422,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 2199,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 2066,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 2402,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 2019,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 2743,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 2277,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "FWD",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.0,
+   "ops": 2521,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.0,
+   "ops": 2216,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.0,
+   "ops": 1926,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.0,
+   "ops": 2066,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.0,
+   "ops": 2221,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8559772
+  },
+  {
+   "solve": 0.0,
+   "ops": 2381,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8588002
+  },
+  {
+   "solve": 0.0,
+   "ops": 1996,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.0,
+   "ops": 2176,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.0,
+   "ops": 2952,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.0,
+   "ops": 2281,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.0,
+   "ops": 2141,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.0,
+   "ops": 1916,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.0,
+   "ops": 1926,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.0,
+   "ops": 2001,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.0,
+   "ops": 1836,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.0,
+   "ops": 2091,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.0,
+   "ops": 2026,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.0,
+   "ops": 2241,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.0,
+   "ops": 2016,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.0,
+   "ops": 1896,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.0,
+   "ops": 2221,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.0,
+   "ops": 1846,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.0,
+   "ops": 2542,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.0,
+   "ops": 2091,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "LODO",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 324,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 252,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 360,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 252,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 294,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 354,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 312,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 246,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 306,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 306,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 276,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 264,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 270,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 354,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "ORACLE_MIN",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8559772
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8588002
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.0,
+   "ops": 0,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "RAND_SAME",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 520,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 540,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 540,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 524,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 539,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 543,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 545,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 529,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 560,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 539,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 554,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 570,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 505,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 534,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 504,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 565,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 555,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 585,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 564,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 545,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 559,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ALL10",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 520,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 540,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 540,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 524,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 539,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 543,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 545,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 529,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 560,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 539,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 554,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 570,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 505,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 534,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 504,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 565,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 555,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 585,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 564,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 545,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 559,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "SELECTED",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 1078,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 1009,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 924,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 1374,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 1097,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 1046,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 904,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 675,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 1021,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 951,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 780,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 1325,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 806,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 911,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 932,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 1369,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 1223,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 912,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 1039,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 867,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 921,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 1139,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 897,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 1092,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "FWD",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 1078,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 1009,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 924,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 1374,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 1097,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 1046,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 904,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 675,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 1021,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 951,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 780,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 1325,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 806,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 911,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 932,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 1369,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 1223,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 912,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 1039,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 867,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 921,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 1139,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 897,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 1092,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "LODO",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 4200,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 3536,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 3006,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.875,
+   "ops": 5226,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 4224,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 3728,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2636,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 1812,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 3828,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 3203,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 2382,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.75,
+   "ops": 4138,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2394,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 2888,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 3284,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.875,
+   "ops": 4428,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.875,
+   "ops": 4362,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 2914,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.875,
+   "ops": 3474,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 2474,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 2778,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 3912,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 2964,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.875,
+   "ops": 3485,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "ORACLE_MIN",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 520,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 540,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 540,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 524,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 539,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 543,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 545,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 529,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 560,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 539,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 554,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 570,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 505,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 534,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 530,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 504,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 565,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 555,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 585,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 564,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 545,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 559,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "RAND_SAME",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 2030,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 1980,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 2200,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 2046,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 1991,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 2047,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2604,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 2122,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 2062,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 2001,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 2020,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 2022,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2060,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 2000,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 2007,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 2001,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 2016,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 2001,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 2062,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 1995,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 1996,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 1981,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 2022,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 2002,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ALL10",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 240,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 300,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 348,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 240,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 372,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 312,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 222,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 276,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 366,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 306,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 282,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 264,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 348,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 378,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 396,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 264,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "SELECTED",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 2014,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 1966,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 2219,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 2026,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 1961,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 2005,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2716,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 2080,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 2023,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 1976,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 2000,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 1981,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 2026,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 1976,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 1961,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 1974,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 1960,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 1974,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 2076,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 1962,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 1963,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 1951,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 1981,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 1952,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "FWD",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.0,
+   "ops": 1841,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.0,
+   "ops": 1786,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.0,
+   "ops": 2031,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.0,
+   "ops": 1841,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.0,
+   "ops": 1786,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8559772
+  },
+  {
+   "solve": 0.0,
+   "ops": 1831,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8588002
+  },
+  {
+   "solve": 0.0,
+   "ops": 2507,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.0,
+   "ops": 1906,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.0,
+   "ops": 1846,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.0,
+   "ops": 1796,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.0,
+   "ops": 1826,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.0,
+   "ops": 1806,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.0,
+   "ops": 1866,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.0,
+   "ops": 1806,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.0,
+   "ops": 1791,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.0,
+   "ops": 1796,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.0,
+   "ops": 1811,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.0,
+   "ops": 1796,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.0,
+   "ops": 1891,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.0,
+   "ops": 1801,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.0,
+   "ops": 1791,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.0,
+   "ops": 1776,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.0,
+   "ops": 1806,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.0,
+   "ops": 1786,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "LODO",
+   "seed": 8582580
+  },
+  {
+   "solve": 1.0,
+   "ops": 240,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8508736
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8551343
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8568049
+  },
+  {
+   "solve": 1.0,
+   "ops": 300,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8518261
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 348,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 330,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8505484
+  },
+  {
+   "solve": 1.0,
+   "ops": 240,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8560950
+  },
+  {
+   "solve": 1.0,
+   "ops": 372,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8533216
+  },
+  {
+   "solve": 1.0,
+   "ops": 342,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8570201
+  },
+  {
+   "solve": 1.0,
+   "ops": 312,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8544044
+  },
+  {
+   "solve": 1.0,
+   "ops": 222,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8579002
+  },
+  {
+   "solve": 1.0,
+   "ops": 276,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8559375
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8578221
+  },
+  {
+   "solve": 1.0,
+   "ops": 366,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8560173
+  },
+  {
+   "solve": 1.0,
+   "ops": 306,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8587112
+  },
+  {
+   "solve": 1.0,
+   "ops": 282,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8580135
+  },
+  {
+   "solve": 1.0,
+   "ops": 264,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8589804
+  },
+  {
+   "solve": 1.0,
+   "ops": 348,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8516185
+  },
+  {
+   "solve": 1.0,
+   "ops": 378,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8505195
+  },
+  {
+   "solve": 1.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8538444
+  },
+  {
+   "solve": 1.0,
+   "ops": 318,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8503305
+  },
+  {
+   "solve": 1.0,
+   "ops": 396,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8570597
+  },
+  {
+   "solve": 1.0,
+   "ops": 264,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "ORACLE_MIN",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8559772
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8588002
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.0,
+   "ops": 288,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "RAND_SAME",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8559772
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8588002
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.0,
+   "ops": 6098,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "A_depth3",
+   "arm": "CM",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.625,
+   "ops": 4226,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.5,
+   "ops": 4778,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.75,
+   "ops": 3944,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.875,
+   "ops": 2538,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.125,
+   "ops": 5870,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8559772
+  },
+  {
+   "solve": 1.0,
+   "ops": 1392,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8588002
+  },
+  {
+   "solve": 1.0,
+   "ops": 3997,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.875,
+   "ops": 3318,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.75,
+   "ops": 3366,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.625,
+   "ops": 3624,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.5,
+   "ops": 4652,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.75,
+   "ops": 2839,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.75,
+   "ops": 3278,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.375,
+   "ops": 4644,
+   "fp": 1,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.625,
+   "ops": 3660,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.5,
+   "ops": 4044,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.75,
+   "ops": 4002,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.5,
+   "ops": 3826,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.625,
+   "ops": 5090,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.625,
+   "ops": 3816,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.875,
+   "ops": 2976,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.75,
+   "ops": 3414,
+   "fp": 1,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.75,
+   "ops": 3444,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.75,
+   "ops": 4272,
+   "fp": 0,
+   "n": 8,
+   "family": "B_depth2",
+   "arm": "CM",
+   "seed": 8582580
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8508736
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8551343
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8568049
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8518261
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8559772
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8588002
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8505484
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8560950
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8533216
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8570201
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8544044
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8579002
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8559375
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8578221
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8560173
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8587112
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8580135
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8589804
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8516185
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8505195
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8538444
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8503305
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8570597
+  },
+  {
+   "solve": 0.0,
+   "ops": 6096,
+   "fp": 0,
+   "n": 8,
+   "family": "C_residual",
+   "arm": "CM",
+   "seed": 8582580
+  }
+ ]
+}

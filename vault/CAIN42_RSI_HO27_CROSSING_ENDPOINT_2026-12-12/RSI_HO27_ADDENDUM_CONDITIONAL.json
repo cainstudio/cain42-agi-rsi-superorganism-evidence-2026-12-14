@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.rsi_ho27.addendum.conditional_crossing.v1",
+ "class": "POST-HOC exploratory",
+ "note": "unconditioned median is 0 for all arms because 28/48 tasks start below threshold",
+ "tasks_total": 48,
+ "tasks_informative": 20,
+ "arms": {
+  "FIXED": {
+   "mean_crossing": 7.3,
+   "median_crossing": 5.5,
+   "reached": 11,
+   "n": 20,
+   "curve": [
+    0.4302,
+    0.3444,
+    0.2252,
+    0.182,
+    0.178,
+    0.1767,
+    0.1756,
+    0.1753,
+    0.1753,
+    0.1753,
+    0.1753,
+    0.1753,
+    0.1753
+   ]
+  },
+  "UNION_RANDOM": {
+   "mean_crossing": 10.05,
+   "median_crossing": 13.0,
+   "reached": 9,
+   "n": 20,
+   "curve": [
+    0.4302,
+    0.3166,
+    0.2661,
+    0.2589,
+    0.2587,
+    0.1849,
+    0.1849,
+    0.1842,
+    0.182,
+    0.1624,
+    0.1598,
+    0.1358,
+    0.1355
+   ]
+  },
+  "UNION_MAXDIST": {
+   "mean_crossing": 3.85,
+   "median_crossing": 2.5,
+   "reached": 18,
+   "n": 20,
+   "curve": [
+    0.4302,
+    0.3002,
+    0.215,
+    0.1164,
+    0.1031,
+    0.1024,
+    0.1013,
+    0.1008,
+    0.1008,
+    0.1006,
+    0.1004,
+    0.1004,
+    0.1005
+   ]
+  },
+  "UNION_BALANCED": {
+   "mean_crossing": 3.55,
+   "median_crossing": 2.0,
+   "reached": 18,
+   "n": 20,
+   "curve": [
+    0.4302,
+    0.2905,
+    0.2173,
+    0.1521,
+    0.1048,
+    0.101,
+    0.1003,
+    0.1001,
+    0.1001,
+    0.1001,
+    0.1001,
+    0.1001,
+    0.1001
+   ]
+  }
+ },
+ "ratios": {
+  "balanced_over_maxdist": 0.9221,
+  "balanced_over_fixed": 0.4863,
+  "maxdist_over_fixed": 0.5274
+ },
+ "code_sha256": "c22239cd8a02f0a870c63d49e637c3874d9624d6dfffa5aa89069fa9be7b81df"
+}

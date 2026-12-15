@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.rsi_lineage1.preregistration.v1",
+ "frozen_at": "2026-12-14T02:28:49Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LINEAGE-1-SECOND-ORDER",
+ "stage": "Stage 1 protocol freeze only; no run executed",
+ "question": "Does CAIN's mechanism-discovery process improve the next discovery process on protected tasks at matched compute?",
+ "generations": [
+  "G0 frozen baseline",
+  "G1 inherits G0-selected mechanism",
+  "G2 inherits G1-selected mechanism"
+ ],
+ "mechanism_space": [
+  "M1_adequacy",
+  "M2_validation_placement",
+  "M3_witness_synthesis",
+  "M4_cost_tier",
+  "M5_grammar_composition",
+  "M6_noise_selector"
+ ],
+ "arms": [
+  "G0_BASELINE",
+  "DISCOVERED",
+  "RANDOM_MECHANISM_COMPUTE_MATCHED",
+  "HUMAN_BEST",
+  "ABLATION",
+  "WITHHELD_FAMILY",
+  "ORACLE"
+ ],
+ "primary": {
+  "P1": "protected gain over G0 at <=1.25x ops",
+  "P2": "ablation removes gain",
+  "P3": "G1 discovers a better mechanism than G0; G2 improves again",
+  "P4": "gain survives withheld family and Tier 5",
+  "P5": "coincident boundary unchanged; head false <=0.01; union refusal preserved"
+ },
+ "decision": {
+  "SECOND_ORDER_RSI_SUPPORTED": "P1-P4 pass and P5 clean",
+  "FIRST_ORDER_ONLY": "P1 passes, P2/P3 fail",
+  "COMPUTE_ARTIFACT": "P1 disappears at matched ops",
+  "TASK_SELECTION_ARTIFACT": "P1 disappears on the withheld family",
+  "else": "NOT_SUPPORTED"
+ },
+ "seed_rule": "dev seeds fixed/disclosed; protected seeds derived from a public drand beacon after this freeze, excluded against prior preregs and dev seeds, recorded in RUN_FREEZE.json before execution",
+ "compute": "fixed per-generation ceiling; all fits/probes/labels/audits/synthesis charged; no hidden compute",
+ "controls": [
+  "random mechanism compute-matched",
+  "shuffled labels",
+  "coincident f=0",
+  "hidden-only",
+  "ablation",
+  "withheld family"
+ ],
+ "external_replications": 0,
+ "model_calls": 0,
+ "g0_manifest": "G0_MANIFEST.json",
+ "bench_spec": "BENCH_SPEC.md",
+ "note": "Stage 1 only. No result exists. Do not cite as confirmation."
+}

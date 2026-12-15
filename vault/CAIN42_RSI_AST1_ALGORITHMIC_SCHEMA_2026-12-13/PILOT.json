@@ -1,0 +1,308 @@
+{
+  "dev_seeds": [
+    9101,
+    9102
+  ],
+  "per_seed": {
+    "9101": {
+      "F1_CONCRETE_LIB": {
+        "solved": 0,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 9.1
+      },
+      "F1_COLD_FLAT_G0": {
+        "solved": 10,
+        "n": 12,
+        "fp": 2,
+        "mean_ops": 484.2
+      },
+      "F1_LGG_OWN": {
+        "solved": 10,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 197.3
+      },
+      "F1_LGG_CROSS": {
+        "solved": 0,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 361.3
+      },
+      "F1_LGG_UNPRUNED": {
+        "solved": 10,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 873.3
+      },
+      "F2_HO11_CONCRETE": {
+        "solved": 0,
+        "n": 8,
+        "fp": 0,
+        "mean_ops": 20,
+        "solved_ids": []
+      },
+      "F2_HO11_LGG_ONLY": {
+        "solved": 6,
+        "n": 8,
+        "fp": 0,
+        "mean_ops": 435.2,
+        "solved_ids": [
+          "cs_max_prefix_fit",
+          "cs_peak_count",
+          "cs_longest_increasing",
+          "cs_inversion_count",
+          "cs_min_abs_diff",
+          "cs_weighted_sum"
+        ]
+      },
+      "F2_HO11_LGG+FB": {
+        "solved": 7,
+        "n": 8,
+        "fp": 0,
+        "mean_ops": 647.4,
+        "solved_ids": [
+          "cs_max_prefix_fit",
+          "cs_peak_count",
+          "cs_longest_increasing",
+          "cs_inversion_count",
+          "cs_max_overlap",
+          "cs_min_abs_diff",
+          "cs_weighted_sum"
+        ]
+      },
+      "F2_HO11_COLD_G0": {
+        "solved": 7,
+        "n": 8,
+        "fp": 0,
+        "mean_ops": 903.9,
+        "solved_ids": [
+          "cs_max_prefix_fit",
+          "cs_peak_count",
+          "cs_longest_increasing",
+          "cs_inversion_count",
+          "cs_max_overlap",
+          "cs_min_abs_diff",
+          "cs_weighted_sum"
+        ]
+      },
+      "F3_G2_RECURSIVE": {
+        "solved": 9,
+        "n": 12,
+        "fp": 2,
+        "mean_ops": 997
+      },
+      "F3_G2_UNPRUNED": {
+        "solved": 3,
+        "n": 12,
+        "fp": 2,
+        "mean_ops": 2555.3
+      },
+      "F3_G2_CROSS": {
+        "solved": 0,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 3787.8
+      },
+      "F3_G2_RANDOM": {
+        "solved": 3,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 2702.2
+      },
+      "F3_G2_NONREC_1X": {
+        "solved": 1,
+        "n": 12,
+        "fp": 2,
+        "mean_ops": 3333.1
+      },
+      "F3_G2_NONREC_5X": {
+        "solved": 9,
+        "n": 12,
+        "fp": 2,
+        "mean_ops": 8726.2
+      },
+      "F4_naive": {
+        "solved": 2,
+        "n": 6,
+        "fp": 4,
+        "mean_ops": 266.3,
+        "mean_q": 0
+      },
+      "F4_ood_probe": {
+        "solved": 6,
+        "n": 6,
+        "fp": 0,
+        "mean_ops": 3059.2,
+        "mean_q": 1.5
+      },
+      "F5_NEG_CTRL": {
+        "solved": 0,
+        "n": 4,
+        "fp": 0
+      },
+      "F6_STATIC_LGG": {
+        "solved": 21,
+        "n": 24,
+        "mean_ops": 980.3
+      },
+      "F6_META_ADAPTIVE": {
+        "solved": 21,
+        "n": 24,
+        "mean_ops": 856.2
+      }
+    },
+    "9102": {
+      "F1_CONCRETE_LIB": {
+        "solved": 0,
+        "n": 12,
+        "fp": 0,
+        "mean_ops": 8.9
+      },
+      "F1_COLD_FLAT_G0": {
+        "solved": 12,
+        "n": 12,
+        "fp": 0,
+        "mean_ops": 488.2
+      },
+      "F1_LGG_OWN": {
+        "solved": 11,
+        "n": 12,
+        "fp": 0,
+        "mean_ops": 196
+      },
+      "F1_LGG_CROSS": {
+        "solved": 1,
+        "n": 12,
+        "fp": 0,
+        "mean_ops": 364.5
+      },
+      "F1_LGG_UNPRUNED": {
+        "solved": 11,
+        "n": 12,
+        "fp": 0,
+        "mean_ops": 872.8
+      },
+      "F2_HO11_CONCRETE": {
+        "solved": 0,
+        "n": 8,
+        "fp": 0,
+        "mean_ops": 18,
+        "solved_ids": []
+      },
+      "F2_HO11_LGG_ONLY": {
+        "solved": 5,
+        "n": 8,
+        "fp": 1,
+        "mean_ops": 427.5,
+        "solved_ids": [
+          "cs_peak_count",
+          "cs_longest_increasing",
+          "cs_inversion_count",
+          "cs_min_abs_diff",
+          "cs_weighted_sum"
+        ]
+      },
+      "F2_HO11_LGG+FB": {
+        "solved": 6,
+        "n": 8,
+        "fp": 1,
+        "mean_ops": 697.2,
+        "solved_ids": [
+          "cs_peak_count",
+          "cs_longest_increasing",
+          "cs_inversion_count",
+          "cs_max_overlap",
+          "cs_min_abs_diff",
+          "cs_weighted_sum"
+        ]
+      },
+      "F2_HO11_COLD_G0": {
+        "solved": 6,
+        "n": 8,
+        "fp": 1,
+        "mean_ops": 1007.2,
+        "solved_ids": [
+          "cs_peak_count",
+          "cs_longest_increasing",
+          "cs_inversion_count",
+          "cs_max_overlap",
+          "cs_min_abs_diff",
+          "cs_weighted_sum"
+        ]
+      },
+      "F3_G2_RECURSIVE": {
+        "solved": 10,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 1087.5
+      },
+      "F3_G2_UNPRUNED": {
+        "solved": 3,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 2891
+      },
+      "F3_G2_CROSS": {
+        "solved": 0,
+        "n": 12,
+        "fp": 0,
+        "mean_ops": 3789.7
+      },
+      "F3_G2_RANDOM": {
+        "solved": 4,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 2699
+      },
+      "F3_G2_NONREC_1X": {
+        "solved": 1,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 3642.9
+      },
+      "F3_G2_NONREC_5X": {
+        "solved": 8,
+        "n": 12,
+        "fp": 1,
+        "mean_ops": 10399.6
+      },
+      "F4_naive": {
+        "solved": 2,
+        "n": 6,
+        "fp": 4,
+        "mean_ops": 266.3,
+        "mean_q": 0
+      },
+      "F4_ood_probe": {
+        "solved": 6,
+        "n": 6,
+        "fp": 0,
+        "mean_ops": 3046.2,
+        "mean_q": 1.5
+      },
+      "F5_NEG_CTRL": {
+        "solved": 0,
+        "n": 4,
+        "fp": 0
+      },
+      "F6_STATIC_LGG": {
+        "solved": 21,
+        "n": 24,
+        "mean_ops": 977.2
+      },
+      "F6_META_ADAPTIVE": {
+        "solved": 21,
+        "n": 24,
+        "mean_ops": 885.2
+      }
+    }
+  },
+  "preflight_variance": {
+    "F1_ops": 0.5925,
+    "F3_solve": 0.8889,
+    "F4_fp": 1.0,
+    "F6_ops": 0.1266
+  },
+  "wall_s": 9.72
+}

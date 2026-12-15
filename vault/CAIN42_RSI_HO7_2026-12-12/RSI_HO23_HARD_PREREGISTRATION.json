@@ -1,0 +1,53 @@
+{
+  "schema": "cain42.rsi_ho23.hard.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T15:12:40Z",
+  "hypothesis": "ALL+new atoms beats CM by >=0.15 at <=1.10x ops on a longer/wider distribution shift.",
+  "shift": {
+    "L": [
+      24,
+      40
+    ],
+    "value_range": [
+      -50,
+      50
+    ],
+    "hidden_L": [
+      32,
+      56
+    ]
+  },
+  "arms": {
+    "ALL_NEW": 1300,
+    "CM": 760
+  },
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721911,
+    "randomness": "5a79b03991098fc299caf193de9429c2def36a5a99df81636119d2e70c7efb4a"
+  },
+  "seeds": [
+    5364178,
+    5357409,
+    5304783,
+    5310403,
+    5365978,
+    5333617,
+    5311009,
+    5341167,
+    5312998,
+    5321023,
+    5370472,
+    5321009,
+    5376713,
+    5312325,
+    5350583,
+    5367397
+  ],
+  "primary": {
+    "sesoi": 0.15,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

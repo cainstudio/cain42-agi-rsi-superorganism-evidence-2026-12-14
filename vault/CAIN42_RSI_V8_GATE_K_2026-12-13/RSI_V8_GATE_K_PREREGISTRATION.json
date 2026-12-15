@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.rsi_v8.gate_k.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-V8-GATE-K-UNSEEN-TRANSFER",
+ "frozen_at": "2026-12-13T14:39:47Z",
+ "question": "Does the SO-4 successor improver's advantage transfer to task families never used in SO-2/SO-4?",
+ "unseen_rule": "exclude SO-2 discovery + probes + newbench held-out + dev; then first 3 lexicographic IDs per domain graph/algebraic/dynamic/sequential",
+ "unseen": [
+  "grp_bfs_dist",
+  "grp_cc_max_val",
+  "grp_cc_min_id",
+  "alg_alt_sum",
+  "alg_horner_poly",
+  "alg_mod_prod",
+  "dyn_cusum_pos",
+  "dyn_debounce_k",
+  "dyn_ewma_track",
+  "seq_count_cross_k",
+  "seq_kadane_max",
+  "seq_longest_nondec"
+ ],
+ "arms": [
+  "FULL_RECURSIVE_META_V3",
+  "FIRST_ORDER_STATIC_V3",
+  "NO_V5_EVOLUTION",
+  "COMPUTE_MATCHED_SEARCH_CONTROL"
+ ],
+ "seeds": [
+  71061781,
+  71020854,
+  71067153,
+  71043356,
+  71055014,
+  71075867,
+  71033913,
+  71011072,
+  71006844,
+  71019868,
+  71084722,
+  71013816
+ ],
+ "budget": 300,
+ "gens": 5,
+ "primary_endpoint": "final_process_solve on the 12 unseen tasks; paired sign tests over seeds",
+ "hypotheses": {
+  "GATE": ">=40 runs, no errors, FP=0, predecessor mean in (0.05,0.95)",
+  "H1": "successor - predecessor >= 0.03 and p<0.05",
+  "H2": "successor > NO_V5 p<0.05",
+  "H3": "successor > compute control p<0.05",
+  "H4": "total FP = 0",
+  "H5": "ops ratio successor/predecessor <= 1.10"
+ },
+ "decision": "UNSEEN_TRANSFER_SUPPORTED iff GATE,H1,H2,H3,H4,H5; PARTIAL iff GATE,H1,H4; FAMILY_SPECIFIC iff GATE, not H1, FP=0; else NOT_SUPPORTED",
+ "prediction": "Pilot-informed: H1 likely fails; the V5/V6 advantage is expected to be window/segment-specific. The test can falsify this.",
+ "pilot_disclosure": {
+  "status": "NON_SEALED_SMOKE",
+  "budget": 300,
+  "note": "2 seeds on a 12-task mixed unseen set: successor 0.667 vs predecessor 0.708 at 300; tie 0.708 at 600; at 1200 both hit the ceiling. The confirmatory set is chosen by a deterministic rule, not by these outcomes."
+ },
+ "compute_limit": "4 arms x 12 seeds x 5 gens x 300 ops; single host",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724725,
+  "randomness": "ab90c656fb078e4b0d392db2a64aacac0183bf975475550fd8a025657426ef8d"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v3/phase_v8_unseen_transfer.py": "7dc1c73854e3c08ab50ac873ec0b051562a936e9f03170d8061098cee444709f",
+  "CAIN_META_EVOLUTION_2026-12-12/code/runner.py": "d572f80ea73c91a219817b6c75c85b52814588c5db958abcadb07e84ef49dff5",
+  "CAIN_META_EVOLUTION_2026-12-12/code/ops.py": "9399df43ba4f7b48ab0e5616de6b64fd50992774efbad98d353ef6d436650e0a",
+  "CAIN_META_EVOLUTION_2026-12-12/code/policy.py": "67c2d6789dc605c5ff528768a9b4621ef6178558c0c94246731e6f4abb2f6707"
+ }
+}

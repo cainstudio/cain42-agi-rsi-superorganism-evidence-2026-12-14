@@ -1,0 +1,107 @@
+{
+ "schema": "cain42.rsi_comp2.frozen_heldout.v1",
+ "study_id": "RSI-COMP-2-DEPTH3",
+ "prereg_sha256": "c6c3849f71f94f4114184f5d6757181a919782b6d248a285f585ba0b0789569d",
+ "family_spec_sha256": "b8844e1508cc2bd2a30a2b8a24c94e973a142a37118d17f868f887a5055fbaa4",
+ "family_spec": {
+  "recipes": {
+   "d3_absmax_d2": "d3",
+   "d3_signchg_nz_d1": "d3",
+   "d3_tv_absx0": "d3",
+   "d2_max_diff1": "d2",
+   "d2_sum_prefix": "d2",
+   "d1_max": "d1",
+   "rand": "rand"
+  },
+  "dev_seeds": [
+   9201,
+   9202,
+   9203
+  ],
+  "held_seeds": [
+   8251043,
+   8204699,
+   8281117,
+   8256706,
+   8279319,
+   8249931,
+   8246644,
+   8248153,
+   8225331,
+   8255732,
+   8257228,
+   8203793
+  ],
+  "budget": 1000,
+  "primary_group": "d3"
+ },
+ "arms": {
+  "ALL10": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "FWD": [
+   "el_fail_fast",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "FWD_EMPTY": [
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "LODO": [
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "LODO_PLUS3": [
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "ONLY3": [
+   "el_three_stage_pipeline_synth"
+  ],
+  "NO3": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ],
+  "RAND": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction"
+  ],
+  "DEPTH2_ONLY": [
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ]
+ },
+ "cost_unit": "one candidate-bundle evaluation on the frozen dev family; cost is the number of such evaluations (forward steps reported separately)",
+ "recovery_rule": "a lever in the final bundle is strictly recovered iff removing it drops held-out d3 solve >=0.02 or raises mean ops >=10% at equal solve",
+ "code_hashes": {
+  "cain/meta_evo_v10/comp2_depth3.py": "0b10771721a7827456d3f472ee5008ea689ec46c2205397a5b6d7ba02035f0c7",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ },
+ "frozen_at": "2026-12-13T14:58:16Z"
+}

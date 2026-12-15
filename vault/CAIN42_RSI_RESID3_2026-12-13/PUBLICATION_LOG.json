@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.publication_log.v1",
+ "generated_at": "2026-12-14T01:01:09Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "directory": "CAIN42_RSI_RESID3_2026-12-13",
+ "sealed_files": 39,
+ "merkle_root": "b70f8cfcbf250923e8cdc8e7bffa96323c4257f3f399a7c9ded5180c24fc00de",
+ "signature_verified_locally": true,
+ "prereg_payload_sha256": "21fb6d3adf76d61403dc301c9f7b9aec9ea647c0aaa4164e2ee2dcbca28dd007",
+ "rfc3161": {
+  "verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "caveat": "timestamp obtained after the confirmatory run; prereg file was written before the run but the external clock does not prove ordering"
+ },
+ "external_replications": 0,
+ "external_review": "NOT OBTAINED",
+ "verdict": "H1_FAIL_H2_PASS_BOUNDED",
+ "note": "H1 static-best-arm ceiling not defeated; H2 structural audit detects 36/40 adversarial mismatches at 10.2% FRR. H3-H5 NOT TESTED; H6/H7 predecessor-partial. No AGI/RSI upgrade."
+}

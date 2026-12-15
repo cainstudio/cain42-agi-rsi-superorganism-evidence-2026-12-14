@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.rsi_ho26.balanced_witness.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-26-BALANCED-WITNESS",
+ "frozen_at": "2026-12-12T15:03:55Z",
+ "question": "Does min-largest-group (balanced) acquisition over pool UNION short close the evaluator over-report floor that max-distinctness could not?",
+ "seeds": [
+  21038576,
+  21022210,
+  21038343,
+  21041092,
+  21076597,
+  21021922,
+  21006526,
+  21066440,
+  21010893,
+  21071203,
+  21028515,
+  21057273,
+  21039317,
+  21017376,
+  21043851,
+  21000478,
+  21082708,
+  21044844,
+  21011930,
+  21007951,
+  21071462,
+  21021036,
+  21063879,
+  21031558
+ ],
+ "tasks": 48,
+ "k_max": 8,
+ "union_space": {
+  "pool": 48,
+  "short": 155,
+  "size": 203
+ },
+ "arms": [
+  "FIXED",
+  "UNION_MAXDIST",
+  "UNION_BALANCED"
+ ],
+ "acquisition": {
+  "UNION_BALANCED": "minimise largest prediction group, tie-break more groups then index",
+  "UNION_MAXDIST": "maximise number of distinct predictions (HO-25)"
+ },
+ "hypotheses": {
+  "B1": "UNION_BALANCED over-report <= 1% at k <= 5",
+  "B2": "UNION_BALANCED <= UNION_MAXDIST - 1pp at k=5",
+  "B3": "UNION_BALANCED precompute evals <= 4x FIXED",
+  "B4": "UNION_BALANCED residual wrong tasks at k=8 <= 2"
+ },
+ "decision": "BALANCED_WITNESS_SUPPORTED iff B1 and B2; COST_OK iff B3; RESIDUAL_OK iff B4.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721893,
+  "randomness": "2fd33f691293b68d8b7404e9b18385adbe8470fd830ea809f61b8519c01f9ae5"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho26_balanced_witness.py": "fe68183eff6d067bd0762fa5f1cbfff0dfbfe16977460aa2f287cde50c26fa48",
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

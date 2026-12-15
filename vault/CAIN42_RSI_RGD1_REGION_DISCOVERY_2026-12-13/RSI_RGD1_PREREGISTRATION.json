@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.rsi_rgd1.region_discovery.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-RGD-1-REGION-DISCOVERY",
+ "frozen_at": "2026-12-13T12:25:20Z",
+ "question": "Can the evaluator learn, from its own residual wrong accepts on training tasks, WHERE in input space its remaining errors live, and build an acceptance battery that beats random and every fixed designed band across two hidden-band regimes?",
+ "motivation": "HO-62 (short-insufficient family C): band is the dominant variable; a length-blind disagreement selector fails (1.8 %); missing capability named as region discovery.",
+ "design": {
+  "table": "HO-62 precompute reused unchanged (10,956 programs x SHORT/MID/LONG banks)",
+  "regimes": {
+   "MIDBAND": "HO-62 near-miss construction (short-consistent)",
+   "LONGBAND": "near-misses share short fingerprint AND full MID vector"
+  },
+  "learner": "harvest counterexamples of own wrong accepts under the DEPLOYED SHORT battery, 4 search orders per training task, delayed truth labels; log2-length bins (1,2,4,8,16,32,64); weight = counterexamples per available truth input; bins < 0.25 x max pruned; sample 16 from U proportional to weight",
+  "n_train_primary": 8,
+  "train_curve": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "n_test_per_regime": 200,
+  "K": 16,
+  "arms": [
+   "SHORT",
+   "MID",
+   "LONG",
+   "RAND",
+   "REGION",
+   "REGION_SHUF",
+   "ORACLE_BAND",
+   "ORACLE"
+  ],
+  "REGION_SHUF": "the same learned weights randomly permuted across bins, same rule",
+  "ORACLE_BAND": "16 random U inputs from the true error band (told the band)",
+  "headroom": "test/train tasks kept if near-miss set >= 8"
+ },
+ "seed_bases": {
+  "MIDBAND": {
+   "train": 100479359,
+   "test": 138413350
+  },
+  "LONGBAND": {
+   "train": 118750311,
+   "test": 128624122
+  }
+ },
+ "primary_endpoint": "per-task fraction of the near-miss set rejected by the battery",
+ "hypotheses": {
+  "GATE": ">= 150 test tasks per regime; SHORT rejects 0 in both; MID rejects 0 in LONGBAND",
+  "H1": "REGION > RAND in both regimes: exact one-sided sign test on per-task rates, p < 0.05",
+  "H2": "mean REGION >= 0.9 x mean ORACLE_BAND in both regimes",
+  "H3": "REGION worst-case mean (min over regimes) > best worst-case of SHORT/MID/LONG/RAND",
+  "H4": "REGION > REGION_SHUF in both regimes, p < 0.05"
+ },
+ "decision": "REGION_DISCOVERY_SUPPORTED iff GATE and H1-H4; otherwise PARTIAL if GATE and H1 and H3; NOT_SUPPORTED otherwise.",
+ "secondary": [
+  "replay wrong accepts per arm",
+  "learning curve over n_train 1,2,4,8",
+  "labels consumed by the learner"
+ ],
+ "pilot_disclosure": "Two pilots on non-sealed seed bases 9100000/9200000: (1) harvesting under a random battery learned short bins and failed (REGION = RAND); (2) residual harvesting under the deployed SHORT battery learned the right bins in both regimes; LONGBAND is sparse (rejection ~0/1 per task, 22 tasks = noise). The PRUNE rule (0.25) and N_TEST 200 were chosen after the pilots.",
+ "prediction": "H1, H3, H4 pass; H2 passes in MIDBAND and is uncertain in LONGBAND because the long band has 1-2 discriminating inputs per task -> REGION_DISCOVERY_SUPPORTED, moderate confidence.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724456,
+  "randomness": "471c54cb45d5e012888998df5dd2ce2abc95741ac58004e820f2eaccd5f50731"
+ },
+ "code_hashes": {
+  "cain/rgd1/run.py": "5f0e0a817962823611cb9b1d4cd56e2a7c0de85571a5758049e9f912846c73d1",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

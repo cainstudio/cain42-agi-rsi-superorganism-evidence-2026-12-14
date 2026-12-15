@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.rsi_prim6.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-6-ORDER-HEADROOM",
+ "prereg_sha256": "09f849071d5c1bd09bfc6a866c35e28a7f3b9760c78d5d29d597fe4df46d58c3",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "dev": {
+  "learned": [
+   [
+    "G3",
+    "G2",
+    "G1"
+   ],
+   0.7
+  ],
+  "solve": 0.9875,
+  "ops": 17629
+ },
+ "test": {
+  "learned": {
+   "policy": [
+    [
+     "G3",
+     "G2",
+     "G1"
+    ],
+    0.7
+   ],
+   "solve": 1.0,
+   "ops": 17591
+  },
+  "frozen": {
+   "policy": [
+    [
+     "G1",
+     "G2",
+     "G3"
+    ],
+    1.0
+   ],
+   "solve": 0.9875,
+   "ops": 24475
+  },
+  "human": {
+   "policy": [
+    [
+     "G3",
+     "G2",
+     "G1"
+    ],
+    0.9
+   ],
+   "solve": 0.9875,
+   "ops": 17547
+  },
+  "random_mean": {
+   "solve": 0.99375,
+   "ops": 21026.25
+  },
+  "oracle": {
+   "solve": 1.0,
+   "ops": 17109
+  },
+  "fp": 0
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": false,
+  "H5": true
+ },
+ "verdict": "PARTIAL",
+ "external_replications": 0,
+ "n_tasks": 80
+}

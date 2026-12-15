@@ -1,0 +1,93 @@
+{
+  "schema": "cain42.v6_tamper_tests.v1",
+  "generated_at": "2026-12-12T06:37:53Z",
+  "caught": 14,
+  "total": 14,
+  "all_caught": true,
+  "tests": [
+    {
+      "id": "T01",
+      "description": "Flip 1 byte in RSI_HO7_PREREGISTRATION.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T02",
+      "description": "Delete RSI_HO7_PREREGISTRATION.tsr",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T03",
+      "description": "Flip 1 byte in RSI_HO7_6GEN_PREREGISTRATION.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T04",
+      "description": "Delete RSI_HO7_6GEN_PREREGISTRATION.tsr",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T05",
+      "description": "Forge Ed25519 signature bytes in MERKLE_MANIFEST.json.sig",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T06",
+      "description": "Corrupt RFC 6962 merkle_root in MERKLE_MANIFEST.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T07",
+      "description": "Tamper single raw seed score in RSI_HO7_RESULTS.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T08",
+      "description": "Drop 1 seed row (cherry-pick attack) from RSI_HO7_RESULTS.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T09",
+      "description": "Inject hidden false_positive=1 in RSI_HO7_RESULTS.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T10",
+      "description": "Forge RSI-HO-7 verdict string",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T11",
+      "description": "Forge RSI-HO7-6GEN verdict string",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T12",
+      "description": "Corrupt adversarial evaluator audit flag",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T13",
+      "description": "Corrupt mandatory standing status line in final report",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T14",
+      "description": "Corrupt first hash entry in SHA256SUMS.txt",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    }
+  ]
+}

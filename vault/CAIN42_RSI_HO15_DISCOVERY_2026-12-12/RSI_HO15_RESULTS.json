@@ -1,0 +1,2219 @@
+{
+ "schema": "cain42.rsi_ho15.discovery.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-15-META-DISCOVERS-REPRESENTATION",
+ "prereg_sha256": "a16331863c79a6dd7a2a8257f1d99cb3a44ff3baac0d456b879a6fedd9f3c3a8",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 7.16,
+ "seeds": [
+  9027781,
+  9022986,
+  9060482,
+  9026735,
+  9015461,
+  9050744,
+  9054448,
+  9062279,
+  9000032,
+  9050345,
+  9074748,
+  9070174,
+  9036315,
+  9072511,
+  9022975,
+  9009044,
+  9012822,
+  9003068,
+  9007837,
+  9008344,
+  9014912,
+  9005798,
+  9064402,
+  9077248
+ ],
+ "arms": {
+  "A_DISCOVER": {
+   "n": 24,
+   "held_solve": 0.875,
+   "sd": 0.149476,
+   "held_ops": 3794.0,
+   "meta_ops": 19062.8,
+   "fp": 4,
+   "n_levers_mean": 3.0,
+   "has_beam_rate": 1.0,
+   "has_two_stage_rate": 1.0
+  },
+  "B_PAIR": {
+   "n": 24,
+   "held_solve": 0.777778,
+   "sd": 0.097265,
+   "held_ops": 5693.7,
+   "meta_ops": 0.0,
+   "fp": 1,
+   "n_levers_mean": 2.0,
+   "has_beam_rate": 1.0,
+   "has_two_stage_rate": 1.0
+  },
+  "B_BEAM": {
+   "n": 24,
+   "held_solve": 0.0,
+   "sd": 0.0,
+   "held_ops": 216.0,
+   "meta_ops": 0.0,
+   "fp": 0,
+   "n_levers_mean": 1.0,
+   "has_beam_rate": 1.0,
+   "has_two_stage_rate": 0.0
+  },
+  "B_TWOSTAGE": {
+   "n": 24,
+   "held_solve": 0.239583,
+   "sd": 0.028153,
+   "held_ops": 722.6,
+   "meta_ops": 0.0,
+   "fp": 0,
+   "n_levers_mean": 1.0,
+   "has_beam_rate": 0.0,
+   "has_two_stage_rate": 1.0
+  },
+  "C_ABLATED": {
+   "n": 24,
+   "held_solve": 0.0,
+   "sd": 0.0,
+   "held_ops": 1008.1,
+   "meta_ops": 10046.8,
+   "fp": 0,
+   "n_levers_mean": 2.0,
+   "has_beam_rate": 0.0,
+   "has_two_stage_rate": 0.0
+  },
+  "CM": {
+   "n": 24,
+   "held_solve": 0.475694,
+   "sd": 0.140047,
+   "held_ops": 6843.8,
+   "meta_ops": 0.0,
+   "fp": 0,
+   "n_levers_mean": 0.0,
+   "has_beam_rate": 0.0,
+   "has_two_stage_rate": 0.0
+  }
+ },
+ "H1_ratio_A_over_Bpair": 1.125,
+ "H2_A_minus_C": {
+  "n": 24,
+  "mean": 0.875,
+  "sd": 0.149476,
+  "se": 0.030512,
+  "t": 28.6776,
+  "p_one_sided_approx": 3.6295534531151245e-181,
+  "ci95_t": [
+   0.811871,
+   0.938129
+  ],
+  "ci95_boot": [
+   0.815972,
+   0.930556
+  ],
+  "cohens_d": 5.8538,
+  "wins": 24,
+  "ties": 0,
+  "losses": 0
+ },
+ "H4_A_minus_CM": {
+  "n": 24,
+  "mean": 0.399306,
+  "sd": 0.225194,
+  "se": 0.045967,
+  "t": 8.6867,
+  "p_one_sided_approx": 1.8655085539862433e-18,
+  "ci95_t": [
+   0.304199,
+   0.494412
+  ],
+  "ci95_boot": [
+   0.309028,
+   0.482639
+  ],
+  "cohens_d": 1.7732,
+  "wins": 22,
+  "ties": 0,
+  "losses": 2
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "verdict": "META_DISCOVERS_REPRESENTATION",
+ "raw_rows": [
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9027781,
+   "held_solve": 1.0,
+   "held_ops": 1553,
+   "meta_ops": 18858,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9022986,
+   "held_solve": 1.0,
+   "held_ops": 1324,
+   "meta_ops": 16611,
+   "fp": 0,
+   "levers": [
+    "el_adaptive_budget_allocator",
+    "el_fail_fast",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 6,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9060482,
+   "held_solve": 1.0,
+   "held_ops": 1584,
+   "meta_ops": 17938,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9026735,
+   "held_solve": 1.0,
+   "held_ops": 1836,
+   "meta_ops": 17375,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9015461,
+   "held_solve": 0.833333,
+   "held_ops": 4716,
+   "meta_ops": 19405,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9050744,
+   "held_solve": 0.75,
+   "held_ops": 6237,
+   "meta_ops": 18386,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9054448,
+   "held_solve": 0.916667,
+   "held_ops": 5738,
+   "meta_ops": 20321,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9062279,
+   "held_solve": 1.0,
+   "held_ops": 1557,
+   "meta_ops": 19487,
+   "fp": 1,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9000032,
+   "held_solve": 0.583333,
+   "held_ops": 6039,
+   "meta_ops": 18493,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9050345,
+   "held_solve": 0.666667,
+   "held_ops": 6580,
+   "meta_ops": 19110,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9074748,
+   "held_solve": 0.916667,
+   "held_ops": 1737,
+   "meta_ops": 19572,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9070174,
+   "held_solve": 0.5,
+   "held_ops": 6039,
+   "meta_ops": 19990,
+   "fp": 2,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9036315,
+   "held_solve": 0.75,
+   "held_ops": 5769,
+   "meta_ops": 21798,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9072511,
+   "held_solve": 1.0,
+   "held_ops": 1564,
+   "meta_ops": 20719,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9022975,
+   "held_solve": 1.0,
+   "held_ops": 5058,
+   "meta_ops": 18615,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9009044,
+   "held_solve": 1.0,
+   "held_ops": 1407,
+   "meta_ops": 17926,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9012822,
+   "held_solve": 1.0,
+   "held_ops": 1608,
+   "meta_ops": 18443,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9003068,
+   "held_solve": 0.833333,
+   "held_ops": 4699,
+   "meta_ops": 16944,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9007837,
+   "held_solve": 1.0,
+   "held_ops": 1585,
+   "meta_ops": 20422,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9008344,
+   "held_solve": 1.0,
+   "held_ops": 1337,
+   "meta_ops": 18870,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 4,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9014912,
+   "held_solve": 0.75,
+   "held_ops": 6957,
+   "meta_ops": 19442,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9005798,
+   "held_solve": 0.75,
+   "held_ops": 5677,
+   "meta_ops": 19910,
+   "fp": 1,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9064402,
+   "held_solve": 0.833333,
+   "held_ops": 4686,
+   "meta_ops": 19828,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "A_DISCOVER",
+   "seed": 9077248,
+   "held_solve": 0.916667,
+   "held_ops": 5769,
+   "meta_ops": 19044,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9027781,
+   "held_solve": 0.583333,
+   "held_ops": 7437,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9022986,
+   "held_solve": 0.833333,
+   "held_ops": 4711,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9060482,
+   "held_solve": 0.833333,
+   "held_ops": 6189,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9026735,
+   "held_solve": 0.75,
+   "held_ops": 4989,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9015461,
+   "held_solve": 0.833333,
+   "held_ops": 6110,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9050744,
+   "held_solve": 0.833333,
+   "held_ops": 5281,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9054448,
+   "held_solve": 0.583333,
+   "held_ops": 7405,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9062279,
+   "held_solve": 0.833333,
+   "held_ops": 3870,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9000032,
+   "held_solve": 0.75,
+   "held_ops": 5679,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9050345,
+   "held_solve": 0.833333,
+   "held_ops": 5478,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9074748,
+   "held_solve": 1.0,
+   "held_ops": 5243,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9070174,
+   "held_solve": 0.833333,
+   "held_ops": 5545,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9036315,
+   "held_solve": 0.666667,
+   "held_ops": 5184,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9072511,
+   "held_solve": 0.833333,
+   "held_ops": 5328,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9022975,
+   "held_solve": 0.75,
+   "held_ops": 7600,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9009044,
+   "held_solve": 0.666667,
+   "held_ops": 6176,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9012822,
+   "held_solve": 0.833333,
+   "held_ops": 6090,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9003068,
+   "held_solve": 0.833333,
+   "held_ops": 5106,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9007837,
+   "held_solve": 0.666667,
+   "held_ops": 5376,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9008344,
+   "held_solve": 0.833333,
+   "held_ops": 4770,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9014912,
+   "held_solve": 0.833333,
+   "held_ops": 5216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9005798,
+   "held_solve": 0.75,
+   "held_ops": 6391,
+   "meta_ops": 0,
+   "fp": 1,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9064402,
+   "held_solve": 0.666667,
+   "held_ops": 6459,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_PAIR",
+   "seed": 9077248,
+   "held_solve": 0.833333,
+   "held_ops": 5016,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": true,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9027781,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9022986,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9060482,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9026735,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9015461,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9050744,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9054448,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9062279,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9000032,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9050345,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9074748,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9070174,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9036315,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9072511,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9022975,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9009044,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9012822,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9003068,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9007837,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9008344,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9014912,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9005798,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9064402,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_BEAM",
+   "seed": 9077248,
+   "held_solve": 0.0,
+   "held_ops": 216,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction"
+   ],
+   "n_levers": 1,
+   "has_beam": true,
+   "has_two_stage": false
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9027781,
+   "held_solve": 0.25,
+   "held_ops": 675,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9022986,
+   "held_solve": 0.25,
+   "held_ops": 681,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9060482,
+   "held_solve": 0.25,
+   "held_ops": 681,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9026735,
+   "held_solve": 0.25,
+   "held_ops": 753,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9015461,
+   "held_solve": 0.25,
+   "held_ops": 723,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9050744,
+   "held_solve": 0.25,
+   "held_ops": 724,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9054448,
+   "held_solve": 0.25,
+   "held_ops": 789,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9062279,
+   "held_solve": 0.166667,
+   "held_ops": 777,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9000032,
+   "held_solve": 0.25,
+   "held_ops": 783,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9050345,
+   "held_solve": 0.25,
+   "held_ops": 699,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9074748,
+   "held_solve": 0.25,
+   "held_ops": 723,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9070174,
+   "held_solve": 0.25,
+   "held_ops": 663,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9036315,
+   "held_solve": 0.25,
+   "held_ops": 717,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9072511,
+   "held_solve": 0.25,
+   "held_ops": 693,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9022975,
+   "held_solve": 0.25,
+   "held_ops": 765,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9009044,
+   "held_solve": 0.25,
+   "held_ops": 717,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9012822,
+   "held_solve": 0.166667,
+   "held_ops": 762,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9003068,
+   "held_solve": 0.166667,
+   "held_ops": 732,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9007837,
+   "held_solve": 0.25,
+   "held_ops": 699,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9008344,
+   "held_solve": 0.25,
+   "held_ops": 729,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9014912,
+   "held_solve": 0.25,
+   "held_ops": 711,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9005798,
+   "held_solve": 0.25,
+   "held_ops": 723,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9064402,
+   "held_solve": 0.25,
+   "held_ops": 737,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "B_TWOSTAGE",
+   "seed": 9077248,
+   "held_solve": 0.25,
+   "held_ops": 687,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [
+    "el_two_stage_compositional_synth"
+   ],
+   "n_levers": 1,
+   "has_beam": false,
+   "has_two_stage": true
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9027781,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9490,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9022986,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10729,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9060482,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10888,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9026735,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9912,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9015461,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9679,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9050744,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 8507,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9054448,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10533,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9062279,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9923,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9000032,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9012,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9050345,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 11192,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9074748,
+   "held_solve": 0.0,
+   "held_ops": 1009,
+   "meta_ops": 9260,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9070174,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10661,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9036315,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9333,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9072511,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10863,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9022975,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9797,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9009044,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10077,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9012822,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9657,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9003068,
+   "held_solve": 0.0,
+   "held_ops": 1009,
+   "meta_ops": 8975,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9007837,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10838,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9008344,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 11972,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9014912,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9996,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9005798,
+   "held_solve": 0.0,
+   "held_ops": 1009,
+   "meta_ops": 9893,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9064402,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 9516,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "C_ABLATED",
+   "seed": 9077248,
+   "held_solve": 0.0,
+   "held_ops": 1008,
+   "meta_ops": 10419,
+   "fp": 0,
+   "levers": [
+    "el_dual_register_grammar",
+    "el_three_stage_pipeline_synth"
+   ],
+   "n_levers": 2,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9027781,
+   "held_solve": 0.5,
+   "held_ops": 6718,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9022986,
+   "held_solve": 0.666667,
+   "held_ops": 5388,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9060482,
+   "held_solve": 0.5,
+   "held_ops": 6991,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9026735,
+   "held_solve": 0.583333,
+   "held_ops": 5949,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9015461,
+   "held_solve": 0.333333,
+   "held_ops": 7722,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9050744,
+   "held_solve": 0.416667,
+   "held_ops": 7718,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9054448,
+   "held_solve": 0.583333,
+   "held_ops": 7235,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9062279,
+   "held_solve": 0.25,
+   "held_ops": 8098,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9000032,
+   "held_solve": 0.666667,
+   "held_ops": 5898,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9050345,
+   "held_solve": 0.333333,
+   "held_ops": 7310,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9074748,
+   "held_solve": 0.333333,
+   "held_ops": 6941,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9070174,
+   "held_solve": 0.666667,
+   "held_ops": 6273,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9036315,
+   "held_solve": 0.583333,
+   "held_ops": 5955,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9072511,
+   "held_solve": 0.666667,
+   "held_ops": 6616,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9022975,
+   "held_solve": 0.333333,
+   "held_ops": 6912,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9009044,
+   "held_solve": 0.333333,
+   "held_ops": 7449,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9012822,
+   "held_solve": 0.416667,
+   "held_ops": 7719,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9003068,
+   "held_solve": 0.416667,
+   "held_ops": 7046,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9007837,
+   "held_solve": 0.416667,
+   "held_ops": 6423,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9008344,
+   "held_solve": 0.5,
+   "held_ops": 6354,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9014912,
+   "held_solve": 0.583333,
+   "held_ops": 6381,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9005798,
+   "held_solve": 0.25,
+   "held_ops": 8175,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9064402,
+   "held_solve": 0.666667,
+   "held_ops": 5544,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  },
+  {
+   "arm": "CM",
+   "seed": 9077248,
+   "held_solve": 0.416667,
+   "held_ops": 7437,
+   "meta_ops": 0,
+   "fp": 0,
+   "levers": [],
+   "n_levers": 0,
+   "has_beam": false,
+   "has_two_stage": false
+  }
+ ],
+ "errors": 0
+}

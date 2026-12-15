@@ -1,0 +1,59 @@
+{
+  "schema": "cain42.rsi_ho7.cascade.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T08:23:03Z",
+  "hypothesis": "A 300->600 budget cascade is non-inferior to a direct 600 pass and uses <= 0.85x its operations, while still beating CM by >=0.03 at <=1.10x ops.",
+  "arms": [
+    "DIRECT600",
+    "CASCADE",
+    "CM"
+  ],
+  "meta_budget": 5200,
+  "tb_low": 300,
+  "tb_high": 600,
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721092,
+    "randomness": "926c6f90a8c444879a399e4a231f39ce8f9c1e62ab936417f98fe661c564f9f7"
+  },
+  "seeds": [
+    4315361,
+    4358206,
+    4338473,
+    4310602,
+    4302281,
+    4329824,
+    4322427,
+    4302898,
+    4327334,
+    4377755,
+    4303924,
+    4371780,
+    4356278,
+    4313606,
+    4381775,
+    4355060,
+    4306416,
+    4359486,
+    4314724,
+    4310433,
+    4378279,
+    4347610,
+    4332495,
+    4379638,
+    4360708,
+    4353436,
+    4348845,
+    4386745,
+    4384480,
+    4304793,
+    4312263,
+    4333492
+  ],
+  "primary": {
+    "P1": "CASCADE - DIRECT600 >= 0",
+    "P2": "ops(CASCADE)/ops(DIRECT600) <= 0.85",
+    "P3": "CASCADE - CM >= 0.03 and ops <= 1.10 and FP=0"
+  }
+}

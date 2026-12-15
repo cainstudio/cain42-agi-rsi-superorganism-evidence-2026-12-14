@@ -1,0 +1,80 @@
+{
+  "schema": "cain42.rsi_ho16.library.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T14:54:17Z",
+  "hypothesis": "Mined reusable compositions beat 400 more ops of engine search at equal budget.",
+  "library": [
+    [
+      "abs_diff1",
+      "pos_mask",
+      "sum"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "abs_max"
+    ],
+    [
+      "abs_diff1",
+      "nz_filter",
+      "sum"
+    ],
+    [
+      "diff1",
+      "diff1",
+      "abs_max"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "sign_changes"
+    ],
+    [
+      "diff1",
+      "pos_mask",
+      "sum"
+    ]
+  ],
+  "arms": {
+    "A_ENGINE1000": 1000,
+    "B_ENGINE600_LIB": 1000
+  },
+  "n_seeds": 24,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721874,
+    "randomness": "8d760cc7e76d610129c4c6e316d8b3cbd28781d594fa1b50c16a81fc1f644afb"
+  },
+  "seeds": [
+    4623685,
+    4634872,
+    4602160,
+    4618301,
+    4688622,
+    4647154,
+    4641230,
+    4658019,
+    4603562,
+    4658959,
+    4624669,
+    4637192,
+    4622926,
+    4618459,
+    4613942,
+    4605766,
+    4619630,
+    4689127,
+    4659658,
+    4668210,
+    4604398,
+    4630514,
+    4604967,
+    4653779
+  ],
+  "primary": {
+    "contrast": "B - A",
+    "sesoi": 0.02,
+    "max_ops_ratio": 1.05,
+    "require_zero_fp": true
+  }
+}

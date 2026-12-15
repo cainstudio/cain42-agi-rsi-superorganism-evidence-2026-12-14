@@ -1,0 +1,127 @@
+{
+ "schema": "cain42.rsi_gate2.stats.v1",
+ "study_id": "RSI-GATE-2-KEYAGNOSTIC",
+ "historical": {
+  "OBS1_ATT1": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/observability_limit.py",
+   "NO_PUBLICATION_LOG"
+  ],
+  "POL1_ATT1": [
+   "IMPOSSIBLE_FLOOR:H2:0.85>0.6",
+   "NO_PUBLICATION_LOG"
+  ],
+  "AUDIT1_ATT1": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/ontology_audit.py",
+   "NO_PUBLICATION_LOG"
+  ]
+ },
+ "valid": {
+  "OBS1_ATT2": [],
+  "POL1_ATT2": [],
+  "AUDIT1_ATT2": [],
+  "AUDIT2": [],
+  "BOUND1": [],
+  "AUDIT3": [],
+  "PREFLIGHT1": []
+ },
+ "injected": {
+  "clean": [],
+  "floor": [
+   "IMPOSSIBLE_FLOOR:H2:0.95>0.6"
+  ],
+  "stale_hash": [
+   "PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/probe_policy.py"
+  ],
+  "no_log": [
+   "NO_PUBLICATION_LOG"
+  ],
+  "seed_overlap": [
+   "SEED_OVERLAP"
+  ],
+  "duplicate_seeds": [
+   "DUPLICATE_SEEDS"
+  ]
+ },
+ "clean_code": [],
+ "code_mutations": {
+  "ARM_KEY": [
+   "ARM_KEY"
+  ],
+  "RNG_INDEPENDENCE": [
+   "RNG_INDEPENDENCE"
+  ],
+  "STATE_WIDTH": [
+   "STATE_WIDTH"
+  ],
+  "METRIC_DENOMINATOR": [
+   "METRIC_DENOMINATOR"
+  ]
+ },
+ "combined": {
+  "clean": {
+   "decision": "PASS",
+   "findings": []
+  },
+  "floor": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:IMPOSSIBLE_FLOOR:H2:0.95>0.6"
+   ]
+  },
+  "stale_hash": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/probe_policy.py"
+   ]
+  },
+  "no_log": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:NO_PUBLICATION_LOG"
+   ]
+  },
+  "seed_overlap": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:SEED_OVERLAP"
+   ]
+  },
+  "duplicate_seeds": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:DUPLICATE_SEEDS"
+   ]
+  },
+  "code_ARM_KEY": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:ARM_KEY"
+   ]
+  },
+  "code_RNG_INDEPENDENCE": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:RNG_INDEPENDENCE"
+   ]
+  },
+  "code_STATE_WIDTH": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:STATE_WIDTH"
+   ]
+  },
+  "code_METRIC_DENOMINATOR": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:METRIC_DENOMINATOR"
+   ]
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ }
+}

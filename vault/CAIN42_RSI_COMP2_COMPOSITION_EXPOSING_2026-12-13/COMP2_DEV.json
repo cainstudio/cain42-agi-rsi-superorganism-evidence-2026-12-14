@@ -1,0 +1,131 @@
+{
+ "schema": "cain42.rsi_comp2.dev.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "budget": 1000,
+ "tasks": 8,
+ "dev_seeds": [
+  9201,
+  9202,
+  9203,
+  9204,
+  9205,
+  9206,
+  9207,
+  9208,
+  9209,
+  9210,
+  9211,
+  9212
+ ],
+ "dev2_seeds": [
+  9301,
+  9302,
+  9303,
+  9304,
+  9305,
+  9306,
+  9307,
+  9308,
+  9309,
+  9310,
+  9311,
+  9312
+ ],
+ "arms": {
+  "ALL10": {
+   "solve": 1.0,
+   "ops": 2302.0,
+   "fp": 0
+  },
+  "ALL9_no3": {
+   "solve": 0.0,
+   "ops": 2149.2,
+   "fp": 0
+  },
+  "ONLY3": {
+   "solve": 1.0,
+   "ops": 316.5,
+   "fp": 0
+  },
+  "TWO_STAGE": {
+   "solve": 0.0,
+   "ops": 7536.0,
+   "fp": 0
+  },
+  "EMPTY": {
+   "solve": 0.0,
+   "ops": 0.0,
+   "fp": 0
+  },
+  "ONLY_el_adaptive_budget_allocator": {
+   "solve": 0.0,
+   "ops": 0.0,
+   "fp": 0
+  },
+  "ONLY_el_cegis_residual_repair": {
+   "solve": 0.0,
+   "ops": 0.0,
+   "fp": 0
+  },
+  "ONLY_el_dual_register_grammar": {
+   "solve": 0.0,
+   "ops": 288.0,
+   "fp": 0
+  },
+  "ONLY_el_fail_fast": {
+   "solve": 0.0,
+   "ops": 0.0,
+   "fp": 0
+  },
+  "ONLY_el_fixpoint_graph_grammar": {
+   "solve": 0.0,
+   "ops": 0.0,
+   "fp": 0
+  },
+  "ONLY_el_io_signature_prior": {
+   "solve": 0.0,
+   "ops": 16.0,
+   "fp": 0
+  },
+  "ONLY_el_semantic_dedup": {
+   "solve": 0.0,
+   "ops": 0.0,
+   "fp": 0
+  },
+  "ONLY_el_stage1_beam_abstraction": {
+   "solve": 0.0,
+   "ops": 144.0,
+   "fp": 0
+  },
+  "ONLY_el_two_stage_compositional_synth": {
+   "solve": 0.0,
+   "ops": 528.0,
+   "fp": 0
+  }
+ },
+ "dev2": {
+  "ALL10": 1.0,
+  "ALL9_no3": 0.0,
+  "LODO": 0.0,
+  "LODO_PLUS3": 1.0
+ },
+ "dev2_gain_all10_minus_all9": 1.0,
+ "surrogate_all9_solve": 0.9896,
+ "two_stage_equivalents": {
+  "t1_second_diff_peak": 0
+ },
+ "shuffled_solve": 0.0,
+ "gates": {
+  "V1_ONLY3_ge_0.98": true,
+  "V2_ALL9_le_0.02": true,
+  "V3_TWO_STAGE_le_0.02": true,
+  "V4_no_single_lever_gt_0.02": true,
+  "V5_zero_fp": true,
+  "V6a_shuffled_le_0.02": true,
+  "V6b_depth2_surrogate_ge_0.90": true,
+  "V7_dev2_gain_ge_0.50": true,
+  "V8_zero_two_stage_equivalents": true
+ },
+ "all_valid": true,
+ "wall_seconds": 3.5
+}

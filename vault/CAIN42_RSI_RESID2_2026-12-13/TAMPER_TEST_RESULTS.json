@@ -1,0 +1,47 @@
+{
+ "caught": 10,
+ "total": 10,
+ "all_caught": true,
+ "tests": {
+  "T1_MODIFIED_SOURCE_HASH": {
+   "caught": true,
+   "error": "PREREG_TS sha256 mismatch vs RESID2_PREREGISTRATION.json"
+  },
+  "T2_MODIFIED_TASK_DATA": {
+   "caught": true,
+   "error": "Obj B replay solved mismatch on B_NOISY_MULT_UNIF_2531345159/NOISE_ROBUST_UNIFIED"
+  },
+  "T3_HIDDEN_EVAL_LEAKAGE": {
+   "caught": true,
+   "error": "Hidden-evaluation leakage flag detected in RAW_RESULTS!"
+  },
+  "T4_FALSIFIED_OP_COUNTS": {
+   "caught": true,
+   "error": "Falsified/under-reported Obj B ops=12 on B_NOISY_MULT_UNIF_2531345159/EXACT_RESID1"
+  },
+  "T5_ALTERED_RESIDUAL_CERT": {
+   "caught": true,
+   "error": "Certificate claims exact mode with non-zero residual on B_NOISY_MULT_UNIF_2531345159"
+  },
+  "T6_FORGED_SUCCESS_FLAG": {
+   "caught": true,
+   "error": "Forged solved=True with program=None on Obj B B_NOISY_MULT_UNIF_2531345159/EXACT_RESID1"
+  },
+  "T7_MODIFIED_STATS_RESULT": {
+   "caught": true,
+   "error": "Statistical contrast mismatch on C7_OBJ_D_L3_META_vs_CM_L2_EFF: rec_p_holm=0.0001220703125 got=1e-99"
+  },
+  "T8_FALSIFIED_REPLICATION_META": {
+   "caught": true,
+   "error": "Forged external_replications=1 without attestation"
+  },
+  "T9_INVALID_TYPED_COMPOSITION": {
+   "caught": true,
+   "error": "Invalid typed composition in accepted Obj C row C_TREE_REWRITE_D4_UNSEEN_PAIR_0/HUMAN_CATALOG: ['rev', 'mirror_tree', 'inc_leaves', 'neg_nodes', 'depth_tag']"
+  },
+  "T10_MODIFIED_PREREG_POST_FREEZE": {
+   "caught": true,
+   "error": "PREREG_TS sha256 mismatch vs RESID2_PREREGISTRATION.json"
+  }
+ }
+}

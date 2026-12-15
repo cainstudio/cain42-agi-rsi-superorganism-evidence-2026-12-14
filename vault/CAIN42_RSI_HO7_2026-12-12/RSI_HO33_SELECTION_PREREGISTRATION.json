@@ -1,0 +1,43 @@
+{
+  "schema": "cain42.rsi_ho33.selection.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:06:40Z",
+  "hypothesis": "Cross-validated exhaustive selection plus depth-2 proposals lifts basis invention to >=3/4.",
+  "tasks": [
+    "sum_sq_over_len_sq",
+    "sum_times_range",
+    "range_sq_minus_sum",
+    "max_sq_over_len"
+  ],
+  "proposals": "originals, squares, products, ratios, f//(g*g), (f*f)//g",
+  "selection": "fit on train only; exact on train+adv+test; <=2 terms",
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722619,
+    "randomness": "f42612ac35b8d92dde7052235f4a077b7a634419d5fdde609f7cd282d92eb0fe"
+  },
+  "seeds": [
+    6408277,
+    6425078,
+    6429927,
+    6447386,
+    6401392,
+    6414305,
+    6410736,
+    6433674,
+    6472067,
+    6466422,
+    6408352,
+    6401079,
+    6427215,
+    6431788,
+    6420529,
+    6437762
+  ],
+  "primary": {
+    "sesoi": 0.1,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

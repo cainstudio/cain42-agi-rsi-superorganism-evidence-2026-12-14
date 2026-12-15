@@ -1,0 +1,231 @@
+{
+ "schema": "cain42.rsi_gate3.stats.v1",
+ "study_id": "RSI-GATE-3-STRUCTURAL",
+ "historical": {
+  "OBS1_ATT1": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/observability_limit.py",
+   "NO_PUBLICATION_LOG"
+  ],
+  "POL1_ATT1": [
+   "IMPOSSIBLE_FLOOR:H2:0.85>0.6",
+   "NO_PUBLICATION_LOG"
+  ],
+  "AUDIT1_ATT1": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/ontology_audit.py",
+   "NO_PUBLICATION_LOG"
+  ]
+ },
+ "valid": {
+  "OBS1_ATT2": [],
+  "POL1_ATT2": [],
+  "AUDIT1_ATT2": [],
+  "AUDIT2": [],
+  "BOUND1": [],
+  "AUDIT3": [],
+  "PREFLIGHT1": []
+ },
+ "clean_copies": {
+  "BOUND1": [],
+  "AUDIT2": [],
+  "OBS1_ATT2": []
+ },
+ "injected": {
+  "BOUND1:floor": [
+   "IMPOSSIBLE_FLOOR:H_floor:0.95>0.6"
+  ],
+  "BOUND1:stale_hash": [
+   "PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/label_bound.py"
+  ],
+  "BOUND1:no_log": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/label_bound.py",
+   "NO_PUBLICATION_LOG"
+  ],
+  "BOUND1:seed_overlap": [
+   "SEED_OVERLAP"
+  ],
+  "BOUND1:duplicate_seeds": [
+   "DUPLICATE_SEEDS"
+  ],
+  "AUDIT2:floor": [
+   "IMPOSSIBLE_FLOOR:H_floor:0.95>0.6"
+  ],
+  "AUDIT2:stale_hash": [
+   "PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/audit_regions.py"
+  ],
+  "AUDIT2:no_log": [
+   "NO_PUBLICATION_LOG"
+  ],
+  "AUDIT2:seed_overlap": [
+   "SEED_OVERLAP"
+  ],
+  "AUDIT2:duplicate_seeds": [
+   "DUPLICATE_SEEDS"
+  ],
+  "OBS1_ATT2:floor": [
+   "IMPOSSIBLE_FLOOR:H_floor:0.95>0.6"
+  ],
+  "OBS1_ATT2:stale_hash": [
+   "PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/observability_limit.py"
+  ],
+  "OBS1_ATT2:no_log": [
+   "NO_PUBLICATION_LOG"
+  ],
+  "OBS1_ATT2:seed_overlap": [
+   "SEED_OVERLAP"
+  ],
+  "OBS1_ATT2:duplicate_seeds": [
+   "DUPLICATE_SEEDS"
+  ]
+ },
+ "clean_code": [],
+ "code_mutations": {
+  "METRIC_DENOMINATOR": [
+   "METRIC_DENOMINATOR"
+  ],
+  "ARM_KEY": [
+   "ARM_KEY"
+  ],
+  "STATE_WIDTH": [
+   "STATE_WIDTH"
+  ],
+  "RNG_INDEPENDENCE": [
+   "RNG_INDEPENDENCE"
+  ]
+ },
+ "combined": {
+  "BOUND1:clean": {
+   "decision": "PASS",
+   "findings": []
+  },
+  "BOUND1:floor": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:IMPOSSIBLE_FLOOR:H_floor:0.95>0.6"
+   ]
+  },
+  "BOUND1:stale_hash": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/label_bound.py"
+   ]
+  },
+  "BOUND1:no_log": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:CODE_HASH_DRIFT:cain/meta_evo_v10/label_bound.py",
+    "PKG:NO_PUBLICATION_LOG"
+   ]
+  },
+  "BOUND1:seed_overlap": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:SEED_OVERLAP"
+   ]
+  },
+  "BOUND1:duplicate_seeds": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:DUPLICATE_SEEDS"
+   ]
+  },
+  "AUDIT2:clean": {
+   "decision": "PASS",
+   "findings": []
+  },
+  "AUDIT2:floor": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:IMPOSSIBLE_FLOOR:H_floor:0.95>0.6"
+   ]
+  },
+  "AUDIT2:stale_hash": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/audit_regions.py"
+   ]
+  },
+  "AUDIT2:no_log": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:NO_PUBLICATION_LOG"
+   ]
+  },
+  "AUDIT2:seed_overlap": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:SEED_OVERLAP"
+   ]
+  },
+  "AUDIT2:duplicate_seeds": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:DUPLICATE_SEEDS"
+   ]
+  },
+  "OBS1_ATT2:clean": {
+   "decision": "PASS",
+   "findings": []
+  },
+  "OBS1_ATT2:floor": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:IMPOSSIBLE_FLOOR:H_floor:0.95>0.6"
+   ]
+  },
+  "OBS1_ATT2:stale_hash": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/observability_limit.py"
+   ]
+  },
+  "OBS1_ATT2:no_log": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:NO_PUBLICATION_LOG"
+   ]
+  },
+  "OBS1_ATT2:seed_overlap": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:SEED_OVERLAP"
+   ]
+  },
+  "OBS1_ATT2:duplicate_seeds": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:DUPLICATE_SEEDS"
+   ]
+  },
+  "code:METRIC_DENOMINATOR": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:METRIC_DENOMINATOR"
+   ]
+  },
+  "code:ARM_KEY": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:ARM_KEY"
+   ]
+  },
+  "code:STATE_WIDTH": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:STATE_WIDTH"
+   ]
+  },
+  "code:RNG_INDEPENDENCE": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:RNG_INDEPENDENCE"
+   ]
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ }
+}

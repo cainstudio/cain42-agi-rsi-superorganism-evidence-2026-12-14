@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.rsi_rel4.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-REL-4-MULTIREGION",
+ "frozen_at": "2026-12-14T03:13:41Z",
+ "question": "Can a two-split recursive piecewise grammar recover a relation that changes across three declared regions?",
+ "mechanism": {
+  "MR": "two splits (len then max) + three branch relations; active version space; REL-3 prior retained only on a three-region audit",
+  "MR_FIXED": "same grammar and initial probes, no active discrimination",
+  "REL3": "one-split piecewise tier",
+  "REL2": "global non-monotone tier",
+  "COMPOSE": "axis-aligned union/intersection",
+  "BOUND7": "hybrid-ladder detect-synth"
+ },
+ "grammar": {
+  "split1": [
+   "len<20",
+   "len<24",
+   "len<32",
+   "len<40"
+  ],
+  "split2": [
+   "v<32",
+   "v<48",
+   "v<64"
+  ],
+  "branches": [
+   "ring",
+   "sum_band",
+   "diff_line",
+   "xor_half",
+   "ratio_band"
+  ],
+  "n_candidates": 12000
+ },
+ "hypotheses": {
+  "H1": "MR solve>=0.90, false<=0.01, exact>=0.95; REL3 solve<=0.10 on the three multi-region families.",
+  "H2": "MR exact>=0.95 and MR solve>=MR_FIXED+0.20.",
+  "H3": "No regression: REL3, REL2, REL1, DECL, AXIS, COMP, HEAD solve>=0.95/false<=0.01.",
+  "H4": "WIDE false>=0.99/solve<=0.01; OFF abstain>=0.99/false<=0.01.",
+  "H5": "MR mean labels<=190 and <=REL3 mean+110.",
+  "H6": "Exact multi-region recovery>=0.95."
+ },
+ "decision": "MULTIREGION_SYNTH_SUPPORTED iff H1-H6; PARTIAL iff H1,H3; else NOT_SUPPORTED.",
+ "primary_endpoint": "exact multi-region recovery at false<=0.01",
+ "sample": {
+  "dev_seeds": [
+   99941,
+   99942,
+   99943
+  ],
+  "n_test_seeds": 8,
+  "per_family_per_seed": 12,
+  "families": [
+   "MR_RING_SUM_DIAG",
+   "MR_SUM_RING_XOR",
+   "MR_DIAG_RATIO_SUM",
+   "PW_RING_SUM",
+   "PW_SUM_RING",
+   "PW_DIAG_SUM",
+   "PW_RATIO_SUM",
+   "PW_XOR_RING",
+   "RING_20_40",
+   "RING_28_56",
+   "RING_40_80",
+   "RING_48_96",
+   "RING_64_128",
+   "XOR_20_20",
+   "XOR_20_32",
+   "XOR_32_20",
+   "DIFF_LINE_8",
+   "DIFF_BAND_8_2",
+   "SUM_BAND_40_80",
+   "SUM_BAND_96_160",
+   "SUM_GT_48",
+   "PROD_GT_512",
+   "RATIO_BAND_2_4",
+   "RATIO_GT_3",
+   "TAIL_LEN_40",
+   "TAIL_LEN_64",
+   "TAIL_LEN_96",
+   "TAIL_LEN_120",
+   "TAIL_LEN_126",
+   "TAIL_MAG_9",
+   "TAIL_MAG_65",
+   "TAIL_MAG_513",
+   "TAIL_MAG_1025",
+   "BAND_LEN_40_56",
+   "BAND_LEN_80_96",
+   "BAND_LEN_110_124",
+   "HEAD_ONLY",
+   "LEN20_38",
+   "MAG20_38",
+   "LEN60_72",
+   "MAG60_72",
+   "UNION_SAME_20_38",
+   "UNION_DIFF_L20_38_M60_72",
+   "INTER_SAME_20_38",
+   "INTER_DIFF_L20_38_M60_72",
+   "COINCIDENT_WIDE",
+   "OFF_CHECKER"
+  ],
+  "test_seeds": [
+   115974,
+   94304,
+   61386,
+   99229,
+   99628,
+   133424,
+   115073,
+   85623
+  ],
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6726233,
+   "randomness": "801135de6a0f810288cfd7ea41df161229ebb5c418b25252e23921c637b2c0b4"
+  },
+  "excluded_existing_seeds": 5296
+ },
+ "test_seeds": [
+  115974,
+  94304,
+  61386,
+  99229,
+  99628,
+  133424,
+  115073,
+  85623
+ ],
+ "preflight": {
+  "test_dev_seed_disjoint": true,
+  "code_hashes_present": true
+ },
+ "code_sha256": {
+  "cain/meta_evo_v10/multiregion_synth.py": "1e95daacc640364d93919ab640e5e0c715e25f91b7e176d1196d5ec5bf841120",
+  "cain/meta_evo_v10/piecewise_synth.py": "fb32986e7a220bc2c717eaddb4156157ab72c892a727e3dd06b19e414df6257f",
+  "cain/meta_evo_v10/nonmonotone_synth.py": "76efd1fee89d248ba918d36fd2e2a664bdc882d8e7d70477b4c6eaa063608428",
+  "cain/meta_evo_v10/relational_synth.py": "74cb155397967d30510ee78698688eabd2617fa6afa074586146b312bbf73392",
+  "cain/meta_evo_v10/compositional_synth.py": "2b7e4327a7fb33dc25b93760712d9218f2324d9e3d5c3d7acdc17203404b3312",
+  "cain/meta_evo_v10/multi_axis_v2.py": "2e8d55aece6f859856a43b23647fac639adb42dc9a0374384eaebd664e267bb9",
+  "cain/meta_evo_v10/tiered_cover_v2.py": "30b068c533863dccee69a3cc66bcb7c619df267d70ef6af75e2d76b7ef2066bf",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5"
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

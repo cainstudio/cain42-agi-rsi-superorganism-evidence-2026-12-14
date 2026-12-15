@@ -1,0 +1,36 @@
+{
+ "schema": "cain42.rsi_ho16g.cost.v1",
+ "generated_at": "2026-12-12T14:53:35Z",
+ "H0_size": 7,
+ "costs": {
+  "final": 1,
+  "sum": 2,
+  "distinct": 3,
+  "transitions": 4,
+  "even": 5
+ },
+ "budget": 20,
+ "results": {
+  "targeted": {
+   "success_rate": 0.833,
+   "mean_cost_censored": 9.5,
+   "resolved_at_budget": 10
+  },
+  "random": {
+   "success_rate": 0.917,
+   "mean_cost_censored": 8.083,
+   "resolved_at_budget": 11
+  },
+  "fixed": {
+   "success_rate": 0.333,
+   "mean_cost_censored": 13.667,
+   "resolved_at_budget": 4
+  },
+  "cheapest": {
+   "success_rate": 0.333,
+   "mean_cost_censored": 13.667,
+   "resolved_at_budget": 4
+  }
+ },
+ "verdict": "COST_AWARE_SELECTION_NOT_SUPERIOR"
+}

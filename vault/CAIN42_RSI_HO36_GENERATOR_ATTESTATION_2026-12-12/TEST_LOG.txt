@@ -1,0 +1,7 @@
+PASS  T15 fresh signed allocation, disjoint        expected=REPLICATED got=REPLICATED att_ok=True
+PASS  T16 adjacent seeds, overlapping range        expected=INVALID    got=INVALID    att_ok=None
+PASS  T17 tampered attestation signature           expected=INVALID    got=INVALID    att_ok=None
+PASS  T18 root over different seeds                expected=INVALID    got=INVALID    att_ok=None
+
+4/4 strict-mode tests passed
+STRICT PASS

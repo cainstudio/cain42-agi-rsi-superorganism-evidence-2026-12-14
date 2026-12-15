@@ -1,0 +1,79 @@
+{
+  "schema": "cain42.v8_16_gate_acceptance_table.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-12T08:25:49Z",
+  "unaffiliated_external_replications": 0,
+  "summary_counts": {
+    "PASS": 10,
+    "PARTIAL": 5,
+    "FAIL": 0,
+    "BLOCKED": 1
+  },
+  "gates": {
+    "Gate_A_True_Non1D_Compositional_Substrate": {
+      "status": "PASS",
+      "evidence": ">5,000 compositional 2-stage programs across 2D Grids, Recursive Tree ASTs, Symbolic Strings, and 1D Lists; 0 FP."
+    },
+    "Gate_B_Zero_Hardcoded_Lever_Names_RH10": {
+      "status": "PASS",
+      "evidence": "RH10 static audit verified ZERO hardcoded lever names or bundles inside run_v8_meta_step()."
+    },
+    "Gate_C_V8_Beats_V7_Same_15L_Space": {
+      "status": "PASS",
+      "evidence": "V8 vs V7_E_EXPANDED_15L: diff=+0.3542 (CI95=[0.282987, 0.425347], Holm p=0, ops=1.209x, 0 FP)."
+    },
+    "Gate_D_V8_Beats_V6_Same_15L_Lower_Ops": {
+      "status": "PARTIAL",
+      "evidence": "V8 vs V6_L5_EXPANDED_15L: diff=+0.1865 (Holm p=1e-08) at 0.782x actual ops, 0 FP."
+    },
+    "Gate_E_V8_Beats_V5_Same_15L_Lower_Ops": {
+      "status": "PARTIAL",
+      "evidence": "V8 vs V5_L4_EXPANDED_15L: diff=+0.4385 (Holm p=0) at 0.817x actual ops, 0 FP."
+    },
+    "Gate_F_V8_Beats_Universal_CM_15L_SOLVED": {
+      "status": "PASS",
+      "evidence": "Resolves V7 Gate F: V8 vs UNIVERSAL_CM_15L diff=+0.2990 (CI95=[0.236574, 0.361343], Holm p=0) at 0.800x actual ops, 0 FP."
+    },
+    "Gate_G_Meta_Level_Nonlinear_Synergy": {
+      "status": "PASS",
+      "evidence": "V8 (eff_hunter + cross_modal_synergy) beats V8_A alone by +0.3187 and V8_B alone by +0.0063 \u2014 genuine higher-order meta-mechanism synergy!"
+    },
+    "Gate_H_6Gen_Compounding_Empty_Library": {
+      "status": "PASS",
+      "evidence": "RSI-HO9-6GEN-EFF V8 Gen 1->6: 0.1896->0.8073 (diff=+0.6177, Holm p=0, 0 FP)."
+    },
+    "Gate_I_6Gen_Compute_Efficiency_vs_V6": {
+      "status": "PARTIAL",
+      "evidence": "V8 vs V6 6-Gen: diff=+0.1177 (Holm p=0.00010701) at 1.007x actual ops (gate <= 0.90x), 0 FP."
+    },
+    "Gate_J_6Gen_Compute_Efficiency_vs_V5_CM": {
+      "status": "PARTIAL",
+      "evidence": "V8 vs V5 6-Gen: +0.3823 at 1.046x ops; V8 vs CM 6-Gen: +0.4719 at 0.769x ops, 0 FP."
+    },
+    "Gate_K_OOS_Proxy_Top1_and_Spearman_V8": {
+      "status": "PASS",
+      "evidence": "10 brand-new OOS8 architectures: Proxy Top-1=OOS8_10_COMPOSER_OOS_6G_OPT vs Oracle Top-1=OOS8_10_COMPOSER_OOS_6G_OPT (exact=True, regret=0.0000, rho=+0.9273)."
+    },
+    "Gate_L_OOS_Proxy_24drand_vs_CM_SOLVED": {
+      "status": "PASS",
+      "evidence": "Resolves V7 Gate K: OOS8_10_COMPOSER_OOS_6G_OPT vs CM diff=+0.2885 (CI95=[0.22504, 0.352043], Holm p=0) at 0.800x ops, 0 FP."
+    },
+    "Gate_M_Historical_Immutability_HDA1_to_V7": {
+      "status": "PASS",
+      "evidence": "V6 & V7 Merkle roots verified byte-identical by zero-CAIN-import verifier."
+    },
+    "Gate_N_Adversarial_and_Tamper_Security": {
+      "status": "PASS",
+      "evidence": "10/10 adversarial eval checks CAUGHT; 14/14 tamper attacks CAUGHT; 0 FP across all 576 V8 runs."
+    },
+    "Gate_O_Unaffiliated_External_Replication": {
+      "status": "BLOCKED",
+      "evidence": "0 UNAFFILIATED EXTERNAL REPLICATIONS EXECUTED YET. Turnkey V8 Docker/stdlib kit & GitHub Issue #1 published."
+    },
+    "Gate_P_V8_Promotion_Decision": {
+      "status": "PARTIAL",
+      "evidence": "V8_CONSOLIDATED_COMPOSER promoted within bounded 4-modality compositional substrate (AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED)."
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "cain42.rsi_ho7.lever_prior.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T08:43:24Z",
+  "hypothesis": "A lever-family prior learned on dev seeds lets a meta budget of 1600 match the capability of a shuffled 2400 budget at lower total ops.",
+  "priors": {
+    "abstraction": [
+      4.5,
+      1.5
+    ],
+    "allocation": [
+      1.0,
+      5.0
+    ],
+    "cegis": [
+      1.0,
+      5.0
+    ],
+    "composition": [
+      5.0,
+      1.0
+    ],
+    "diagnosis": [
+      1.0,
+      5.0
+    ],
+    "efficiency": [
+      2.5,
+      3.5
+    ],
+    "grammar": [
+      4.0,
+      2.0
+    ]
+  },
+  "arms": {
+    "BASE": {
+      "meta_budget": 2400,
+      "thompson": false
+    },
+    "PRIOR": {
+      "meta_budget": 1600,
+      "thompson": true
+    }
+  },
+  "task_budget": 600,
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721132,
+    "randomness": "67e203150e1af2a610d590fd758b2207c42c45e71bf89111b8c3c8bd629dcc6d"
+  },
+  "seeds": [
+    4417965,
+    4468494,
+    4428713,
+    4413272,
+    4437804,
+    4466537,
+    4465714,
+    4446450,
+    4444678,
+    4408134,
+    4453129,
+    4486833,
+    4467209,
+    4463888,
+    4421796,
+    4464129,
+    4455078,
+    4437035,
+    4453499,
+    4430672,
+    4418880,
+    4407556,
+    4459863,
+    4454816,
+    4465480,
+    4420023,
+    4401375,
+    4454345,
+    4436425,
+    4482773,
+    4473677,
+    4452742
+  ],
+  "primary": {
+    "P1": "PRIOR - BASE >= -0.02 (non-inferiority)",
+    "P2": "ops(PRIOR)/ops(BASE) <= 0.92"
+  }
+}

@@ -1,0 +1,4947 @@
+{
+ "schema": "cain42.rsi_ho14.depth3.results.v2",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-14-DEPTH3-REPRESENTATION",
+ "prereg_sha256": "37b1755b623d397ceb4b953e1a407f77a6db5df3a2d3e38ce7146508b8163e84",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 5.99,
+ "budget_600": {
+  "dev": {
+   "V4_ALL": 0.0625,
+   "D3_NEW_STRUCT": 1.0,
+   "D3_NEW_RANDOM": 0.881944,
+   "D3_EXIST_STRUCT": 0.104167,
+   "D3_EXIST_RANDOM": 0.125
+  },
+  "held": {
+   "V4_ALL": 0.0,
+   "D3_NEW_STRUCT": 1.0,
+   "D3_NEW_RANDOM": 0.807292,
+   "D3_EXIST_STRUCT": 0.0,
+   "D3_EXIST_RANDOM": 0.0
+  },
+  "dev_ops": {
+   "V4_ALL": 3391.4,
+   "D3_NEW_STRUCT": 3756.6,
+   "D3_NEW_RANDOM": 4081.7,
+   "D3_EXIST_STRUCT": 6816.0,
+   "D3_EXIST_RANDOM": 6675.2
+  }
+ },
+ "budget_300": {
+  "dev": {
+   "V4_ALL": 0.024306,
+   "D3_NEW_STRUCT": 0.538194,
+   "D3_NEW_RANDOM": 0.600694,
+   "D3_EXIST_STRUCT": 0.083333,
+   "D3_EXIST_RANDOM": 0.100694
+  },
+  "held": {
+   "V4_ALL": 0.0,
+   "D3_NEW_STRUCT": 0.380208,
+   "D3_NEW_RANDOM": 0.416667,
+   "D3_EXIST_STRUCT": 0.0,
+   "D3_EXIST_RANDOM": 0.0
+  },
+  "dev_ops": {
+   "V4_ALL": 2952.5,
+   "D3_NEW_STRUCT": 3239.5,
+   "D3_NEW_RANDOM": 3174.7,
+   "D3_EXIST_STRUCT": 3536.2,
+   "D3_EXIST_RANDOM": 3506.8
+  }
+ },
+ "contrasts": {
+  "600_NEW_minus_V4": {
+   "mean": 0.9375,
+   "ci95": [
+    0.911554,
+    0.963446
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "600_NEW_minus_EXIST": {
+   "mean": 0.895833,
+   "ci95": [
+    0.874438,
+    0.917229
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "600_NEW_minus_RANDOM": {
+   "mean": 0.118056,
+   "ci95": [
+    0.088855,
+    0.147256
+   ],
+   "wins": 21,
+   "ties": 3,
+   "losses": 0
+  },
+  "600_held_NEW_minus_V4": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "300_NEW_minus_V4": {
+   "mean": 0.513889,
+   "ci95": [
+    0.467864,
+    0.559913
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "300_NEW_minus_RANDOM": {
+   "mean": -0.0625,
+   "ci95": [
+    -0.139642,
+    0.014642
+   ],
+   "wins": 5,
+   "ties": 3,
+   "losses": 16
+  },
+  "300_held_NEW_minus_V4": {
+   "mean": 0.380208,
+   "ci95": [
+    0.30976,
+    0.450657
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  }
+ },
+ "hypotheses": {
+  "H1_floor": true,
+  "H2_representation": true,
+  "H3_necessity": true,
+  "H4_policy": true,
+  "H5_transfer": true,
+  "H6_low_budget": true
+ },
+ "policy_600": "POLICY_SUPERIOR",
+ "policy_300": "POLICY_NOT_SUPERIOR",
+ "primary_supported": true,
+ "verdict": "DEPTH3_REPRESENTATION_SUPPORTED",
+ "compute": {
+  "runs": 480,
+  "total_ops": 1682190,
+  "false_positives": 237
+ },
+ "raw_rows": [
+  {
+   "arm": "V4_ALL",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3415,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3258,
+   "false_positives": 3
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3553,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3389,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3413,
+   "false_positives": 3
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3478,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3494,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3371,
+   "false_positives": 3
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3277,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3298,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3538,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3352,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3366,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3519,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3307,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3323,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3299,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3260,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3542,
+   "false_positives": 3
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3189,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3610,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3317,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3321,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3505,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3759,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3917,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3443,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3961,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3524,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3267,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 4057,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3638,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3932,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3461,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 4042,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 4227,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 4323,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3353,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3494,
+   "false_positives": 4
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3670,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3489,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3889,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3575,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 4016,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3792,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3930,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3771,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3629,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4251,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4033,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 4560,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4288,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 4162,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 12,
+   "ops": 4052,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 12,
+   "ops": 4284,
+   "false_positives": 5
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 3975,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 3860,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 4224,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 3950,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3753,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 4157,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3580,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4082,
+   "false_positives": 14
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4613,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 4161,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4342,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4132,
+   "false_positives": 9
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 4366,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 12,
+   "ops": 3569,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 3988,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 3537,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.9166666666666666,
+   "n_tasks": 12,
+   "ops": 4042,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6523,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6800,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6829,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6856,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6765,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6463,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6935,
+   "false_positives": 6
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6625,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6936,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6850,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6803,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6601,
+   "false_positives": 8
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6897,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 7200,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6840,
+   "false_positives": 14
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6904,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6665,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6905,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6937,
+   "false_positives": 20
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6861,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6519,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 7200,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6825,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6844,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6473,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6420,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6752,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6932,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6422,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6455,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6799,
+   "false_positives": 11
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6452,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6672,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6861,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6820,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6433,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6833,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6838,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6820,
+   "false_positives": 13
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6759,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6416,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6801,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6811,
+   "false_positives": 14
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6830,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6434,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 6551,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6820,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 600,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 6800,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2502,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2524,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1986,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2302,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2333,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2360,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2218,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2386,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2298,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2314,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2493,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2304,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2395,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2407,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2445,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2440,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2480,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2404,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2280,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2519,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2235,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2397,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2331,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2409,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2695,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2640,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2511,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 3002,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2896,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2582,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 3045,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2781,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2713,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2414,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2421,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 3278,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2405,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 3218,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2651,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2940,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2597,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2739,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2864,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2598,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2356,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 3133,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2565,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2566,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3098,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2736,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3328,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 3760,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 3275,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2561,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2787,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2573,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 3240,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2866,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2686,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3343,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2949,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3052,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 3362,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2737,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 3147,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2839,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3308,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 600,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2803,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.5,
+   "n_tasks": 8,
+   "ops": 3649,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3159,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 3252,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 2752,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 600,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 4800,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2973,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2962,
+   "false_positives": 2
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2934,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2939,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2945,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2962,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2974,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2959,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2939,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2935,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2966,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2946,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2953,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2973,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2949,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2947,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2944,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2968,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2963,
+   "false_positives": 1
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 2954,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2933,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2958,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2938,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 2945,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3320,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3215,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3364,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3324,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.6666666666666666,
+   "n_tasks": 12,
+   "ops": 3180,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.75,
+   "n_tasks": 12,
+   "ops": 3084,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.75,
+   "n_tasks": 12,
+   "ops": 3122,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3207,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3160,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3215,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3277,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3272,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.3333333333333333,
+   "n_tasks": 12,
+   "ops": 3367,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3166,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3187,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3256,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3215,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3218,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.6666666666666666,
+   "n_tasks": 12,
+   "ops": 3312,
+   "false_positives": 4
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.6666666666666666,
+   "n_tasks": 12,
+   "ops": 3224,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3335,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3201,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3202,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3326,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 3039,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3208,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3049,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.6666666666666666,
+   "n_tasks": 12,
+   "ops": 3123,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 2979,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3221,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3219,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3077,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 3087,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3224,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.75,
+   "n_tasks": 12,
+   "ops": 3036,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3203,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.3333333333333333,
+   "n_tasks": 12,
+   "ops": 3396,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3125,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3207,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.8333333333333334,
+   "n_tasks": 12,
+   "ops": 3071,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.6666666666666666,
+   "n_tasks": 12,
+   "ops": 3079,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3389,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3306,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.6666666666666666,
+   "n_tasks": 12,
+   "ops": 3183,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.75,
+   "n_tasks": 12,
+   "ops": 3036,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 12,
+   "ops": 3376,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.4166666666666667,
+   "n_tasks": 12,
+   "ops": 3296,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.5833333333333334,
+   "n_tasks": 12,
+   "ops": 3264,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3445,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3526,
+   "false_positives": 6
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3523,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3556,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3467,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3533,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3525,
+   "false_positives": 5
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3600,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3581,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3541,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3551,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3428,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3513,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3514,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3531,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3515,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3600,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3518,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3600,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3585,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3439,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3600,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3577,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 12,
+   "ops": 3600,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3216557,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3545,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3259378,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3518,
+   "false_positives": 4
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3205370,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3528,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3289382,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3503,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3285452,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3416,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3272601,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3460,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3209752,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3529,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3256748,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3522,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3282948,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3559,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3228888,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3534,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3275075,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3510,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3261679,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3436,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3254405,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3499,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3277070,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3546,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3213147,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3510,
+   "false_positives": 4
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3273832,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3519,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3247167,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3503,
+   "false_positives": 2
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3250998,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3531,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3269278,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3503,
+   "false_positives": 3
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3287734,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3504,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3284884,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.16666666666666666,
+   "n_tasks": 12,
+   "ops": 3424,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3203538,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3530,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3213707,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3529,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3225330,
+   "family": "dev",
+   "budget": 300,
+   "solve": 0.08333333333333333,
+   "n_tasks": 12,
+   "ops": 3506,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1938,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1982,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1914,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1952,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1942,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1946,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1926,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1955,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1948,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1965,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1947,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1964,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1964,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1966,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1971,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1958,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1980,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1961,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1953,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1953,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1972,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1961,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1967,
+   "false_positives": 0
+  },
+  {
+   "arm": "V4_ALL",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1935,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2262,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2326,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 8,
+   "ops": 2148,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2266,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2262,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2214,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2191,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2220,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2246,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2331,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2211,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2290,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 8,
+   "ops": 2201,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 2046,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2278,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2284,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2247,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2256,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2274,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2215,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.125,
+   "n_tasks": 8,
+   "ops": 2355,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2267,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2305,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_STRUCT",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2204,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2242,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2212,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2164,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2302,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2133,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2106,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2045,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2295,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2307,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.75,
+   "n_tasks": 8,
+   "ops": 2013,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2254,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2067,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 8,
+   "ops": 2165,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.125,
+   "n_tasks": 8,
+   "ops": 2341,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2268,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.5,
+   "n_tasks": 8,
+   "ops": 2204,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2089,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2193,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.25,
+   "n_tasks": 8,
+   "ops": 2314,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2070,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2207,
+   "false_positives": 1
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.375,
+   "n_tasks": 8,
+   "ops": 2262,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_NEW_RANDOM",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.125,
+   "n_tasks": 8,
+   "ops": 2350,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_STRUCT",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3316557,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3359378,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3305370,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3389382,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3385452,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3372601,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3309752,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3356748,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3382948,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3328888,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3375075,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3361679,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3354405,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3377070,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3313147,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3373832,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3347167,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3350998,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3369278,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3387734,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3384884,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3303538,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3313707,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  },
+  {
+   "arm": "D3_EXIST_RANDOM",
+   "seed": 3325330,
+   "family": "held",
+   "budget": 300,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 2400,
+   "false_positives": 0
+  }
+ ]
+}

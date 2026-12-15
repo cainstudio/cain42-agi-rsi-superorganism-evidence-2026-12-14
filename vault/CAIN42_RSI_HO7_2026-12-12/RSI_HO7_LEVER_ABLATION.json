@@ -1,0 +1,1031 @@
+{
+  "modal_map": {
+    "el_fail_fast": false,
+    "el_semantic_dedup": false,
+    "el_io_signature_prior": false,
+    "el_stage1_beam_abstraction": true,
+    "el_two_stage_compositional_synth": true,
+    "el_cegis_residual_repair": false,
+    "el_dual_register_grammar": true,
+    "el_fixpoint_graph_grammar": false,
+    "el_three_stage_pipeline_synth": true,
+    "el_adaptive_budget_allocator": false
+  },
+  "counts": {
+    "el_fail_fast": 3,
+    "el_semantic_dedup": 3,
+    "el_io_signature_prior": 0,
+    "el_stage1_beam_abstraction": 7,
+    "el_two_stage_compositional_synth": 7,
+    "el_cegis_residual_repair": 0,
+    "el_dual_register_grammar": 6,
+    "el_fixpoint_graph_grammar": 0,
+    "el_three_stage_pipeline_synth": 6,
+    "el_adaptive_budget_allocator": 0
+  },
+  "families": [
+    "abstraction",
+    "composition",
+    "grammar"
+  ],
+  "conditions": {
+    "FULL": {
+      "solve": 0.5694,
+      "ops": 18273,
+      "active": 4,
+      "fp": 0
+    },
+    "-abstraction": {
+      "solve": 0.5188,
+      "ops": 8035,
+      "active": 3,
+      "fp": 0
+    },
+    "-composition": {
+      "solve": 0.1617,
+      "ops": 5698,
+      "active": 2,
+      "fp": 0
+    },
+    "-grammar": {
+      "solve": 0.5357,
+      "ops": 19216,
+      "active": 3,
+      "fp": 0
+    },
+    "EMPTY": {
+      "solve": 0.0903,
+      "ops": 3719,
+      "active": 0,
+      "fp": 0
+    }
+  },
+  "wall_seconds": 7.2,
+  "raw": [
+    {
+      "arm": "FULL",
+      "seed": 999901,
+      "solve": 0.52381,
+      "ops": 17824,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999902,
+      "solve": 0.619048,
+      "ops": 17361,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999903,
+      "solve": 0.47619,
+      "ops": 19468,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999904,
+      "solve": 0.5,
+      "ops": 19558,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999905,
+      "solve": 0.595238,
+      "ops": 17788,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999906,
+      "solve": 0.595238,
+      "ops": 18038,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999907,
+      "solve": 0.5,
+      "ops": 18507,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999908,
+      "solve": 0.690476,
+      "ops": 16849,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999909,
+      "solve": 0.571429,
+      "ops": 18019,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999910,
+      "solve": 0.52381,
+      "ops": 18403,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999911,
+      "solve": 0.666667,
+      "ops": 17701,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999912,
+      "solve": 0.690476,
+      "ops": 17275,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999913,
+      "solve": 0.571429,
+      "ops": 18483,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999914,
+      "solve": 0.595238,
+      "ops": 17775,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999915,
+      "solve": 0.5,
+      "ops": 19205,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999916,
+      "solve": 0.547619,
+      "ops": 18626,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999917,
+      "solve": 0.547619,
+      "ops": 18620,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999918,
+      "solve": 0.547619,
+      "ops": 18655,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999919,
+      "solve": 0.452381,
+      "ops": 19572,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999920,
+      "solve": 0.761905,
+      "ops": 16660,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999921,
+      "solve": 0.47619,
+      "ops": 19196,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999922,
+      "solve": 0.547619,
+      "ops": 18096,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999923,
+      "solve": 0.619048,
+      "ops": 18169,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "FULL",
+      "seed": 999924,
+      "solve": 0.547619,
+      "ops": 18699,
+      "fp": 0,
+      "active": 4
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999901,
+      "solve": 0.52381,
+      "ops": 7715,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999902,
+      "solve": 0.52381,
+      "ops": 7974,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999903,
+      "solve": 0.47619,
+      "ops": 8796,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999904,
+      "solve": 0.5,
+      "ops": 8478,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999905,
+      "solve": 0.547619,
+      "ops": 7356,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999906,
+      "solve": 0.547619,
+      "ops": 7823,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999907,
+      "solve": 0.547619,
+      "ops": 7986,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999908,
+      "solve": 0.47619,
+      "ops": 8295,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999909,
+      "solve": 0.52381,
+      "ops": 7860,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999910,
+      "solve": 0.52381,
+      "ops": 8111,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999911,
+      "solve": 0.52381,
+      "ops": 8000,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999912,
+      "solve": 0.5,
+      "ops": 8068,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999913,
+      "solve": 0.52381,
+      "ops": 7489,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999914,
+      "solve": 0.52381,
+      "ops": 7902,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999915,
+      "solve": 0.5,
+      "ops": 8578,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999916,
+      "solve": 0.52381,
+      "ops": 8189,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999917,
+      "solve": 0.5,
+      "ops": 7913,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999918,
+      "solve": 0.5,
+      "ops": 8545,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999919,
+      "solve": 0.5,
+      "ops": 8259,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999920,
+      "solve": 0.571429,
+      "ops": 7743,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999921,
+      "solve": 0.52381,
+      "ops": 7789,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999922,
+      "solve": 0.52381,
+      "ops": 8181,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999923,
+      "solve": 0.52381,
+      "ops": 7681,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-abstraction",
+      "seed": 999924,
+      "solve": 0.52381,
+      "ops": 8099,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-composition",
+      "seed": 999901,
+      "solve": 0.166667,
+      "ops": 5281,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999902,
+      "solve": 0.166667,
+      "ops": 5618,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999903,
+      "solve": 0.119048,
+      "ops": 6432,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999904,
+      "solve": 0.142857,
+      "ops": 6114,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999905,
+      "solve": 0.190476,
+      "ops": 5057,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999906,
+      "solve": 0.190476,
+      "ops": 5524,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999907,
+      "solve": 0.190476,
+      "ops": 5662,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999908,
+      "solve": 0.119048,
+      "ops": 5983,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999909,
+      "solve": 0.166667,
+      "ops": 5512,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999910,
+      "solve": 0.166667,
+      "ops": 5727,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999911,
+      "solve": 0.166667,
+      "ops": 5708,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999912,
+      "solve": 0.142857,
+      "ops": 5696,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999913,
+      "solve": 0.166667,
+      "ops": 5135,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999914,
+      "solve": 0.166667,
+      "ops": 5480,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999915,
+      "solve": 0.142857,
+      "ops": 6248,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999916,
+      "solve": 0.166667,
+      "ops": 5865,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999917,
+      "solve": 0.142857,
+      "ops": 5631,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999918,
+      "solve": 0.142857,
+      "ops": 6232,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999919,
+      "solve": 0.142857,
+      "ops": 6064,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999920,
+      "solve": 0.214286,
+      "ops": 5316,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999921,
+      "solve": 0.166667,
+      "ops": 5428,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999922,
+      "solve": 0.166667,
+      "ops": 5856,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999923,
+      "solve": 0.166667,
+      "ops": 5407,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-composition",
+      "seed": 999924,
+      "solve": 0.166667,
+      "ops": 5769,
+      "fp": 0,
+      "active": 2
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999901,
+      "solve": 0.571429,
+      "ops": 18672,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999902,
+      "solve": 0.619048,
+      "ops": 17967,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999903,
+      "solve": 0.47619,
+      "ops": 20005,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999904,
+      "solve": 0.5,
+      "ops": 20636,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999905,
+      "solve": 0.595238,
+      "ops": 18706,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999906,
+      "solve": 0.595238,
+      "ops": 19107,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999907,
+      "solve": 0.47619,
+      "ops": 19599,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999908,
+      "solve": 0.619048,
+      "ops": 17823,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999909,
+      "solve": 0.5,
+      "ops": 19276,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999910,
+      "solve": 0.5,
+      "ops": 19106,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999911,
+      "solve": 0.595238,
+      "ops": 18771,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999912,
+      "solve": 0.642857,
+      "ops": 18071,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999913,
+      "solve": 0.52381,
+      "ops": 19374,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999914,
+      "solve": 0.547619,
+      "ops": 18899,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999915,
+      "solve": 0.428571,
+      "ops": 20492,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999916,
+      "solve": 0.47619,
+      "ops": 19909,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999917,
+      "solve": 0.5,
+      "ops": 19556,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999918,
+      "solve": 0.52381,
+      "ops": 19459,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999919,
+      "solve": 0.428571,
+      "ops": 20396,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999920,
+      "solve": 0.714286,
+      "ops": 17289,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999921,
+      "solve": 0.47619,
+      "ops": 20018,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999922,
+      "solve": 0.52381,
+      "ops": 18709,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999923,
+      "solve": 0.547619,
+      "ops": 19391,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "-grammar",
+      "seed": 999924,
+      "solve": 0.47619,
+      "ops": 19955,
+      "fp": 0,
+      "active": 3
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999901,
+      "solve": 0.095238,
+      "ops": 3311,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999902,
+      "solve": 0.095238,
+      "ops": 3648,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999903,
+      "solve": 0.047619,
+      "ops": 4366,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999904,
+      "solve": 0.071429,
+      "ops": 4096,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999905,
+      "solve": 0.119048,
+      "ops": 3140,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999906,
+      "solve": 0.119048,
+      "ops": 3602,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999907,
+      "solve": 0.119048,
+      "ops": 3740,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999908,
+      "solve": 0.047619,
+      "ops": 3922,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999909,
+      "solve": 0.095238,
+      "ops": 3541,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999910,
+      "solve": 0.095238,
+      "ops": 3757,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999911,
+      "solve": 0.095238,
+      "ops": 3738,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999912,
+      "solve": 0.071429,
+      "ops": 3678,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999913,
+      "solve": 0.095238,
+      "ops": 3170,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999914,
+      "solve": 0.095238,
+      "ops": 3510,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999915,
+      "solve": 0.071429,
+      "ops": 4235,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999916,
+      "solve": 0.095238,
+      "ops": 3895,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999917,
+      "solve": 0.071429,
+      "ops": 3613,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999918,
+      "solve": 0.071429,
+      "ops": 4214,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999919,
+      "solve": 0.071429,
+      "ops": 4040,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999920,
+      "solve": 0.142857,
+      "ops": 3447,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999921,
+      "solve": 0.095238,
+      "ops": 3463,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999922,
+      "solve": 0.095238,
+      "ops": 3891,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999923,
+      "solve": 0.095238,
+      "ops": 3437,
+      "fp": 0,
+      "active": 0
+    },
+    {
+      "arm": "EMPTY",
+      "seed": 999924,
+      "solve": 0.095238,
+      "ops": 3803,
+      "fp": 0,
+      "active": 0
+    }
+  ],
+  "family_delta": {
+    "abstraction": -0.0506,
+    "composition": -0.4077,
+    "grammar": -0.0337
+  }
+}

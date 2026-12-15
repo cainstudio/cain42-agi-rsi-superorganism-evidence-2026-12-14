@@ -1,0 +1,960 @@
+{
+ "schema": "cain42.rsi_ho20.identifiable.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-20-IDENTIFIABILITY-FIRST",
+ "prereg_sha256": "629fea5c92278d9cac7312ef9657a6c4e7941ff0043227418ada4b1dbaac83aa",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 11.92,
+ "means": {
+  "SINGLE": 0.0,
+  "UNIQUE": 1.0,
+  "FREQ": 1.0,
+  "RANDOM": 0.023438,
+  "FULL": 0.101562
+ },
+ "ops": {
+  "SINGLE": 6653.8,
+  "UNIQUE": 1692.9,
+  "FREQ": 1753.6,
+  "RANDOM": 3393.9,
+  "FULL": 18067.2
+ },
+ "contrasts": {
+  "UNIQUE_minus_RANDOM": {
+   "mean": 0.976562,
+   "ci95": [
+    0.940342,
+    1.012783
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  },
+  "UNIQUE_minus_SINGLE": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  }
+ },
+ "unique_recovery": 6.0,
+ "freq_recovery": 6.0,
+ "hypotheses": {
+  "H1_separability": true,
+  "H2_recovery": true,
+  "H3_transfer": true,
+  "H4_capability": true,
+  "H5_frequency": true
+ },
+ "primary_supported": true,
+ "verdict": "IDENTIFIABILITY_FIRST_SUPPORTED",
+ "compute": {
+  "seeds": 16,
+  "total_ops": 621983,
+  "false_positives": 8
+ },
+ "raw": [
+  {
+   "seed": 4114605,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "random": [
+    "sign_o_sort",
+    "prefix_sum_o_cummin",
+    "diff_o_rle",
+    "diff_o_cummin",
+    "prefix_sum_o_rle",
+    "diff_o_prefix_sum"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 7146,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6739,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1574,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 2203,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3495,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4166049,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "prefix_sum_o_rle",
+    "rle_o_abs",
+    "diff_o_sign",
+    "prefix_sum_o_sign"
+   ],
+   "random": [
+    "diff_o_prefix_sum",
+    "reverse_o_abs",
+    "diff",
+    "diff_o_diff",
+    "reverse",
+    "abs_o_prefix_sum"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 7284,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6683,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 2098,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1947,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3282,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.125,
+    "ops": 17359,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4158443,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "random": [
+    "sign_o_reverse",
+    "prefix_sum_o_rle",
+    "rle_o_cummax",
+    "abs_o_diff",
+    "abs_o_cummin",
+    "diff_o_rle"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6371,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6576,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1928,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1945,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3387,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.125,
+    "ops": 17250,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4150180,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "random": [
+    "prefix_sum_o_cummax",
+    "rle_o_prefix_sum",
+    "sort",
+    "sign_o_abs",
+    "cummin_o_prefix_sum",
+    "abs"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6721,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6656,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 2410,
+    "fp": 3
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1853,
+    "fp": 2
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3445,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.25,
+    "ops": 16836,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4151916,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "random": [
+    "diff_o_cummax",
+    "prefix_sum_o_prefix_sum",
+    "reverse_o_cummax",
+    "cummax_o_rle",
+    "sort_o_prefix_sum",
+    "prefix_sum_o_rle"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 7439,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6480,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1494,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1758,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3238,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4160752,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "prefix_sum_o_rle"
+   ],
+   "random": [
+    "reverse_o_diff",
+    "rle_o_cummin",
+    "prefix_sum_o_sign",
+    "prefix_sum_o_rle",
+    "reverse_o_rle",
+    "cummax_o_abs"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 5991,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6581,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1591,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1742,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3343,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4182683,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "rle_o_abs",
+    "prefix_sum_o_sign"
+   ],
+   "random": [
+    "sort_o_rle",
+    "sign_o_rle",
+    "cummax_o_rle",
+    "reverse_o_sort",
+    "prefix_sum_o_cummax",
+    "diff_o_sort"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 7641,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6564,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1149,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1937,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3338,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.125,
+    "ops": 18021,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4174761,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "random": [
+    "rle_o_abs",
+    "abs_o_prefix_sum",
+    "sort_o_abs",
+    "prefix_sum_o_sort",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_prefix_sum"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6446,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6691,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1963,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1700,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 2870,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.125,
+    "ops": 18454,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4123553,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "random": [
+    "cummin_o_reverse",
+    "reverse_o_rle",
+    "sign_o_prefix_sum",
+    "abs_o_sort",
+    "sort_o_rle",
+    "sign_o_cummax"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 10136,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6566,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1438,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1441,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3389,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.25,
+    "ops": 15544,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4171370,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "diff_o_sign"
+   ],
+   "random": [
+    "reverse_o_diff",
+    "cummin_o_reverse",
+    "prefix_sum_o_cummax",
+    "abs_o_prefix_sum",
+    "diff_o_diff",
+    "rle_o_cummin"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6764,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6692,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1820,
+    "fp": 1
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 2146,
+    "fp": 2
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 3188,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.25,
+    "ops": 17335,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4139801,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "rle_o_abs",
+    "prefix_sum_o_sign"
+   ],
+   "random": [
+    "diff_o_rle",
+    "cummin_o_rle",
+    "sign_o_cummax",
+    "sign",
+    "reverse_o_cummax",
+    "prefix_sum_o_reverse"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 7810,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6555,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 2088,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1247,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3500,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.125,
+    "ops": 16834,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4113349,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "diff_o_sign"
+   ],
+   "random": [
+    "cummin_o_rle",
+    "reverse_o_prefix_sum",
+    "abs_o_cummax",
+    "reverse_o_cummin",
+    "diff_o_prefix_sum",
+    "sign_o_abs"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 7897,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6707,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1569,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1563,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3368,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4168621,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "diff_o_diff"
+   ],
+   "random": [
+    "rle_o_cummax",
+    "cummin_o_sort",
+    "prefix_sum_o_cummax",
+    "prefix_sum_o_abs",
+    "prefix_sum_o_reverse",
+    "cummin_o_diff"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6362,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6681,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1480,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1433,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3595,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4103768,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "diff_o_sign"
+   ],
+   "random": [
+    "prefix_sum_o_rle",
+    "diff_o_reverse",
+    "sort_o_abs",
+    "cummax_o_cummin",
+    "sign_o_diff",
+    "sign"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6976,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6748,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1673,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1531,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3582,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4186244,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "diff_o_sign"
+   ],
+   "random": [
+    "sign_o_diff",
+    "prefix_sum_o_reverse",
+    "rle_o_sort",
+    "sort_o_diff",
+    "cummax_o_cummin",
+    "sort_o_prefix_sum"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 6921,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6748,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1748,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 1532,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3505,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.0,
+    "ops": 19200,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 4178121,
+   "n_held": 8,
+   "unique": [
+    "cummin_o_diff",
+    "diff_o_diff",
+    "diff_o_sign",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs"
+   ],
+   "freq": [
+    "cummin_o_diff",
+    "prefix_sum_o_rle",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "diff_o_diff",
+    "diff_o_sign"
+   ],
+   "random": [
+    "cummin_o_prefix_sum",
+    "rle_o_prefix_sum",
+    "diff_o_cummin",
+    "cummax_o_prefix_sum",
+    "sort_o_diff",
+    "cummin"
+   ],
+   "unique_recovery": 6,
+   "freq_recovery": 6,
+   "dev_ops": 9093,
+   "SINGLE": {
+    "held": 0.0,
+    "ops": 6794,
+    "fp": 0
+   },
+   "UNIQUE": {
+    "held": 1.0,
+    "ops": 1064,
+    "fp": 0
+   },
+   "FREQ": {
+    "held": 1.0,
+    "ops": 2080,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3778,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.25,
+    "ops": 17043,
+    "fp": 0
+   }
+  }
+ ]
+}

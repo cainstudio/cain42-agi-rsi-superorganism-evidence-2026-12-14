@@ -1,0 +1,228 @@
+{
+ "schema": "cain42.rsi_ho9.posthoc_addendum.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "efd785f67ff8fa848c198e884dbce731beb4f517de6ac1311c6fc0cfaacfb0ef",
+ "frozen_primary_verdict": "SUBSTRATE_IDENTIFIABILITY_NOT_SUPPORTED",
+ "frozen_hypotheses": {
+  "H1_HO8_degeneracy": false,
+  "H2_substrate_signal": false,
+  "H3_predictability": true,
+  "H4_causal_flags": false,
+  "H5_V7E_not_optimal": false,
+  "H6_selector_generalizes": false,
+  "H7_HO8_miss_is_within_class": true
+ },
+ "note": "Post-hoc corrections of implementation bugs. Not a substitute for the preregistered inference; a fresh-seed confirmatory study (RSI-HO-10) is the proper test of the corrected claims.",
+ "H1_conditional_identity": {
+  "A": {
+   "conditional_pairs": 693,
+   "identical": 693,
+   "rate": 1.0
+  },
+  "A2": {
+   "conditional_pairs": 713,
+   "identical": 713,
+   "rate": 1.0
+  },
+  "original_unconditional": 0.9880952380952381,
+  "largest_modal_share_A": 0.8,
+  "posthoc_supported": true
+ },
+ "H6_rank_corrected": {
+  "n_arms": 16,
+  "selector_pick": "V8_0111",
+  "original_ascending_rank": 13.5,
+  "corrected_best_oriented_rank": 3.5,
+  "held_mean": 0.679167,
+  "held_oracle_best": 0.727083,
+  "regret": 0.047917,
+  "random_beat_fraction": 0.875,
+  "posthoc_supported": true
+ },
+ "H5_corrected": {
+  "held_order": [
+   [
+    "V8_1111",
+    0.727083
+   ],
+   [
+    "V8_1110",
+    0.725
+   ],
+   [
+    "V8_0110",
+    0.679167
+   ],
+   [
+    "V8_0111",
+    0.679167
+   ],
+   [
+    "V8_1011",
+    0.654167
+   ],
+   [
+    "V8_0010",
+    0.647917
+   ],
+   [
+    "V8_0011",
+    0.647917
+   ],
+   [
+    "V8_1010",
+    0.647917
+   ],
+   [
+    "V8_0000",
+    0.56875
+   ],
+   [
+    "V8_0001",
+    0.56875
+   ],
+   [
+    "V8_1000",
+    0.56875
+   ],
+   [
+    "V8_1001",
+    0.56875
+   ],
+   [
+    "V8_1101",
+    0.501042
+   ],
+   [
+    "V8_0101",
+    0.497917
+   ],
+   [
+    "V8_0100",
+    0.485417
+   ],
+   [
+    "V8_1100",
+    0.46875
+   ]
+  ],
+  "v8_1111_corrected_rank": 1.0,
+  "v8_1111_held": 0.727083,
+  "v8_1110_held": 0.725,
+  "margin_1111_minus_1110": 0.002083,
+  "original_claim_not_optimal": false,
+  "reading": "V7_E-style all-on is held-out top by a 0.002 margin; the claim that it is not optimal is falsified, but the claim that it is distinctly superior to the 3-flag 1110 arm is also not supported.",
+  "paired_1111_vs_1110": {
+   "mean": 0.002083,
+   "ci95": [
+    -0.08295,
+    0.087117
+   ],
+   "wins": 11,
+   "ties": 1,
+   "losses": 12
+  }
+ },
+ "spread_decomposition": {
+  "A_raw": {
+   "min": 0.026042,
+   "max": 0.333333,
+   "range": 0.307291,
+   "std": 0.09622486444319425,
+   "iqr": 0.007811999999999986,
+   "median": 0.333333
+  },
+  "A_excluding_empty_mechanism": {
+   "min": 0.317708,
+   "max": 0.333333,
+   "range": 0.015625,
+   "std": 0.005675554079656988,
+   "iqr": 0.007811999999999986,
+   "median": 0.333333
+  },
+  "B_raw": {
+   "min": 0.457292,
+   "max": 0.772917,
+   "range": 0.315625,
+   "std": 0.10709233684621572,
+   "iqr": 0.10833400000000004,
+   "median": 0.565104
+  },
+  "B_held": {
+   "min": 0.46875,
+   "max": 0.727083,
+   "range": 0.25833300000000003,
+   "std": 0.08505868973143876,
+   "iqr": 0.15312500000000007,
+   "median": 0.6083335
+  },
+  "preregistered_ratio_raw": 1.0271175299064081,
+  "posthoc_ratio_std": 18.869054077040534,
+  "reading": "Raw A range is inflated by the unique empty-mechanism arm (R8_N, mean 0.026). Among functional A arms the spread is ~0.016, versus ~0.26 for B; the functional signal ratio is large even though the preregistered raw ratio is ~1.03."
+ },
+ "H4_reading": {
+  "modality_diag": {
+   "n_arms_true": 8,
+   "n_arms_false": 8,
+   "effect": 0.147526,
+   "ci95": [
+    0.120777,
+    0.174275
+   ],
+   "p_two_sided_approx": 0.0
+  },
+  "budget_pacer_dev": {
+   "n_arms_true": 8,
+   "n_arms_false": 8,
+   "effect": 0.041927,
+   "ci95": [
+    0.011101,
+    0.072754
+   ],
+   "p_two_sided_approx": 0.00489245
+  },
+  "budget_pacer_held": {
+   "n_arms_true": 8,
+   "n_arms_false": 8,
+   "effect": -0.013672,
+   "ci95": [
+    -0.042827,
+    0.015483
+   ],
+   "p_two_sided_approx": 0.3319204
+  },
+  "auto_synergy": {
+   "n_arms_true": 8,
+   "n_arms_false": 8,
+   "effect": 0.010807,
+   "ci95": [
+    -0.00893,
+    0.030545
+   ],
+   "p_two_sided_approx": 0.25727337
+  },
+  "backward_pruner": {
+   "n_arms_true": 8,
+   "n_arms_false": 8,
+   "effect": 0.006641,
+   "ci95": [
+    -0.012761,
+    0.026043
+   ],
+   "p_two_sided_approx": 0.4788296
+  },
+  "posthoc_conclusion": "modality_diag is a large positive causal lever (+0.148, CI 0.121..0.174). auto_synergy and backward_pruner are null. budget_pacer changes sign between dev (+0.042) and held (-0.014) and is NOT ESTABLISHED."
+ },
+ "top_tier": {
+  "definition": "held mean within 0.05 of the held best",
+  "members": [
+   "V8_1111",
+   "V8_1110",
+   "V8_0110",
+   "V8_0111"
+  ],
+  "n": 4,
+  "selector_pick": "V8_0111",
+  "pick_in_tier": true
+ }
+}

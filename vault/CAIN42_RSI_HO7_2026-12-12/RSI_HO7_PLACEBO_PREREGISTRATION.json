@@ -1,0 +1,59 @@
+{
+  "schema": "cain42.rsi_ho7.placebo.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T08:04:29Z",
+  "hypothesis": "The discovered lever identities are causal: M2 minus a same-count random-lever placebo is >= 0.10, while the placebo is near CM.",
+  "arms": [
+    "M2",
+    "PLACEBO",
+    "COMPUTE_MATCHED"
+  ],
+  "meta_budget": 5200,
+  "task_budget": 600,
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721054,
+    "randomness": "6c4305e5d5161cb4c79a9b91d2d620e21be7d28021cc430637b0f2ed79af1ac6"
+  },
+  "seeds": [
+    4211948,
+    4201303,
+    4218516,
+    4249368,
+    4242997,
+    4265082,
+    4203795,
+    4221837,
+    4203892,
+    4238436,
+    4200114,
+    4261920,
+    4224774,
+    4221978,
+    4244122,
+    4239973,
+    4284781,
+    4259316,
+    4255979,
+    4252215,
+    4205368,
+    4219495,
+    4256870,
+    4260367,
+    4237106,
+    4258168,
+    4207758,
+    4275466,
+    4226848,
+    4273189,
+    4280278,
+    4210493
+  ],
+  "primary": {
+    "contrast": "M2 - PLACEBO",
+    "sesoi": 0.1,
+    "require_zero_fp": true
+  },
+  "secondary": "PLACEBO - COMPUTE_MATCHED (descriptive, random levers should not help)"
+}

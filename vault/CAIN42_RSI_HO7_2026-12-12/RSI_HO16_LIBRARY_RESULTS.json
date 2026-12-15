@@ -1,0 +1,450 @@
+{
+  "schema": "cain42.rsi_ho16.library.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "03ddb9e85a99eb6d2c5412052317b2321988ed6f1b3f6974ef008a2129f35a8f",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 24,
+  "library": [
+    [
+      "abs_diff1",
+      "pos_mask",
+      "sum"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "abs_max"
+    ],
+    [
+      "abs_diff1",
+      "nz_filter",
+      "sum"
+    ],
+    [
+      "diff1",
+      "diff1",
+      "abs_max"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "sign_changes"
+    ],
+    [
+      "diff1",
+      "pos_mask",
+      "sum"
+    ]
+  ],
+  "arms": {
+    "A_ENGINE1000": {
+      "solve": 0.759921,
+      "ops": 24820.1,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    "B_ENGINE600_LIB": {
+      "solve": 0.628968,
+      "ops": 18341.0,
+      "fp": 0,
+      "lib_solves": 67
+    }
+  },
+  "mean_diff": -0.130952,
+  "ci95": [
+    -0.160899,
+    -0.101005
+  ],
+  "wins": 0,
+  "losses": 22,
+  "ops_ratio": 0.739,
+  "fp": 0,
+  "verdict": "LEARNED_LIBRARY_NOT_SUPPORTED",
+  "raw_rows": [
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4623685,
+      "solve": 0.785714,
+      "ops": 25933,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4634872,
+      "solve": 0.738095,
+      "ops": 28035,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4602160,
+      "solve": 0.785714,
+      "ops": 22955,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4618301,
+      "solve": 0.714286,
+      "ops": 25662,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4688622,
+      "solve": 0.690476,
+      "ops": 26256,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4647154,
+      "solve": 0.761905,
+      "ops": 24781,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4641230,
+      "solve": 0.714286,
+      "ops": 26027,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4658019,
+      "solve": 0.761905,
+      "ops": 24494,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4603562,
+      "solve": 0.714286,
+      "ops": 25224,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4658959,
+      "solve": 0.785714,
+      "ops": 24481,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4624669,
+      "solve": 0.714286,
+      "ops": 25425,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4637192,
+      "solve": 0.809524,
+      "ops": 22905,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4622926,
+      "solve": 0.833333,
+      "ops": 23208,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4618459,
+      "solve": 0.738095,
+      "ops": 24621,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4613942,
+      "solve": 0.785714,
+      "ops": 24228,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4605766,
+      "solve": 0.738095,
+      "ops": 25494,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4619630,
+      "solve": 0.714286,
+      "ops": 24676,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4689127,
+      "solve": 0.785714,
+      "ops": 23536,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4659658,
+      "solve": 0.761905,
+      "ops": 24789,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4668210,
+      "solve": 0.761905,
+      "ops": 23432,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4604398,
+      "solve": 0.761905,
+      "ops": 24097,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4630514,
+      "solve": 0.785714,
+      "ops": 25076,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4604967,
+      "solve": 0.785714,
+      "ops": 26247,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "A_ENGINE1000",
+      "seed": 4653779,
+      "solve": 0.809524,
+      "ops": 24100,
+      "fp": 0,
+      "lib_solves": 0
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4623685,
+      "solve": 0.595238,
+      "ops": 18752,
+      "fp": 0,
+      "lib_solves": 4
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4634872,
+      "solve": 0.547619,
+      "ops": 18905,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4602160,
+      "solve": 0.642857,
+      "ops": 17493,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4618301,
+      "solve": 0.547619,
+      "ops": 18156,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4688622,
+      "solve": 0.571429,
+      "ops": 19899,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4647154,
+      "solve": 0.738095,
+      "ops": 18650,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4641230,
+      "solve": 0.714286,
+      "ops": 17138,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4658019,
+      "solve": 0.666667,
+      "ops": 18072,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4603562,
+      "solve": 0.714286,
+      "ops": 17522,
+      "fp": 0,
+      "lib_solves": 5
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4658959,
+      "solve": 0.642857,
+      "ops": 19251,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4624669,
+      "solve": 0.547619,
+      "ops": 19162,
+      "fp": 0,
+      "lib_solves": 4
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4637192,
+      "solve": 0.642857,
+      "ops": 18542,
+      "fp": 0,
+      "lib_solves": 4
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4622926,
+      "solve": 0.571429,
+      "ops": 18989,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4618459,
+      "solve": 0.666667,
+      "ops": 17345,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4613942,
+      "solve": 0.547619,
+      "ops": 18844,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4605766,
+      "solve": 0.690476,
+      "ops": 17060,
+      "fp": 0,
+      "lib_solves": 4
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4619630,
+      "solve": 0.666667,
+      "ops": 18594,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4689127,
+      "solve": 0.666667,
+      "ops": 17892,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4659658,
+      "solve": 0.666667,
+      "ops": 17991,
+      "fp": 0,
+      "lib_solves": 3
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4668210,
+      "solve": 0.571429,
+      "ops": 18744,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4604398,
+      "solve": 0.619048,
+      "ops": 17977,
+      "fp": 0,
+      "lib_solves": 2
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4630514,
+      "solve": 0.595238,
+      "ops": 19362,
+      "fp": 0,
+      "lib_solves": 4
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4604967,
+      "solve": 0.619048,
+      "ops": 17906,
+      "fp": 0,
+      "lib_solves": 1
+    },
+    {
+      "arm": "B_ENGINE600_LIB",
+      "seed": 4653779,
+      "solve": 0.642857,
+      "ops": 17938,
+      "fp": 0,
+      "lib_solves": 2
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.rsi_rgt1.natural_transfer.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-RGT-1-NATURAL-TRANSFER",
+ "frozen_at": "2026-12-13T17:42:16Z",
+ "question": "Does RGD-3 residual disagreement probe selection transfer from the constructed family-C behaviour table to the natural family-A DSL (real enumerator attempt_dsl, real integer lists, no constructed length bands) in a label-scarce regime?",
+ "regime": "family-A tasks truncated to K_TRAIN visible examples (adv/test/hidden removed); the labelled battery (S8 + additions) is the only deployed check. K=2 primary, K=3 replication.",
+ "design": {
+  "arms": [
+   "S8",
+   "S8_RAND8",
+   "S8_COMP8",
+   "S8_DISAG8",
+   "S8_RESID8",
+   "S8_RAND24"
+  ],
+  "k_train": [
+   2,
+   3
+  ],
+  "n_tasks_per_k": 400,
+  "orders": 4,
+  "search_budget": 3200,
+  "selection_budget": 3200,
+  "fit_cap": 48,
+  "selection_pool": "two probe_pool_a draws (98 inputs) + 155 short inputs, minus S8",
+  "scoring_set": "ground_a + fresh_a under separate RNGs, disjoint from the selection pool",
+  "selection_ops": "charged: budgeted fit enumeration + residual scoring"
+ },
+ "seed_base": 1368220998,
+ "seed_rule": "seed_i = base + 7919*i, i < 400, same seeds for K=2 and K=3",
+ "primary_endpoint": "K=2 per-task wrong accepts over 4 replay orders; exact one-sided sign test",
+ "hypotheses": {
+  "T1": "K2 S8_RESID8 < S8_RAND8 wrong, p < 0.01",
+  "T2": "K2 S8_RESID8 < S8_DISAG8 (unconditioned disagreement), p < 0.05",
+  "T3": "K2 S8_RESID8 < S8_COMP8 (same short/long composition, random within), p < 0.05",
+  "T4": "K2 solved(S8_RESID8) >= 0.98 x solved(S8_RAND8) (no harm)",
+  "T6": "K3 S8_RESID8 < S8_RAND8, p < 0.01 (replication at a second regime)",
+  "T5_prediction_expected_false": "K2 wrong(S8_RESID8) <= wrong(S8_RAND24): RGD-3's 'beats twice the labels'. Pilot says RAND24 wins here; registered as a falsification target, not gated."
+ },
+ "decision": "NATURAL_TRANSFER_SUPPORTED iff T1,T2,T3,T4,T6; PARTIAL iff T1; else NOT_SUPPORTED.",
+ "pilot_disclosure": "Pilots on non-sealed seeds 1..40 and 1+7919*i (i<40). Full family-A tasks (23 labelled checks) gave ~5 wrong accepts total: no headroom; the regime was changed to K=2/K=3 visible examples before freezing. Pilot K=2: RESID 2, RAND8 11, DISAG 14, RAND24 0, S8 45. COMP8 arm added after the first pilot; second pilot (K=3): RESID 8, RAND8 16, COMP8 25, DISAG 11, RAND24 4.",
+ "prediction": "T1,T2,T4,T6 pass; T3 uncertain (composition may carry part of the gain); T5 fails.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725090,
+  "randomness": "6d7609f0f90aff44d9b3c0f4a3c526f641477be48251539e47de61b0e66aa692"
+ },
+ "code_hashes": {
+  "cain/rgt1/run.py": "be85af290b9fc4e1e32c66b7b90de07bb1a32e75fe6a52e1965915b12abade41",
+  "cain/ho10_power/family_a.py": "2734115b48a4607e4fc158cd9c6eb07db1bb71908d1d4b1aa583b0c5477fca51",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e",
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300"
+ }
+}

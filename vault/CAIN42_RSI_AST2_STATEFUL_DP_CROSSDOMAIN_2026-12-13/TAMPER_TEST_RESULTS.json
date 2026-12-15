@@ -1,0 +1,37 @@
+{
+  "caught": 6,
+  "total": 6,
+  "all_caught": true,
+  "details": {
+    "1_flip_solved_flag": {
+      "caught": true,
+      "n_errors": 2,
+      "sample_error": "row 0: None AST marked solved/fp"
+    },
+    "2_corrupt_dag_ast": {
+      "caught": true,
+      "n_errors": 2,
+      "sample_error": "row 61 (f2_dag_longest_path/LGG_D_ZS): accepted AST fails visible replay"
+    },
+    "3_zero_ops_row": {
+      "caught": true,
+      "n_errors": 2,
+      "sample_error": "row 1: accepted AST with 0 ops"
+    },
+    "4_tamper_gov_receipt": {
+      "caught": true,
+      "n_errors": 3,
+      "sample_error": "gov receipt hash mismatch in s357624_S"
+    },
+    "5_forge_verdict": {
+      "caught": true,
+      "n_errors": 1,
+      "sample_error": "verdict mismatch: NOT_SUPPORTED != AGI_FORGED"
+    },
+    "6_corrupt_prereg_byte": {
+      "caught": true,
+      "n_errors": 2,
+      "sample_error": "prereg_sha256 mismatch in AST2_RESULTS.json"
+    }
+  }
+}

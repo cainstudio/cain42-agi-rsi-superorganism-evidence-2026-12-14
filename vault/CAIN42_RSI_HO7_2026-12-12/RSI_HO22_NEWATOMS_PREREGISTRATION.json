@@ -1,0 +1,47 @@
+{
+  "schema": "cain42.rsi_ho22.newatoms.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T15:08:57Z",
+  "hypothesis": "A predeclared run-length/stateful atom class raises solve by >=0.02 at <=1.10x ops with 0 FP.",
+  "atoms": [
+    "rle_lengths",
+    "rle_values",
+    "ewma_3",
+    "ewma_5",
+    "cusum_pos",
+    "cusum_neg"
+  ],
+  "arms": {
+    "ALL": 1000,
+    "ALL_NEW": 1300
+  },
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721903,
+    "randomness": "ca9b0583a576c6f597a6c1a5ed75b7e1c6dc6c1b2bbe362ac954c5ff32203fd9"
+  },
+  "seeds": [
+    5153361,
+    5111818,
+    5127005,
+    5139931,
+    5101447,
+    5189345,
+    5104950,
+    5185448,
+    5163163,
+    5172913,
+    5184368,
+    5152488,
+    5107472,
+    5143519,
+    5104627,
+    5110227
+  ],
+  "primary": {
+    "sesoi": 0.02,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

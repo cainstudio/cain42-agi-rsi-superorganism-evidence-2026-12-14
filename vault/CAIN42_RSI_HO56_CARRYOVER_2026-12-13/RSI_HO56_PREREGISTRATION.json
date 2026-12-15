@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.rsi_ho56.carryover.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-56-CARRYOVER",
+ "frozen_at": "2026-12-13T00:12:57Z",
+ "question": "Does a counterexample battery self-harvested on family B give the evaluator a head start on family A?",
+ "seeds": {
+  "B": [
+   57022883,
+   57065014,
+   57049004,
+   57012981,
+   57051791,
+   57036799,
+   57033803,
+   57044598,
+   57082178,
+   57031653,
+   57039273,
+   57047930,
+   57059817,
+   57029291,
+   57015553,
+   57019432
+  ],
+  "A": [
+   58087558,
+   58022660,
+   58031972,
+   58007028,
+   58032217,
+   58084669,
+   58042097,
+   58019290,
+   58059636,
+   58033888,
+   58022179,
+   58071739,
+   58033351,
+   58033756,
+   58089794,
+   58080958
+  ]
+ },
+ "budgets": {
+  "B": 51200,
+  "A": 3200
+ },
+ "arms_on_A": {
+  "BASE": "pool",
+  "EMPTY": "pool + A-harvest (starts empty)",
+  "CARRY": "pool + H_B + A-harvest",
+  "CARRY_RAND": "pool + |H_B| random B-distribution inputs + A-harvest"
+ },
+ "hypotheses": {
+  "C1": "first-half A: mean(CARRY-EMPTY) >= 0.05, task-bootstrap CI excl 0",
+  "C2": "first-half A: mean(CARRY-CARRY_RAND) > 0, task-bootstrap CI excl 0",
+  "C3": "full A stream: mean(CARRY-EMPTY) >= -0.02",
+  "C4": "mean ops(CARRY) <= 3.0 * mean ops(BASE)"
+ },
+ "decision": "CARRYOVER_SUPPORTED iff C1,C3,C4; CONTENT_SPECIFIC iff C2; else CARRYOVER_NOT_SUPPORTED (self-repair is family-local).",
+ "prediction": "Skeptical: B counterexamples are inputs that broke B-shaped wrong programs; A's wrong programs differ. I predict C1 FAILS (gain < 0.05) and the mechanism is family-local.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6722991,
+  "randomness": "827736a2cbb7a0a8466ca1949fcbcf36deb1d48398a7f5718eb720d11b116881"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho56_carryover.py": "e4516fafe5a8f46703e6231cd921a534c0bee20fd683044e5384002c81a528b0",
+  "cain/ho10_power/phase_ho55_fresh_transfer.py": "4e895e00b5712f77279de8a57ee8593a6d92b2797502637d2746b53e9686160c",
+  "cain/ho10_power/family_a.py": "2734115b48a4607e4fc158cd9c6eb07db1bb71908d1d4b1aa583b0c5477fca51",
+  "cain/ho10_power/phase_ho47_calibration_transfer.py": "c50dae59b2140ae85e6b4dfb458dca5625a5c7ff8ba4a384d250b655098acbb3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

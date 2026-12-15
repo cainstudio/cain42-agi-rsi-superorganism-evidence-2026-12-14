@@ -1,0 +1,427 @@
+{
+ "schema": "cain42.rsi_audit2.stats.v1",
+ "study_id": "RSI-AUDIT-2-TWO-REGIONS",
+ "pools": {
+  "cand_size": 127,
+  "cover_size": 730,
+  "cover_probes": [
+   193,
+   543,
+   393,
+   733
+  ],
+  "portfolio": "2 CAND + 2 COVER"
+ },
+ "held_info": {
+  "BAND_LEN_20_38": {
+   "size": 107,
+   "cand": 42,
+   "cover": 107,
+   "pred_cand4": 0.804078,
+   "pred_cover4": 0.470281
+  },
+  "HELD_MAG_20_38": {
+   "size": 65,
+   "cand": 0,
+   "cover": 65,
+   "pred_cand4": 0.0,
+   "pred_cover4": 0.31191
+  },
+  "HELD_HEAD_1_10": {
+   "size": 96,
+   "cand": 61,
+   "cover": 96,
+   "pred_cand4": 0.930262,
+   "pred_cover4": 0.431771
+  },
+  "HELD_SPARSE_MOD7_3": {
+   "size": 90,
+   "cand": 15,
+   "cover": 89,
+   "pred_cand4": 0.399028,
+   "pred_cover4": 0.406196
+  },
+  "HELD_TWO_20_25_60_65": {
+   "size": 72,
+   "cand": 12,
+   "cover": 72,
+   "pred_cand4": 0.331051,
+   "pred_cover4": 0.340492
+  }
+ },
+ "test_A": {
+  "DP4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.0667
+  },
+  "DP4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.0333
+  },
+  "CAND4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 4.6667
+  },
+  "CAND4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 4.6333
+  },
+  "COVER4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 4.6667
+  },
+  "COVER4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 4.6333
+  },
+  "PORT4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 4.6667
+  },
+  "PORT4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 4.6333
+  },
+  "EXT16": {
+   "detection": 0.919271,
+   "false": 0.080729,
+   "labels": 9.2286
+  },
+  "ORACLE1": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 0.6
+  }
+ },
+ "test_B": {
+  "DP4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 2.9333
+  },
+  "DP4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 2.8667
+  },
+  "CAND4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.7333
+  },
+  "CAND4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.6667
+  },
+  "COVER4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.7333
+  },
+  "COVER4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.6667
+  },
+  "PORT4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.7333
+  },
+  "PORT4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.6667
+  },
+  "EXT16": {
+   "detection": 0.959635,
+   "false": 0.040365,
+   "labels": 5.4858
+  },
+  "ORACLE1": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 0.8
+  }
+ },
+ "held_out": {
+  "BAND_LEN_20_38": {
+   "DP4A": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "DP4B": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "CAND4A": {
+    "detect": 0.786458,
+    "false": 0.213542,
+    "labels": 6.3333
+   },
+   "CAND4B": {
+    "detect": 0.786458,
+    "false": 0.213542,
+    "labels": 6.3333
+   },
+   "COVER4A": {
+    "detect": 0.4375,
+    "false": 0.5625,
+    "labels": 7.2969
+   },
+   "COVER4B": {
+    "detect": 0.4375,
+    "false": 0.5625,
+    "labels": 7.2969
+   },
+   "PORT4A": {
+    "detect": 0.6875,
+    "false": 0.3125,
+    "labels": 6.4167
+   },
+   "PORT4B": {
+    "detect": 0.6875,
+    "false": 0.3125,
+    "labels": 6.4167
+   },
+   "EXT16": {
+    "detect": 0.885417,
+    "false": 0.114583,
+    "labels": 7.4583
+   },
+   "ORACLE1": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 1.0
+   }
+  },
+  "HELD_MAG_20_38": {
+   "DP4A": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "DP4B": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "CAND4A": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 8.0
+   },
+   "CAND4B": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 8.0
+   },
+   "COVER4A": {
+    "detect": 0.208333,
+    "false": 0.791667,
+    "labels": 7.6875
+   },
+   "COVER4B": {
+    "detect": 0.208333,
+    "false": 0.791667,
+    "labels": 7.6875
+   },
+   "PORT4A": {
+    "detect": 0.182292,
+    "false": 0.817708,
+    "labels": 7.9167
+   },
+   "PORT4B": {
+    "detect": 0.182292,
+    "false": 0.817708,
+    "labels": 7.9167
+   },
+   "EXT16": {
+    "detect": 0.744792,
+    "false": 0.255208,
+    "labels": 9.5625
+   },
+   "ORACLE1": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 1.0
+   }
+  },
+  "HELD_HEAD_1_10": {
+   "DP4A": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "DP4B": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "CAND4A": {
+    "detect": 0.921875,
+    "false": 0.078125,
+    "labels": 5.9688
+   },
+   "CAND4B": {
+    "detect": 0.921875,
+    "false": 0.078125,
+    "labels": 5.9688
+   },
+   "COVER4A": {
+    "detect": 0.432292,
+    "false": 0.567708,
+    "labels": 7.3125
+   },
+   "COVER4B": {
+    "detect": 0.432292,
+    "false": 0.567708,
+    "labels": 7.3125
+   },
+   "PORT4A": {
+    "detect": 0.786458,
+    "false": 0.213542,
+    "labels": 6.0625
+   },
+   "PORT4B": {
+    "detect": 0.786458,
+    "false": 0.213542,
+    "labels": 6.0625
+   },
+   "EXT16": {
+    "detect": 0.869792,
+    "false": 0.130208,
+    "labels": 7.625
+   },
+   "ORACLE1": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 1.0
+   }
+  },
+  "HELD_SPARSE_MOD7_3": {
+   "DP4A": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 2.0
+   },
+   "DP4B": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 3.0
+   },
+   "CAND4A": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 2.0
+   },
+   "CAND4B": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 3.0
+   },
+   "COVER4A": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 2.0
+   },
+   "COVER4B": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 3.0
+   },
+   "PORT4A": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 2.0
+   },
+   "PORT4B": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 3.0
+   },
+   "EXT16": {
+    "detect": 0.859375,
+    "false": 0.140625,
+    "labels": 7.7448
+   },
+   "ORACLE1": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 1.0
+   }
+  },
+  "HELD_TWO_20_25_60_65": {
+   "DP4A": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "DP4B": {
+    "detect": 0.0,
+    "false": 1.0,
+    "labels": 4.0
+   },
+   "CAND4A": {
+    "detect": 0.3125,
+    "false": 0.6875,
+    "labels": 7.4896
+   },
+   "CAND4B": {
+    "detect": 0.3125,
+    "false": 0.6875,
+    "labels": 7.4896
+   },
+   "COVER4A": {
+    "detect": 0.3125,
+    "false": 0.6875,
+    "labels": 7.4375
+   },
+   "COVER4B": {
+    "detect": 0.3125,
+    "false": 0.6875,
+    "labels": 7.4375
+   },
+   "PORT4A": {
+    "detect": 0.364583,
+    "false": 0.635417,
+    "labels": 7.4583
+   },
+   "PORT4B": {
+    "detect": 0.364583,
+    "false": 0.635417,
+    "labels": 7.4583
+   },
+   "EXT16": {
+    "detect": 0.770833,
+    "false": 0.229167,
+    "labels": 9.1354
+   },
+   "ORACLE1": {
+    "detect": 1.0,
+    "false": 0.0,
+    "labels": 1.0
+   }
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "H5": true,
+  "H6": true,
+  "H7": true
+ }
+}

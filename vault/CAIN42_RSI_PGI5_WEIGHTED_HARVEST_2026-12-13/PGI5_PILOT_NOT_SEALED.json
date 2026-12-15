@@ -1,0 +1,159 @@
+{
+ "status": "PILOT_NOT_SEALED",
+ "seeds": {
+  "SI": [
+   65100000,
+   65200000
+  ],
+  "LB": [
+   65300000,
+   65400000
+  ]
+ },
+ "n_train": 60,
+ "n_test": 120,
+ "summary": {
+  "SI": {
+   "rej": {
+    "SHORT": 0.0,
+    "RAND": 0.7913,
+    "MID": 0.8971,
+    "LONG": 0.2553,
+    "U": 0.8939,
+    "W": 0.8762,
+    "U16": 0.8781,
+    "W16": 0.8817
+   },
+   "long_frac": {
+    "SHORT": 0.0,
+    "RAND": 0.332,
+    "MID": 0.0,
+    "LONG": 1.0,
+    "U": 0.067,
+    "W": 0.068,
+    "U16": 0.128,
+    "W16": 0.158
+   },
+   "pairs": {
+    "W_vs_U": [
+     34,
+     46,
+     0.9271822727985086
+    ],
+    "W_vs_RAND": [
+     74,
+     15,
+     7.671030316395892e-11
+    ],
+    "W16_vs_U16": [
+     40,
+     37,
+     0.40994645187452433
+    ],
+    "W_vs_LONG": [
+     101,
+     8,
+     6.345604065900308e-22
+    ],
+    "W_vs_MID": [
+     26,
+     52,
+     0.9989844298129187
+    ]
+   },
+   "harvest": {
+    "wrong_accepts": 34,
+    "cex_inputs": 657,
+    "pooled_bands": {
+     "short": 0.0197869101978691,
+     "mid": 0.9162861491628614,
+     "long": 0.0639269406392694,
+     "n": 657
+    }
+   },
+   "mean_near_n": 160.9,
+   "replay": {
+    "SHORT": 58,
+    "RAND": 19,
+    "MID": 22,
+    "LONG": 65,
+    "U": 21,
+    "W": 22,
+    "U16": 22,
+    "W16": 23
+   }
+  },
+  "LB": {
+   "rej": {
+    "SHORT": 0.0,
+    "RAND": 0.2506,
+    "MID": 0.0,
+    "LONG": 0.5519,
+    "U": 0.5715,
+    "W": 0.6106,
+    "U16": 0.6258,
+    "W16": 0.6381
+   },
+   "long_frac": {
+    "SHORT": 0.0,
+    "RAND": 0.33,
+    "MID": 0.0,
+    "LONG": 1.0,
+    "U": 0.854,
+    "W": 0.926,
+    "U16": 1.0,
+    "W16": 1.0
+   },
+   "pairs": {
+    "W_vs_U": [
+     55,
+     38,
+     0.04828259864885232
+    ],
+    "W_vs_RAND": [
+     103,
+     6,
+     3.308949198418555e-24
+    ],
+    "W16_vs_U16": [
+     45,
+     43,
+     0.45759325242143845
+    ],
+    "W_vs_LONG": [
+     58,
+     40,
+     0.04270529455640217
+    ],
+    "W_vs_MID": [
+     119,
+     0,
+     1.504632769052528e-36
+    ]
+   },
+   "harvest": {
+    "wrong_accepts": 29,
+    "cex_inputs": 69,
+    "pooled_bands": {
+     "short": 0.07246376811594203,
+     "mid": 0.07246376811594203,
+     "long": 0.855072463768116,
+     "n": 69
+    }
+   },
+   "mean_near_n": 77.9,
+   "replay": {
+    "SHORT": 64,
+    "RAND": 59,
+    "MID": 66,
+    "LONG": 62,
+    "U": 56,
+    "W": 58,
+    "U16": 59,
+    "W16": 62
+   }
+  }
+ },
+ "flags_all_true": true,
+ "note": "Pilot passed all hypotheses; LB W>U was marginal (55/38, Holm p~0.048); SI W cost 1.8 points vs U, inside the 2-point no-harm margin. Arms, thresholds and decision were written before the pilot and NOT changed."
+}

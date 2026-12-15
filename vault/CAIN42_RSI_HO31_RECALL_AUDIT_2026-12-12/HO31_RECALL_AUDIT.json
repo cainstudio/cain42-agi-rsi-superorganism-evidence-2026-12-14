@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.rsi_ho31.recall_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "note": "Read-only audit of HO-31 raw rows; does not change the frozen verdict.",
+ "n_tasks": 48,
+ "recall_defects_P4": [
+  {
+   "seed": 26041267,
+   "idx": 3,
+   "true_atom": [
+    "diff",
+    "abs",
+    "cummax",
+    "reverse"
+   ],
+   "reducer": "distinct",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26025246,
+   "idx": 1,
+   "true_atom": [
+    "cummax",
+    "abs",
+    "cummin",
+    "prefix_sum"
+   ],
+   "reducer": "longest_const_run",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26076441,
+   "idx": 4,
+   "true_atom": [
+    "diff",
+    "abs",
+    "reverse",
+    "rle"
+   ],
+   "reducer": "longest_const_run",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26004533,
+   "idx": 1,
+   "true_atom": [
+    "sign",
+    "prefix_sum",
+    "sort",
+    "cummin"
+   ],
+   "reducer": "sum",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26082424,
+   "idx": 2,
+   "true_atom": [
+    "cummin",
+    "diff",
+    "cummin",
+    "reverse"
+   ],
+   "reducer": "sum",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26003984,
+   "idx": 3,
+   "true_atom": [
+    "diff",
+    "cummax",
+    "reverse",
+    "abs"
+   ],
+   "reducer": "longest_pos_run",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26003984,
+   "idx": 4,
+   "true_atom": [
+    "cummax",
+    "abs",
+    "rle",
+    "cummin"
+   ],
+   "reducer": "distinct",
+   "had_false_accept_OLD": false
+  },
+  {
+   "seed": 26003984,
+   "idx": 5,
+   "true_atom": [
+    "cummin",
+    "prefix_sum",
+    "prefix_sum",
+    "reverse"
+   ],
+   "reducer": "sum",
+   "had_false_accept_OLD": false
+  }
+ ],
+ "n_recall_defects_P4": 8,
+ "recall_defect_rate_P4": 0.166667,
+ "false_accept_tasks_OLD": [
+  [
+   26004533,
+   0
+  ],
+  [
+   26045745,
+   1
+  ],
+  [
+   26045745,
+   5
+  ],
+  [
+   26082424,
+   3
+  ]
+ ],
+ "false_accepts_on_recall_defect": [],
+ "false_accepts_on_valid": [
+  [
+   26004533,
+   0
+  ],
+  [
+   26045745,
+   1
+  ],
+  [
+   26045745,
+   5
+  ],
+  [
+   26082424,
+   3
+  ]
+ ],
+ "gap_reestimate": {
+  "OLD": {
+   "800": {
+    "gap_all": 0.0,
+    "gap_valid_only": 0.0,
+    "reported_all": 0.0625,
+    "true_all": 0.0625,
+    "reported_valid": 0.075,
+    "true_valid": 0.075
+   },
+   "3200": {
+    "gap_all": 0.041667,
+    "gap_valid_only": 0.05,
+    "reported_all": 0.1875,
+    "true_all": 0.145833,
+    "reported_valid": 0.225,
+    "true_valid": 0.175
+   },
+   "12800": {
+    "gap_all": 0.041667,
+    "gap_valid_only": 0.05,
+    "reported_all": 0.5,
+    "true_all": 0.458333,
+    "reported_valid": 0.6,
+    "true_valid": 0.55
+   },
+   "51200": {
+    "gap_all": 0.083333,
+    "gap_valid_only": 0.1,
+    "reported_all": 0.833333,
+    "true_all": 0.75,
+    "reported_valid": 1.0,
+    "true_valid": 0.9
+   }
+  },
+  "UNION_BATTERY": {
+   "800": {
+    "gap_all": 0.0,
+    "gap_valid_only": 0.0,
+    "reported_all": 0.041667,
+    "true_all": 0.041667,
+    "reported_valid": 0.05,
+    "true_valid": 0.05
+   },
+   "3200": {
+    "gap_all": 0.0,
+    "gap_valid_only": 0.0,
+    "reported_all": 0.145833,
+    "true_all": 0.145833,
+    "reported_valid": 0.175,
+    "true_valid": 0.175
+   },
+   "12800": {
+    "gap_all": 0.0,
+    "gap_valid_only": 0.0,
+    "reported_all": 0.5,
+    "true_all": 0.5,
+    "reported_valid": 0.6,
+    "true_valid": 0.6
+   },
+   "51200": {
+    "gap_all": 0.0,
+    "gap_valid_only": 0.0,
+    "reported_all": 0.833333,
+    "true_all": 0.833333,
+    "reported_valid": 1.0,
+    "true_valid": 1.0
+   }
+  }
+ },
+ "finding": {
+  "gap_is_contaminated_by_recall_defects": false,
+  "share_of_false_accept_tasks_that_are_recall_defects": 0.0
+ }
+}

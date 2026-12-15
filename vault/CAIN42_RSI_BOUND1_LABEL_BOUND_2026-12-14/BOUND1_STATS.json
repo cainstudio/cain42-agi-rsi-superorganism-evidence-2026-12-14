@@ -1,0 +1,208 @@
+{
+ "schema": "cain42.rsi_bound1.stats.v1",
+ "study_id": "RSI-BOUND-1-BELIEF-STATE-COVER",
+ "dp_curve_A": [
+  0.0,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "dp_curve_B": [
+  0.0,
+  0.6,
+  0.666667,
+  0.733333,
+  0.8
+ ],
+ "nonempty_mass_A": 0.6,
+ "nonempty_mass_B": 0.8,
+ "test_A": {
+  "BASE": {
+   "detection": 0.0,
+   "false": 1.0,
+   "labels": 0.0,
+   "ops": 230.0,
+   "detection_per_label": 0.0
+  },
+  "EXT8": {
+   "detection": 0.794271,
+   "false": 0.205729,
+   "labels": 5.3,
+   "ops": 408.05,
+   "detection_per_label": 0.149862
+  },
+  "EXT16": {
+   "detection": 0.920139,
+   "false": 0.079861,
+   "labels": 9.2531,
+   "ops": 469.61,
+   "detection_per_label": 0.099441
+  },
+  "SEQ8T25": {
+   "detection": 0.721354,
+   "false": 0.278646,
+   "labels": 4.1948,
+   "ops": 383.03,
+   "detection_per_label": 0.171964
+  },
+  "DP4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.0667,
+   "ops": 449.2,
+   "detection_per_label": 0.326087
+  },
+  "DP4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.0333,
+   "ops": 448.0,
+   "detection_per_label": 0.32967
+  },
+  "ORACLE_POLICY": {
+   "detection": 0.926215,
+   "false": 0.073785,
+   "labels": 2.5807,
+   "ops": 449.98,
+   "detection_per_label": 0.358898
+  },
+  "ADAPT_RIVAL": {
+   "detection": 0.5,
+   "false": 0.5,
+   "labels": 1.0,
+   "ops": 323.8,
+   "detection_per_label": 0.5
+  },
+  "ORACLE1": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 0.6,
+   "ops": 414.8,
+   "detection_per_label": 1.666667
+  }
+ },
+ "test_B": {
+  "BASE": {
+   "detection": 0.0,
+   "false": 1.0,
+   "labels": 0.0,
+   "ops": 230.0,
+   "detection_per_label": 0.0
+  },
+  "EXT8": {
+   "detection": 0.897135,
+   "false": 0.102865,
+   "labels": 3.4,
+   "ops": 470.83,
+   "detection_per_label": 0.263863
+  },
+  "EXT16": {
+   "detection": 0.96007,
+   "false": 0.039931,
+   "labels": 5.5021,
+   "ops": 510.81,
+   "detection_per_label": 0.174492
+  },
+  "SEQ8T25": {
+   "detection": 0.860677,
+   "false": 0.139323,
+   "labels": 2.7965,
+   "ops": 454.42,
+   "detection_per_label": 0.307766
+  },
+  "DP4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 2.9333,
+   "ops": 526.0,
+   "detection_per_label": 0.340909
+  },
+  "DP4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 2.8667,
+   "ops": 523.6,
+   "detection_per_label": 0.348837
+  },
+  "ORACLE_POLICY": {
+   "detection": 0.963108,
+   "false": 0.036892,
+   "labels": 2.1205,
+   "ops": 499.85,
+   "detection_per_label": 0.454193
+  },
+  "ADAPT_RIVAL": {
+   "detection": 0.75,
+   "false": 0.25,
+   "labels": 1.0,
+   "ops": 415.6,
+   "detection_per_label": 0.75
+  },
+  "ORACLE1": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 0.8,
+   "ops": 476.4,
+   "detection_per_label": 1.25
+  }
+ },
+ "held_out": {
+  "name": "BAND_LEN_20_38",
+  "BASE": {
+   "detect": 0.0,
+   "false": 1.0,
+   "labels": 0.0
+  },
+  "EXT8": {
+   "detect": 0.677083,
+   "false": 0.322917,
+   "labels": 5.6719
+  },
+  "EXT16": {
+   "detect": 0.885417,
+   "false": 0.114583,
+   "labels": 7.5781
+  },
+  "SEQ8T25": {
+   "detect": 0.619792,
+   "false": 0.380208,
+   "labels": 4.4688
+  },
+  "DP4A": {
+   "detect": 0.0,
+   "false": 1.0,
+   "labels": 4.0
+  },
+  "DP4B": {
+   "detect": 0.0,
+   "false": 1.0,
+   "labels": 4.0
+  },
+  "ORACLE_POLICY": {
+   "detect": 0.927083,
+   "false": 0.072917,
+   "labels": 6.1562
+  },
+  "ADAPT_RIVAL": {
+   "detect": 0.0,
+   "false": 1.0,
+   "labels": 1.0
+  },
+  "ORACLE1": {
+   "detect": 1.0,
+   "false": 0.0,
+   "labels": 1.0
+  }
+ },
+ "unique_patterns": 32,
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true,
+  "H6": false,
+  "H7": true
+ }
+}

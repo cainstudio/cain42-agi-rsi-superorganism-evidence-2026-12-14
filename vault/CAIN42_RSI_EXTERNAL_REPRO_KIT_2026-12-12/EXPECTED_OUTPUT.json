@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.external_repro.active_probe.v1",
+ "implementation": "reduced independent reimplementation (12 atoms; stdlib only)",
+ "trials": 300,
+ "success": {
+  "passive@1": 0.393333,
+  "active@1": 0.723333,
+  "passive@2": 0.796667,
+  "active@2": 1.0,
+  "passive@3": 0.94,
+  "active@3": 1.0
+ },
+ "claim": {
+  "active_minus_passive_at_1": 0.33,
+  "active_at_2": 1.0,
+  "passive_at_2": 0.796667
+ },
+ "checks": {
+  "active_minus_passive_at_1_ge_0.20": true,
+  "active_at_2_ge_0.95": true,
+  "passive_at_2_le_0.90": true
+ },
+ "passed": true,
+ "note": "Local execution is internal validation, not external replication."
+}

@@ -1,0 +1,219 @@
+{
+  "schema": "cain42.rsi_ho38.hier.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "54ad912c61ff824db1f8c36e9d69762914293f8e99de73f328dc28e360a7af8f",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 8,
+  "arch": {
+    "solve": 0.833333,
+    "ops": 21310.9,
+    "fp": 0
+  },
+  "per_task": {
+    "pos_minus_neg": 0.0,
+    "zero_count": 1.0,
+    "sum_pos_minus_neg": 1.0,
+    "mean_pos": 1.0,
+    "pos_over_zero_plus1": 1.0,
+    "abs_mean": 1.0
+  },
+  "programs": {
+    "pos_minus_neg": [],
+    "zero_count": [
+      "h:1*n_zero"
+    ],
+    "sum_pos_minus_neg": [
+      "el2:last(prefix_sum)",
+      "el2:sum(id)"
+    ],
+    "mean_pos": [
+      "h:1*sum_pos//n_pos"
+    ],
+    "pos_over_zero_plus1": [
+      "h:1*n_pos//(n_zero+1)"
+    ],
+    "abs_mean": [
+      "h:1*sum_abs//len"
+    ]
+  },
+  "verdict": "HIER_SELECTION_PARTIAL",
+  "raw_rows": [
+    {
+      "seed": 7469841,
+      "solve": 0.833333,
+      "ops": 21324,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7421751,
+      "solve": 0.833333,
+      "ops": 21321,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7460700,
+      "solve": 0.833333,
+      "ops": 21280,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:sum(id)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7408059,
+      "solve": 0.833333,
+      "ops": 21324,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7437457,
+      "solve": 0.833333,
+      "ops": 21325,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7465456,
+      "solve": 0.833333,
+      "ops": 21327,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7457312,
+      "solve": 0.833333,
+      "ops": 21280,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:sum(id)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7419222,
+      "solve": 0.833333,
+      "ops": 21306,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 1,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "h:1*n_zero",
+        "sum_pos_minus_neg": "el2:sum(id)",
+        "mean_pos": "h:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": "h:1*n_pos//(n_zero+1)",
+        "abs_mean": "h:1*sum_abs//len"
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+ "schema": "cain42.rsi_ho25.bayes.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-25-BAYES-NOISE",
+ "frozen_at": "2026-12-12T15:05:53Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721897,
+  "randomness": "7f6bcffb261d026d9b4b4d55aafa84007998fac0ad1db51e0f334b5e56eaf6d8"
+ },
+ "seed_indices": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "k_true_schedule": [
+  1,
+  2,
+  3,
+  1,
+  2,
+  3,
+  1,
+  2,
+  3,
+  1
+ ],
+ "hidden": [
+  [
+   "(prefix_sum)o(prefix_sum_o_diff)",
+   "sum"
+  ],
+  [
+   "(abs)o(diff_o_prefix_sum)",
+   "last"
+  ],
+  [
+   "(rle_o_cummax)o(diff_o_cummin)",
+   "sum"
+  ],
+  [
+   "(sign)o(cummin_o_rle)",
+   "sum"
+  ],
+  [
+   "(diff_o_diff)o(sign_o_diff)",
+   "sum"
+  ],
+  [
+   "(diff_o_diff)o(sort_o_abs)",
+   "sum"
+  ],
+  [
+   "(sign_o_rle)o(diff_o_abs)",
+   "sum"
+  ],
+  [
+   "(abs_o_cummax)o(sign)",
+   "last"
+  ]
+ ],
+ "hypotheses_n": 132,
+ "noise_levels": [
+  1,
+  2,
+  3
+ ],
+ "pool_n": 120,
+ "budget": 60,
+ "design": "joint posterior over (atom,reducer) x noise level; JOINT averages over k, PLUGIN uses marginal-MAP k, TRUEK uses the true k; cost-aware entropy selection; passive uses the joint posterior but random order",
+ "hypotheses": {
+  "H1_accuracy": "JOINT success >=0.70",
+  "H2_cost": "JOINT mean cost <=0.85 x PASSIVE",
+  "H3_averaging": "JOINT success >= TRUEK - 0.05",
+  "H4_plugin": "JOINT success >= PLUGIN - 0.02"
+ },
+ "primary_endpoints": [
+  "H1_accuracy",
+  "H2_gain",
+  "H3_cost",
+  "H4_averaging"
+ ],
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=9"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho25.py": "5894f33a043e3b88d06ecbc03ba9e7289d7d1d1bdb33da19621507aca981cef8"
+ }
+}

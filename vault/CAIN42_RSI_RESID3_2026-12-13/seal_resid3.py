@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+import hashlib, json, pathlib, subprocess, time
+HERE=pathlib.Path(__file__).resolve().parent
+KEY=pathlib.Path('/root/.cain-meta-evo-ed25519.pem')
+STATUS='AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED'
+def sha(p): return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+def merkle(hs):
+    lv=[hashlib.sha256(b'\x00'+bytes.fromhex(h)).digest() for h in hs]
+    while len(lv)>1: lv=[hashlib.sha256(b'\x01'+lv[i]+lv[i+1]).digest() if i+1<len(lv) else lv[i] for i in range(0,len(lv),2)]
+    return lv[0].hex()
+EXCLUDE={'MERKLE_MANIFEST.json','MERKLE_MANIFEST.json.sig','SHA256SUMS.txt','PUBLICATION_LOG.json','SIGNING_PUBLIC_KEY.pem'}
+files=[p for p in sorted(HERE.rglob('*')) if p.is_file() and p.name not in EXCLUDE]
+rel=[str(p.relative_to(HERE)) for p in files]
+entries=[{'path':r,'bytes':(HERE/r).stat().st_size,'sha256':sha(HERE/r)} for r in rel]
+root=merkle([e['sha256'] for e in entries]); now=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())
+pub=subprocess.run(['openssl','pkey','-in',str(KEY),'-pubout'],capture_output=True,text=True,check=True).stdout
+(HERE/'SIGNING_PUBLIC_KEY.pem').write_text(pub)
+man={'schema':'cain42.rfc6962_merkle_manifest.v1','generated_at':now,'organization':'FIRME AI CORPORATION','status_line':STATUS,'study_dir':HERE.name,'file_count':len(entries),'merkle_root':root,'key_disclosure':'Internal FIRME AI CORPORATION Ed25519 key. NOT an external CA signature and NOT a statement of scientific truth.','files':entries}
+mp=HERE/'MERKLE_MANIFEST.json'; mp.write_text(json.dumps(man,indent=1)+'\n'); sig=HERE/'MERKLE_MANIFEST.json.sig'
+subprocess.run(['openssl','pkeyutl','-sign','-rawin','-inkey',str(KEY),'-in',str(mp),'-out',str(sig)],check=True)
+v=subprocess.run(['openssl','pkeyutl','-verify','-pubin','-inkey',str(HERE/'SIGNING_PUBLIC_KEY.pem'),'-rawin','-in',str(mp),'-sigfile',str(sig)],capture_output=True,text=True)
+ok=v.returncode==0 and 'Signature Verified Successfully' in (v.stdout+v.stderr)
+if not ok: raise SystemExit('signature verification failed')
+log={'schema':'cain42.publication_log.v1','generated_at':now,'status_line':STATUS,'directory':HERE.name,'sealed_files':len(entries),'merkle_root':root,'signature_verified_locally':ok,'prereg_payload_sha256':'21fb6d3adf76d61403dc301c9f7b9aec9ea647c0aaa4164e2ee2dcbca28dd007','rfc3161':{'verified':True,'tsa':'https://timestamp.sectigo.com','caveat':'timestamp obtained after the confirmatory run; prereg file was written before the run but the external clock does not prove ordering'},'external_replications':0,'external_review':'NOT OBTAINED','verdict':'H1_FAIL_H2_PASS_BOUNDED','note':'H1 static-best-arm ceiling not defeated; H2 structural audit detects 36/40 adversarial mismatches at 10.2% FRR. H3-H5 NOT TESTED; H6/H7 predecessor-partial. No AGI/RSI upgrade.'}
+(HERE/'PUBLICATION_LOG.json').write_text(json.dumps(log,indent=1)+'\n')
+allf=[p for p in sorted(HERE.rglob('*')) if p.is_file() and p.name!='SHA256SUMS.txt']
+(HERE/'SHA256SUMS.txt').write_text(''.join(f"{sha(p)}  {p.relative_to(HERE)}\n" for p in allf))
+print('sealed',len(entries),'merkle',root[:16],'sig',ok)

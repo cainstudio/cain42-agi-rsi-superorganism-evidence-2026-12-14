@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.resid7.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-RESID-7-BUDGET3",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-14T02:06:51Z",
+ "parent": "RSI-RESID-6 (68160e44e)",
+ "code_sha256": "1bcfb0bb01f8df09754e87dc8212c9f41fd7565a4255c0708b47528e0240c72a",
+ "scope": "Budgeted depth-3: cap the failure-triggered P2-triple search at 1.2x the static spend. Static arm unchanged. Generic beam control at the same cap. 34-step, 8-phase stream.",
+ "dev_seeds": [
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32
+ ],
+ "confirm_seeds": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "primary_endpoint": "mean paired solve-rate delta (BUDGET3 - STATIC) over confirm seeds",
+ "hypotheses": [
+  {
+   "id": "H1_capability",
+   "rule": "delta >= 0.05 AND exact paired sign test p < 0.05",
+   "expected": "PASS"
+  },
+  {
+   "id": "H2_cost",
+   "rule": "mean ops(BUDGET3)/mean ops(STATIC) <= 1.5",
+   "expected": "PASS"
+  },
+  {
+   "id": "H3_efficiency",
+   "rule": "mean efficiency(BUDGET3) - mean efficiency(STATIC) >= 0",
+   "expected": "PASS"
+  },
+  {
+   "id": "H4_specificity",
+   "rule": "all solve gains in P4/P5 AND clean-phase (P1,P3,P6,P8) delta >= 0",
+   "expected": "PASS"
+  },
+  {
+   "id": "H5_structure_control",
+   "rule": "BEAM solve <= BUDGET3 solve - 0.05 at the same cap",
+   "expected": "PASS"
+  }
+ ],
+ "statistics": {
+  "test": "exact two-sided sign test on paired per-seed deltas for H1 and H3",
+  "correction": "Holm across H1 and H3 (the two sampling tests); H2/H4/H5 are deterministic rules",
+  "alpha": 0.05
+ },
+ "stopping_rule": "fixed 16 confirm seeds; no early stop; no seed exclusion",
+ "compute_cap_charged_ops": 200000000,
+ "efficiency_convention": "solve - 0.08 * (ops_per_step / 10000)",
+ "known_limitations": [
+  "constructed algebraic microcosm",
+  "no compositional memory",
+  "ops are evaluation counts",
+  "deterministic effect",
+  "no external replication"
+ ],
+ "external_replications": 0,
+ "model_calls": 0
+}

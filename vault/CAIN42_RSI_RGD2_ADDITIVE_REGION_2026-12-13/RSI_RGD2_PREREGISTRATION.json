@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.rsi_rgd2.additive_region.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-RGD-2-ADDITIVE-REGION",
+ "frozen_at": "2026-12-13T17:05:35Z",
+ "question": "Does adding 8 learned-region probes to the deployed 8-probe short battery reduce REAL wrong accepts vs 8 random probes and vs 16 short probes, in hidden mid, long and mixed regimes, at equal total probe count?",
+ "motivation": "RGD-1 (79ee30bce): REGION alone learned the band but did not cut replay wrong accepts vs RAND in MIDBAND because it dropped the short probes.",
+ "design": {
+  "arms": [
+   "SHORT16",
+   "S8_RAND8",
+   "S8_REGION8",
+   "S8_NOPRUNE8",
+   "S8_BAND8",
+   "MID16",
+   "LONG16"
+  ],
+  "regimes": [
+   "MIDBAND",
+   "LONGBAND",
+   "MIXED"
+  ],
+  "n_train": 8,
+  "n_test": 200,
+  "search_orders_per_task": 4,
+  "learner": "RGD-1 residual learner, unchanged",
+  "MIXED": "half MIDBAND, half LONGBAND tasks; learner trains on the mix"
+ },
+ "seed_bases": {
+  "MIDBAND": {
+   "train": 214737681,
+   "test": 215855775
+  },
+  "LONGBAND": {
+   "train": 205492323,
+   "test": 211955196
+  },
+  "MIXED": {
+   "train": 205546067,
+   "test": 237052143
+  }
+ },
+ "primary_endpoint": "per-task wrong accepts over 4 search orders (0-4); exact one-sided sign test",
+ "hypotheses": {
+  "GATE": "SHORT16 wrong >= 50 in every regime",
+  "A1": "S8_REGION8 < S8_RAND8 in MIDBAND and LONGBAND, p < 0.05 each",
+  "A2": "S8_REGION8 < SHORT16 in all three regimes, p < 0.05 each",
+  "A3": "S8_REGION8 < S8_RAND8 in MIXED, p < 0.05"
+ },
+ "decision": "ADDITIVE_REGION_SUPPORTED iff GATE, A1, A2, A3; HEADROOM_FAILED if not GATE; PARTIAL if A1 or A2; NOT_SUPPORTED otherwise.",
+ "secondary": [
+  "S8_NOPRUNE8 vs S8_REGION8 (does pruning over-commit in MIXED?)",
+  "S8_BAND8 (told per-task band) vs S8_REGION8",
+  "near-miss rejection"
+ ],
+ "prediction": "A2 passes everywhere (half short + region beats all-short). A1 passes in LONGBAND; in MIDBAND RAND8 already lands ~1/3 mid so A1 is likely but closer. A3 uncertain: pruning may commit to one band in MIXED, where NOPRUNE may do better.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725017,
+  "randomness": "f4a28fd24bda6228380665ead8d249769c0f6fba62cb3f393453db4ae9e05b11"
+ },
+ "code_hashes": {
+  "cain/rgd2/run.py": "031e8c45200cb6197d00fe4ff13604e603bf4fe11b53bdd2d95837f3f9a545f0",
+  "cain/rgd1/run.py": "5f0e0a817962823611cb9b1d4cd56e2a7c0de85571a5758049e9f912846c73d1",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3"
+ }
+}

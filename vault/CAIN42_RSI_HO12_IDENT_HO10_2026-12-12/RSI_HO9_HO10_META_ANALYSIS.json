@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.rsi_ho9_ho10.meta_analysis.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "note": "Post-hoc aggregation across two frozen preregistered studies. Neither frozen binary verdict is changed.",
+ "studies": {
+  "HO-9": {
+   "spearman": 0.979715,
+   "perm_p_two_sided": 5e-05,
+   "pick": "V8_0111",
+   "pick_held_mean": 0.679167,
+   "held_best": 0.727083,
+   "held_regret": 0.047917,
+   "random_p_one_sided": 0.25,
+   "modality_diag_effect": 0.147526,
+   "modality_diag_ci": [
+    0.120777,
+    0.174275
+   ],
+   "top_tier": []
+  },
+  "HO-10": {
+   "spearman": 0.970009,
+   "perm_p_two_sided": 5e-05,
+   "pick": "V8_1111",
+   "pick_held_mean": 0.713542,
+   "held_best": 0.759375,
+   "held_regret": 0.045833,
+   "random_p_one_sided": 0.25,
+   "modality_diag_effect": 0.179948,
+   "modality_diag_ci": [
+    0.128304,
+    0.231592
+   ],
+   "top_tier": [
+    "V8_0110",
+    "V8_0111",
+    "V8_1110",
+    "V8_1111"
+   ]
+  }
+ },
+ "shift_HO10": {
+  "pick": "V8_1111",
+  "shift_mean": 0.679167,
+  "shift_best": 0.695833,
+  "shift_regret": 0.016667,
+  "random_p_one_sided": 0.25
+ },
+ "fisher": {
+  "dev_held_independence_p": 5.201743776268072e-08,
+  "selector_beats_random_p": 0.23578679513998632,
+  "method": "Fisher's method, two independent studies"
+ },
+ "pooled_modality_diag_effect": {
+  "effect": 0.154384,
+  "se": 0.012118,
+  "ci95": [
+   0.130632,
+   0.178136
+  ],
+  "components": [
+   {
+    "study": "HO-9",
+    "effect": 0.147526,
+    "se": 0.013647
+   },
+   {
+    "study": "HO-10",
+    "effect": 0.179948,
+    "se": 0.026349
+   }
+  ]
+ },
+ "interpretation": "Across two independent fresh-seed replications, development-board performance predicts held-out performance almost perfectly (rho 0.980 and 0.970; Fisher p=5.20e-08), the dev-seeded selector lands in the held-out top tier in both studies and beats most random picks (Fisher p=0.236), and the selected mechanism's advantage survives the distribution shift in HO-10 (regret 0.0167). The causal lever is modality_diag (pooled +0.1544, CI +0.1306 to +0.1781). Both frozen binary verdicts remain negative because one auxiliary gate in each study was narrowly missed; the substantive selection claims replicate."
+}

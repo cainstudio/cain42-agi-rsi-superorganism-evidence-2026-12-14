@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.rsi_ho21.active.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-21-ACTIVE-PROBING",
+ "frozen_at": "2026-12-12T09:14:48Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721195,
+  "randomness": "b4f88aedc85bdbf1b81bb2bfb5472d5a983c7ce014227ea7448229afeaa661a5"
+ },
+ "seeds": [
+  4205394,
+  4223538,
+  4259722,
+  4208399,
+  4266536,
+  4231182,
+  4276224,
+  4226641,
+  4233612,
+  4286098,
+  4278811,
+  4269524
+ ],
+ "hidden": [
+  "(abs_o_sort)o(rle_o_sign)",
+  "(abs_o_prefix_sum)o(diff_o_sign)",
+  "(sign_o_prefix_sum)o(rle_o_abs)",
+  "(rle_o_cummax)o(diff_o_cummin)",
+  "(cummax_o_prefix_sum)o(cummin)",
+  "(rle_o_prefix_sum)o(abs_o_cummax)",
+  "(diff_o_abs)o(prefix_sum_o_cummin)",
+  "(prefix_sum_o_sort)o(cummax_o_rle)"
+ ],
+ "candidate_size": 103,
+ "pool_size": 200,
+ "cap": 20,
+ "K1": 5,
+ "K2": 10,
+ "design": "observe sum(atom(x)); hidden atoms are separable under the probe pool (calibrated at seed 0); modes share the query budget",
+ "hypotheses": {
+  "H1_accuracy5": "ACTIVE success at K=5 >=0.95",
+  "H2_efficiency": "ACTIVE mean queries <=0.75 x PASSIVE mean queries",
+  "H3_non_inferior10": "ACTIVE success at K=10 >= PASSIVE - 0.05",
+  "H4_vs_random": "ACTIVE mean queries <=0.85 x RANDOM mean queries"
+ },
+ "primary_endpoints": [
+  "H1_accuracy5",
+  "H2_efficiency",
+  "H3_non_inferior10",
+  "H4_vs_random"
+ ],
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=11"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho21.py": "1081085e496c237317534568b64388da308bf6c20a90a12dd42f81f5119ef4eb"
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "schema": "cain42.rsi_inv2.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-INV-2-TEMPLATE-INDUCTION",
+ "frozen_at": "2026-12-13T15:29:03Z",
+ "question": "Can the system infer the missing primitive family from failing-task evidence, then fit and transfer it?",
+ "families": [
+  "GATED_SCALE",
+  "GATED_NEG",
+  "GATED_SHIFT",
+  "PLAIN_SCALE"
+ ],
+ "dev": {
+  "schema": "cain42.rsi_inv2.dev.v1",
+  "rows": [
+   {
+    "true": "GATED_SCALE",
+    "selected": "GATED_SCALE",
+    "params": [
+     "GATED_SCALE",
+     10,
+     2
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "GATED_SCALE",
+    "selected": "GATED_SCALE",
+    "params": [
+     "GATED_SCALE",
+     10,
+     2
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "GATED_NEG",
+    "selected": "GATED_NEG",
+    "params": [
+     "GATED_NEG",
+     10,
+     -1
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "GATED_NEG",
+    "selected": "GATED_NEG",
+    "params": [
+     "GATED_NEG",
+     10,
+     -1
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "GATED_SHIFT",
+    "selected": "GATED_SHIFT",
+    "params": [
+     "GATED_SHIFT",
+     10,
+     3
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "GATED_SHIFT",
+    "selected": "GATED_SHIFT",
+    "params": [
+     "GATED_SHIFT",
+     10,
+     3
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "PLAIN_SCALE",
+    "selected": "PLAIN_SCALE",
+    "params": [
+     "PLAIN_SCALE",
+     0,
+     2
+    ],
+    "correct": true,
+    "solved_hidden": true
+   },
+   {
+    "true": "PLAIN_SCALE",
+    "selected": "PLAIN_SCALE",
+    "params": [
+     "PLAIN_SCALE",
+     0,
+     2
+    ],
+    "correct": true,
+    "solved_hidden": true
+   }
+  ],
+  "accuracy": 1.0
+ },
+ "held_seeds": [
+  8450487,
+  8430970,
+  8454999,
+  8481489,
+  8416002,
+  8473223,
+  8480649,
+  8417904,
+  8463200,
+  8402036,
+  8441578,
+  8467071
+ ],
+ "variants": {
+  "GATED_SCALE": [
+   [
+    10,
+    2
+   ],
+   [
+    12,
+    3
+   ]
+  ],
+  "GATED_NEG": [
+   [
+    10,
+    -1
+   ],
+   [
+    12,
+    -1
+   ]
+  ],
+  "GATED_SHIFT": [
+   [
+    10,
+    3
+   ],
+   [
+    12,
+    -2
+   ]
+  ],
+  "PLAIN_SCALE": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ]
+ },
+ "arms": [
+  "BASE",
+  "INDUCED",
+  "SUPPLIED",
+  "RANDOM",
+  "ABLATE"
+ ],
+ "hypotheses": {
+  "H1": "BASE <= 0.10",
+  "H2": "INDUCED >= 0.90",
+  "H3": "INDUCED >= SUPPLIED - 0.05",
+  "H4": "dev selection accuracy = 1.0 (4/4 families)",
+  "H5": "INDUCED > RANDOM p<0.05",
+  "H6": "cost <= 4x SUPPLIED (one fit per family)"
+ },
+ "decision": "TEMPLATE_INDUCTION_SUPPORTED iff H1,H2,H3,H4,H5,H6; PARTIAL iff H1,H2,H4; else NOT_SUPPORTED",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724824,
+  "randomness": "781b940b2250703724ac68c68bb3a334b702db91a6bdf6b3d553538bd518d58a"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inv2_template_induction.py": "7c00b28bbaf96418f72e614de55d81ba2692712ac35447e6e524b9aa6e1649e2",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

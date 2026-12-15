@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.rsi_meta3.falsification.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "n_subset_tasks": 96,
+ "label_shuffle": {
+  "solved": 0,
+  "fp": 0,
+  "n": 96,
+  "passed": true
+ },
+ "router_ablation": {
+  "orig_mean_ops": 1963.7,
+  "reversed_router_mean_ops": 2577.1,
+  "cost_inflation_ratio": 1.312,
+  "orig_solve": 80,
+  "rev_solve": 80
+ },
+ "ood_probe_ablation": {
+  "n_ood_tasks": 32,
+  "with_probe_solve": 32,
+  "with_probe_fp": 0,
+  "no_probe_solve": 0,
+  "no_probe_fp": 32
+ },
+ "pool_order_invariance": {
+  "orig_pos_solve": 80,
+  "shuffled_pool_pos_solve": 80,
+  "invariant": true
+ },
+ "forgetting_bloat_stress": {
+  "compact_pool_size": 35,
+  "bloated_pool_size": 54,
+  "compact_mean_ops": 1963.7,
+  "bloated_mean_ops": 3426.7,
+  "bloat_cost_ratio": 1.745
+ }
+}

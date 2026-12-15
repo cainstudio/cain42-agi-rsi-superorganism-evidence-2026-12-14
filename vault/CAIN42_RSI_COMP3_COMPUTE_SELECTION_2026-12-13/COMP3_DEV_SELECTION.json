@@ -1,0 +1,190 @@
+{
+ "full_solve": {
+  "d3": 1.0,
+  "d2": 1.0,
+  "d1": 1.0,
+  "rand": 0.0
+ },
+ "full_ops": 767.62,
+ "fwd_solve": [
+  "el_fail_fast",
+  "el_io_signature_prior",
+  "el_stage1_beam_abstraction",
+  "el_three_stage_pipeline_synth",
+  "el_two_stage_compositional_synth"
+ ],
+ "fwd_single": [
+  "el_adaptive_budget_allocator",
+  "el_fail_fast",
+  "el_three_stage_pipeline_synth"
+ ],
+ "fwd_pair": [
+  "el_adaptive_budget_allocator",
+  "el_fail_fast",
+  "el_stage1_beam_abstraction",
+  "el_three_stage_pipeline_synth",
+  "el_two_stage_compositional_synth"
+ ],
+ "lodo_cost": [
+  "el_adaptive_budget_allocator",
+  "el_fail_fast",
+  "el_stage1_beam_abstraction",
+  "el_three_stage_pipeline_synth",
+  "el_two_stage_compositional_synth"
+ ],
+ "single_steps": [
+  {
+   "added": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "delta_cap": 1.0,
+   "ops_gain": -0.057,
+   "solve": {
+    "d3": 1.0,
+    "d2": 0.0,
+    "d1": 0.0,
+    "rand": 0.0
+   },
+   "ops": 824.43
+  },
+  {
+   "added": [
+    "el_adaptive_budget_allocator"
+   ],
+   "delta_cap": 0.0,
+   "ops_gain": 0.3639,
+   "solve": {
+    "d3": 1.0,
+    "d2": 0.0,
+    "d1": 0.0,
+    "rand": 0.0
+   },
+   "ops": 524.43
+  },
+  {
+   "added": [
+    "el_fail_fast"
+   ],
+   "delta_cap": 0.0,
+   "ops_gain": 0.0572,
+   "solve": {
+    "d3": 1.0,
+    "d2": 0.0,
+    "d1": 0.0,
+    "rand": 0.0
+   },
+   "ops": 494.43
+  }
+ ],
+ "pair_steps": [
+  {
+   "added": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "delta_cap": 1.0,
+   "ops_gain": -0.057,
+   "solve": {
+    "d3": 1.0,
+    "d2": 0.0,
+    "d1": 0.0,
+    "rand": 0.0
+   },
+   "ops": 824.43
+  },
+  {
+   "added": [
+    "el_adaptive_budget_allocator"
+   ],
+   "delta_cap": 0.0,
+   "ops_gain": 0.3639,
+   "solve": {
+    "d3": 1.0,
+    "d2": 0.0,
+    "d1": 0.0,
+    "rand": 0.0
+   },
+   "ops": 524.43
+  },
+  {
+   "added": [
+    "el_fail_fast"
+   ],
+   "delta_cap": 0.0,
+   "ops_gain": 0.0572,
+   "solve": {
+    "d3": 1.0,
+    "d2": 0.0,
+    "d1": 0.0,
+    "rand": 0.0
+   },
+   "ops": 494.43
+  },
+  {
+   "added": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "delta_cap": 1.0,
+   "ops_gain": -0.6085,
+   "solve": {
+    "d3": 1.0,
+    "d2": 1.0,
+    "d1": 0.6666666666666666,
+    "rand": 0.0
+   },
+   "ops": 795.29
+  }
+ ],
+ "lodo_steps": [
+  {
+   "removed": "el_dual_register_grammar",
+   "solve": {
+    "d3": 1.0,
+    "d2": 1.0,
+    "d1": 1.0,
+    "rand": 0.0
+   },
+   "ops": 765.0
+  },
+  {
+   "removed": "el_cegis_residual_repair",
+   "solve": {
+    "d3": 1.0,
+    "d2": 1.0,
+    "d1": 1.0,
+    "rand": 0.0
+   },
+   "ops": 765.0
+  },
+  {
+   "removed": "el_fixpoint_graph_grammar",
+   "solve": {
+    "d3": 1.0,
+    "d2": 1.0,
+    "d1": 1.0,
+    "rand": 0.0
+   },
+   "ops": 765.0
+  },
+  {
+   "removed": "el_semantic_dedup",
+   "solve": {
+    "d3": 1.0,
+    "d2": 1.0,
+    "d1": 1.0,
+    "rand": 0.0
+   },
+   "ops": 765.0
+  },
+  {
+   "removed": "el_io_signature_prior",
+   "solve": {
+    "d3": 1.0,
+    "d2": 1.0,
+    "d1": 0.6666666666666666,
+    "rand": 0.0
+   },
+   "ops": 795.29
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "schema": "cain42.rsi_audit4.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-AUDIT-4-WITNESS-SCALED-MAGNITUDE",
+ "frozen_at": "2026-12-14T00:00:02Z",
+ "question": "Is the magnitude-band label cost driven by the declared boundary search range? Does a witness-scaled bound (2*V*+2) reduce labels with no change in solve?",
+ "prior_generation": "AUDIT-3: magnitude 32\u201335 labels vs length 19\u201325 with MAXV=4096.",
+ "mechanism": "Same audit, cross-probe diagnosis and length search as AUDIT-3. FIXED uses MAXV=4096; SCALED uses min(4096, 2*V*+2) after the magnitude witness.",
+ "families_axis": [
+  [
+   "MAG20_38",
+   [
+    "mag",
+    20,
+    38
+   ]
+  ],
+  [
+   "MAG60_72",
+   [
+    "mag",
+    60,
+    72
+   ]
+  ],
+  [
+   "MAG200_260",
+   [
+    "mag",
+    200,
+    260
+   ]
+  ],
+  [
+   "LEN20_38",
+   [
+    "len",
+    20,
+    38
+   ]
+  ]
+ ],
+ "families_bound": [
+  "COINCIDENT",
+  "HEAD_ONLY"
+ ],
+ "dev_calibration": {
+  "n": 384,
+  "axis": {
+   "n": 256,
+   "FIXED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "labels": 31.75,
+    "probes": 31.75
+   },
+   "SCALED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "labels": 27.5,
+    "probes": 27.5
+   },
+   "ORACLE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 1.0,
+    "labels": 13.75,
+    "probes": 13.75
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 256,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "FIXED": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 21.0,
+    "probes": 21.0
+   },
+   "SCALED": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 21.0,
+    "probes": 21.0
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 21.0,
+    "probes": 21.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  },
+  "head": {
+   "n": 64,
+   "FIXED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 21.0,
+    "probes": 21.0
+   },
+   "SCALED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 21.0,
+    "probes": 21.0
+   },
+   "REFUSE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 21.0,
+    "probes": 21.0
+   },
+   "NORMAL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  }
+ },
+ "test_seeds": [
+  130884,
+  121303,
+  121301,
+  135458,
+  93224,
+  68806,
+  118866,
+  75116,
+  81754,
+  61249,
+  60556,
+  111266
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725846,
+  "randomness": "80b0dfe6ef5c06d1aabdf6a19fa8a02f199af417d55e857a2819b2040084a750"
+ },
+ "sample": {
+  "axis_tasks": 768,
+  "coincident_tasks": 192,
+  "head_tasks": 192
+ },
+ "arms_axis": [
+  "FIXED",
+  "SCALED",
+  "ORACLE",
+  "REFUSE",
+  "NORMAL"
+ ],
+ "arms_bound": [
+  "FIXED",
+  "SCALED",
+  "REFUSE",
+  "NORMAL"
+ ],
+ "hypotheses": {
+  "H1": "SCALED solve >= 0.95, false <= 0.05 on all three magnitude bands",
+  "H2": "paired FIXED-SCALED label reduction: mean >= 3 on magnitude tasks and strictly lower on >= 90% of them",
+  "H3": "LEN20_38: SCALED solve >= 0.95 and labels equal FIXED (length unchanged)",
+  "H4": "ORACLE solve >= 0.95 on magnitude bands; REFUSE solve <= 0.05; NORMAL false >= 0.90",
+  "H5": "COINCIDENT SCALED solve <= 0.05; HEAD_ONLY SCALED false <= 0.01",
+  "H6": "SCALED mean labels over magnitude bands <= 32"
+ },
+ "decision_rule": "SCALED_SEARCH_SUPPORTED iff H1-H5 all hold.",
+ "statistics": "Clopper-Pearson bounds; paired per-task label differences; 12 fresh seeds x 16 tasks/cell.",
+ "compute_limits": {
+  "max_wall_seconds": 600,
+  "max_tasks": 1400,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; only the search bound changes."
+}

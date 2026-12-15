@@ -1,0 +1,117 @@
+DEV aggregate written
+  S1 POOL_LOG ident 1.0 ref 0.0 | CHECK_M8 ref 0.002604 | SHORT ref 1.0
+  S2 POOL_LOG ident 1.0 ref 0.0 | CHECK_M8 ref 0.114883 | SHORT ref 1.0
+  S3 POOL_LOG ident 1.0 ref 0.0 | CHECK_M8 ref 0.002604 | SHORT ref 1.0
+Using configuration from /usr/lib/ssl/openssl.cnf
+406783EA75780000:error:80000002:system library:process_include:No such file or directory:../crypto/conf/conf_def.c:812:calling stat(/var/lib/crypto-config/profiles/current/openssl.conf.d)
+406783EA75780000:error:80000002:system library:process_include:No such file or directory:../crypto/conf/conf_def.c:812:calling stat(/etc/ssl/openssl.conf.d)
+prereg 6c96977f5413f096 rfc3161 True https://timestamp.sectigo.com seeds [133507, 144445, 144328, 135446, 129531, 123245]
+seed 133507 done 576 tasks
+seed 144445 done 1152 tasks
+seed 144328 done 1728 tasks
+seed 135446 done 2304 tasks
+seed 129531 done 2880 tasks
+seed 123245 done 3456 tasks
+{
+ "flags": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R5": true,
+  "R6": true,
+  "R7": true,
+  "R8": true
+ },
+ "primary_p_values": {
+  "R1": 0.0,
+  "R2": 0.0,
+  "R3": 1.0,
+  "R6": 0.0,
+  "R4": 0.0625
+ },
+ "holm": {
+  "R1": 0.0,
+  "R2": 0.0,
+  "R6": 0.0,
+  "R4": 0.125,
+  "R3": 1.0
+ },
+ "contrasts": [
+  {
+   "a": "CHECK_M8_LOG",
+   "b": "CHECK_FULL_LOG",
+   "field": "refuted",
+   "space": "S2",
+   "n_pairs": 1152,
+   "a_rate": 0.116319,
+   "b_rate": 0.0,
+   "discordant_a_only": 134,
+   "discordant_b_only": 0,
+   "mcnemar_p": 0.0
+  },
+  {
+   "a": "POOL_LOG",
+   "b": "CHECK_M8_LOG",
+   "field": "refuted",
+   "space": "S2",
+   "n_pairs": 1152,
+   "a_rate": 0.0,
+   "b_rate": 0.116319,
+   "discordant_a_only": 0,
+   "discordant_b_only": 134,
+   "mcnemar_p": 0.0
+  },
+  {
+   "a": "POOL_LOG",
+   "b": "CHECK_FULL_LOG",
+   "field": "refuted",
+   "space": "S2",
+   "n_pairs": 1152,
+   "a_rate": 0.0,
+   "b_rate": 0.0,
+   "discordant_a_only": 0,
+   "discordant_b_only": 0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "a": "BOTH_FULL_LOG",
+   "b": "POOL_LOG",
+   "field": "refuted",
+   "space": "S2",
+   "n_pairs": 1152,
+   "a_rate": 0.0,
+   "b_rate": 0.0,
+   "discordant_a_only": 0,
+   "discordant_b_only": 0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "a": "POOL_SHORT_LOG",
+   "b": "POOL_LOG",
+   "field": "refuted",
+   "space": "S2",
+   "n_pairs": 1152,
+   "a_rate": 1.0,
+   "b_rate": 0.0,
+   "discordant_a_only": 1152,
+   "discordant_b_only": 0,
+   "mcnemar_p": 0.0
+  },
+  {
+   "a": "POOL_LOG",
+   "b": "POOL_HYB",
+   "field": "ident",
+   "space": "S2",
+   "n_pairs": 1152,
+   "a_rate": 1.0,
+   "b_rate": 0.99566,
+   "discordant_a_only": 5,
+   "discordant_b_only": 0,
+   "mcnemar_p": 0.0625
+  }
+ ],
+ "probe_starvation_unsound": true,
+ "verdict": "QUERY_SPACE_CLOSURE_SUPPORTED"
+}
+VERDICT QUERY_SPACE_CLOSURE_SUPPORTED

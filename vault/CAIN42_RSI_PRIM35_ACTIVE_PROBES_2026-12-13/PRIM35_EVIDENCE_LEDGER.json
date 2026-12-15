@@ -1,0 +1,114 @@
+{
+ "schema": "cain42.rsi_prim35.evidence_ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-35-ACTIVE-IDENTIFIABILITY-PROBES",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "parent_commit": "b16a189d5",
+ "prereg_payload_sha256": "533034ceaab3b3241fbcadcd758be8887091f44532d768eccc2fca01d097591f",
+ "prereg_file_sha256": "caa6b170e69c702b34ecb53ca8540d2bce92e47aef7211945fe50cb90e96e89c",
+ "rfc3161": {
+  "verified": true,
+  "tsa": "https://timestamp.sectigo.com"
+ },
+ "external_replications": 0,
+ "verdict": "ACTIVE_IDENTIFIABILITY_PROBES_SUPPORTED",
+ "claims": [
+  {
+   "claim_id": "PRIM35-H1",
+   "claim": "One active witness query removes the PRIM-33 hidden-wrong accepts.",
+   "raw_evidence": [
+    "PRIM35_RESULTS.json#aggregates.hold"
+   ],
+   "statistics": {
+    "AW_fp": 7,
+    "ACTIVE_fp": 0,
+    "reduction": 1.0
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM35-H2",
+   "claim": "Solve and false-alarm behavior are preserved.",
+   "raw_evidence": [
+    "PRIM35_RESULTS.json#aggregates.hold",
+    "PRIM35_RESULTS.json#paired"
+   ],
+   "statistics": {
+    "AW_solve": 0.8677,
+    "ACTIVE_solve": 0.8729,
+    "AW_fa": 0.2089,
+    "ACTIVE_fa": 0.2089,
+    "ops_AW": 17070,
+    "ops_ACTIVE": 17071
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM35-H3",
+   "claim": "Witnessed ambiguous pairs are resolved at 100%.",
+   "raw_evidence": [
+    "PRIM35_RESULTS.json#aggregates.hold"
+   ],
+   "statistics": {
+    "witnessed": 108,
+    "resolved": 108
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM35-H4",
+   "claim": "Active witness beats a random label at the same query budget.",
+   "raw_evidence": [
+    "PRIM35_RESULTS.json#aggregates.hold"
+   ],
+   "statistics": {
+    "active_fp": 0,
+    "active_queries": 108,
+    "passive_fp": 7,
+    "passive_queries": 412
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM35-H5",
+   "claim": "New S5 capability is preserved.",
+   "raw_evidence": [
+    "PRIM35_RESULTS.json#aggregates.s5"
+   ],
+   "statistics": {
+    "AW_solve": 0.8576,
+    "ACTIVE_solve": 0.8576,
+    "AW_fa": 0.3397,
+    "ACTIVE_fa": 0.3397,
+    "witnessed": 18,
+    "resolved": 18
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM35-NONIDENTIFYING",
+   "claim": "304 ambiguous pairs had no witness within 300 random lists and remain a named set.",
+   "raw_evidence": [
+    "PRIM35_RESULTS.json#aggregates.hold"
+   ],
+   "statistics": {
+    "ambiguous": 412,
+    "witnessed": 108,
+    "no_witness": 304
+   },
+   "classification": "PRESERVED_LIMITATION"
+  },
+  {
+   "claim_id": "PRIM35-EXTERNAL",
+   "claim": "Unaffiliated external replication.",
+   "raw_evidence": [
+    "PUBLIC_DISCLOSURE.md",
+    "verify_prim35_offline.py"
+   ],
+   "statistics": {
+    "external_replications": 0
+   },
+   "classification": "BLOCKED"
+  }
+ ]
+}

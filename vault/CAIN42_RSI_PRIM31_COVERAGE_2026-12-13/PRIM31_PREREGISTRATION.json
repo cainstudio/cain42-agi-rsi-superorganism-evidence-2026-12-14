@@ -1,0 +1,128 @@
+{
+ "schema": "cain42.rsi_prim31.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-31-COVERAGE-CONSTRAINED-THIRD-ORDER",
+ "attempt": 1,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-13T22:34:36Z",
+ "parent_commit": "e93fbcbb1",
+ "head_commit_at_freeze": "160d16c02f0d9fbb4dd92553cd09502ba361d093",
+ "question": "Can a third-order controller that is explicitly constrained to preserve capability coverage across every regime type the task grammar can generate avoid PRIM-30's independent-family failure, generalize to a new regime order, and retain a reliability gain without sacrificing solve rate -- and can a sub-invention trigger recover from an inherited-library miss on new factor pairs?",
+ "predecessor": {
+  "study": "RSI-PRIM-30-OPEN-INVENTION-AND-THIRD-ORDER-SELF-EVOLUTION",
+  "verdict": "BOUNDED_RESIDUAL_AND_RECURSIVE_COMPOSITION_SUPPORTED \u00b7 THIRD-ORDER_RSI_NOT_GENERALIZED",
+  "exact_failure": "PRIM-30 T3 disabled enable_primitive because no STATEFUL block appeared in development; on independent S3 it lost 10.3 solve points.",
+  "frozen_control_policy": {
+   "window": 16,
+   "lambda_cost": 2e-06,
+   "explore": 0.08,
+   "epsilon": 0.0,
+   "alloc_cap": 400000,
+   "max_tries": 9,
+   "enable_relation": true,
+   "enable_primitive": false,
+   "routing": "quotient_first",
+   "hysteresis": 0.0
+  }
+ },
+ "partitions": {
+  "dev_seeds": [
+   661001,
+   661002,
+   661003,
+   661004,
+   661005,
+   661006
+  ],
+  "confirm_seeds": [
+   771001,
+   771002,
+   771003,
+   771004,
+   771005,
+   771006,
+   771007,
+   771008,
+   771009,
+   771010,
+   771011,
+   771012
+  ],
+  "independent_s3_seeds": [
+   991001,
+   991002,
+   991003,
+   991004,
+   991005,
+   991006
+  ],
+  "new_s4_seeds": [
+   992001,
+   992002,
+   992003,
+   992004,
+   992005,
+   992006
+  ],
+  "probe_seed": 550101,
+  "rule": "Development selects the coverage-constrained policy. Confirm seeds are used once. S3 and S4 are independent regime orders not used in selection. The PRIM-31 confirm seeds are disjoint from PRIM-30."
+ },
+ "new_mechanisms": {
+  "coverage_probe": "5 tasks per regime x 9 regimes, generated one regime at a time so the online relation tracker sees a pure corpus. A candidate may not disable RELATION or PRIMITIVE if doing so loses >0.05 probe solve on any regime.",
+  "per_regime_constraint": "A candidate must stay within 10% of the best fixed strategy on every development regime and within 0.005 overall dev solve.",
+  "budgeted_portfolio": "T3C at 1x/2x/5x the best frozen controller's ops/task.",
+  "sub_invention_trigger": "Anchor-prescreened library lookup; on a miss, bounded flat operator search. No change to PRIM-30 engines."
+ },
+ "hypotheses": {
+  "H1_preserve_S1S2": "T3C solve >= S2_DEFAULT - 0.01 and (false alarms <= S2 - 0.10 or solve >= S2 + 0.02) on 12 seeds x S1/S2.",
+  "H2_independent_S3": "T3C solve >= S2_DEFAULT - 0.02 and (false alarms <= S2 - 0.10 or solve >= S2 + 0.02) on 6 independent S3 seeds.",
+  "H3_new_S4": "T3C solve >= S2_DEFAULT - 0.02 and (false alarms <= S2 - 0.10 or solve >= S2 + 0.02) on 6 new S4 seeds (a regime order not used in development or PRIM-30).",
+  "H4_budget_2x": "A budgeted T3C at <=2x the best frozen controller's ops/task solves >= best frozen + 0.05.",
+  "H5_sub_invention": "Library + trigger solves >=0.80 of D4 new-factor-pair tasks; library-only <=0.05; trigger ops <=1.20x flat search.",
+  "H6_soundness": "0 false positives for T3C across all streams."
+ },
+ "gate_rules": {
+  "PASS": "all H1-H6",
+  "PARTIAL": "H1, H2, H3 and H5 hold but H4 fails -> PARTIAL_COVERAGE_THIRD_ORDER",
+  "FAIL": "otherwise -> COVERAGE_THIRD_ORDER_NOT_SUPPORTED"
+ },
+ "statistics": {
+  "paired_tests": "exact two-sided sign test on T3C vs S2 per stream",
+  "multiple_comparisons": "Holm-Bonferroni across hold/S3/S4 solve contrasts",
+  "confidence": "Wilson 95% for proportions",
+  "minimum_meaningful_effect": {
+   "solve": 0.02,
+   "false_alarm": 0.1,
+   "budget_solve": 0.05,
+   "sub_invention_solve": 0.8
+  },
+  "power": "24 hold streams; 6 S3; 6 S4"
+ },
+ "stopping_rules": {
+  "single_confirmatory_run": true,
+  "no_retry_until_pass": true,
+  "preserve_negative_results": true
+ },
+ "operation_budgets": {
+  "stream_strategy_cap": 300000,
+  "sub_invention_cap": 2000000,
+  "total_wall_target_seconds": 900
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/prim30_core.py": "130ae4f312a7ce54f516dd1eb7337fce8868e2910de193d5c14f9ebf03bb8bab",
+  "cain/meta_evo_v10/prim30_discovery.py": "8edcdfa42723b46524f7c7cc1a1270c58e706a5d160dc0d04f4561d7da8c2f61",
+  "cain/meta_evo_v10/prim30_schemas.py": "aae1c2ba1d9a9eadfed83f4fea48849a904af52b741d74b571ea82af9e35790a",
+  "cain/meta_evo_v10/prim30_families.py": "fd87f9661c09f3ef7e4aac76ea11f13d50685765308c079b4f61950821c3cc1c",
+  "cain/meta_evo_v10/prim30_compose.py": "82ad9d1cc2c14c42115edf837b04aa71f54b0a1f03722728be7be788f6901196",
+  "cain/meta_evo_v10/prim30_regime.py": "338210c44cec3e50f98214cda0763b1c84f376a4b3f1a0c41ad2f1ebb57f6de2",
+  "cain/meta_evo_v10/prim30_experiments.py": "5270ef0a9142e17550258084d4bfcb87484eb141ae62a100088067119c5017cb",
+  "cain/meta_evo_v10/prim31_coverage.py": "d933c3785383514ca05edf88e9112ec6c26ae277aed5ef245726f204ad747c08",
+  "cain/meta_evo_v10/prim31_freeze.py": "9772354718648bda00b269754549efd33a100d3841577caa3346ac4eaa8fd5fa",
+  "cain/meta_evo_v10/prim31_run.py": "7fc816d91b7b5aed704a1c9fb0d26aca5cd15821f8392fd244160b136be1cab6"
+ },
+ "code_hash_rule": "confirmatory runner refuses to start on any mismatch",
+ "external_replications": 0,
+ "model_calls": 0,
+ "authorization": "AGENT PROPOSES -> CAIN DECIDES -> MCPGATE ENFORCES -> SYSTEM EXECUTES -> EVIDENCE REMEMBERS",
+ "prereg_payload_sha256": "f5a8c525e5d3e3f548bdc5c1753ffe9944dbf418c3d365d15cb612c153e57ffe"
+}

@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.rsi_ho25.recall_repair_probe.v1",
+ "class": "EXPLORATORY DIAGNOSTIC (one frozen task)",
+ "task": {
+  "seed": 20004423,
+  "k_i": 0,
+  "true_atom": [
+   "sign",
+   "prefix_sum",
+   "abs",
+   "reverse"
+  ],
+  "reducer": "val_changes"
+ },
+ "union": {
+  "n_inputs": 204,
+  "catalog_candidates_indistinguishable_from_truth": 0,
+  "examples": []
+ },
+ "expanded": {
+  "n_inputs": 488,
+  "catalog_candidates_indistinguishable_from_truth": 0,
+  "examples": []
+ },
+ "outcome": "O1_RECALL_ONLY",
+ "interpretation": "Union separates truth from all catalog atoms; recall repair alone solves the task."
+}

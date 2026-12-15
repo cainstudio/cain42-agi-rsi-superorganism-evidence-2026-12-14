@@ -1,0 +1,125 @@
+{
+  "schema": "cain42.rsi_ho9_oos_proxy_report.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "completed_utc": "2026-12-12T08:24:16Z",
+  "elapsed_sec": 16.53,
+  "verdict": "OOS8_STRUCTURAL_PROXY_VALIDATED_PASS",
+  "preregistration_sha256": "606ebc7a711c801999d0383eb075294ce2439c93271be6f4344088eaa31546fc",
+  "sectigo_tsr": {
+    "verified": true,
+    "tsa": "https://timestamp.sectigo.com",
+    "tsr_file": "RSI_HO9_OOS_PROXY_PREREGISTRATION.tsr"
+  },
+  "proxy_top1_id": "OOS8_10_COMPOSER_OOS_6G_OPT",
+  "oracle_top1_solve_id": "OOS8_10_COMPOSER_OOS_6G_OPT",
+  "top1_exact_match_solve": true,
+  "top1_regret_solve": 0.0,
+  "spearman_rho_solve": 0.927273,
+  "total_false_positives": 0,
+  "proxy_vs_oracle_table": [
+    {
+      "arch_id": "OOS8_10_COMPOSER_OOS_6G_OPT",
+      "proxy_score": 1.0875,
+      "oracle_mean_solve": 0.860417,
+      "oracle_mean_ops": 32654.58
+    },
+    {
+      "arch_id": "OOS8_09_FULL_4G_HORIZON",
+      "proxy_score": 1.028333,
+      "oracle_mean_solve": 0.583333,
+      "oracle_mean_ops": 27097.17
+    },
+    {
+      "arch_id": "OOS8_07_SYN_AND_EFF_NO_DIAG",
+      "proxy_score": 0.845,
+      "oracle_mean_solve": 0.5625,
+      "oracle_mean_ops": 37977.75
+    },
+    {
+      "arch_id": "OOS8_08_EFF_DIAG_NO_SYN",
+      "proxy_score": 0.7275,
+      "oracle_mean_solve": 0.752083,
+      "oracle_mean_ops": 32575.92
+    },
+    {
+      "arch_id": "OOS8_06_EFF_ONLY_NO_SYN",
+      "proxy_score": 0.485,
+      "oracle_mean_solve": 0.55,
+      "oracle_mean_ops": 36448.17
+    },
+    {
+      "arch_id": "OOS8_05_DIAG_ONLY_6G",
+      "proxy_score": 0.4325,
+      "oracle_mean_solve": 0.429167,
+      "oracle_mean_ops": 27406.17
+    },
+    {
+      "arch_id": "OOS8_04_SYN_NO_EFF_PRUNE",
+      "proxy_score": 0.336667,
+      "oracle_mean_solve": 0.14375,
+      "oracle_mean_ops": 28145.42
+    },
+    {
+      "arch_id": "OOS8_03_EARLY_CUTOFF_DIAG",
+      "proxy_score": 0.195,
+      "oracle_mean_solve": 0.370833,
+      "oracle_mean_ops": 16462.0
+    },
+    {
+      "arch_id": "OOS8_02_WIDE_UNPACED",
+      "proxy_score": 0.14,
+      "oracle_mean_solve": 0.30625,
+      "oracle_mean_ops": 34655.25
+    },
+    {
+      "arch_id": "OOS8_01_SHALLOW_BLIND",
+      "proxy_score": -0.31,
+      "oracle_mean_solve": 0.1375,
+      "oracle_mean_ops": 19681.33
+    }
+  ],
+  "confirmatory_24_fresh_drand_seeds": {
+    "OOS8_PROXY_TOP1": {
+      "arch_id": "OOS8_10_COMPOSER_OOS_6G_OPT",
+      "mean_solve": 0.820833,
+      "mean_ops": 33487.0,
+      "fp": 0
+    },
+    "UNIVERSAL_CM_15L": {
+      "mean_solve": 0.532292,
+      "mean_ops": 41858.46,
+      "fp": 0
+    },
+    "RANDOM_OOS8_PICK": {
+      "mean_solve": 0.453125,
+      "mean_ops": 26267.0,
+      "fp": 0
+    },
+    "contrast_proxy_vs_cm": {
+      "diff": 0.288542,
+      "ci95": [
+        0.22504,
+        0.352043
+      ],
+      "p_raw": 2.695002645289353e-21,
+      "p_holm": 0.0,
+      "ops_ratio": 0.8,
+      "passed": true
+    },
+    "contrast_proxy_vs_random": {
+      "diff": 0.367708,
+      "ci95": [
+        0.263769,
+        0.471648
+      ],
+      "p_holm": 0.0
+    }
+  },
+  "gates": {
+    "pass_top1": true,
+    "pass_spearman_rho": true,
+    "pass_confirmatory_vs_cm": true,
+    "overall_pass": true
+  }
+}

@@ -1,0 +1,150 @@
+{
+ "schema": "cain42.rsi_preregistration.v3",
+ "study_id": "RSI-RESID-2-COMPOSITIONAL-REGIME-NOISE-TYPED-META",
+ "organization": "FIRME AI CORPORATION",
+ "predecessor_commit": "83719a3ec",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "created_at_utc": "2026-12-13T23:59:20Z",
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725844,
+  "randomness": "f592f8eef183f11661cee5e9f94a45b28b1f75dedf663591a06644cf060d5f09"
+ },
+ "code_hashes": {
+  "cain/resid2/__init__.py": "e8b0d2cbbedef67e420bbc91e93e21aff038a28bae66ccd3a6d03d24591fab0d",
+  "cain/resid2/core.py": "3e44fc40848dbb19c215bbbc70f2aff465f159b80cd233006ac7e75746277c2d",
+  "cain/resid2/regime_intelligence.py": "77477184e80b603c4fd2b8dd890784a596f7cb768b3353226739dd2a7a554a07",
+  "cain/resid2/noise_residual.py": "4e183c109ece511311ef32830c103dc8fbb4f3628c54f16aaf501f997b223974",
+  "cain/resid2/typed_combinators.py": "a1060af034528d256bac2b436ebd10e3f9f48941be915f8665fbecd13ae4e526",
+  "cain/resid2/meta_evolution.py": "a85046dd455a8571d2e2d5ed701db683bd6d166a54da5a8c00787b05ec1858ef",
+  "cain/resid2/runner.py": "8944f6f652fb933a0ef5523d36d3aa7f815e6b79b7d666237ed5bfdce9b37f4d"
+ },
+ "compute_cap_ops": 200000000,
+ "frozen_calibrated_bounds": {
+  "max_inlier_abs_resid": 8.0,
+  "max_rel_l1_error": 0.002,
+  "min_inlier_frac": 0.8,
+  "max_int_round_gap": 0.06,
+  "min_exact_scale": 20.0
+ },
+ "sample_plan": {
+  "obj_a_seeds_per_regime": 12,
+  "obj_a_regimes": 9,
+  "obj_a_controllers": 10,
+  "obj_a_capacity_K": 6,
+  "obj_b_seeds_per_family": 16,
+  "obj_b_families": 11,
+  "obj_c_seeds_per_family": 12,
+  "obj_c_domains": 3,
+  "obj_d_dev_meta_seeds": 4,
+  "obj_d_confirmatory_seeds": 16,
+  "obj_e_transfer_seeds": 12
+ },
+ "seeds": {
+  "obj_a": [
+   2654704291,
+   2838786275,
+   3051266668,
+   2970806886,
+   98836257,
+   1142688320,
+   2033476030,
+   652314429,
+   235682513,
+   3704880647,
+   3922746796,
+   3091458646
+  ],
+  "obj_b_dev": 2917917805,
+  "obj_b": [
+   2531345159,
+   2882034652,
+   4018502192,
+   1600746047,
+   1395510290,
+   4045860723,
+   1533659956,
+   2584721491,
+   2680453118,
+   3803582188,
+   3761576710,
+   1154727949,
+   1086234877,
+   2368577234,
+   3323758503,
+   4173838444
+  ],
+  "obj_c_dev": 247620827,
+  "obj_c": [
+   975625333,
+   1877808229,
+   3147585986,
+   3531512419,
+   991622201,
+   4046796208,
+   3581382763,
+   3896577596,
+   1478797533,
+   560972183,
+   333168172,
+   3000377546
+  ],
+  "obj_d_dev_meta": [
+   1337301816,
+   539445064,
+   885715060,
+   333813691
+  ],
+  "obj_d_dev_typed": 2692225469,
+  "obj_d": [
+   3889552440,
+   775442307,
+   1433743399,
+   3123186605,
+   2963300285,
+   1283420246,
+   940046602,
+   3945183255,
+   2604155887,
+   2241866048,
+   1233466763,
+   4071698821,
+   3965822211,
+   396058412,
+   1107376367,
+   672903747
+  ],
+  "obj_e_dev": 3004836828,
+  "obj_e": [
+   522905747,
+   1739976688,
+   1665103697,
+   1067322166,
+   3324584822,
+   949682481,
+   1178522958,
+   2797869615,
+   255331182,
+   1165380890,
+   662725853,
+   438177844
+  ]
+ },
+ "hypotheses": {
+  "H1_COMPOSITIONAL_REGIME_DETECTION": "COMPOSITIONAL_REUSE >= 0.95 on BURSTY_DISTRACTORS (0.0 false shifts), >= 0.90 on ABRUPT_SHIFT, <= 0.02 false-shift rate across no-shift regimes, and strictly beats RESID1_ADAPTIVE, LRU, and LFU_SPAN across all 9 adversarial regimes.",
+  "H2_NOISE_ROBUST_RESIDUAL_INVENTION": "NOISE_ROBUST_UNIFIED >= 0.90 clean shifted structural recovery across noisy/outlier/unseen-coeff families while EXACT_RESID1 <= 0.05, FIXED_GRID_APPROX <= 0.10, NONREC_NOISE_CM_2X <= 0.05 (paired Holm p < 0.001).",
+  "H3_SOUNDNESS": "0 false accepts across all Objective B accepted models (incl. all 3 adversarial mismatch traps), 0 FP in Objectives A, C, D, and exact 95% Clopper-Pearson upper bound <= 0.015.",
+  "H4_UNSEEN_GENERALIZATION": ">= 0.85 exact OOD structural recovery on every unseen-coeff, zero-anchor, sparse-outlier, and unseen Lineage B generator family.",
+  "H5_TYPED_COMBINATOR_TRANSFER": "100% invalid cross-type compositions rejected pre-execution, structural identities pruned, and TYPED_RESIDUAL_RECUR >= 0.90 on all 3 domains (FUNC_PIPE, SEQ_XFORM, TREE_REWRITE) vs <= 0.05 FIXED_BASE_SEARCH, <= 0.15 NONREC_CM_2X, 0 CTRL solves.",
+  "H6_RECURSIVE_INHERITANCE": "Positive primitive transfer >= 0.95 vs <= 0.05 cold base; negative transfer explicitly audited; inherited phi*_L1 improves Fresh Lineage L3 efficiency & solve rate over cold phi^(0).",
+  "H7_GENUINE_THIRD_ORDER_ADAPTATION": "Dev-evolved meta-update law phi* strictly beats COMPUTE_MATCHED_L2_ADAPT, FROZEN_RESID2_L2, and HUMAN_DESIGNED_META on protected 7-phase stream (incl. unseen surprise regime, paired Holm p < 0.01) AND transfers positively into Fresh L3.",
+  "H8_COMPUTATIONAL_EFFICIENCY": "Total charged ops <= 200M; COMPOSITIONAL_REUSE eval ops < NO_FORGET; THIRD_ORDER_META ops/step < FROZEN_RESID2_L2.",
+  "H9_INDEPENDENT_VERIFICATION": "Zero-CAIN-import verifier independently validates all artifacts and catches 10/10 tamper attacks.",
+  "H10_EXTERNAL_REPLICATION": "Explicitly FAIL (0 unaffiliated external replications) until an independent operator runs the frozen kit."
+ },
+ "statistical_procedures": {
+  "primary_test": "Two-sided exact paired binomial sign test (McNemar on discordant pairs)",
+  "multiplicity": "Holm-Bonferroni across all 8 primary contrasts",
+  "confidence_intervals": "Wilson 95% CI for rates; exact Clopper-Pearson 95% upper bound for FP"
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "schema": "cain42.rsi_ho11.prior_5dom.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-11-PRIOR-5DOM",
+ "prereg_sha256": "b07aaa188bf1ef7d005a3036b5864c3cb3f40bfcd1e269f043e6f5f2f1777ebe",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "n_seeds": 24,
+ "prior_full": {
+  "solve": 0.9583,
+  "ops": 6316.2,
+  "fp": 0,
+  "per_domain": {
+   "sequential": 0.7917,
+   "graph": 1.0,
+   "dynamic": 1.0,
+   "automata": 1.0,
+   "constraint": 1.0
+  }
+ },
+ "prior_no_schema": {
+  "solve": 0.2354
+ },
+ "cm": {
+  "solve": 0.1094,
+  "ops": 28877.3,
+  "fp": 0
+ },
+ "h1_full_vs_cm": {
+  "n": 24,
+  "mean": 0.848958,
+  "sd": 0.048611,
+  "se": 0.009923,
+  "t": 85.5579,
+  "p_one_sided_approx": 0.0,
+  "ci95_t": [
+   0.828428,
+   0.869488
+  ],
+  "ci95_boot": [
+   0.829167,
+   0.866667
+  ],
+  "cohens_d": 17.4644,
+  "wins": 24,
+  "ties": 0,
+  "losses": 0
+ },
+ "h2_full_vs_no_schema": {
+  "n": 24,
+  "mean": 0.722917,
+  "sd": 0.036799,
+  "se": 0.007512,
+  "t": 96.2405,
+  "p_one_sided_approx": 0.0,
+  "ci95_t": [
+   0.707375,
+   0.738458
+  ],
+  "ci95_boot": [
+   0.707292,
+   0.736458
+  ],
+  "cohens_d": 19.645,
+  "wins": 24,
+  "ties": 0,
+  "losses": 0
+ },
+ "ops_ratio": 0.2187,
+ "verdict": "PRIOR_5DOM_SUPPORTED",
+ "raw_rows": [
+  {
+   "seed": 1714111,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 6256,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.25,
+    "ops": 30211,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.25,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28362,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1718738,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 4875,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.2,
+    "ops": 29907,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.125,
+     "dynamic": 0.0,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28954,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1768127,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 6771,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.225,
+    "ops": 31468,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28376,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1755103,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 6394,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.275,
+    "ops": 29430,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.125,
+     "dynamic": 0.25,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.075,
+    "ops": 29802,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1779794,
+   "prior_full": {
+    "solve": 0.925,
+    "ops": 7319,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.625,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.225,
+    "ops": 30411,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.625,
+     "graph": 0.25,
+     "dynamic": 0.25,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.15,
+    "ops": 28079,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1716778,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 5591,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.275,
+    "ops": 29185,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.375,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 29034,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1754393,
+   "prior_full": {
+    "solve": 0.925,
+    "ops": 6593,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.625,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.2,
+    "ops": 30712,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.625,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28819,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1764396,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 5848,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.2,
+    "ops": 30582,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 29389,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1741389,
+   "prior_full": {
+    "solve": 1.0,
+    "ops": 5486,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 1.0,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.25,
+    "ops": 29539,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 1.0,
+     "graph": 0.125,
+     "dynamic": 0.0,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 29616,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1712755,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 6562,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.2,
+    "ops": 31187,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.075,
+    "ops": 29733,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1749584,
+   "prior_full": {
+    "solve": 1.0,
+    "ops": 5054,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 1.0,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.35,
+    "ops": 27630,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 1.0,
+     "graph": 0.25,
+     "dynamic": 0.25,
+     "automata": 0.0,
+     "constraint": 0.25
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 29475,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1729925,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 5685,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.225,
+    "ops": 30389,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.075,
+    "ops": 29787,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1730596,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 6545,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.25,
+    "ops": 30759,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.25,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.125,
+    "ops": 28433,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1763129,
+   "prior_full": {
+    "solve": 0.975,
+    "ops": 6483,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.25,
+    "ops": 30886,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.875,
+     "graph": 0.125,
+     "dynamic": 0.25,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28828,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1777362,
+   "prior_full": {
+    "solve": 1.0,
+    "ops": 5571,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 1.0,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.275,
+    "ops": 29674,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 1.0,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28744,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1784324,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 6130,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.225,
+    "ops": 30313,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.15,
+    "ops": 28684,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1736070,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 6820,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.2,
+    "ops": 32111,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28746,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1704838,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 7168,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.25,
+    "ops": 30841,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.25,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.125,
+    "ops": 28358,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1759431,
+   "prior_full": {
+    "solve": 0.9,
+    "ops": 6834,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.5,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.175,
+    "ops": 30760,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.5,
+     "graph": 0.25,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.1,
+    "ops": 28612,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1745540,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 6053,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.25,
+    "ops": 29072,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.25,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.075,
+    "ops": 29374,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1721625,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 6196,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.2,
+    "ops": 31150,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.125,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.05,
+    "ops": 29406,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1728335,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 7252,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.275,
+    "ops": 30537,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.25,
+     "dynamic": 0.125,
+     "automata": 0.0,
+     "constraint": 0.25
+    }
+   },
+   "cm": {
+    "solve": 0.225,
+    "ops": 27664,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1773635,
+   "prior_full": {
+    "solve": 0.925,
+    "ops": 7235,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.625,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.125,
+    "ops": 32608,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.625,
+     "graph": 0.0,
+     "dynamic": 0.0,
+     "automata": 0.0,
+     "constraint": 0.0
+    }
+   },
+   "cm": {
+    "solve": 0.15,
+    "ops": 28304,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 1755976,
+   "prior_full": {
+    "solve": 0.95,
+    "ops": 6868,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 1.0,
+     "dynamic": 1.0,
+     "automata": 1.0,
+     "constraint": 1.0
+    }
+   },
+   "prior_no_schema": {
+    "solve": 0.3,
+    "ops": 29876,
+    "fp": 0,
+    "per_domain": {
+     "sequential": 0.75,
+     "graph": 0.25,
+     "dynamic": 0.375,
+     "automata": 0.0,
+     "constraint": 0.125
+    }
+   },
+   "cm": {
+    "solve": 0.15,
+    "ops": 28477,
+    "fp": 0
+   }
+  }
+ ]
+}

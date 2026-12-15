@@ -1,0 +1,129 @@
+{
+ "schema": "cain42.rsi_gate1.stats.v1",
+ "study_id": "RSI-GATE-1-TWO-LAYER",
+ "historical": {
+  "OBS1_ATT1": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/observability_limit.py",
+   "NO_PUBLICATION_LOG"
+  ],
+  "POL1_ATT1": [
+   "IMPOSSIBLE_FLOOR:H2:0.85>0.6",
+   "NO_PUBLICATION_LOG"
+  ],
+  "AUDIT1_ATT1": [
+   "CODE_HASH_DRIFT:cain/meta_evo_v10/ontology_audit.py",
+   "NO_PUBLICATION_LOG"
+  ]
+ },
+ "valid": {
+  "OBS1_ATT2": [],
+  "POL1_ATT2": [],
+  "AUDIT1_ATT2": [],
+  "AUDIT2": [],
+  "BOUND1": [],
+  "AUDIT3": [],
+  "PREFLIGHT1": []
+ },
+ "injected": {
+  "clean": {
+   "findings": [],
+   "blocked": false
+  },
+  "floor": {
+   "findings": [],
+   "blocked": false
+  },
+  "stale_hash": {
+   "findings": [
+    "PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/probe_policy.py"
+   ],
+   "blocked": true
+  },
+  "no_log": {
+   "findings": [
+    "NO_PUBLICATION_LOG"
+   ],
+   "blocked": true
+  },
+  "seed_overlap": {
+   "findings": [
+    "SEED_OVERLAP"
+   ],
+   "blocked": true
+  }
+ },
+ "code_mutations": {
+  "RNG_INDEPENDENCE": [
+   "RNG_INDEPENDENCE"
+  ],
+  "STATE_WIDTH": [
+   "STATE_WIDTH"
+  ],
+  "METRIC_DENOMINATOR": [
+   "METRIC_DENOMINATOR"
+  ],
+  "ARM_KEY": [
+   "ARM_KEY"
+  ]
+ },
+ "clean_code": [],
+ "combined": {
+  "clean": {
+   "decision": "PASS",
+   "findings": []
+  },
+  "floor": {
+   "decision": "PASS",
+   "findings": []
+  },
+  "stale_hash": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:PREREG_LOG_HASH_MISMATCH:cain/meta_evo_v10/probe_policy.py"
+   ]
+  },
+  "no_log": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:NO_PUBLICATION_LOG"
+   ]
+  },
+  "seed_overlap": {
+   "decision": "BLOCK",
+   "findings": [
+    "PKG:SEED_OVERLAP"
+   ]
+  },
+  "code_METRIC_DENOMINATOR": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:METRIC_DENOMINATOR"
+   ]
+  },
+  "code_RNG_INDEPENDENCE": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:RNG_INDEPENDENCE"
+   ]
+  },
+  "code_STATE_WIDTH": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:STATE_WIDTH"
+   ]
+  },
+  "code_ARM_KEY": {
+   "decision": "BLOCK",
+   "findings": [
+    "CODE:ARM_KEY"
+   ]
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "H5": false
+ }
+}

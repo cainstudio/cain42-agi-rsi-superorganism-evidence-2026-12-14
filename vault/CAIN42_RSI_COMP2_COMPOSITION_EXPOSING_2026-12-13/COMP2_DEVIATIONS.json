@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.rsi_comp2.deviations.v1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-2-COMPOSITION-EXPOSING",
+ "deviations": [
+  {
+   "id": "D1",
+   "phase": "B (development salt, before freeze)",
+   "what": "The first family attempt used three recipes: t1=abs_max(diff1(diff1)), t2=sign_changes(nz(diff1)), t3=abs(x0)+sum(abs_diff1).",
+   "finding": "t2 is behaviourally identical to sign_changes(diff1(x)): zero and negative share a sign bucket, so removing zeros cannot change the count. t3 is repaired by the CEGIS lever as cegis_abs_x0(el2:sum(abs_diff1)). Both were therefore solvable without the 3-stage lever (dev ALL9 solved 1/12).",
+   "action": "Both recipes were removed for cause before the freeze; the family was rebuilt on t1 only, across eight regimes. The failed dev block is preserved verbatim in COMP2_DEV_ATTEMPT1_T2_REDUNDANT.json.",
+   "selection_on_results": "No. The recipes were rejected by structural identity/repair, not by choosing the arm that looked best. The family validity gates were re-run from scratch."
+  },
+  {
+   "id": "D2",
+   "phase": "D (frozen confirm)",
+   "what": "The frozen RAND control sampled min(|FWD|, |dropped|) = 5 of 5 dropped levers, so it was identical to ALL10 and scored 1.000. H3 is therefore uninformative as frozen.",
+   "finding": "The defect makes the frozen H3 false for the wrong reason. It does not affect H2 (FWD recovered 6/10) or H5 (6.14x cost), which decide the verdict.",
+   "action": "A post-hoc corrected control of 20 independent same-size additions (LODO + 1 random dropped lever) was run on the same frozen seeds: mean 0.250, max 1.000; exactly the 5 bundles containing el_three_stage_pipeline_synth solve, the other 15 score 0. Recorded in COMP2_RAND_CORRECTION.json, labelled POST_HOC_CONTROL_REPAIR_DEVIATION.",
+   "primary_endpoint_changed": false
+  },
+  {
+   "id": "D3",
+   "phase": "D/E",
+   "what": "H2 predicted recovery of ALL 10 levers within six forward steps. Forward selection added exactly one lever and stopped at 6/10.",
+   "action": "H2 is reported false exactly as preregistered. No post-hoc redefinition of recovery, no lowering of the bar, and no sixth-generation/lever claim.",
+   "primary_endpoint_changed": false
+  }
+ ]
+}

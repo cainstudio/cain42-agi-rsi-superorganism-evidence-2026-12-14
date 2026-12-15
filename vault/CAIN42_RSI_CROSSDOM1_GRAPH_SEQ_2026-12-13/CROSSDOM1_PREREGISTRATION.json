@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.rsi_crossdom1.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-CROSS-DOM-1",
+ "frozen_at": "2026-12-13T15:56:44Z",
+ "question": "Can one process select and conditionally invoke a sequence primitive and a graph primitive on a mixed four-type family?",
+ "family": {
+  "S1": "length-gated scaling",
+  "G1": "graph aggregation",
+  "D3": "depth-3",
+  "D2": "depth-2",
+  "dev_seeds": [
+   9851,
+   9852,
+   9853
+  ],
+  "held_seeds": [
+   14981,
+   12875,
+   25052,
+   81339,
+   71512,
+   66696,
+   21864,
+   59180,
+   42542,
+   75281,
+   59327,
+   42448
+  ],
+  "budget": 1000
+ },
+ "catalog": {
+  "levers": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "primitives": [
+   "LEN_SCALE",
+   "GRAPH"
+  ]
+ },
+ "dev_calibration": {
+  "arms": {
+   "ALL12": {
+    "S1": 1.0,
+    "G1": 1.0,
+    "D3": 1.0,
+    "D2": 1.0,
+    "ops": 804.7083333333334,
+    "fp": 0,
+    "used": {
+     "SEQ": 0,
+     "GRAPH": 0
+    }
+   },
+   "ALWAYS": {
+    "S1": 1.0,
+    "G1": 1.0,
+    "D3": 1.0,
+    "D2": 1.0,
+    "ops": 901.0,
+    "fp": 0,
+    "used": {
+     "SEQ": 0,
+     "GRAPH": 0
+    }
+   }
+  },
+  "predicted_saving": 0.1069,
+  "H3_threshold": 0.0855
+ },
+ "arms": [
+  "ALL12",
+  "NO_GRAPH",
+  "NO_SEQ",
+  "ALL10",
+  "ALWAYS"
+ ],
+ "hypotheses": {
+  "H1": "ALL12 S1,G1,D3,D2 each >= 0.95",
+  "H2": "NO_GRAPH G1 <= 0.05 and NO_SEQ S1 <= 0.05",
+  "H3": "ALL12 ops <= 0.9145 * ALWAYS ops",
+  "H4": "ALL12 ops <= 1.50 * ALL10 ops",
+  "H5": "correct primitive per type >= 0.90 (S1 by SEQ, G1 by GRAPH)"
+ },
+ "decision": "CROSS_DOMAIN_SELECTION_SUPPORTED iff H1-H5; PARTIAL iff H1,H2; NOT_SUPPORTED otherwise.",
+ "compute_limit": "dev 3 seeds x 8 tasks x 2 arms; held 12 seeds x 8 tasks x 5 arms; all ops charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724879,
+  "randomness": "36ccadc29aec2455ece058e9547dd75c6b69ed8635705785f1d340e3dc29ea1d"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/crossdom1_graph_seq.py": "00a850771f80a3d8ee84df06c634afd9c3fdfa8a8f36241c67cb8e4078d7634d",
+  "cain/meta_evo_v10/comp2_depth3.py": "0b10771721a7827456d3f472ee5008ea689ec46c2205397a5b6d7ba02035f0c7",
+  "cain/meta_evo_v10/crossinv1_graph.py": "2bbcb379bf47c3d379497e38b8c16b4374ae4f9dd49c01aea34b785d17a2c2cd",
+  "cain/meta_evo_v10/inv1_len_scale.py": "d7209a44bf29027f733cc56baa8a6ae392c49a3695dca4a065d98454c224b636",
+  "cain/meta_evo_v10/inv5_fast_fit.py": "abf58776f2d05ee1fea8f704f685306b2e18432a766f7e96005dff9bd14017f9",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

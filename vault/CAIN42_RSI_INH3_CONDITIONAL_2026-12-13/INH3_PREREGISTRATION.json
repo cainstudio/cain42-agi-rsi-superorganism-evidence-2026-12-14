@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.rsi_inh3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-INH-3-CONDITIONAL-INVOCATION",
+ "frozen_at": "2026-12-13T15:39:28Z",
+ "question": "Does engine-first, failure-gated (and signature-gated) invocation of LEN_SCALE preserve mixed-family coverage while cutting its per-task fit overhead?",
+ "family": {
+  "source": "INH-2 mixed family, reused unchanged",
+  "L": [
+   [
+    10,
+    2,
+    "sum"
+   ],
+   [
+    10,
+    -2,
+    "max"
+   ],
+   [
+    12,
+    2,
+    "sum"
+   ]
+  ],
+  "D3": [
+   "d3_absmax_d2",
+   "d3_signchg_nz_d1",
+   "d3_tv_absx0"
+  ],
+  "D2": [
+   "d2_max_diff1",
+   "d2_sum_prefix"
+  ],
+  "held_seeds": [
+   91837,
+   55953,
+   46317,
+   79667,
+   59229,
+   55927,
+   11490,
+   21204,
+   96482,
+   64288,
+   33688,
+   83283
+  ],
+  "budget": 1000
+ },
+ "levers": [
+  "el_adaptive_budget_allocator",
+  "el_fail_fast",
+  "el_io_signature_prior",
+  "el_stage1_beam_abstraction",
+  "el_three_stage_pipeline_synth",
+  "el_two_stage_compositional_synth"
+ ],
+ "arms": {
+  "ALWAYS": {
+   "mode": "ALWAYS"
+  },
+  "FAIL": {
+   "mode": "FAIL"
+  },
+  "SIG": {
+   "mode": "SIG"
+  },
+  "ALL10": {
+   "mode": "ALL10"
+  },
+  "NO_PRIM": {
+   "mode": "NO_PRIM"
+  }
+ },
+ "hypotheses": {
+  "H1": "FAIL L,D3,D2 each >= 0.95",
+  "H2": "FAIL ops <= 0.85 * ALWAYS ops",
+  "H3": "SIG L >= 0.95, D3/D2 >= ALWAYS - 0.02, SIG ops <= 1.05 * FAIL ops (non-inferiority; the engine already solves D3/D2, so the signature is expected to add little or nothing here)",
+  "H4": "descriptive: FAIL ops <= 1.20 * ALL10 ops"
+ },
+ "decision": "CONDITIONAL_INVOCATION_SUPPORTED iff H1,H2,H3; PARTIAL iff H1,H2; NOT_SUPPORTED otherwise.",
+ "prediction": "FAIL preserves coverage and cuts ~3/8 of the fit overhead: ~900 ops vs ~1080 for ALWAYS (>=15% lower). SIG is similar or slightly worse because the engine already solves D3/D2, so the signature runs only on L failures.",
+ "compute_limit": "12 held seeds x 8 tasks x 5 arms; all engine/fit/signature ops charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724844,
+  "randomness": "cdfaceb716b75360616868ab8afb35743248eccaab6fed653baebdb93d445e68"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inh3_conditional.py": "7511c91892983d39f96a2ba851b545d4999d3b57d4341b732ffcea38a694c569",
+  "cain/meta_evo_v10/inh2_primitive_selection.py": "d8c6c41b7618fc7a35a3d05e0aa9b162f379d31a500b8ca097e39d972c7064b8",
+  "cain/meta_evo_v10/inv1_len_scale.py": "d7209a44bf29027f733cc56baa8a6ae392c49a3695dca4a065d98454c224b636",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

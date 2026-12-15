@@ -1,0 +1,98 @@
+{
+ "inferred_D": {
+  "A": 2,
+  "B": 2
+ },
+ "both_twins_fit_ambiguous_domain": true,
+ "probes_separating_twins": 8,
+ "std": {
+  "n": 6,
+  "solve": 0.6666666666666666,
+  "ops_total": 491,
+  "decoy_accepted": 2,
+  "null_accepted": 0
+ },
+ "probe": {
+  "n": 6,
+  "solve": 1.0,
+  "ops_total": 1074,
+  "decoy_accepted": 0,
+  "null_accepted": 0
+ },
+ "std_examples": [
+  {
+   "term": "len*range",
+   "solved_ood": true,
+   "ops": 75,
+   "decoy": false
+  },
+  {
+   "term": "len*max",
+   "solved_ood": false,
+   "ops": 71,
+   "decoy": true
+  },
+  {
+   "term": "len*range",
+   "solved_ood": true,
+   "ops": 130,
+   "decoy": false
+  },
+  {
+   "term": "len*sum",
+   "solved_ood": true,
+   "ops": 56,
+   "decoy": false
+  },
+  {
+   "term": "len*sum",
+   "solved_ood": true,
+   "ops": 101,
+   "decoy": false
+  },
+  {
+   "term": "len*sum_sq",
+   "solved_ood": false,
+   "ops": 58,
+   "decoy": true
+  }
+ ],
+ "probe_examples": [
+  {
+   "term": "len*range",
+   "solved_ood": true,
+   "ops": 189,
+   "decoy": false
+  },
+  {
+   "term": "len*range",
+   "solved_ood": true,
+   "ops": 217,
+   "decoy": false
+  },
+  {
+   "term": "len*range",
+   "solved_ood": true,
+   "ops": 103,
+   "decoy": false
+  },
+  {
+   "term": "len*sum",
+   "solved_ood": true,
+   "ops": 119,
+   "decoy": false
+  },
+  {
+   "term": "len*sum",
+   "solved_ood": true,
+   "ops": 232,
+   "decoy": false
+  },
+  {
+   "term": "len*sum",
+   "solved_ood": true,
+   "ops": 214,
+   "decoy": false
+  }
+ ]
+}

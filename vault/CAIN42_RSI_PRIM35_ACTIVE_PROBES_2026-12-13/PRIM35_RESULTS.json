@@ -1,0 +1,159 @@
+{
+ "schema": "cain42.rsi_prim35.results.v1",
+ "study_id": "RSI-PRIM-35-ACTIVE-IDENTIFIABILITY-PROBES",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "533034ceaab3b3241fbcadcd758be8887091f44532d768eccc2fca01d097591f",
+ "mode": "confirm",
+ "seeds": {
+  "confirm": [
+   774001,
+   774002,
+   774003,
+   774004,
+   774005,
+   774006,
+   774007,
+   774008,
+   774009,
+   774010,
+   774011,
+   774012
+  ],
+  "s5": [
+   999001,
+   999002,
+   999003,
+   999004,
+   999005,
+   999006
+  ]
+ },
+ "params": {
+  "w_short": 4,
+  "w_long": 64,
+  "drift": 0.05,
+  "threshold": 3.0,
+  "recovery_len": 12
+ },
+ "aggregates": {
+  "hold": {
+   "AW": {
+    "n": 1330,
+    "solve_rate": 0.8676691729323308,
+    "false_positives": 7,
+    "false_alarm_rate": 0.20887210263428577,
+    "ops_per_task": 17070.421362550875,
+    "queries": 0,
+    "ambiguous": 0,
+    "witnessed": 0,
+    "resolved": 0,
+    "streams": 24
+   },
+   "ACTIVE": {
+    "n": 1330,
+    "solve_rate": 0.8729323308270677,
+    "false_positives": 0,
+    "false_alarm_rate": 0.20887210263428577,
+    "ops_per_task": 17070.584259167274,
+    "queries": 108,
+    "ambiguous": 412,
+    "witnessed": 108,
+    "resolved": 108,
+    "streams": 24
+   },
+   "PASSIVE": {
+    "n": 1330,
+    "solve_rate": 0.8676691729323308,
+    "false_positives": 7,
+    "false_alarm_rate": 0.20887210263428577,
+    "ops_per_task": 17071.041582246587,
+    "queries": 412,
+    "ambiguous": 412,
+    "witnessed": 412,
+    "resolved": 412,
+    "streams": 24
+   }
+  },
+  "s5": {
+   "AW": {
+    "n": 344,
+    "solve_rate": 0.8575581395348837,
+    "false_positives": 0,
+    "false_alarm_rate": 0.33965838509316765,
+    "ops_per_task": 20769.41587353743,
+    "queries": 0,
+    "ambiguous": 0,
+    "witnessed": 0,
+    "resolved": 0,
+    "streams": 6
+   },
+   "ACTIVE": {
+    "n": 344,
+    "solve_rate": 0.8575581395348837,
+    "false_positives": 0,
+    "false_alarm_rate": 0.33965838509316765,
+    "ops_per_task": 20769.520261506448,
+    "queries": 18,
+    "ambiguous": 56,
+    "witnessed": 18,
+    "resolved": 18,
+    "streams": 6
+   },
+   "PASSIVE": {
+    "n": 344,
+    "solve_rate": 0.8575581395348837,
+    "false_positives": 0,
+    "false_alarm_rate": 0.33965838509316765,
+    "ops_per_task": 20769.74096383876,
+    "queries": 56,
+    "ambiguous": 56,
+    "witnessed": 56,
+    "resolved": 56,
+    "streams": 6
+   }
+  }
+ },
+ "paired": {
+  "hold_solve_ACTIVE_vs_AW": {
+   "wins": 5,
+   "losses": 0,
+   "ties": 19,
+   "n": 24,
+   "p_exact": 0.0625
+  },
+  "hold_fp_ACTIVE_vs_AW": {
+   "wins": 5,
+   "losses": 0,
+   "ties": 19,
+   "n": 24,
+   "p_exact": 0.0625
+  },
+  "hold_fa_ACTIVE_vs_AW": {
+   "wins": 0,
+   "losses": 0,
+   "ties": 24,
+   "n": 24,
+   "p_exact": 1.0
+  },
+  "s5_solve_ACTIVE_vs_AW": {
+   "wins": 0,
+   "losses": 0,
+   "ties": 6,
+   "n": 6,
+   "p_exact": 1.0
+  }
+ },
+ "decision": {
+  "gates": {
+   "H1_fp_reduction": true,
+   "H2_solve_fa_preserved": true,
+   "H3_resolution_rate": true,
+   "H4_beats_random_probe": true,
+   "H5_s5_preserved": true
+  },
+  "verdict": "ACTIVE_IDENTIFIABILITY_PROBES_SUPPORTED"
+ },
+ "wall_seconds": 177.56926846504211,
+ "external_replications": 0,
+ "model_calls": 0
+}

@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.rsi_pgi4.long_band.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PGI-4-LONG-BAND",
+ "frozen_at": "2026-12-13T12:21:55Z",
+ "question": "On a constructed family whose near-misses can only be wrong on LONG inputs, does the frozen PGI-3 rule (own counterexample length harvest -> length generator) move to the long band and beat the band PGI-3 found (mid)?",
+ "construction": {
+  "base": "HO-62 behaviour table, imported unchanged",
+  "near_miss": "hybrid h(a,b,L): a below length L, real program b from L on; b has 1..20/128 LONG disagreements with a; L in (10,50,60,70); <=40 partners per target",
+  "checks": "8 MID inputs",
+  "truth": "40 mid + 30 short + 30 long",
+  "universe": "40 mid + 40 short + 40 long",
+  "headroom_min_n": 8,
+  "version_space": "base programs agreeing on the checks + hybrids, seeded shuffle"
+ },
+ "frozen_rule": "PGI-3: default SHORT16; replay first unrejected; harvest lengths of truth inputs where a wrong accept differs; pgi3.gen_battery imported unchanged",
+ "arms": [
+  "SHORT",
+  "RAND",
+  "MID",
+  "LONG",
+  "LEN",
+  "LEN16",
+  "TRUTHRAND",
+  "IMPORT_C",
+  "IMPORT_A"
+ ],
+ "n_train": 120,
+ "n_small": 16,
+ "n_test": 480,
+ "k": 16,
+ "primary_endpoint": "rejection rate of N; exact paired sign tests; Holm over H1,H3,H4,H5",
+ "hypotheses": {
+  "GATE": ">= 480 test tasks, mean |N| >= 12, harvest >= 50 counterexample inputs from >= 20 wrong accepts",
+  "H1": "LEN > MID (Holm)",
+  "H2": "mean(LEN) >= mean(LONG) - 0.05",
+  "H3": "LEN > IMPORT_C, the sealed PGI-3 mid-heavy prior (Holm)",
+  "H4": "LEN > TRUTHRAND (Holm)",
+  "H5": "LEN > RAND (Holm)",
+  "H6": "descriptive: >= 50% of the own-harvest prior is long"
+ },
+ "decision": "RULE_DISCOVERS_BAND iff GATE,H1-H5; RULE_FOLLOWS_PARTIAL iff GATE,H1,H3; else BAND_SPECIFIC_TO_FAMILY_C. H6 reported.",
+ "pilot_disclosure": {
+  "status": "PILOT_NOT_SEALED",
+  "seeds": {
+   "train_base": 64100000,
+   "test_base": 64200000
+  },
+  "n_train": 60,
+  "n_test": 120,
+  "raw_pilot_summary_lines": [
+   "pilot 9.9 s",
+   "{'SHORT': 0.0, 'RAND': 0.293, 'MID': 0.0, 'LONG': 0.555, 'LEN': 0.58, 'LEN16': 0.631, 'TRUTHRAND': 0.212, 'IMPORT_C': 0.098, 'IMPORT_A': 0.036}",
+   "{'SHORT': 58, 'RAND': 52, 'MID': 58, 'LONG': 47, 'LEN': 40, 'LEN16': 43, 'TRUTHRAND': 52, 'IMPORT_C': 56, 'IMPORT_A': 57}",
+   "{'SHORT': {'short': 16.0, 'mid': 0.0, 'long': 0.0}, 'RAND': {'short': 5.5, 'mid': 5.2, 'long': 5.4}, 'MID': {'short': 0.0, 'mid': 16.0, 'long': 0.0}, 'LONG': {'short': 0.0, 'mid': 0.0, 'long': 16.0}, 'LEN': {'short': 1.7, 'mid': 0.9, 'long': 13.4}, 'LEN16': {'short': 0.0, 'mid': 0.0, 'long': 16.0}, 'TRUTHRAND': {'short': 5.6, 'mid': 6.1, 'long': 4.3}, 'IMPORT_C': {'short': 0.1, 'mid': 13.7, 'long': 2.2}, 'IMPORT_A': {'short': 13.9, 'mid': 1.1, 'long': 1.0}}",
+   "{'LEN_vs_MID': (115, 0, '2.4e-35'), 'LEN_vs_IMPORT_C': (113, 4, '4.6e-29'), 'LEN_vs_TRUTHRAND': (97, 11, '1.2e-18'), 'LEN_vs_RAND': (96, 14, '1.7e-16'), 'LEN_vs_LONG': (56, 43, '0.11'), 'LEN_vs_IMPORT_A': (111, 3, '1.2e-29'), 'LONG_vs_MID': (117, 0, '6e-36')}",
+   "{'train_tasks': 60, 'wrong_accepts': 25, 'cex_inputs': 57, 'len_frac': {'short': 0.10526315789473684, 'mid': 0.05263157894736842, 'long': 0.8421052631578947, 'n': 57}, 'len16_frac': {'short': 0.0, 'mid': 0.0, 'long': 1.0, 'n': 24}, 'truthrand_frac': {'short': 0.3508771929824561, 'mid': 0.40350877192982454, 'long': 0.24561403508771928, 'n': 57}, 'accepted_kind': {'base': 13, 'hyb': 47}}",
+   "{'train_scanned': 99, 'test_scanned': 199, 'mean_space': 370.575, 'mean_hybrids': 125.53333333333333} 68.19166666666666",
+   "{'GATE': True, 'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True} RULE_DISCOVERS_BAND",
+   "[exited with code 0]"
+  ],
+  "flags_all_true": true,
+  "note": "Pilot passed all hypotheses (LEN 0.580 vs LONG 0.555, MID 0.000, IMPORT_C 0.098). Arms, thresholds and decision were written before the pilot and NOT changed. Only change before the pilot: numpy vectorisation of two scans (same logic)."
+ },
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724449,
+  "randomness": "46463433b295594f23de76bb46835ec9bf1bf243361bf37b6b7947c761f49bd5"
+ },
+ "train_seed_base": 73046502,
+ "test_seed_base": 74042508,
+ "code_hashes": {
+  "cain/prior_induction/pgi4.py": "20012063515f72b513d50160fe03e3a945134f6a7c3bcd53d71345d9285e697d",
+  "cain/prior_induction/pgi3.py": "9de4ac93c88f25083cfbd5b3e22a91cf68dc9dc2cd685be8b3b070995d3b77e5",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ },
+ "import_prior_source": {
+  "file": "CAIN42_RSI_PGI3_BAND_INDUCTION_2026-12-13/RSI_PGI3_RESULTS.json",
+  "sha256": "b01bb9007c92bfa3d5089a229bbc18741df25c2fdd85006814d39c3654b70dda"
+ }
+}

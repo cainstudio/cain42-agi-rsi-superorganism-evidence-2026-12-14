@@ -1,0 +1,42 @@
+{
+  "schema": "cain42.rsi_ho35.shift.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:13:47Z",
+  "hypothesis": "Shifted validation examples plus bounded coefficients make term selection reliable (>=0.95 per task).",
+  "tasks": [
+    "sum_sq_over_len_sq",
+    "sum_times_range",
+    "range_sq_minus_sum",
+    "max_sq_over_len"
+  ],
+  "holdout": "8 in-dist adv + 8 shifted + 8 in-dist test",
+  "coefficient_bound": 3,
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722633,
+    "randomness": "bab469e8b8a12ae394e523087c9340fd04420ba3af0c70697583d6205ce185e4"
+  },
+  "seeds": [
+    6803974,
+    6861484,
+    6875255,
+    6851329,
+    6880317,
+    6828211,
+    6820039,
+    6864202,
+    6885483,
+    6852239,
+    6836624,
+    6867370,
+    6814635,
+    6820106,
+    6864186,
+    6822474
+  ],
+  "primary": {
+    "sesoi": 0.95,
+    "require_zero_fp": true
+  }
+}

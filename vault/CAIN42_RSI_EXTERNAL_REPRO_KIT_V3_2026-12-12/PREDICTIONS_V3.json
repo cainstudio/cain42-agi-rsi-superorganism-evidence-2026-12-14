@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.external_repro.predictions.v3",
+ "mechanism": "entropy-guided probe selection transfers to string inputs and a different atom catalog",
+ "predictions": [
+  {"id": "P1", "claim": "active@1 >= 0.50", "falsifier": "active@1 < 0.50"},
+  {"id": "P2", "claim": "active@1 - passive@1 >= 0.15", "falsifier": "gain over passive < 0.15"},
+  {"id": "P3", "claim": "active@1 - random@1 >= 0.15", "falsifier": "gain over adaptive random < 0.15"},
+  {"id": "P4", "claim": "active@2 >= 0.95", "falsifier": "active accuracy at two probes < 0.95"},
+  {"id": "P5", "claim": "reversed@1 <= passive@1", "falsifier": "anti-informative selection beats passive"}
+ ],
+ "global_falsifier": "Any false prediction means the mechanism does not transfer to this modality; the claim must be restricted to integer-list inputs.",
+ "external_replication_status": "0 (not attempted by an unaffiliated party)"
+}

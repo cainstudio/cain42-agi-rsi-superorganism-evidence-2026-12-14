@@ -1,0 +1,113 @@
+# CAIN-42 — Public Research Headquarters
+
+### Experimental AGI–RSI Research Superorganism · FIRME AI CORPORATION · evidence cutoff **December 14, 2026**
+
+| AGI | RSI | LEVEL E | Independent external replications |
+|:---:|:---:|:---:|:---:|
+| **NOT ESTABLISHED** | **EXPERIMENTAL** | **NOT ESTABLISHED** | **0** |
+
+**AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS.**
+**NO AUTHORIZATION → NO EXECUTION. NO EVIDENCE → NO CLAIM.**
+
+"AGI–RSI superorganism" is the name of this research program and the goal it is working towards. It is **not** a classification that has been scientifically established. CAIN-42's own preregistered superorganism test (E155) did **not** meet its naming rule. That result is shown on this page, not hidden.
+
+---
+
+This repository is the first single place where the whole CAIN-42 research record, up to the December 14, 2026 cutoff, can be read, checked and challenged. It is built from the original artifacts:
+
+- **249 sealed RSI study packages** from the private research monorepo, 3,704 files in total. 195 of them were never listed in the public master index, and only 27 had been published anywhere before (20 on Hugging Face, 7 through GitHub repositories). **222 are published here for the first time.**
+- The public **E-line** studies (E124 to E155).
+- The HDA-1, Stream V2 and RSI-SO missions.
+- An audit of **910 public repositories**.
+
+Every number on this page links to the package that produced it.
+
+## Navigate
+
+| | Section | What you will find |
+|---|---|---|
+| 🧬 | [**Inside the superorganism**](ARCHITECTURE.md) | Architecture, components (with source-code references) and how CAIN, MCPGate and ClawX divide the work. See also [SYSTEM_COMPONENTS](SYSTEM_COMPONENTS.md) |
+| 🔁 | [**RSI laboratory: improving the improver**](RSI_RESEARCH.md) | First-order to second-order to inheritance to compounding, each stage with its strongest control. See also the [causality matrix](RSI_CAUSALITY_MATRIX.md) and [generational evolution](GENERATIONAL_EVOLUTION.md) |
+| 💡 | [**Invention registry**](INVENTION_REGISTRY.md) | Primitives and mechanisms graded by how they were found, not by how they were described |
+| 🔭 | [**Research observatory**](RESEARCH_REGISTRY.md) | All 264 registry rows as [CSV](EXPERIMENT_REGISTRY.csv) and [JSON](EXPERIMENT_REGISTRY.json); [timeline](RESEARCH_TIMELINE.md); an interactive [dashboard](docs/index.html) |
+| 🛰️ | [**Frontier: December 14, 2026**](FRONTIER_2026-12-14.md) | The 12-hour mission, E153, E154 and E155, each checked against its own records |
+| ⚙️ | [**Autonomous operations**](SUPERORGANISM_OPERATIONS.md) | A real proposal → review → evaluation → decision trace; also [autonomous research](AUTONOMOUS_RESEARCH.md) and [long-horizon runs](LONG_HORIZON_RESEARCH.md) |
+| 🗄️ | [**Evidence vault**](vault/) | The 249 original packages, with [MANIFEST.sha256](MANIFEST.sha256), [the verifier](verifier/) and the [reproduction guide](REPRODUCTION_GUIDE.md) |
+| ❌ | [**Negative results**](NEGATIVE_RESULTS.md) | 64 not-supported or null results, kept and linked. Development-only results are in [DEVELOPMENT_RESULTS](DEVELOPMENT_RESULTS.md) |
+| 🧭 | [**Scientific roadmap**](FINAL_REPORT.md) | The final scientific report, [limitations](SCIENTIFIC_LIMITATIONS.md) and the [preregistered next experiment](NEXT_EXPERIMENT_PREREGISTRATION.md) |
+
+## What has actually been built
+
+- **A research engine that runs experiments, tests them and records them.** There are 249 sealed study packages in 3 days (Dec 12–14):
+  - 192 include a preregistration file.
+  - 188 carry RFC-3161 timestamps from a public time-stamping authority.
+  - 198 ship their own offline verifier.
+
+  ![cadence](figures/vault_cadence.svg)
+
+- **A governance layer that is in the code, not just in the slogan.** `clawx/__init__.py` states the doctrine word for word:
+  - ClawX "never implements its own allow/deny logic".
+  - Every action goes through `clawx.cain_boundary.propose_action` into `cain.guard`.
+  - The MCPGate guard stack is "restriction-only": a later stage can never allow what an earlier stage refused.
+
+  See [ARCHITECTURE.md](ARCHITECTURE.md).
+
+- **Measured first-order gains on constructed benchmarks.** These are internal results with 0 external replications:
+  - Stream V2 solves **0.9789 vs 0.8289** for the human-designed search (**+0.150**, 95% CI [+0.131, +0.169]). It used **0.673×** the human design's compute, over 30 untouched seeds.
+
+  ![stream v2](figures/stream_v2.svg)
+
+- **Partially supported second-order RSI:**
+  - In RSI-SO-2, 3 of 4 preregistered endpoints passed.
+  - The full recursive system beat its first-order twin by **+0.040** (95% CI [+0.011, +0.070]) at **1.006×** compute.
+  - It beat a compute-matched search by **+0.129** while using **0.81×** the compute.
+  - **Generational compounding was not established:** G6 − G1 = +0.023, and the CI crosses 0.
+
+  ![rsi-so-2](figures/rsi_so2_arms.svg)
+
+## What every result looks like, failures included
+
+![outcomes](figures/registry_outcomes_by_category.svg)
+
+Of the 261 registry rows dated on or before the cutoff:
+
+| Supported / positive | Partial | Not supported / null | Development only | No verdict extracted |
+|---:|---:|---:|---:|---:|
+| 126 | 34 | 64 | 17 | 20 |
+
+The "no verdict extracted" packages are mostly reproduction kits, audits and protocol documents. Each row keeps the package's original verdict string next to the status the audit assigned ([method](RESEARCH_REGISTRY.md#how-statuses-were-assigned)).
+
+## The December 14 frontier, in one table
+
+| Claim on the public evidence page | What the original records show | Status |
+|---|---|---|
+| 12-hour mission: 2,142 cycles, 2,136 useful, 214 signed checkpoints, 327 memory facts | The run is **E124, 2026-11-20 16:29Z → 11-21 04:30Z**. The "measured 2026-12-15" date on the page is when the page was generated. The 2,142 cycles draw on **312 distinct task specs**. A cycle counts as "useful" if any of its 5 sealed examples is right. The journal itself is not published, and the live bundle's own `VERIFY.py` **fails** (a missing key file and 2 changed hashes). | UNVERIFIED |
+| E153: 216 model-written code candidates | A live development feed timestamped 2026-12-15T02:10Z, which is after the cutoff. The candidate rows are not published, and the sealed confirmation is pending. | DEVELOPMENT ONLY |
+| E154: model-assisted research workforce | 23 Claude requests and 20 literature sources verified by search **and** fetch. All 6 directions were sent back for **REVISE**. The auditor flagged 11 of 59 cited numbers as unsupported. | VERIFIED INTEGRITY (the audit re-ran the verifier: PASS) |
+| E155: superorganism criterion | **NAME_RULE_NOT_MET.** Every decisive contrast was NOT_TESTABLE because the selected colony system was the same researcher as the single lineage. 216 candidates, **0 accepted**, **0 mechanism exchanges**. | NOT SUPPORTED (verifier PASS) |
+
+Details: [FRONTIER_2026-12-14.md](FRONTIER_2026-12-14.md).
+
+## Verify it yourself
+
+```bash
+git clone https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14
+cd cain42-agi-rsi-superorganism-evidence-2026-12-14
+python3 verifier/verify_showcase.py                 # every file hash, registry consistency, status-line checks (stdlib only)
+python3 verifier/tamper_test.py                     # shows the verifier catches modified, deleted and added files
+# full raw rows (115 files, ~18 MB compressed) are a release asset:
+python3 verifier/verify_showcase.py --large cain42-vault-large-raw-rows-2026-12-14.tar.gz
+```
+
+**The audit also re-ran every package's own verifier on a clean copy:** 90 PASS, 93 not standalone (they need private CAIN source that isn't in the package), 10 FAIL, 5 timed out, and 51 packages have no verifier. Per-package results are in the [registry](RESEARCH_REGISTRY.md#summary-at-the-cutoff).
+
+**A passing hash check shows the files have not changed since publication. It does not show that any scientific claim is true.** An OMEGA seal shows that CAIN-42 re-ran its own verifier, not that the hypothesis holds. All verification here is internal: **independent external replications: 0**. To run one, see [INDEPENDENT_REPLICATION.md](INDEPENDENT_REPLICATION.md).
+
+## Where everything lives
+
+See the [public evidence index](PUBLIC_EVIDENCE_INDEX.md), which covers 910 GitHub repositories, the Hugging Face datasets and Spaces, and cainstudio.online, mcpgate.online and clawx.click. The evidence preserved for this release is described in the [preservation report](PRESERVATION_REPORT.md).
+
+The [final scientific report](FINAL_REPORT.md) is *CAIN-42: The State of the AGI–RSI Research Program — December 14, 2026*.
+
+---
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · INDEPENDENT EXTERNAL REPLICATIONS: 0 · Apache-2.0 · [CITATION.cff](CITATION.cff) · [CHANGELOG](CHANGELOG.md)

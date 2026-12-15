@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.rsi_prim30.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-30-SHIFT-CERTIFICATION",
+ "prereg_sha256": "3ce8049da69a4678391a8e4ec79957ad821354c7339ab6eb3d465044b716385b",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "inference": {
+  "A": {
+   "D": 2,
+   "ops": 138,
+   "per_task": [
+    2,
+    2,
+    2
+   ]
+  },
+  "B": {
+   "D": 2,
+   "ops": 147,
+   "per_task": [
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "results": {
+  "AMB": {
+   "STD": {
+    "n": 48,
+    "solve": 0.6041666666666666,
+    "ops_total": 3631,
+    "decoy_accepted": 19,
+    "null_accepted": 0,
+    "same_dist_solve": 1.0
+   },
+   "PROBE": {
+    "n": 48,
+    "solve": 1.0,
+    "ops_total": 7098,
+    "decoy_accepted": 0,
+    "null_accepted": 0,
+    "same_dist_solve": 1.0
+   }
+  },
+  "CTL": {
+   "STD": {
+    "n": 24,
+    "solve": 1.0,
+    "ops_total": 2438,
+    "decoy_accepted": 0,
+    "null_accepted": 0,
+    "same_dist_solve": 1.0
+   },
+   "PROBE": {
+    "n": 24,
+    "solve": 1.0,
+    "ops_total": 2938,
+    "decoy_accepted": 0,
+    "null_accepted": 0,
+    "same_dist_solve": 1.0
+   }
+  }
+ },
+ "flags": {
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "G4": true
+ },
+ "verdict": "SHIFT_CERTIFICATION_GAP_CONFIRMED_AND_REPAIRED",
+ "attribution": {
+  "decoy_accepted": 19,
+  "decoy_ood_fail": 19,
+  "true_accepted": 29,
+  "true_ood_solve": 29
+ },
+ "ops_total": 16390,
+ "cost_cap": 20000000,
+ "external_replications": 0,
+ "model_calls": 0
+}

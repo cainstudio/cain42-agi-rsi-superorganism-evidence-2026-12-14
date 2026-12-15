@@ -1,0 +1,153 @@
+{
+ "schema": "cain42.rsi_prim6.boundary.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-6-BOUNDARY",
+ "label": "ADVERSARIAL_MIX_BOUNDARY_TEST",
+ "dev_seeds": [
+  10041,
+  10042,
+  10043,
+  10044,
+  10045,
+  10046,
+  10047,
+  10048
+ ],
+ "test_seeds": [
+  10051,
+  10052,
+  10053,
+  10054,
+  10055,
+  10056,
+  10057,
+  10058
+ ],
+ "mixes": {
+  "M5_G1only": {
+   "G1": 10
+  },
+  "M6_G3only": {
+   "G3": 10
+  },
+  "M7_G1G3": {
+   "G1": 5,
+   "G3": 5
+  }
+ },
+ "pstar": [
+  [
+   "G3",
+   "G2",
+   "G1"
+  ],
+  0.7
+ ],
+ "results": {
+  "M5_G1only": {
+   "PSTAR": {
+    "solve": 0.9625,
+    "ops": 69740
+   },
+   "FROZEN": {
+    "solve": 0.925,
+    "ops": 67706
+   },
+   "HUMAN": {
+    "solve": 0.925,
+    "ops": 69716
+   },
+   "P_MIX": {
+    "solve": 0.9625,
+    "ops": 67649
+   },
+   "RANDOM": {
+    "solve": 0.94375,
+    "ops": 68702.8
+   },
+   "learned_policy": [
+    [
+     "G1",
+     "G2",
+     "G3"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 71358
+  },
+  "M6_G3only": {
+   "PSTAR": {
+    "solve": 1.0,
+    "ops": 3504
+   },
+   "FROZEN": {
+    "solve": 1.0,
+    "ops": 12328
+   },
+   "HUMAN": {
+    "solve": 1.0,
+    "ops": 3504
+   },
+   "P_MIX": {
+    "solve": 1.0,
+    "ops": 3504
+   },
+   "RANDOM": {
+    "solve": 1.0,
+    "ops": 7916.0
+   },
+   "learned_policy": [
+    [
+     "G3",
+     "G1",
+     "G2"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 3506
+  },
+  "M7_G1G3": {
+   "PSTAR": {
+    "solve": 0.975,
+    "ops": 38565
+   },
+   "FROZEN": {
+    "solve": 0.95,
+    "ops": 41969
+   },
+   "HUMAN": {
+    "solve": 0.95,
+    "ops": 38549
+   },
+   "P_MIX": {
+    "solve": 0.975,
+    "ops": 37647
+   },
+   "RANDOM": {
+    "solve": 0.9625,
+    "ops": 40253.5
+   },
+   "learned_policy": [
+    [
+     "G3",
+     "G1",
+     "G2"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 40180
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ },
+ "verdict": "INVARIANT_POLICY_HAS_A_BOUNDARY",
+ "external_replications": 0,
+ "note": "Policy simulation over the PRIM-5 grammar table; no engine re-run."
+}

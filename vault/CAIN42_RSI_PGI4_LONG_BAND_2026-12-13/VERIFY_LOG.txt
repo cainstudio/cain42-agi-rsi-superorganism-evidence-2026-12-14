@@ -1,0 +1,24 @@
+PASS prereg_sha256 binds
+PASS 480 test tasks x 9 arms
+PASS rejection identity
+PASS battery size 16, no duplicates
+PASS composition matches battery
+PASS SHORT and MID rejection == 0 everywhere (construction)
+PASS battery lengths consistent with bank and band
+PASS near_n == stored near-miss id list
+PASS near-misses are hybrids with L in (10,50,60,70) or base programs
+PASS near_n identical across arms
+PASS means recompute
+PASS replay counts recompute
+PASS sign tests recompute
+PASS harvest: counterexamples only on wrong accepts
+PASS truthrand control same size per task
+PASS LEN prior == pooled harvest
+PASS LEN16 prior == first 16 tasks
+PASS TRUTHRAND prior == pooled control
+PASS IMPORT_C/IMPORT_A priors == sealed PGI-3 priors
+PASS flags recompute
+PASS verdict recompute
+PASS status line
+PASS model_calls == 0
+RESULT PASS verdict RULE_DISCOVERS_BAND

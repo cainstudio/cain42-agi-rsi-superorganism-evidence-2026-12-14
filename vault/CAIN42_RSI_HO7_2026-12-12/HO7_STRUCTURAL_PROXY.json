@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.rsi_ho7.structural_proxy.v1",
+ "rule": "sequential_racing && agnostic_synergy; then lower cand_cap, lower screen_k, name",
+ "selection_cost_ops": 0,
+ "ranking": [
+  {
+   "name": "L4_M2_CURRICULUM_RACING",
+   "features": {
+    "sequential_racing": true,
+    "agnostic_synergy": true,
+    "cand_cap": 10,
+    "screen_k": 4
+   },
+   "coldstart_final": 0.9167
+  },
+  {
+   "name": "L4_M3_THOMPSON_DISTILL",
+   "features": {
+    "sequential_racing": true,
+    "agnostic_synergy": true,
+    "cand_cap": 12,
+    "screen_k": 5
+   },
+   "coldstart_final": 0.9167
+  },
+  {
+   "name": "L4_M1_EIG_STRATIFIED_SYNERGY",
+   "features": {
+    "sequential_racing": true,
+    "agnostic_synergy": true,
+    "cand_cap": 12,
+    "screen_k": 5
+   },
+   "coldstart_final": 0.9167
+  },
+  {
+   "name": "L2_Q0_GREEDY",
+   "features": {
+    "sequential_racing": false,
+    "agnostic_synergy": false,
+    "cand_cap": 6,
+    "screen_k": 8
+   },
+   "coldstart_final": 0.5625
+  },
+  {
+   "name": "L3_Q1_COUPLED",
+   "features": {
+    "sequential_racing": false,
+    "agnostic_synergy": false,
+    "cand_cap": 8,
+    "screen_k": 4
+   },
+   "coldstart_final": 0.1667
+  },
+  {
+   "name": "L4_V4_SPECIALIST_QSTAR",
+   "features": {
+    "sequential_racing": false,
+    "agnostic_synergy": false,
+    "cand_cap": 12,
+    "screen_k": 2
+   },
+   "coldstart_final": 0.0833
+  }
+ ],
+ "selected": "L4_M2_CURRICULUM_RACING",
+ "coldstart_selected": "L4_M2_CURRICULUM_RACING",
+ "matches_coldstart": true,
+ "caveat": "Rule induced from the same 6-candidate development board; out-of-sample candidate validation is not yet done."
+}

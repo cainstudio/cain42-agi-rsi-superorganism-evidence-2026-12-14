@@ -1,0 +1,290 @@
+{
+ "schema": "cain42.rsi_ow5.ucb.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-OW-5-UCB-CALIBRATION",
+ "generated_at": "2026-12-12T22:15:19Z",
+ "preregistration_sha256": "5febba6897af0d43503addad88073939d95d7612a37e5284adeaf31e67372119",
+ "rfc3161": {
+  "rfc3161_verified": true,
+  "rfc3161_tsa": "https://timestamp.sectigo.com",
+  "stamped_file": "OW5_PREREGISTRATION.json"
+ },
+ "verdict": "POINT_MODEL_MISCALIBRATED",
+ "checks": {
+  "C0_calibration": true,
+  "H1_point_calibration": false,
+  "H2_ucb_coverage": true,
+  "H3_adaptive": false,
+  "H4_vs_point": true,
+  "H5_nested": true,
+  "H6_non_inferiority": true
+ },
+ "calibration": {
+  "mae_point": 0.071398,
+  "ucb_coverage": 1.0,
+  "n_cells": 3
+ },
+ "per_atom": [
+  {
+   "atom": "NEAR5:prefix_sum_o_cummin|penult==-7|d3",
+   "stratum": "low_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.009375,
+   "pdet_lcb": 0.004304,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:cummax_o_cummin|third==3|d3",
+   "stratum": "low_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.0125,
+   "pdet_lcb": 0.006347,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:cummax_o_abs|penult==0|d3",
+   "stratum": "low_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.015625,
+   "pdet_lcb": 0.008509,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:(diff_o_abs)o(sort_o_diff)|penult==5|d3",
+   "stratum": "low_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.015625,
+   "pdet_lcb": 0.008509,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:diff_o_abs|penult==7|d3",
+   "stratum": "mid_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.015625,
+   "pdet_lcb": 0.008509,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:prefix_sum_o_prefix_sum|penult==13|d3",
+   "stratum": "mid_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.017188,
+   "pdet_lcb": 0.009624,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:(abs)o(diff_o_prefix_sum)|third==-7|d3",
+   "stratum": "mid_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.017188,
+   "pdet_lcb": 0.009624,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:abs_o_diff|third==0|d3",
+   "stratum": "mid_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.01875,
+   "pdet_lcb": 0.010758,
+   "m_ucb": null,
+   "m_point": null
+  },
+  {
+   "atom": "NEAR5:(prefix_sum_o_reverse)o(cummin_o_rle)|penult==-4|d1",
+   "stratum": "high_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.05625,
+   "pdet_lcb": 0.040905,
+   "m_ucb": 46,
+   "m_point": 33
+  },
+  {
+   "atom": "NEAR5:prefix_sum_o_sort|penult==-3|d1",
+   "stratum": "high_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.057813,
+   "pdet_lcb": 0.042231,
+   "m_ucb": 44,
+   "m_point": 32
+  },
+  {
+   "atom": "NEAR5:diff_o_prefix_sum|penult==8|d1",
+   "stratum": "high_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.059375,
+   "pdet_lcb": 0.043561,
+   "m_ucb": 43,
+   "m_point": 31
+  },
+  {
+   "atom": "NEAR5:(sign_o_prefix_sum)o(rle_o_abs)|third==2|d1",
+   "stratum": "high_pdet",
+   "p0_mean": 1.0,
+   "p0_ucb": 1.0,
+   "pdet_mean": 0.075,
+   "pdet_lcb": 0.057033,
+   "m_ucb": 33,
+   "m_point": 25
+  }
+ ],
+ "metrics": {
+  "IN": {
+   "PASSIVE": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 2.578125
+   },
+   "RANDOM": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 0.96875,
+    "certify": 0.0,
+    "mean_queries": 3.09375
+   },
+   "ACTIVE": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 2.0
+   },
+   "VAL10": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 12.0
+   },
+   "VAL20": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 22.0
+   },
+   "VAL40": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 42.0
+   },
+   "ADAPT_UCB": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 82.0
+   },
+   "ADAPT_POINT": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 82.0
+   },
+   "REUSE5": {
+    "n": 64,
+    "accept_rate": 1.0,
+    "success_at_10": 1.0,
+    "certify": 0.0,
+    "mean_queries": 4.0
+   }
+  },
+  "NEAR": {
+   "PASSIVE": {
+    "n": 192,
+    "accept_rate": 0.921875,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 2.359375
+   },
+   "RANDOM": {
+    "n": 192,
+    "accept_rate": 0.9479166666666666,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 2.5833333333333335
+   },
+   "ACTIVE": {
+    "n": 192,
+    "accept_rate": 0.96875,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 1.6458333333333333
+   },
+   "VAL10": {
+    "n": 192,
+    "accept_rate": 0.75,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 11.333333333333334
+   },
+   "VAL20": {
+    "n": 192,
+    "accept_rate": 0.5677083333333334,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 21.020833333333332
+   },
+   "VAL40": {
+    "n": 192,
+    "accept_rate": 0.3541666666666667,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 40.395833333333336
+   },
+   "ADAPT_UCB": {
+    "n": 192,
+    "accept_rate": 0.036458333333333336,
+    "success_at_10": 0.0,
+    "certify": 0.6510416666666666,
+    "mean_queries": 14.895833333333334
+   },
+   "ADAPT_POINT": {
+    "n": 192,
+    "accept_rate": 0.0625,
+    "success_at_10": 0.0,
+    "certify": 0.6510416666666666,
+    "mean_queries": 11.296875
+   },
+   "REUSE5": {
+    "n": 192,
+    "accept_rate": 0.96875,
+    "success_at_10": 0.0,
+    "certify": 0.0,
+    "mean_queries": 3.2447916666666665
+   }
+  }
+ },
+ "compute": {
+  "wall_seconds": 5.74,
+  "identifications": 256,
+  "precompute_atom_evals_total": 329600,
+  "precompute_atom_evals_per_pool": 20600,
+  "note": "queries and designer lookups are separate costs"
+ },
+ "standing_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "external_replications": 0
+}

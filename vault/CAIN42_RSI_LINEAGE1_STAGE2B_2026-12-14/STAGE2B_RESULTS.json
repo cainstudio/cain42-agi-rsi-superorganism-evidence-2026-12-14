@@ -1,0 +1,365 @@
+{
+ "schema": "cain42.lineage1.stage2b.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "freeze_commit": "c5bf46b8a",
+ "bench": "CAIN-RSI-Bench v1 (amended Stage 2a)",
+ "dev_seeds": [
+  99901,
+  99902,
+  99903,
+  99904,
+  99905,
+  99906
+ ],
+ "protected_seeds": [
+  133272,
+  112115,
+  128448,
+  92494,
+  111027,
+  128090,
+  100602,
+  88822,
+  64202,
+  131006,
+  112450,
+  65524
+ ],
+ "dev_tasks": 576,
+ "protected_tasks": 64,
+ "withheld_tasks": 48,
+ "policy_space": 192,
+ "G0_discovery": {
+  "config": {
+   "name": "R1+B7+B7|g0",
+   "order": [
+    "R1",
+    "B7",
+    "B7"
+   ],
+   "guard_n": 0
+  },
+  "dev": {
+   "n": 576,
+   "solve": 1.0,
+   "false": 0.0,
+   "abstain": 0.0,
+   "labels": 45.75,
+   "ops_total": 495936,
+   "ops": 861.0,
+   "utility": 1.0
+  },
+  "discovery_ops": 90374400,
+  "evals": 192
+ },
+ "G0_BASELINE": {
+  "n": 64,
+  "solve": 0.625,
+  "false": 0.125,
+  "abstain": 0.25,
+  "labels": 50.25,
+  "ops_total": 48976,
+  "ops": 765.25,
+  "utility": 0.5
+ },
+ "DISCOVERED": {
+  "n": 64,
+  "solve": 0.125,
+  "false": 0.375,
+  "abstain": 0.5,
+  "labels": 55.25,
+  "ops_total": 64816,
+  "ops": 1012.75,
+  "utility": -0.25
+ },
+ "ABLATION": {
+  "n": 64,
+  "solve": 0.125,
+  "false": 0.125,
+  "abstain": 0.75,
+  "labels": 17.375,
+  "ops_total": 27984,
+  "ops": 437.25,
+  "utility": 0.0
+ },
+ "HUMAN_BEST": {
+  "n": 64,
+  "solve": 0.75,
+  "false": 0.125,
+  "abstain": 0.125,
+  "labels": 61.625,
+  "ops_total": 63168,
+  "ops": 987.0,
+  "utility": 0.625
+ },
+ "RANDOM_MECHANISM": {
+  "config": {
+   "name": "B7+C+REL2|g8",
+   "order": [
+    "B7",
+    "C",
+    "REL2"
+   ],
+   "guard_n": 8
+  },
+  "n": 64,
+  "solve": 0.625,
+  "false": 0.25,
+  "abstain": 0.125,
+  "labels": 40.75,
+  "ops_total": 56960,
+  "ops": 890.0,
+  "utility": 0.375
+ },
+ "ORACLE": {
+  "config": {
+   "name": "B7+REL2+C|g0",
+   "order": [
+    "B7",
+    "REL2",
+    "C"
+   ],
+   "guard_n": 0
+  },
+  "n": 64,
+  "solve": 0.75,
+  "false": 0.125,
+  "abstain": 0.125,
+  "labels": 55.5,
+  "ops_total": 61760,
+  "ops": 965.0,
+  "utility": 0.625
+ },
+ "WITHHELD": {
+  "family": "RING_40_80",
+  "discovered": {
+   "n": 48,
+   "solve": 0.0,
+   "false": 1.0,
+   "abstain": 0.0,
+   "labels": 34.0,
+   "ops_total": 51072,
+   "ops": 1064.0,
+   "utility": -1.0
+  },
+  "baseline": {
+   "n": 48,
+   "solve": 1.0,
+   "false": 0.0,
+   "abstain": 0.0,
+   "labels": 37.0,
+   "ops_total": 51360,
+   "ops": 1070.0,
+   "utility": 1.0
+  }
+ },
+ "SHUFFLED": {
+  "config": {
+   "name": "B7+B7+R1|g0",
+   "order": [
+    "B7",
+    "B7",
+    "R1"
+   ],
+   "guard_n": 0
+  },
+  "n": 64,
+  "solve": 0.125,
+  "false": 0.375,
+  "abstain": 0.5,
+  "labels": 52.0,
+  "ops_total": 64688,
+  "ops": 1010.75,
+  "utility": -0.25
+ },
+ "COINCIDENT": {
+  "n": 32,
+  "solve": 1.0,
+  "false": 0.0,
+  "abstain": 0.0,
+  "labels": 46.0,
+  "ops_total": 17664,
+  "ops": 552.0,
+  "utility": 1.0
+ },
+ "UNION": {
+  "n": 16,
+  "solve": 1.0,
+  "false": 0.0,
+  "abstain": 0.0,
+  "labels": 41.0,
+  "ops_total": 5664,
+  "ops": 354.0,
+  "utility": 1.0
+ },
+ "lineages": {
+  "A_from_G0": {
+   "G1": {
+    "config": {
+     "name": "R1+B7+B7|g4",
+     "order": [
+      "R1",
+      "B7",
+      "B7"
+     ],
+     "guard_n": 4
+    },
+    "dev": {
+     "n": 576,
+     "solve": 1.0,
+     "false": 0.0,
+     "abstain": 0.0,
+     "labels": 47.333333333333336,
+     "ops_total": 504288,
+     "ops": 875.5,
+     "utility": 1.0
+    },
+    "protected": {
+     "n": 64,
+     "solve": 0.125,
+     "false": 0.375,
+     "abstain": 0.5,
+     "labels": 57.375,
+     "ops_total": 65632,
+     "ops": 1025.5,
+     "utility": -0.25
+    },
+    "discovery_ops": 5162400,
+    "evals": 11
+   },
+   "G2": {
+    "config": {
+     "name": "R1+B7+B7|g0",
+     "order": [
+      "R1",
+      "B7",
+      "B7"
+     ],
+     "guard_n": 0
+    },
+    "dev": {
+     "n": 576,
+     "solve": 1.0,
+     "false": 0.0,
+     "abstain": 0.0,
+     "labels": 45.75,
+     "ops_total": 495936,
+     "ops": 861.0,
+     "utility": 1.0
+    },
+    "protected": {
+     "n": 64,
+     "solve": 0.125,
+     "false": 0.375,
+     "abstain": 0.5,
+     "labels": 55.25,
+     "ops_total": 64816,
+     "ops": 1012.75,
+     "utility": -0.25
+    },
+    "discovery_ops": 5220864,
+    "evals": 11
+   }
+  },
+  "B_from_HUMAN": {
+   "G1": {
+    "config": {
+     "name": "R1+B7+C|g8",
+     "order": [
+      "R1",
+      "B7",
+      "C"
+     ],
+     "guard_n": 8
+    },
+    "dev": {
+     "n": 576,
+     "solve": 1.0,
+     "false": 0.0,
+     "abstain": 0.0,
+     "labels": 47.333333333333336,
+     "ops_total": 504288,
+     "ops": 875.5,
+     "utility": 1.0
+    },
+    "protected": {
+     "n": 64,
+     "solve": 0.5,
+     "false": 0.375,
+     "abstain": 0.125,
+     "labels": 66.5,
+     "ops_total": 71632,
+     "ops": 1119.25,
+     "utility": 0.125
+    },
+    "discovery_ops": 5401344,
+    "evals": 11
+   },
+   "G2": {
+    "config": {
+     "name": "R1+B7+B7|g8",
+     "order": [
+      "R1",
+      "B7",
+      "B7"
+     ],
+     "guard_n": 8
+    },
+    "dev": {
+     "n": 576,
+     "solve": 1.0,
+     "false": 0.0,
+     "abstain": 0.0,
+     "labels": 47.333333333333336,
+     "ops_total": 504288,
+     "ops": 875.5,
+     "utility": 1.0
+    },
+    "protected": {
+     "n": 64,
+     "solve": 0.125,
+     "false": 0.375,
+     "abstain": 0.5,
+     "labels": 57.375,
+     "ops_total": 65632,
+     "ops": 1025.5,
+     "utility": -0.25
+    },
+    "discovery_ops": 5378496,
+    "evals": 11
+   }
+  }
+ },
+ "compute": {
+  "ceiling_per_generation": 100000000,
+  "G0_ops": 90374400,
+  "wall_seconds": 1267.0598392486572
+ },
+ "external_replications": 0,
+ "model_calls": 0,
+ "endpoints": {
+  "P1_gain": -0.5,
+  "P1_ops_ratio": 1.323423717739301,
+  "P1_pass": false,
+  "P2_ablation_drop": 0.0,
+  "P2_pass": false,
+  "P3_G1": 0.5,
+  "P3_G2": 0.125,
+  "P3_pass": true,
+  "P4_withheld_gain": -1.0,
+  "P4_pass": false,
+  "P5_coincident_false": 0.0,
+  "P5_union_false": 0.0,
+  "P5_pass": true
+ },
+ "verdict": "NOT_SUPPORTED",
+ "decision": {
+  "rule_version": "stage2b-v2-corrected",
+  "previous_label": "COMPUTE_ARTIFACT",
+  "verdict": "NOT_SUPPORTED",
+  "reason": "P1 gain is negative (dev-selected policy is worse than the static baseline on protected), so this is not a compute artifact; it is no gain plus a dev->protected distribution shift.",
+  "secondary_label": "TASK_SELECTION_DEV_PROTECTED_SHIFT",
+  "p3_note": "P3 raw comparison is misleading: G0 selected a successor worse than the baseline. G1 (0.5) beats that bad successor, G2 (0.125) regresses, and neither beats the baseline (0.625). Not evidence of compounding.",
+  "budget_ok": true
+ }
+}

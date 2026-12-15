@@ -1,0 +1,222 @@
+{
+ "schema": "cain42.rsi_prim6.mixshift.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-6-MIX-SHIFT",
+ "label": "ADVERSARIAL_MIX_SHIFT_FALSIFICATION",
+ "dev_seeds": [
+  10021,
+  10022,
+  10023,
+  10024,
+  10025,
+  10026,
+  10027,
+  10028
+ ],
+ "test_seeds": [
+  10031,
+  10032,
+  10033,
+  10034,
+  10035,
+  10036,
+  10037,
+  10038
+ ],
+ "mixes": {
+  "M1_G3heavy": {
+   "G3": 6,
+   "G2": 2,
+   "G1": 2
+  },
+  "M2_G1heavy": {
+   "G1": 6,
+   "G2": 2,
+   "G3": 2
+  },
+  "M3_G2heavy": {
+   "G2": 6,
+   "G1": 2,
+   "G3": 2
+  },
+  "M4_balanced": {
+   "G1": 4,
+   "G2": 3,
+   "G3": 3
+  }
+ },
+ "learned": {
+  "M1_G3heavy": {
+   "policy": [
+    [
+     "G3",
+     "G2",
+     "G1"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 17015
+  },
+  "M2_G1heavy": {
+   "policy": [
+    [
+     "G3",
+     "G2",
+     "G1"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 47010
+  },
+  "M3_G2heavy": {
+   "policy": [
+    [
+     "G3",
+     "G2",
+     "G1"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 17928
+  },
+  "M4_balanced": {
+   "policy": [
+    [
+     "G3",
+     "G2",
+     "G1"
+    ],
+    0.7
+   ],
+   "dev_solve": 1.0,
+   "dev_ops": 26521
+  }
+ },
+ "results": {
+  "M1_G3heavy": {
+   "P_M1": {
+    "solve": 1.0,
+    "ops": 16921
+   },
+   "FROZEN": {
+    "solve": 0.975,
+    "ops": 23652
+   },
+   "HUMAN": {
+    "solve": 1.0,
+    "ops": 16921
+   },
+   "P_MIX": {
+    "solve": 1.0,
+    "ops": 16921
+   },
+   "RANDOM": {
+    "solve": 0.99375,
+    "ops": 20314.8
+   },
+   "ORACLE": {
+    "solve": 1.0,
+    "ops": 16435
+   }
+  },
+  "M2_G1heavy": {
+   "P_M1": {
+    "solve": 1.0,
+    "ops": 47107
+   },
+   "FROZEN": {
+    "solve": 0.95,
+    "ops": 48915
+   },
+   "HUMAN": {
+    "solve": 1.0,
+    "ops": 47107
+   },
+   "P_MIX": {
+    "solve": 1.0,
+    "ops": 47107
+   },
+   "RANDOM": {
+    "solve": 0.9875,
+    "ops": 48067.5
+   },
+   "ORACLE": {
+    "solve": 1.0,
+    "ops": 45752
+   }
+  },
+  "M3_G2heavy": {
+   "P_M1": {
+    "solve": 1.0,
+    "ops": 17811
+   },
+   "FROZEN": {
+    "solve": 0.975,
+    "ops": 26317
+   },
+   "HUMAN": {
+    "solve": 1.0,
+    "ops": 17811
+   },
+   "P_MIX": {
+    "solve": 1.0,
+    "ops": 17811
+   },
+   "RANDOM": {
+    "solve": 0.99375,
+    "ops": 22092.2
+   },
+   "ORACLE": {
+    "solve": 1.0,
+    "ops": 17227
+   }
+  },
+  "M4_balanced": {
+   "P_M1": {
+    "solve": 1.0,
+    "ops": 26495
+   },
+   "FROZEN": {
+    "solve": 0.975,
+    "ops": 31372
+   },
+   "HUMAN": {
+    "solve": 1.0,
+    "ops": 26495
+   },
+   "P_MIX": {
+    "solve": 1.0,
+    "ops": 26495
+   },
+   "RANDOM": {
+    "solve": 0.99375,
+    "ops": 28961.8
+   },
+   "ORACLE": {
+    "solve": 1.0,
+    "ops": 25553
+   }
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": false,
+  "H3": true,
+  "H4": false
+ },
+ "verdict": "MIX_INVARIANT_SINGLE_POLICY",
+ "distinct_dev_policies": [
+  [
+   "G3",
+   "G2",
+   "G1",
+   0.7
+  ]
+ ],
+ "n_distinct_policies": 1,
+ "external_replications": 0,
+ "note": "Policy simulation over the PRIM-5 grammar table; no engine re-run."
+}

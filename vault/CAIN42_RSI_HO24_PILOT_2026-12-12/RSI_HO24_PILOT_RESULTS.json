@@ -1,0 +1,1783 @@
+{
+ "schema": "cain42.rsi_ho24.pilot.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "INCONCLUSIVE_PILOT",
+ "design": "2 seeds x 3 noise levels x 3 policies x 8 hidden pairs; range/2 noise estimate; budget 100",
+ "summary": {
+  "k1_PASSIVE": {
+   "success": 0.938,
+   "cost": 45.12,
+   "k_hat": 1.0
+  },
+  "k1_UNKNOWN": {
+   "success": 1.0,
+   "cost": 40.0,
+   "k_hat": 1.0
+  },
+  "k1_ORACLE": {
+   "success": 1.0,
+   "cost": 40.0,
+   "k_hat": 1.0
+  },
+  "k2_PASSIVE": {
+   "success": 0.938,
+   "cost": 44.0,
+   "k_hat": 1.5
+  },
+  "k2_UNKNOWN": {
+   "success": 0.938,
+   "cost": 43.31,
+   "k_hat": 1.5
+  },
+  "k2_ORACLE": {
+   "success": 0.875,
+   "cost": 44.94,
+   "k_hat": 1.5
+  },
+  "k3_PASSIVE": {
+   "success": 0.812,
+   "cost": 55.06,
+   "k_hat": 2.0
+  },
+  "k3_UNKNOWN": {
+   "success": 1.0,
+   "cost": 43.31,
+   "k_hat": 2.0
+  },
+  "k3_ORACLE": {
+   "success": 0.75,
+   "cost": 53.31,
+   "k_hat": 2.0
+  }
+ },
+ "rows": [
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 101,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 83,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 73,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 57,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 73,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 57,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 43,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 101,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 46,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 36,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 50,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 101,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 64,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 50,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 101,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 64,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 66,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 101,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 66,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 36,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 28,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 65,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 70,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 49,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 27,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 32,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 82,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 103,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 102,
+   "k_hat": 2
+  },
+  {
+   "seed": 29001,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": false,
+   "cost": 102,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 72,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 53,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 72,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 39,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 42,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 28,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 58,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 97,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 27,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 62,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 30,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 28,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 58,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 97,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 27,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 62,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 1,
+   "policy": "ORACLE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 30,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 72,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 53,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 72,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 39,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 42,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 28,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 58,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 97,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 27,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 62,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 30,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 28,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 61,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 102,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 82,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 2,
+   "policy": "ORACLE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 1
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 88,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 103,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 21,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 72,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 103,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "PASSIVE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 42,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 29,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 28,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 61,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 86,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 101,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "UNKNOWN",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 31,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 25,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 35,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 63,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "distinct"
+   ],
+   "ok": false,
+   "cost": 101,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 24,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "sum"
+   ],
+   "ok": true,
+   "cost": 33,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(sort)o(abs_o_cummax)",
+    "distinct"
+   ],
+   "ok": true,
+   "cost": 48,
+   "k_hat": 2
+  },
+  {
+   "seed": 29002,
+   "k_true": 3,
+   "policy": "ORACLE",
+   "hidden": [
+    "(abs_o_diff)o(rle_o_sort)",
+    "last"
+   ],
+   "ok": true,
+   "cost": 33,
+   "k_hat": 2
+  }
+ ]
+}

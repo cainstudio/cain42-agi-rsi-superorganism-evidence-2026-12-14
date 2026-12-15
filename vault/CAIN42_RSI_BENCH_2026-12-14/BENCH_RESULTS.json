@@ -1,0 +1,1205 @@
+{
+ "schema": "cain42.rsi_bench.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seed": 7,
+ "protected_tasks": 23,
+ "arms": {
+  "STATIC": {
+   "1": {
+    "correct": 0.6,
+    "false_solve": 0.4,
+    "ops": 8.4
+   },
+   "2": {
+    "correct": 0.0,
+    "false_solve": 0.0,
+    "ops": 11.2
+   },
+   "3": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 5.2
+   },
+   "4": {
+    "correct": 0.3333333333333333,
+    "false_solve": 0.6666666666666666,
+    "ops": 8.666666666666666
+   },
+   "5": {
+    "correct": 0.8,
+    "false_solve": 0.2,
+    "ops": 3.6
+   },
+   "overall": {
+    "correct": 0.5652173913043478,
+    "false_solve": 0.21739130434782608,
+    "ops": 7.304347826086956
+   }
+  },
+  "RANDOM": {
+   "1": {
+    "correct": 0.4,
+    "false_solve": 0.6,
+    "ops": 2.0
+   },
+   "2": {
+    "correct": 0.4,
+    "false_solve": 0.6,
+    "ops": 2.0
+   },
+   "3": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 2.0
+   },
+   "4": {
+    "correct": 0.6666666666666666,
+    "false_solve": 0.3333333333333333,
+    "ops": 2.0
+   },
+   "5": {
+    "correct": 0.8,
+    "false_solve": 0.2,
+    "ops": 3.0
+   },
+   "overall": {
+    "correct": 0.6521739130434783,
+    "false_solve": 0.34782608695652173,
+    "ops": 2.217391304347826
+   }
+  },
+  "HUMAN_BEST": {
+   "1": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 13.2
+   },
+   "2": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 27.6
+   },
+   "3": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 13.0
+   },
+   "4": {
+    "correct": 0.6666666666666666,
+    "false_solve": 0.3333333333333333,
+    "ops": 14.0
+   },
+   "5": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 4.6
+   },
+   "overall": {
+    "correct": 0.9565217391304348,
+    "false_solve": 0.043478260869565216,
+    "ops": 14.521739130434783
+   }
+  },
+  "CM_NONREC": {
+   "1": {
+    "correct": 0.6,
+    "false_solve": 0.4,
+    "ops": 2.0
+   },
+   "2": {
+    "correct": 0.0,
+    "false_solve": 0.0,
+    "ops": 11.2
+   },
+   "3": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 2.0
+   },
+   "4": {
+    "correct": 0.3333333333333333,
+    "false_solve": 0.6666666666666666,
+    "ops": 2.0
+   },
+   "5": {
+    "correct": 0.8,
+    "false_solve": 0.2,
+    "ops": 3.0
+   },
+   "overall": {
+    "correct": 0.5652173913043478,
+    "false_solve": 0.21739130434782608,
+    "ops": 4.217391304347826
+   }
+  },
+  "ORACLE": {
+   "1": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 0.0
+   },
+   "2": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 0.0
+   },
+   "3": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 0.0
+   },
+   "4": {
+    "correct": 0.6666666666666666,
+    "false_solve": 0.3333333333333333,
+    "ops": 0.0
+   },
+   "5": {
+    "correct": 1.0,
+    "false_solve": 0.0,
+    "ops": 0.0
+   },
+   "overall": {
+    "correct": 0.9565217391304348,
+    "false_solve": 0.043478260869565216,
+    "ops": 0.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "task": "t1_protected_0",
+   "tier": 1,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_0",
+   "tier": 1,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_0",
+   "tier": 1,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_0",
+   "tier": 1,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_0",
+   "tier": 1,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t1_protected_1",
+   "tier": 1,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 8
+  },
+  {
+   "task": "t1_protected_1",
+   "tier": 1,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_1",
+   "tier": 1,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 13
+  },
+  {
+   "task": "t1_protected_1",
+   "tier": 1,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_1",
+   "tier": 1,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t1_protected_2",
+   "tier": 1,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 8
+  },
+  {
+   "task": "t1_protected_2",
+   "tier": 1,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_2",
+   "tier": 1,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 13
+  },
+  {
+   "task": "t1_protected_2",
+   "tier": 1,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_2",
+   "tier": 1,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t1_protected_3",
+   "tier": 1,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 10
+  },
+  {
+   "task": "t1_protected_3",
+   "tier": 1,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_3",
+   "tier": 1,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 16
+  },
+  {
+   "task": "t1_protected_3",
+   "tier": 1,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_3",
+   "tier": 1,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t1_protected_4",
+   "tier": 1,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t1_protected_4",
+   "tier": 1,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_4",
+   "tier": 1,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 22
+  },
+  {
+   "task": "t1_protected_4",
+   "tier": 1,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t1_protected_4",
+   "tier": 1,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t2_protected_0",
+   "tier": 2,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t2_protected_0",
+   "tier": 2,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t2_protected_0",
+   "tier": 2,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 22
+  },
+  {
+   "task": "t2_protected_0",
+   "tier": 2,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t2_protected_0",
+   "tier": 2,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t2_protected_1",
+   "tier": 2,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t2_protected_1",
+   "tier": 2,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t2_protected_1",
+   "tier": 2,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 22
+  },
+  {
+   "task": "t2_protected_1",
+   "tier": 2,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t2_protected_1",
+   "tier": 2,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t2_protected_2",
+   "tier": 2,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t2_protected_2",
+   "tier": 2,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t2_protected_2",
+   "tier": 2,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 22
+  },
+  {
+   "task": "t2_protected_2",
+   "tier": 2,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 14
+  },
+  {
+   "task": "t2_protected_2",
+   "tier": 2,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t2_protected_3",
+   "tier": 2,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 7
+  },
+  {
+   "task": "t2_protected_3",
+   "tier": 2,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t2_protected_3",
+   "tier": 2,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 22
+  },
+  {
+   "task": "t2_protected_3",
+   "tier": 2,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 7
+  },
+  {
+   "task": "t2_protected_3",
+   "tier": 2,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t2_protected_4",
+   "tier": 2,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 7
+  },
+  {
+   "task": "t2_protected_4",
+   "tier": 2,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t2_protected_4",
+   "tier": 2,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 50
+  },
+  {
+   "task": "t2_protected_4",
+   "tier": 2,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": false,
+   "solve": false,
+   "ops": 7
+  },
+  {
+   "task": "t2_protected_4",
+   "tier": 2,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t3_protected_0",
+   "tier": 3,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 14
+  },
+  {
+   "task": "t3_protected_0",
+   "tier": 3,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_0",
+   "tier": 3,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 29
+  },
+  {
+   "task": "t3_protected_0",
+   "tier": 3,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_0",
+   "tier": 3,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t3_protected_1",
+   "tier": 3,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_1",
+   "tier": 3,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_1",
+   "tier": 3,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_1",
+   "tier": 3,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_1",
+   "tier": 3,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t3_protected_2",
+   "tier": 3,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_2",
+   "tier": 3,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_2",
+   "tier": 3,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_2",
+   "tier": 3,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_2",
+   "tier": 3,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t3_protected_3",
+   "tier": 3,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 6
+  },
+  {
+   "task": "t3_protected_3",
+   "tier": 3,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_3",
+   "tier": 3,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 30
+  },
+  {
+   "task": "t3_protected_3",
+   "tier": 3,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_3",
+   "tier": 3,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t3_protected_4",
+   "tier": 3,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_4",
+   "tier": 3,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_4",
+   "tier": 3,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_4",
+   "tier": 3,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t3_protected_4",
+   "tier": 3,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t4_protected_0",
+   "tier": 4,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 4
+  },
+  {
+   "task": "t4_protected_0",
+   "tier": 4,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t4_protected_0",
+   "tier": 4,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 7
+  },
+  {
+   "task": "t4_protected_0",
+   "tier": 4,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t4_protected_0",
+   "tier": 4,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t4_protected_1",
+   "tier": 4,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 8
+  },
+  {
+   "task": "t4_protected_1",
+   "tier": 4,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t4_protected_1",
+   "tier": 4,
+   "arm": "HUMAN_BEST",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 13
+  },
+  {
+   "task": "t4_protected_1",
+   "tier": 4,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 2
+  },
+  {
+   "task": "t4_protected_1",
+   "tier": 4,
+   "arm": "ORACLE",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 0
+  },
+  {
+   "task": "t4_protected_2",
+   "tier": 4,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 14
+  },
+  {
+   "task": "t4_protected_2",
+   "tier": 4,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t4_protected_2",
+   "tier": 4,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 22
+  },
+  {
+   "task": "t4_protected_2",
+   "tier": 4,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 2
+  },
+  {
+   "task": "t4_protected_2",
+   "tier": 4,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t5_protected_0",
+   "tier": 5,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_0",
+   "tier": 5,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_0",
+   "tier": 5,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_0",
+   "tier": 5,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_0",
+   "tier": 5,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t5_protected_1",
+   "tier": 5,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_1",
+   "tier": 5,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_1",
+   "tier": 5,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_1",
+   "tier": 5,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_1",
+   "tier": 5,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t5_protected_2",
+   "tier": 5,
+   "arm": "STATIC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 6
+  },
+  {
+   "task": "t5_protected_2",
+   "tier": 5,
+   "arm": "RANDOM",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_2",
+   "tier": 5,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 11
+  },
+  {
+   "task": "t5_protected_2",
+   "tier": 5,
+   "arm": "CM_NONREC",
+   "correct": false,
+   "false_solve": true,
+   "solve": false,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_2",
+   "tier": 5,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t5_protected_3",
+   "tier": 5,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_3",
+   "tier": 5,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_3",
+   "tier": 5,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_3",
+   "tier": 5,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_3",
+   "tier": 5,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  },
+  {
+   "task": "t5_protected_4",
+   "tier": 5,
+   "arm": "STATIC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_4",
+   "tier": 5,
+   "arm": "RANDOM",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_4",
+   "tier": 5,
+   "arm": "HUMAN_BEST",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_4",
+   "tier": 5,
+   "arm": "CM_NONREC",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 3
+  },
+  {
+   "task": "t5_protected_4",
+   "tier": 5,
+   "arm": "ORACLE",
+   "correct": true,
+   "false_solve": false,
+   "solve": true,
+   "ops": 0
+  }
+ ]
+}

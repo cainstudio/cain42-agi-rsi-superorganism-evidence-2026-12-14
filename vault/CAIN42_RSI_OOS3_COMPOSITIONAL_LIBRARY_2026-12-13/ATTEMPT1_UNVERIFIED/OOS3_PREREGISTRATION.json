@@ -1,0 +1,156 @@
+{
+ "schema": "cain42.rsi_oos3.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-OOS-3",
+ "frozen_at": "2026-12-13T16:51:07Z",
+ "question": "Do two independently learned primitive libraries compose zero-shot into programs requiring both, and can a gate select the right subset?",
+ "libraries": {
+  "A": {
+   "learned": [
+    "diff1+win3_sum",
+    "prefix_sum+square"
+   ],
+   "dev_solved": 12,
+   "counts": {
+    "diff1+win3_sum": 6,
+    "prefix_sum+square": 6
+   }
+  },
+  "B": {
+   "learned": [
+    "prefix_sum+mod3",
+    "square+diff1"
+   ],
+   "dev_solved": 12,
+   "counts": {
+    "prefix_sum+mod3": 6,
+    "square+diff1": 6
+   }
+  }
+ },
+ "motifs": {
+  "A": {
+   "A1": [
+    "diff1",
+    "win3_sum"
+   ],
+   "A2": [
+    "prefix_sum",
+    "square"
+   ]
+  },
+  "B": {
+   "B1": [
+    "prefix_sum",
+    "mod3"
+   ],
+   "B2": [
+    "square",
+    "diff1"
+   ]
+  },
+  "U": {
+   "U": [
+    "sort_asc",
+    "parity_mask"
+   ]
+  }
+ },
+ "roles": [
+  "A1",
+  "A2",
+  "B1",
+  "B2",
+  "AB1",
+  "AB2",
+  "U",
+  "bin"
+ ],
+ "ab_pairs": {
+  "AB1": [
+   "B1",
+   "A1"
+  ],
+  "AB2": [
+   "B2",
+   "A2"
+  ]
+ },
+ "targets": {
+  "dev_a": [
+   13001,
+   13002,
+   13003,
+   13004,
+   13005,
+   13006
+  ],
+  "dev_b": [
+   14001,
+   14002,
+   14003,
+   14004,
+   14005,
+   14006
+  ],
+  "held": [
+   50928,
+   70101,
+   84856,
+   41148,
+   130040,
+   80365,
+   74649,
+   77284,
+   41447,
+   88880,
+   73943,
+   75753,
+   86379,
+   86959,
+   78921,
+   112608
+  ],
+  "per_seed": 8,
+  "hidden_lengths": [
+   15,
+   20
+  ],
+  "constraint": "no depth-1 expression matches train+val; AB targets also not expressible by the base grammar"
+ },
+ "gate": {
+  "proposal_examples": 3,
+  "validation_examples": 6,
+  "candidates": "A(L(x)), A(u(L(x))), A(L2(L1(x)))",
+  "returns": "minimal library subset used by the first matching candidate"
+ },
+ "arms": [
+  "BASE",
+  "LIB_A",
+  "LIB_B",
+  "LIB_AB",
+  "GATE",
+  "RAND_SUBSET"
+ ],
+ "hypotheses": {
+  "C1": "AB solve: LIB_AB>=0.90, LIB_A<=0.10, LIB_B<=0.10, BASE<=0.10",
+  "C2": "GATE AB solve>=0.90 and GATE overall ops < LIB_AB overall ops",
+  "C3": "GATE A-only<=0.60*BASE and B-only<=0.60*BASE",
+  "C4": "GATE unrepresented (U+bin) <=1.10*BASE",
+  "C5": "GATE overall <=0.85*BASE and solve>=BASE",
+  "C6": "GATE overall ops < RAND_SUBSET overall ops",
+  "C7": "accepted-but-hidden-wrong rate <=0.02"
+ },
+ "decision": "COMPOSITIONAL_LIBRARY_SUPPORTED iff C1..C7; PARTIAL iff C1,C3,C5,C7; NOT_SUPPORTED otherwise.",
+ "compute_limit": "dev 6+6 seeds x 2 tasks; held 16 seeds x 8 tasks x 6 arms; every primitive application and gate probe charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724987,
+  "randomness": "b06d0f11e97f835e2518e3467cc51bf0f49dc87bad425023fd3acc5d32189044"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/oos3_compositional_library.py": "8f79e88c0341e83668ff039fbc2d3927d279659002de37c0825551d371c0f910",
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e"
+ }
+}

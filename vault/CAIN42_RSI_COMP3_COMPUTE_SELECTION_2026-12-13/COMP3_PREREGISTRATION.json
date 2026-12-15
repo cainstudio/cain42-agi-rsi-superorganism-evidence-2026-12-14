@@ -1,0 +1,315 @@
+{
+ "schema": "cain42.rsi_comp3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-3-COMPUTE-SELECTION",
+ "frozen_at": "2026-12-13T15:15:39Z",
+ "question": "Can compute-aware selection, with a pairwise fallback for complementary levers, match static ALL10 solve at lower or equal ops with fewer levers?",
+ "family": {
+  "source": "COMP-2R depth-3 family, reused unchanged",
+  "recipes": [
+   "d3_absmax_d2",
+   "d3_signchg_nz_d1",
+   "d3_tv_absx0",
+   "d2_max_diff1",
+   "d2_sum_prefix",
+   "d1_max",
+   "rand"
+  ],
+  "dev_seeds": [
+   9201,
+   9202,
+   9203
+  ],
+  "held_seeds": [
+   32616,
+   16773,
+   25127,
+   71719,
+   53639,
+   17071,
+   89181,
+   95478,
+   72438,
+   59591,
+   31328,
+   80479,
+   34127,
+   39663,
+   47043,
+   22877
+  ],
+  "budget": 1000
+ },
+ "dev_selection": {
+  "full_solve": {
+   "d3": 1.0,
+   "d2": 1.0,
+   "d1": 1.0,
+   "rand": 0.0
+  },
+  "full_ops": 767.62,
+  "fwd_solve": [
+   "el_fail_fast",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "fwd_single": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_three_stage_pipeline_synth"
+  ],
+  "fwd_pair": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "lodo_cost": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "single_steps": [
+   {
+    "added": [
+     "el_three_stage_pipeline_synth"
+    ],
+    "delta_cap": 1.0,
+    "ops_gain": -0.057,
+    "solve": {
+     "d3": 1.0,
+     "d2": 0.0,
+     "d1": 0.0,
+     "rand": 0.0
+    },
+    "ops": 824.43
+   },
+   {
+    "added": [
+     "el_adaptive_budget_allocator"
+    ],
+    "delta_cap": 0.0,
+    "ops_gain": 0.3639,
+    "solve": {
+     "d3": 1.0,
+     "d2": 0.0,
+     "d1": 0.0,
+     "rand": 0.0
+    },
+    "ops": 524.43
+   },
+   {
+    "added": [
+     "el_fail_fast"
+    ],
+    "delta_cap": 0.0,
+    "ops_gain": 0.0572,
+    "solve": {
+     "d3": 1.0,
+     "d2": 0.0,
+     "d1": 0.0,
+     "rand": 0.0
+    },
+    "ops": 494.43
+   }
+  ],
+  "pair_steps": [
+   {
+    "added": [
+     "el_three_stage_pipeline_synth"
+    ],
+    "delta_cap": 1.0,
+    "ops_gain": -0.057,
+    "solve": {
+     "d3": 1.0,
+     "d2": 0.0,
+     "d1": 0.0,
+     "rand": 0.0
+    },
+    "ops": 824.43
+   },
+   {
+    "added": [
+     "el_adaptive_budget_allocator"
+    ],
+    "delta_cap": 0.0,
+    "ops_gain": 0.3639,
+    "solve": {
+     "d3": 1.0,
+     "d2": 0.0,
+     "d1": 0.0,
+     "rand": 0.0
+    },
+    "ops": 524.43
+   },
+   {
+    "added": [
+     "el_fail_fast"
+    ],
+    "delta_cap": 0.0,
+    "ops_gain": 0.0572,
+    "solve": {
+     "d3": 1.0,
+     "d2": 0.0,
+     "d1": 0.0,
+     "rand": 0.0
+    },
+    "ops": 494.43
+   },
+   {
+    "added": [
+     "el_stage1_beam_abstraction",
+     "el_two_stage_compositional_synth"
+    ],
+    "delta_cap": 1.0,
+    "ops_gain": -0.6085,
+    "solve": {
+     "d3": 1.0,
+     "d2": 1.0,
+     "d1": 0.6666666666666666,
+     "rand": 0.0
+    },
+    "ops": 795.29
+   }
+  ],
+  "lodo_steps": [
+   {
+    "removed": "el_dual_register_grammar",
+    "solve": {
+     "d3": 1.0,
+     "d2": 1.0,
+     "d1": 1.0,
+     "rand": 0.0
+    },
+    "ops": 765.0
+   },
+   {
+    "removed": "el_cegis_residual_repair",
+    "solve": {
+     "d3": 1.0,
+     "d2": 1.0,
+     "d1": 1.0,
+     "rand": 0.0
+    },
+    "ops": 765.0
+   },
+   {
+    "removed": "el_fixpoint_graph_grammar",
+    "solve": {
+     "d3": 1.0,
+     "d2": 1.0,
+     "d1": 1.0,
+     "rand": 0.0
+    },
+    "ops": 765.0
+   },
+   {
+    "removed": "el_semantic_dedup",
+    "solve": {
+     "d3": 1.0,
+     "d2": 1.0,
+     "d1": 1.0,
+     "rand": 0.0
+    },
+    "ops": 765.0
+   },
+   {
+    "removed": "el_io_signature_prior",
+    "solve": {
+     "d3": 1.0,
+     "d2": 1.0,
+     "d1": 0.6666666666666666,
+     "rand": 0.0
+    },
+    "ops": 795.29
+   }
+  ]
+ },
+ "arms": {
+  "ALL10": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "FWD_SOLVE": [
+   "el_fail_fast",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "FWD_SINGLE": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_three_stage_pipeline_synth"
+  ],
+  "FWD_PAIR": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "LODO_COST": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "ONLY3": [
+   "el_three_stage_pipeline_synth"
+  ],
+  "NO_BEAM": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "RAND": [
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth"
+  ]
+ },
+ "hypotheses": {
+  "H1": "FWD_PAIR d3 >= ALL10 d3 - 0.02 and d2 >= ALL10 d2 - 0.02",
+  "H2": "FWD_PAIR ops <= 0.95 * FWD_SOLVE ops",
+  "H3": "FWD_PAIR ops <= 1.02 * ALL10 ops",
+  "H4": "len(FWD_PAIR) < 10",
+  "H5": "FWD_PAIR d2 > FWD_SINGLE d2 (pair fallback crosses the trap)"
+ },
+ "decision": "COMPOSITION_AWARE_COMPUTE_SELECTION_SUPPORTED iff H1-H5; PARTIAL iff H1 and H2; NOT_SUPPORTED otherwise.",
+ "prediction": "FWD_SINGLE gets stuck at d3-only (beam and two_stage are complementary). FWD_PAIR adds the pair, recovers d2, then adds efficiency levers that lower ops; H1-H5 pass if the pair rule matches ALL10 solve at <=1.02x ops with <10 levers. If not, static all-lever remains strongest.",
+ "compute_limit": "dev: full + singles + pairs + backward, 3 seeds; held: 9 arms x 7 recipes x 16 seeds; all ops charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724797,
+  "randomness": "318695687131aa1ee343ec5eb54e85c79073a88ad3f2a4e5999eaf98b045b9c6"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp3_compute_selection.py": "cf0dfc0b105f171cd08f0ba1c10c20fc3a28bce8c101b1059a0a62435acb23e4",
+  "cain/meta_evo_v10/comp2_depth3.py": "0b10771721a7827456d3f472ee5008ea689ec46c2205397a5b6d7ba02035f0c7",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

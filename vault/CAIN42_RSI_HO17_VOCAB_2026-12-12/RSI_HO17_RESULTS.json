@@ -1,0 +1,974 @@
+{
+ "schema": "cain42.rsi_ho17.vocab.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-17-GUIDED-CONSTRUCTION",
+ "prereg_sha256": "08a193b42cf71fa854989d01ab13fd3b1e62a736c4525f1ba2c61160264fcbdd",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 1.92,
+ "means": {
+  "GEN1": 0.0,
+  "GUIDED": 1.0,
+  "RANDOM": 0.171875,
+  "FULL": 0.996094
+ },
+ "ops": {
+  "GEN1": 9600.0,
+  "GUIDED": 1049.3,
+  "RANDOM": 1558.7,
+  "FULL": 3318.2
+ },
+ "contrasts": {
+  "GUIDED_minus_RANDOM": {
+   "mean": 0.828125,
+   "ci95": [
+    0.774435,
+    0.881815
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  },
+  "GUIDED_minus_GEN1": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  }
+ },
+ "guided_recovery_mean": 8.0,
+ "random_recovery_mean": 1.375,
+ "hypotheses": {
+  "H1_predecessor": true,
+  "H2_selection": true,
+  "H3_capability": true,
+  "H4_efficiency": true,
+  "H5_recovery": true
+ },
+ "primary_supported": true,
+ "verdict": "GUIDED_CONSTRUCTION_SUPPORTED",
+ "compute": {
+  "seeds": 16,
+  "total_ops": 303803,
+  "false_positives": 1
+ },
+ "raw": [
+  {
+   "seed": 3809933,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "(prefix_sum_o_reverse)o(cummin_o_rle)",
+    "(sort_o_abs)o(sign_o_reverse)",
+    "(abs_o_cummax)o(sign)",
+    "(diff_o_diff)o(sort_o_abs)",
+    "(sign)o(cummin_o_rle)",
+    "(sort)o(abs_o_cummax)",
+    "(abs_o_sort)o(rle_o_sign)"
+   ],
+   "dev_ops": 3920,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 0,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 998,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 1700,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 0.9375,
+    "ops": 3299,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3879858,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum)o(prefix_sum_o_diff)",
+    "(rle_o_prefix_sum)o(abs_o_cummax)",
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(abs_o_cummax)o(sign)",
+    "(reverse_o_rle)o(sort_o_abs)"
+   ],
+   "dev_ops": 3364,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 2,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 990,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 1421,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 2696,
+    "fp": 1
+   }
+  },
+  {
+   "seed": 3801314,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(prefix_sum_o_reverse)o(cummin_o_rle)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sort)o(abs_o_cummax)",
+    "(abs_o_sort)o(rle_o_sign)",
+    "(diff_o_abs)o(prefix_sum_o_cummin)",
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "(reverse_o_rle)o(sort_o_abs)"
+   ],
+   "dev_ops": 3414,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 2,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1000,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 1586,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3566,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3838463,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(sort_o_abs)o(sign_o_reverse)",
+    "(diff_o_diff)o(sort_o_abs)",
+    "(cummax_o_prefix_sum)o(cummin)",
+    "(diff_o_reverse)o(abs_o_diff)",
+    "(cummax_o_cummin)o(sign_o_reverse)",
+    "(diff_o_diff)o(sign_o_cummax)",
+    "(prefix_sum)o(prefix_sum_o_diff)"
+   ],
+   "dev_ops": 3194,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1139,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1589,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3278,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3839707,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(sign)o(cummin_o_rle)",
+    "(cummax_o_prefix_sum)o(cummin)",
+    "(abs_o_sort)o(rle_o_sign)",
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(abs_o_diff)o(rle_o_sort)"
+   ],
+   "dev_ops": 3467,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 993,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1403,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3209,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3836473,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "(sort_o_abs)o(sign_o_reverse)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(prefix_sum_o_reverse)o(cummin_o_rle)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "(abs_o_diff)o(rle_o_sort)",
+    "(prefix_sum)o(prefix_sum_o_diff)"
+   ],
+   "dev_ops": 4107,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 989,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1479,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 4217,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3841237,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_diff)o(sign_o_cummax)",
+    "(diff_o_abs)o(prefix_sum_o_cummin)",
+    "(sort)o(abs_o_cummax)",
+    "(abs_o_sort)o(rle_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_sort)o(cummax_o_rle)",
+    "(prefix_sum_o_reverse)o(cummin_o_rle)"
+   ],
+   "dev_ops": 3896,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 2,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1214,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 1498,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3049,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3888029,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(cummax_o_prefix_sum)o(cummin)",
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "(sort_o_abs)o(sign_o_reverse)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort)o(abs_o_cummax)",
+    "(diff_o_abs)o(prefix_sum_o_cummin)",
+    "(diff_o_diff)o(sort_o_abs)",
+    "(rle_o_prefix_sum)o(abs_o_cummax)"
+   ],
+   "dev_ops": 2959,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1124,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1641,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3671,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3857052,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sign)o(cummin_o_rle)",
+    "(diff_o_sort)o(rle_o_cummax)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(sort)o(abs_o_cummax)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(cummax_o_cummin)o(sign_o_reverse)"
+   ],
+   "dev_ops": 3233,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 3,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1026,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.375,
+    "ops": 1500,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 2578,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3883213,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_sort)o(rle_o_cummax)",
+    "(diff_o_abs)o(prefix_sum_o_cummin)",
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "(prefix_sum_o_reverse)o(cummin_o_rle)",
+    "(diff_o_diff)o(sign_o_cummax)",
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)"
+   ],
+   "dev_ops": 2110,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1030,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1540,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3179,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3839429,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(sort)o(abs_o_cummax)",
+    "(rle_o_prefix_sum)o(abs_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "(prefix_sum)o(prefix_sum_o_diff)"
+   ],
+   "dev_ops": 4065,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 2,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 970,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 1482,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3622,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3870394,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "(diff_o_diff)o(sign_o_cummax)",
+    "(reverse_o_rle)o(sort_o_abs)",
+    "(abs_o_sort)o(rle_o_sign)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_prefix_sum)o(abs_o_cummax)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(sign_o_prefix_sum)o(rle_o_abs)"
+   ],
+   "dev_ops": 4055,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1015,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1685,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3408,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3865146,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(sign)o(cummin_o_rle)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "(abs_o_sort)o(rle_o_sign)",
+    "(diff_o_reverse)o(abs_o_diff)",
+    "(sort_o_abs)o(sign_o_reverse)",
+    "(abs_o_diff)o(rle_o_sort)",
+    "(abs_o_cummax)o(sign)"
+   ],
+   "dev_ops": 3520,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 0,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1163,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 1699,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3758,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3856422,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(sign)o(cummin_o_rle)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "(rle_o_prefix_sum)o(abs_o_cummax)",
+    "(cummax_o_cummin)o(sign_o_reverse)",
+    "(sort)o(abs_o_cummax)"
+   ],
+   "dev_ops": 3382,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 2,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1068,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 1521,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3415,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3856444,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "(abs)o(diff_o_prefix_sum)",
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "(abs_o_sort)o(rle_o_sign)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(sort_o_abs)o(sign_o_reverse)",
+    "(diff_o_reverse)o(abs_o_diff)",
+    "(sort)o(abs_o_cummax)"
+   ],
+   "dev_ops": 3229,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 1,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1035,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 1513,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3018,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3801828,
+   "latent": [
+    "(diff_o_abs)o(sort_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(rle_o_cummax)o(diff_o_cummin)"
+   ],
+   "guided": [
+    "(abs_o_prefix_sum)o(diff_o_sign)",
+    "(diff_o_abs)o(sort_o_diff)",
+    "(diff_o_diff)o(sign_o_diff)",
+    "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "(sign_o_cummax)o(cummin_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "random": [
+    "(diff_o_abs)o(prefix_sum_o_cummin)",
+    "(sign_o_prefix_sum)o(rle_o_abs)",
+    "(sign_o_rle)o(diff_o_abs)",
+    "(cummin_o_rle)o(prefix_sum_o_rle)",
+    "(abs_o_diff)o(rle_o_sort)",
+    "(prefix_sum_o_reverse)o(cummin_o_rle)",
+    "(diff_o_reverse)o(abs_o_diff)",
+    "(sort_o_prefix_sum)o(sign_o_cummax)"
+   ],
+   "dev_ops": 3469,
+   "dev_fp": 0,
+   "guided_recovery": 8,
+   "random_recovery": 2,
+   "GEN1": {
+    "held": 0.0,
+    "ops": 9600,
+    "fp": 0
+   },
+   "GUIDED": {
+    "held": 1.0,
+    "ops": 1035,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 1682,
+    "fp": 0
+   },
+   "FULL": {
+    "held": 1.0,
+    "ops": 3128,
+    "fp": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.rsi_ho16.bundle_ablation.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-16-BUNDLE-ABLATION",
+ "frozen_at": "2026-12-12T08:05:33Z",
+ "question": "Does HO-15's representation discovery survive removal of the hand-authored lever bundle?",
+ "seeds": [
+  10015390,
+  10009530,
+  10020544,
+  10076059,
+  10048102,
+  10040218,
+  10062101,
+  10016699,
+  10031508,
+  10032607,
+  10035663,
+  10006054,
+  10012745,
+  10035836,
+  10022849,
+  10024759,
+  10030037,
+  10075847,
+  10051343,
+  10025054,
+  10075059,
+  10032294,
+  10081605,
+  10089543
+ ],
+ "arms": [
+  "A_CONTROL",
+  "D_NO_BUNDLES",
+  "C_ABLATED"
+ ],
+ "generations": 3,
+ "ablation": "D clears AGNOSTIC_SYNERGY_BUNDLES in-process; C removes the two-stage lever from EL_LEVER_CATALOG and from bundles",
+ "hypotheses": {
+  "R1": "held(D) >= 0.70 * held(A)",
+  "R2": "held(D) - held(C) >= +0.15"
+ },
+ "decision": "DISCOVERY_ROBUST_TO_BUNDLE_ABLATION iff R1 and R2; else DISCOVERY_DEPENDS_ON_HAND_BUNDLE.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721057,
+  "randomness": "a61eb1850e995894e10a8401507ea0db31324bd133c42c4544f25916451491b3"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho16_bundle_ablation.py": "7ccb01f766d363317e48c186537d345311d15ec39c3447c6cf1e58575c2a0bb2",
+  "cain/meta_evo_v9/compositional_family.py": "1c49fa89e6a2d70307dccaac9d026225ce5473e6e5eff5018d6e47b8541356f5",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5"
+ }
+}

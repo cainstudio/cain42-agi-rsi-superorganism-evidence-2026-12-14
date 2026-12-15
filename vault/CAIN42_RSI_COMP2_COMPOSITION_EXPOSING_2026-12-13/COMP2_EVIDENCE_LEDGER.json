@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.rsi_comp2.evidence_ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "study": "RSI-COMP-2-DEPTH3",
+ "prereg_sha256": "ea12f76e235dfc7fdd6a50bdda0ad9f65dee35277113c749651e80b9043debb1",
+ "manifest_sha256": "2fc4408b906c2a88b0c824f6a6925fc9dca3c93d63868f8c1bed3f11874d7aac",
+ "claims": {
+  "COMP2-H1-family-validity": {
+   "status": "PASS",
+   "evidence": "NO_3STAGE 0.000, 3STAGE_ONLY 1.000, ALL10 1.000 on 48 held-out tasks; 3STAGE vs NO3 48/0 p=3.6e-15",
+   "limitations": "constructed micro-family; targets are hardcoded engine recipes"
+  },
+  "COMP2-H2-recover-all-10": {
+   "status": "FAIL",
+   "evidence": "FWD = {el_three_stage_pipeline_synth}, 1 of 10 levers, 1 selection round",
+   "limitations": "the family requires only one lever for solve; the other nine have zero solve margin"
+  },
+  "COMP2-H3-solve-parity": {
+   "status": "PASS",
+   "evidence": "FWD 1.000 vs ALL10 1.000; FWD vs ALL 0/0",
+   "limitations": "parity, not superiority"
+  },
+  "COMP2-H4-fewer-levers": {
+   "status": "PASS",
+   "evidence": "FWD 1 lever < ALL10 10 levers"
+  },
+  "COMP2-H5-ops-within-5pct": {
+   "status": "PASS",
+   "evidence": "FWD 833.5 vs ALL10 826.7; ratio 1.008"
+  },
+  "COMP2-architecture-outcome": {
+   "status": "PASS",
+   "evidence": "Outcome B; static all-lever is the strongest capability baseline; NO_BEAM (9 levers) is the fastest solving configuration at 545.6 ops",
+   "limitations": "no capability advantage for recursive selection; no compute advantage over the best static configuration"
+  },
+  "COMP2-compute-objective-gap": {
+   "status": "PASS",
+   "evidence": "solve-margin FWD cannot recover efficiency levers; NO_BEAM 545.6 ops vs FWD 833.5 at equal solve",
+   "implication": "a compute-aware selection objective is required"
+  },
+  "COMP2-primitive-invention": {
+   "status": "NOT_TESTED",
+   "evidence": "el_three_stage_pipeline_synth is a hardcoded recipe list; SO-4 V5/V6 and KSR-116 are prior evidence, not a new COMP-2 invention"
+  },
+  "COMP2-third-order-rsi": {
+   "status": "NOT_TESTED",
+   "evidence": "prior SO-3 adaptive trigger NOT_SUPPORTED; no new third-order experiment this cycle"
+  },
+  "COMP2-external-reproduction": {
+   "status": "FAIL",
+   "evidence": "0 unaffiliated external replications; REPRO_KIT is internal/offline only"
+  },
+  "V8-Gate-A-reconciliation": {"status": "PASS", "evidence": "forensic baseline + COMP-2 forensic"},
+  "V8-Gate-C-compositional-discovery": {"status": "PARTIAL", "evidence": "family valid; selection no advantage"},
+  "V8-Gate-D-composition-preserving-selection": {"status": "FAIL", "evidence": "COMP-1 and COMP-2"},
+  "V8-Gate-E-superior-selection": {"status": "FAIL", "evidence": "static all-lever 0/24 and 0/0 vs selected"},
+  "V8-Gate-H-second-order": {"status": "PARTIAL", "evidence": "SO-2/SO-4 family-specific; Gate K FAMILY_SPECIFIC"},
+  "V8-Gate-I-third-order": {"status": "FAIL", "evidence": "SO-3 adaptive trigger not supported"},
+  "V8-Gate-K-unfamiliar": {"status": "FAIL", "evidence": "Gate K FAMILY_SPECIFIC"},
+  "V8-Gate-O-external-reproduction": {"status": "FAIL", "evidence": "0"}
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

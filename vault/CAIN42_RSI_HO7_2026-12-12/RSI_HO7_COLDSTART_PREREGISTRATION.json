@@ -1,0 +1,116 @@
+{
+ "schema": "cain42.rsi_ho7.coldstart.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-7-COLDSTART",
+ "frozen_at": "2026-12-12T06:35:49Z",
+ "selection_rule": "adapt every candidate on combinatorial_number_theory for 3 generations; pick max held-out cold-start solve; ties by lower meta-ops, then name",
+ "development_board": {
+  "L2_Q0_GREEDY": {
+   "final_mean": 0.5625,
+   "gain_mean": 0.2708,
+   "levers_mean": 2.17,
+   "meta_ops_mean": 8580.0
+  },
+  "L3_Q1_COUPLED": {
+   "final_mean": 0.1667,
+   "gain_mean": 0.0625,
+   "levers_mean": 1.0,
+   "meta_ops_mean": 7100.0
+  },
+  "L4_M1_EIG_STRATIFIED_SYNERGY": {
+   "final_mean": 0.9167,
+   "gain_mean": 0.375,
+   "levers_mean": 4.67,
+   "meta_ops_mean": 16469.0
+  },
+  "L4_M2_CURRICULUM_RACING": {
+   "final_mean": 0.9167,
+   "gain_mean": 0.375,
+   "levers_mean": 4.67,
+   "meta_ops_mean": 16308.0
+  },
+  "L4_M3_THOMPSON_DISTILL": {
+   "final_mean": 0.9167,
+   "gain_mean": 0.375,
+   "levers_mean": 4.67,
+   "meta_ops_mean": 16342.0
+  },
+  "L4_V4_SPECIALIST_QSTAR": {
+   "final_mean": 0.0833,
+   "gain_mean": 0.0833,
+   "levers_mean": 0.5,
+   "meta_ops_mean": 2925.0
+  }
+ },
+ "selected_architecture_name": "L4_M2_CURRICULUM_RACING",
+ "selected_architecture": {
+  "name": "L4_M2_CURRICULUM_RACING",
+  "level": 4,
+  "mechanism": "difficulty_curriculum_racing",
+  "screen_mode": "entropy_strata",
+  "screen_k": 4,
+  "sequential_racing": true,
+  "max_arity": 2,
+  "agnostic_synergy": true,
+  "cumulative_refine": true,
+  "thompson_bandit": false,
+  "plateau_early_stop": true,
+  "cand_cap": 10
+ },
+ "n_seeds": 24,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6720877,
+  "randomness": "2cbd69dd771ab8a97529c4ccedd9922e41d7ff9716e0105749b61b52f5553a4b"
+ },
+ "seeds": [
+  1304904,
+  1268988,
+  1324984,
+  1295809,
+  1295729,
+  1265547,
+  1323585,
+  1339196,
+  1323312,
+  1322136,
+  1335831,
+  1262932,
+  1281747,
+  1294943,
+  1332783,
+  1321846,
+  1299373,
+  1256105,
+  1284409,
+  1288641,
+  1306248,
+  1293586,
+  1301459,
+  1336315
+ ],
+ "arms": [
+  "COLDSTART_SELECTED",
+  "LEVEL3_STATIC_Q1",
+  "HO6_SELECTED",
+  "LEVEL2_STATIC_Q0",
+  "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+ ],
+ "primary": {
+  "contrast": "COLDSTART_SELECTED - LEVEL3_STATIC_Q1",
+  "sesoi": 0.03,
+  "max_ops_ratio": 1.1,
+  "require_zero_fp": true,
+  "multiplicity": "Holm across 3 hypotheses, alpha=0.05"
+ },
+ "decision_rule": "COLDSTART_SELECTOR_SUPPORTED iff primary mean >= +0.03, CI low > 0, ops ratio <= 1.10, 0 FP, Holm p<0.05; else NOT_SUPPORTED.",
+ "code_hashes": {
+  "cain/meta_evo_v5/ho7_coldstart_pilot.py": "02214f5b175692daad9786918a74eafd0bbec5250bc70be07691649447a8900d",
+  "cain/meta_evo_v5/phase_rsi_ho7_coldstart_confirm.py": "c2361080e65083daa354451c61326a696552bd04023d57c5a6163127e819292f",
+  "cain/meta_evo_v5/phase_rsi_ho6_confirmatory.py": "a928650b65ccbc8c2636a77b39a6131ce5a6ab69bc35d9d5dc98cea220afe8c7",
+  "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

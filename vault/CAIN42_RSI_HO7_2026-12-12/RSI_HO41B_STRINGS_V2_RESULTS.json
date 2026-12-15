@@ -1,0 +1,220 @@
+{
+  "schema": "cain42.rsi_ho41b.strings.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "82eb4766995a4d376991c5e284680230f3486ecf7637dff56c56dd90ebe18783",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 8,
+  "arch": {
+    "solve": 1.0,
+    "ops": 4734.0,
+    "fp": 0
+  },
+  "per_task": {
+    "vowel_minus_digit": 1.0,
+    "distinct_plus_space": 1.0,
+    "upper_pct": 1.0,
+    "max_run_plus_len": 1.0,
+    "digit_pct": 1.0,
+    "cons_minus_upper": 1.0
+  },
+  "programs": {
+    "vowel_minus_digit": [
+      "sp:1*n_vowel+-1*n_digit"
+    ],
+    "distinct_plus_space": [
+      "sp:1*n_space+1*n_distinct"
+    ],
+    "upper_pct": [
+      "sx:1*(n_upper*100)//len"
+    ],
+    "max_run_plus_len": [
+      "sp:1*len+1*max_run"
+    ],
+    "digit_pct": [
+      "sx:1*(n_digit*100)//len"
+    ],
+    "cons_minus_upper": [
+      "sp:1*n_cons+-1*n_upper"
+    ]
+  },
+  "verdict": "STRING_B_PASS",
+  "raw_rows": [
+    {
+      "seed": 8087937,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8000933,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8072973,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8033615,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8073893,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8018989,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8082703,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    },
+    {
+      "seed": 8079818,
+      "solve": 1.0,
+      "ops": 4734,
+      "fp": 0,
+      "per": {
+        "vowel_minus_digit": 1,
+        "distinct_plus_space": 1,
+        "upper_pct": 1,
+        "max_run_plus_len": 1,
+        "digit_pct": 1,
+        "cons_minus_upper": 1
+      },
+      "programs": {
+        "vowel_minus_digit": "sp:1*n_vowel+-1*n_digit",
+        "distinct_plus_space": "sp:1*n_space+1*n_distinct",
+        "upper_pct": "sx:1*(n_upper*100)//len",
+        "max_run_plus_len": "sp:1*len+1*max_run",
+        "digit_pct": "sx:1*(n_digit*100)//len",
+        "cons_minus_upper": "sp:1*n_cons+-1*n_upper"
+      }
+    }
+  ]
+}

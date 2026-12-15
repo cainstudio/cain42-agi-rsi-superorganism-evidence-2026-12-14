@@ -1,0 +1,117 @@
+{
+ "schema": "cain42.rsi_ho15.primitives.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-15-PRIMITIVE-CONSTRUCTION",
+ "frozen_at": "2026-12-12T08:08:51Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721063,
+  "randomness": "6e9c79b13ce270ac91422615e23c297ba53557264c8a54b06ba7edc781b5a6c7"
+ },
+ "disclosure": "Pilots on non-main seeds (10101-10103, 11101-11103) showed that an uncalibrated family is solved by the base catalog and by random search, so it cannot isolate primitive construction. A visible-split calibration keeps only tasks that NO base-catalog program fits; hidden_eval is never consulted. The two-budget design was chosen from those pilots before this freeze.",
+ "seeds": {
+  "dev": [
+   3470980,
+   3465059,
+   3433861,
+   3443379,
+   3446872,
+   3455621,
+   3451350,
+   3424656,
+   3401570,
+   3439101,
+   3462105,
+   3412313,
+   3464507,
+   3443606,
+   3445838,
+   3418887,
+   3446583,
+   3415234,
+   3417468,
+   3469339,
+   3406928,
+   3429507,
+   3472389,
+   3484253
+  ],
+  "held": [
+   3570980,
+   3565059,
+   3533861,
+   3543379,
+   3546872,
+   3555621,
+   3551350,
+   3524656,
+   3501570,
+   3539101,
+   3562105,
+   3512313,
+   3564507,
+   3543606,
+   3545838,
+   3518887,
+   3546583,
+   3515234,
+   3517468,
+   3569339,
+   3506928,
+   3529507,
+   3572389,
+   3584253
+  ],
+  "disjoint": true
+ },
+ "substrate": {
+  "base_ops": [
+   "id",
+   "diff",
+   "sign",
+   "cummax",
+   "cummin",
+   "reverse",
+   "rle",
+   "abs",
+   "prefix_sum",
+   "sort"
+  ],
+  "dsl_catalog_size": 71,
+  "n_tasks": 12,
+  "budget_primary": 800,
+  "budget_low": 400,
+  "calibration": "base-catalog atom x reducer must fail on train+adv+test"
+ },
+ "arms": [
+  "V4_ALL",
+  "BASE",
+  "DSL_STRUCT",
+  "DSL_RANDOM"
+ ],
+ "hypotheses": {
+  "H1_floor": "BASE dev @800 <= 0.05",
+  "H2_construction": "DSL_STRUCT dev @800 >= 0.70 and >= BASE + 0.50",
+  "H3_transfer": "DSL_STRUCT held @800 >= 0.50 and >= BASE_held + 0.30",
+  "H4_low_budget": "DSL_STRUCT dev @400 >= 0.25 and >= BASE + 0.15",
+  "H5_policy": "DSL_STRUCT dev @800 >= DSL_RANDOM + 0.05"
+ },
+ "primary_endpoints": [
+  "H1_floor",
+  "H2_construction",
+  "H3_transfer",
+  "H4_low_budget"
+ ],
+ "main_verdict_rule": "PRIMITIVE_CONSTRUCTION_SUPPORTED iff H1..H4. H5 is reported separately as POLICY_SUPERIOR / POLICY_NOT_SUPERIOR.",
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=23"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/phase_rsi_ho15.py": "fbb5a9534fb76cbfac8f6004d790d9c69b336b9cff6a39b50a0ccdaf72f872cd",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

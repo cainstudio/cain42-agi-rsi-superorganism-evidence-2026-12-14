@@ -1,0 +1,36 @@
+{
+ "schema": "cain42.integrity_incident.v1",
+ "incident_id": "INC-2026-12-12-HO9-COLLISION",
+ "detected_at": "2026-12-12T07:17:00Z",
+ "severity": "evidence-integrity",
+ "summary": "Two independent research loops were active in /root/cain-studio-platform at the same time and both numbered their study 'RSI-HO-9'. A new study (RSI-HO-9-SELECTION-INSTRUMENT-POWER) wrote its preregistration to CAIN42_RSI_HO9_2026-12-12/RSI_HO9_PREREGISTRATION.json, overwriting the preregistration of the concurrently running RSI-HO-9-FINE-ORACLE study. The same write also replaced RSI_HO9_PREREGISTRATION.tsq and .tsr.",
+ "what_was_destroyed": [
+  "CAIN42_RSI_HO9_2026-12-12/RSI_HO9_PREREGISTRATION.json (original bytes)",
+  "CAIN42_RSI_HO9_2026-12-12/RSI_HO9_PREREGISTRATION.tsq (original RFC-3161 query, nonce makes it non-reproducible)",
+  "CAIN42_RSI_HO9_2026-12-12/RSI_HO9_PREREGISTRATION.tsr (original RFC-3161 token: UNRECOVERABLE)"
+ ],
+ "what_was_recovered": {
+  "file": "RSI_HO9_PREREGISTRATION.json",
+  "method": "The preregistration body is deterministic except for the frozen_at field. All other fields (pool, proxy order, pass rule, code hashes) were regenerated from cain/meta_evo_v7/phase_fine_oracle.py; the frozen_at timestamp was brute-forced over the 2026-12-12T07:00:00Z-07:25:00Z window until the SHA-256 matched the value recorded inside RSI_HO9_RESULTS.json.",
+  "recovered_frozen_at": "2026-12-12T07:13:49Z",
+  "recovered_sha256": "59580735c683aef704442e06abf4992e1210cd1c5df421d4f582f6ab54591a90",
+  "byte_exact": true,
+  "note": "The recovered SHA-256 is identical to the prereg_sha256 recorded by the FINE-ORACLE results file before the incident, so the recovered bytes are the bytes that study actually used."
+ },
+ "not_recovered": [
+  "The original RFC-3161 timestamp token (.tsr). Its existence at 07:13:49Z can no longer be demonstrated by cryptographic proof; it is attested only by this incident record and by the fact that the FINE-ORACLE results and verification files were written before the overwrite and reference the same hash.",
+  "This does NOT invalidate the FINE-ORACLE results. It weakens the timestamp-only part of their provenance."
+ ],
+ "not_affected": [
+  "CAIN42_RSI_HO9_2026-12-12/RSI_HO9_RESULTS.json (written 07:15, untouched)",
+  "CAIN42_RSI_HO9_2026-12-12/RSI_HO9_VERIFICATION.json",
+  "CAIN42_RSI_HO9_2026-12-12/RSI_HO9_FINE_ORACLE_REPORT.md",
+  "CAIN42_RSI_HO9_2026-12-12/verify_ho9_fine.py"
+ ],
+ "remediation": [
+  "All subsequent work from this agent is renumbered to RSI-HO-10 and moved to CAIN42_RSI_HO10_2026-12-12/ with distinct filenames.",
+  "Namespace uniqueness is now required before any preregistration is written.",
+  "The new study's own preregistration is timestamped after this record and does not touch the HO-9 namespace."
+ ],
+ "standing_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED"
+}

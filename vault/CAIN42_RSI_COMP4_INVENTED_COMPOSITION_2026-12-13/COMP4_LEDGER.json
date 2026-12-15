@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.rsi_comp4.ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42 AGI-RSI Superorganism",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-4-INVENTED-COMPOSITION",
+ "prereg_sha256": "21c7ca168fec3150c61074a5088b5126a43ac2328a09bc43292b15e8c1c3e448",
+ "claims": [
+  {"id": "C1", "claim": "A task class requiring (invented preprocessor x existing depth-3 generator) is unsolvable by the engine at 1x and 8x budget", "status": "PASS", "evidence": "engine 0.000 on X and Y at 1000 and 8000 ops, 128 tasks each"},
+  {"id": "C2", "claim": "The fitted composition solves the class on held-out tasks", "status": "PASS", "evidence": "composed 1.000 on X and Y, 0 FP"},
+  {"id": "C3", "claim": "Both components are causally necessary", "status": "PASS", "evidence": "ablate recipe 0.000; ablate preprocessor 0.000"},
+  {"id": "C4", "claim": "The composition is not a random pair", "status": "PASS", "evidence": "random 0.0078 / 0.0391; composed 1.000; p=5.9e-39 / 9.4e-38"},
+  {"id": "C5", "claim": "The selection procedure finds different compositions for different families", "status": "PASS", "evidence": "X scale_10_2 + absmax_ddiff; Y shift_12_-3 + drawdown_horner"},
+  {"id": "C6", "claim": "Fit cost is small relative to engine search", "status": "PASS", "evidence": "35.7 / 114.1 ops vs 1,038.7 / 1,035.7 engine 8x"},
+  {"id": "C7", "claim": "The composition architecture is proposed by the system, not fitted in a declared space", "status": "FAIL", "evidence": "space is declared; next study required"},
+  {"id": "C8", "claim": "A new primitive is invented inside COMP-4", "status": "NOT_TESTED", "evidence": "uses INV-1's primitive as a component"},
+  {"id": "C9", "claim": "Unaffiliated external reproduction", "status": "FAIL", "evidence": "0 external"}
+ ],
+ "gate_assessment": {
+  "B": "PARTIAL (INV-1 primitive used as a component; no new primitive here)",
+  "C": "PASS (invented + existing mechanism compose to a capability neither has)",
+  "D": "PASS (the composition is causally necessary and selected on dev)",
+  "G": "PASS (capability from 0 to 1.0 at 36-114 fit ops vs 1,039 engine ops)",
+  "J": "PASS (same procedure, two different compositions)",
+  "K": "PARTIAL (constructed families, one host)",
+  "O": "FAIL (0 external)"
+ },
+ "final_answer": "An invented primitive composes with an existing depth-3 mechanism to solve a task class the engine cannot solve at 8x budget, both components are causally necessary, the procedure finds different compositions for different families, and the fit cost is tens of operations. The composition architecture is supplied; proposing it is the next step.",
+ "successor_created": false,
+ "public_status_changed": false
+}

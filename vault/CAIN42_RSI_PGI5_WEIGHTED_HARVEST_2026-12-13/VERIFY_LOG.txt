@@ -1,0 +1,39 @@
+PASS prereg_sha256 binds
+PASS identity rejection
+PASS 16 probes, lengths per probe
+PASS battery band consistent with lengths
+PASS SI: 480 tasks x 8 arms
+PASS SI: construction zero arms ('SHORT',)
+PASS SI: means
+PASS SI: long fractions
+PASS SI: replay counts
+PASS SI: pair W_vs_U
+PASS SI: pair W_vs_RAND
+PASS SI: pair W16_vs_U16
+PASS SI: pair W_vs_LONG
+PASS SI: pair W_vs_MID
+PASS SI: U prior == pooled harvest
+PASS SI: U16 prior == first 16
+PASS SI: W prior == per-accept lists
+PASS SI: W16 prior == per-accept lists, first 16
+PASS SI: cex only on wrong accepts
+PASS LB: 480 tasks x 8 arms
+PASS LB: construction zero arms ('SHORT', 'MID')
+PASS LB: means
+PASS LB: long fractions
+PASS LB: replay counts
+PASS LB: pair W_vs_U
+PASS LB: pair W_vs_RAND
+PASS LB: pair W16_vs_U16
+PASS LB: pair W_vs_LONG
+PASS LB: pair W_vs_MID
+PASS LB: U prior == pooled harvest
+PASS LB: U16 prior == first 16
+PASS LB: W prior == per-accept lists
+PASS LB: W16 prior == per-accept lists, first 16
+PASS LB: cex only on wrong accepts
+PASS flags recompute
+PASS verdict recompute
+PASS status line
+PASS model_calls == 0
+RESULT PASS verdict NOT_SUPPORTED

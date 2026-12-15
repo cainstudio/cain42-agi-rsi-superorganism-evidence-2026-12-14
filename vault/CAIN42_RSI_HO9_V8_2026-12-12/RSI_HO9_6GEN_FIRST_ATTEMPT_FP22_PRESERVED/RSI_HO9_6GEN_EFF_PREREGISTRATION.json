@@ -1,0 +1,72 @@
+{
+  "schema": "cain42.rsi_ho9_6gen_eff_preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "created_utc": "2026-12-12T08:03:44Z",
+  "drand_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721053,
+    "randomness": "f3e2b3b4c4e78954f0a37d9f8def24fe66a852add34885e29c6aecdc877ae57a"
+  },
+  "n_seeds": 24,
+  "seeds": [
+    3082278339,
+    3082279646,
+    3082280953,
+    3082282260,
+    3082283567,
+    3082284874,
+    3082286181,
+    3082287488,
+    3082288795,
+    3082290102,
+    3082291409,
+    3082292716,
+    3082294023,
+    3082295330,
+    3082296637,
+    3082297944,
+    3082299251,
+    3082300558,
+    3082301865,
+    3082303172,
+    3082304479,
+    3082305786,
+    3082307093,
+    3082308400
+  ],
+  "n_gens": 6,
+  "arms": [
+    "V8_CONSOLIDATED_6GEN",
+    "V7_E_EXPANDED_6GEN",
+    "V6_L5_EXPANDED_6GEN",
+    "V5_L4_EXPANDED_6GEN",
+    "UNIVERSAL_CM_15L_6GEN"
+  ],
+  "primary_endpoints": {
+    "G1_V8_6GEN_COMPOUNDING": {
+      "min_gain": 0.4,
+      "max_fp": 0
+    },
+    "G2_V8_vs_V6_6GEN": {
+      "min_diff": 0.2,
+      "max_ops_ratio": 0.9,
+      "max_fp": 0
+    },
+    "G3_V8_vs_V5_6GEN": {
+      "min_diff": 0.35,
+      "max_ops_ratio": 0.85,
+      "max_fp": 0
+    },
+    "G4_V8_vs_CM_6GEN": {
+      "min_diff": 0.3,
+      "max_ops_ratio": 0.85,
+      "max_fp": 0
+    }
+  },
+  "source_sha256": {
+    "cain/meta_evo_v8/compositional_multimodal_v8.py": "641d9ecbd246eabd695df194d615b46c69b64f27a7a3f76fd76a7372a118feb5",
+    "cain/meta_evo_v8/v8_architectures.py": "8ce8021de27c520ed7c113f7dcf5dddc5f09fe2f7d4ba1856837863c5a895f30",
+    "cain/meta_evo_v8/phase_rsi_ho9_all_confirmatory.py": "3bab79308c19ab58e081d36edec31f12ecf06c8ac3c9a1b2d5f84515619207dc"
+  }
+}

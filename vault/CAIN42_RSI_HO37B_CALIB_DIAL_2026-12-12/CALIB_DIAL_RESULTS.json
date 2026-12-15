@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.rsi_ho37b.calibration_dial.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "depth": 5,
+ "seeds": [
+  70414243,
+  70204828,
+  70711232,
+  70268290,
+  70681074,
+  70801714,
+  70734173,
+  70405052
+ ],
+ "catalog_sizes": {
+  "P4": 11620,
+  "P32": 14878,
+  "forbid_depth3": 440,
+  "forbid_depth4": 2411
+ },
+ "regimes": {
+  "RANDOM": {
+   "n_tasks": 40,
+   "defects_P4": 4,
+   "rate_P4": 0.1,
+   "defects_P32": 1,
+   "rate_P32": 0.025
+  },
+  "CALIB_3": {
+   "n_tasks": 40,
+   "defects_P4": 7,
+   "rate_P4": 0.175,
+   "defects_P32": 0,
+   "rate_P32": 0.0
+  },
+  "CALIB_4": {
+   "n_tasks": 40,
+   "defects_P4": 17,
+   "rate_P4": 0.425,
+   "defects_P32": 1,
+   "rate_P32": 0.025
+  }
+ },
+ "prediction": {
+  "monotone_in_strictness_P4": true,
+  "P32_reduces_each": true
+ },
+ "verdict": "CALIBRATION_DIAL_CONFIRMED"
+}

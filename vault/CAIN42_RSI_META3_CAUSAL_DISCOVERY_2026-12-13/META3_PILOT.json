@@ -1,0 +1,2692 @@
+{
+ "schema": "cain42.rsi_meta3.pilot.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot_seeds": [
+  10101,
+  10202,
+  10303,
+  10404
+ ],
+ "lineages": {
+  "L1_MABO": {
+   "meta_ops": 324158,
+   "final_genome": {
+    "name": "L1_MABO_G3_FC8+ROU",
+    "ops_enabled": [
+     "DIRECT",
+     "AFFINE",
+     "BRANCH_COMP",
+     "QUOT2"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "D0_P0": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ],
+     "D0_P1": [
+      "DIRECT",
+      "AFFINE",
+      "BRANCH_COMP",
+      "QUOT2"
+     ],
+     "D1_P0": [
+      "DIRECT",
+      "QUOT2",
+      "BRANCH_COMP",
+      "AFFINE"
+     ],
+     "D1_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ]
+    }
+   },
+   "final_promoted": [
+    "len*max*min*range*sum*sum_sq",
+    "min*min*sum_sq*sum_sq",
+    "min*min*sum*sum",
+    "max*max*range*range",
+    "len*len*sum*sum",
+    "len*len*range*range",
+    "min*min*range*sum_sq",
+    "max*range*range*sum_sq"
+   ],
+   "gen_history": [
+    {
+     "gen": 0,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 759.3333333333334,
+     "accepted_mutations": [
+      "CAUSAL_ADD_QUOT1_AND_MEM"
+     ],
+     "genome": {
+      "name": "L1_MABO_G0_Q1",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1"
+      ],
+      "ood_probe_mode": "NONE",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "QUOT1"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq"
+     ]
+    },
+    {
+     "gen": 1,
+     "train_solve_before": 0.8,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1077.5,
+     "accepted_mutations": [
+      "CAUSAL_ADD_AFFINE"
+     ],
+     "genome": {
+      "name": "L1_MABO_G1_AFF",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "AFFINE"
+      ],
+      "ood_probe_mode": "NONE",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "len*len*min*sum_sq",
+      "max*max*min*min"
+     ]
+    },
+    {
+     "gen": 2,
+     "train_solve_before": 0.6,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 2084.8,
+     "accepted_mutations": [
+      "CAUSAL_ADD_BRANCH_BASE",
+      "CAUSAL_COMPOSE_BRANCH_QUOT"
+     ],
+     "genome": {
+      "name": "L1_MABO_G2_BRC",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "AFFINE",
+       "BRANCH_COMP"
+      ],
+      "ood_probe_mode": "NONE",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "len*len*min*sum_sq",
+      "max*max*min*min",
+      "max*max*range*range",
+      "min*min*sum*sum"
+     ]
+    },
+    {
+     "gen": 3,
+     "train_solve_before": 0.625,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1575.5,
+     "accepted_mutations": [
+      "CAUSAL_UPGRADE_QUOT2_DEPTH",
+      "CAUSAL_ENABLE_OOD_PROBE",
+      "CAUSAL_UPGRADE_FACTOR_COVERAGE_FORGET",
+      "DIAGNOSTIC_ROUTER_COMPILED"
+     ],
+     "genome": {
+      "name": "L1_MABO_G3_FC8+ROU",
+      "ops_enabled": [
+       "DIRECT",
+       "AFFINE",
+       "BRANCH_COMP",
+       "QUOT2"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "QUOT2",
+        "AFFINE"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT2",
+        "BRANCH_COMP",
+        "AFFINE"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "QUOT2",
+        "AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*max*min*range*sum*sum_sq",
+      "min*min*sum_sq*sum_sq",
+      "min*min*sum*sum",
+      "max*max*range*range",
+      "len*len*sum*sum",
+      "len*len*range*range",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq"
+     ]
+    }
+   ],
+   "governance_receipts": 16
+  },
+  "L2_BMOA": {
+   "meta_ops": 256477,
+   "final_genome": {
+    "name": "L2_BMOA_G3_Q2+ROU",
+    "ops_enabled": [
+     "DIRECT",
+     "BRANCH_COMP",
+     "AFFINE",
+     "QUOT2"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "APPEND_ALL",
+    "router_table": {
+     "D0_P0": [
+      "DIRECT",
+      "AFFINE",
+      "QUOT2",
+      "BRANCH_COMP"
+     ],
+     "D0_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "AFFINE",
+      "QUOT2"
+     ],
+     "D1_P0": [
+      "DIRECT",
+      "QUOT2",
+      "BRANCH_COMP",
+      "AFFINE"
+     ],
+     "D1_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ]
+    }
+   },
+   "final_promoted": [
+    "max*max*range*range",
+    "min*min*sum*sum",
+    "len*len*range*range",
+    "len*len*sum*sum",
+    "min*min*sum_sq*sum_sq",
+    "len*len*max*min",
+    "max*range*range*sum_sq",
+    "len*min*min*sum",
+    "max*min*min*range",
+    "len*max*max*sum_sq",
+    "min*min*range*sum_sq",
+    "len*len*min*sum_sq",
+    "max*max*min*min",
+    "len*len*max*max*min*min*range*range",
+    "len*max*min*range*sum*sum_sq"
+   ],
+   "gen_history": [
+    {
+     "gen": 0,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 923.5,
+     "accepted_mutations": [
+      "CAUSAL_ADD_BRANCH_BASE",
+      "CAUSAL_COMPOSE_BRANCH_QUOT"
+     ],
+     "genome": {
+      "name": "L2_BMOA_G0_BRC",
+      "ops_enabled": [
+       "DIRECT",
+       "BRANCH_COMP"
+      ],
+      "ood_probe_mode": "NONE",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "max*max*range*range",
+      "min*min*sum*sum"
+     ]
+    },
+    {
+     "gen": 1,
+     "train_solve_before": 0.6,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 906.4,
+     "accepted_mutations": [
+      "CAUSAL_ENABLE_OOD_PROBE"
+     ],
+     "genome": {
+      "name": "L2_BMOA_G1_PRB",
+      "ops_enabled": [
+       "DIRECT",
+       "BRANCH_COMP"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "BRANCH_COMP"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "max*max*range*range",
+      "min*min*sum*sum",
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq"
+     ]
+    },
+    {
+     "gen": 2,
+     "train_solve_before": 0.8,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1377.2,
+     "accepted_mutations": [
+      "CAUSAL_ADD_AFFINE"
+     ],
+     "genome": {
+      "name": "L2_BMOA_G2_AFF",
+      "ops_enabled": [
+       "DIRECT",
+       "BRANCH_COMP",
+       "AFFINE"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "AFFINE"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "AFFINE"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "AFFINE"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "max*max*range*range",
+      "min*min*sum*sum",
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "len*len*min*sum_sq",
+      "max*max*min*min"
+     ]
+    },
+    {
+     "gen": 3,
+     "train_solve_before": 0.875,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1736.5,
+     "accepted_mutations": [
+      "CAUSAL_UPGRADE_QUOT2_DEPTH",
+      "DIAGNOSTIC_ROUTER_COMPILED"
+     ],
+     "genome": {
+      "name": "L2_BMOA_G3_Q2+ROU",
+      "ops_enabled": [
+       "DIRECT",
+       "BRANCH_COMP",
+       "AFFINE",
+       "QUOT2"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "AFFINE",
+        "QUOT2",
+        "BRANCH_COMP"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "AFFINE",
+        "QUOT2"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT2",
+        "BRANCH_COMP",
+        "AFFINE"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "QUOT2",
+        "AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "max*max*range*range",
+      "min*min*sum*sum",
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "len*len*min*sum_sq",
+      "max*max*min*min",
+      "len*len*max*max*min*min*range*range",
+      "len*max*min*range*sum*sum_sq"
+     ]
+    }
+   ],
+   "governance_receipts": 17
+  },
+  "L3_OMAB": {
+   "meta_ops": 281083,
+   "final_genome": {
+    "name": "L3_OMAB_G3_FC8+ROU",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT2",
+     "AFFINE",
+     "BRANCH_COMP"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "D0_P0": [
+      "DIRECT",
+      "AFFINE",
+      "QUOT2",
+      "BRANCH_COMP"
+     ],
+     "D0_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "AFFINE",
+      "QUOT2"
+     ],
+     "D1_P0": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ],
+     "D1_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ]
+    }
+   },
+   "final_promoted": [
+    "len*max*min*range*sum*sum_sq",
+    "min*min*sum_sq*sum_sq",
+    "len*len*sum*sum",
+    "len*len*range*range",
+    "len*len*max*max*min*min*range*range",
+    "min*min*range*sum_sq",
+    "max*range*range*sum_sq",
+    "max*min*min*range"
+   ],
+   "gen_history": [
+    {
+     "gen": 0,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 728.0,
+     "accepted_mutations": [
+      "CAUSAL_ADD_QUOT1_AND_MEM",
+      "CAUSAL_ENABLE_OOD_PROBE"
+     ],
+     "genome": {
+      "name": "L3_OMAB_G0_PRB",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "NONE",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "QUOT1"
+       ]
+      }
+     },
+     "promoted_pool": []
+    },
+    {
+     "gen": 1,
+     "train_solve_before": 0.8,
+     "train_solve_after": 0.9,
+     "val_solve_after": 0.9,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 908.9,
+     "accepted_mutations": [
+      "CAUSAL_UPGRADE_QUOT2_DEPTH"
+     ],
+     "genome": {
+      "name": "L3_OMAB_G1_Q2",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT2"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "QUOT2"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "QUOT2"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT2"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "QUOT2"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "len*len*min*sum_sq",
+      "max*max*min*min",
+      "len*max*min*range*sum*sum_sq"
+     ]
+    },
+    {
+     "gen": 2,
+     "train_solve_before": 0.6,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1707.6,
+     "accepted_mutations": [
+      "CAUSAL_ADD_AFFINE"
+     ],
+     "genome": {
+      "name": "L3_OMAB_G2_AFF",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT2",
+       "AFFINE"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "QUOT2",
+        "AFFINE"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "QUOT2",
+        "AFFINE"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "QUOT2",
+        "AFFINE"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "QUOT2",
+        "AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "len*len*min*sum_sq",
+      "max*max*min*min",
+      "len*max*min*range*sum*sum_sq",
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq"
+     ]
+    },
+    {
+     "gen": 3,
+     "train_solve_before": 0.75,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1579.75,
+     "accepted_mutations": [
+      "CAUSAL_ADD_BRANCH_BASE",
+      "CAUSAL_COMPOSE_BRANCH_QUOT",
+      "CAUSAL_UPGRADE_FACTOR_COVERAGE_FORGET",
+      "DIAGNOSTIC_ROUTER_COMPILED"
+     ],
+     "genome": {
+      "name": "L3_OMAB_G3_FC8+ROU",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT2",
+       "AFFINE",
+       "BRANCH_COMP"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "D0_P0": [
+        "DIRECT",
+        "AFFINE",
+        "QUOT2",
+        "BRANCH_COMP"
+       ],
+       "D0_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "AFFINE",
+        "QUOT2"
+       ],
+       "D1_P0": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "QUOT2",
+        "AFFINE"
+       ],
+       "D1_P1": [
+        "DIRECT",
+        "BRANCH_COMP",
+        "QUOT2",
+        "AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*max*min*range*sum*sum_sq",
+      "min*min*sum_sq*sum_sq",
+      "len*len*sum*sum",
+      "len*len*range*range",
+      "len*len*max*max*min*min*range*range",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq",
+      "max*min*min*range"
+     ]
+    }
+   ],
+   "governance_receipts": 18
+  }
+ },
+ "o3_l1_meta_ops": 324158,
+ "o3_mean_deploy_ops": 2012,
+ "o3_amortized_ops_pilot": 8766,
+ "hand_meta_ops": {
+  "O2_HAND_QAB": 47843,
+  "O2_HAND_BQA": 48804,
+  "O2_HAND_RECENCY": 39848,
+  "O2_QUOTIENT_ONLY": 21479,
+  "O2_AFFINE_ONLY": 38058
+ },
+ "hand_pool_sizes": {
+  "O2_HAND_QAB": 42,
+  "O2_HAND_BQA": 42,
+  "O2_HAND_RECENCY": 33,
+  "O2_QUOTIENT_ONLY": 40,
+  "O2_AFFINE_ONLY": 27
+ },
+ "o3_pool_size": 35,
+ "preflight_ops_spread": 0.395,
+ "sequence_summary": {
+  "BASE_STATIC": {
+   "pos_solved": 0,
+   "pos_n": 40,
+   "pos_rate": 0.0,
+   "pos_ci95": [
+    0.0,
+    0.0876
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 8,
+   "mean_ops_all": 509.1,
+   "mean_ops_pos": 497.6,
+   "total_ops": 24439,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 567
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 567.1
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 567.9
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 567
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 567
+    }
+   }
+  },
+  "INV2_STYLE": {
+   "pos_solved": 8,
+   "pos_n": 40,
+   "pos_rate": 0.2,
+   "pos_ci95": [
+    0.105,
+    0.3476
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 16,
+   "mean_ops_all": 1425.3,
+   "mean_ops_pos": 1330.5,
+   "total_ops": 68413,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1899
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1899.1
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1967.6
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 668
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1899
+    }
+   }
+  },
+  "NONREC_CM_1X": {
+   "pos_solved": 8,
+   "pos_n": 40,
+   "pos_rate": 0.2,
+   "pos_ci95": [
+    0.105,
+    0.3476
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 16,
+   "mean_ops_all": 6189.6,
+   "mean_ops_pos": 5674.4,
+   "total_ops": 297103,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 8766
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 8766
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 8766.2
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1854.8
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 8766
+    }
+   }
+  },
+  "NONREC_CM_2X": {
+   "pos_solved": 10,
+   "pos_n": 40,
+   "pos_rate": 0.25,
+   "pos_ci95": [
+    0.1419,
+    0.4019
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 18,
+   "mean_ops_all": 11433.2,
+   "mean_ops_pos": 10213.5,
+   "total_ops": 548796,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 17532
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 2,
+     "n": 8,
+     "rate": 0.25,
+     "ci95": [
+      0.0715,
+      0.5907
+     ],
+     "fp": 0,
+     "mean_ops": 14322.4
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 17532
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1462.2
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 17532
+    }
+   }
+  },
+  "O2_AFFINE_ONLY": {
+   "pos_solved": 4,
+   "pos_n": 40,
+   "pos_rate": 0.1,
+   "pos_ci95": [
+    0.0396,
+    0.2305
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 12,
+   "mean_ops_all": 1353.8,
+   "mean_ops_pos": 1297.8,
+   "total_ops": 64981,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1635.8
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 4,
+     "n": 8,
+     "rate": 0.5,
+     "ci95": [
+      0.2152,
+      0.7848
+     ],
+     "fp": 0,
+     "mean_ops": 1377.1
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1632.9
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1624.5
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1633.5
+    }
+   }
+  },
+  "O2_BRANCH_ONLY": {
+   "pos_solved": 0,
+   "pos_n": 40,
+   "pos_rate": 0.0,
+   "pos_ci95": [
+    0.0,
+    0.0876
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 8,
+   "mean_ops_all": 689.9,
+   "mean_ops_pos": 670.4,
+   "total_ops": 33115,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 777.4
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 774.4
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 796.9
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 784.4
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 787.5
+    }
+   }
+  },
+  "O2_HAND_BQA": {
+   "pos_solved": 40,
+   "pos_n": 40,
+   "pos_rate": 1.0,
+   "pos_ci95": [
+    0.9124,
+    1.0
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 0,
+   "total_accepted": 40,
+   "mean_ops_all": 3039.9,
+   "mean_ops_pos": 2729.8,
+   "total_ops": 145917,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4312.9
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4686.4
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1968.6
+    },
+    "F4_OOD_TWINS": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1355.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1325.1
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 4590.8
+    }
+   }
+  },
+  "O2_HAND_QAB": {
+   "pos_solved": 40,
+   "pos_n": 40,
+   "pos_rate": 1.0,
+   "pos_ci95": [
+    0.9124,
+    1.0
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 0,
+   "total_accepted": 40,
+   "mean_ops_all": 3325.9,
+   "mean_ops_pos": 3072.9,
+   "total_ops": 159642,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 3550.5
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4172.6
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4960.4
+    },
+    "F4_OOD_TWINS": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1355.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1325.1
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 4590.8
+    }
+   }
+  },
+  "O2_HAND_RECENCY": {
+   "pos_solved": 40,
+   "pos_n": 40,
+   "pos_rate": 1.0,
+   "pos_ci95": [
+    0.9124,
+    1.0
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 0,
+   "total_accepted": 40,
+   "mean_ops_all": 2483.2,
+   "mean_ops_pos": 2357.0,
+   "total_ops": 119193,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 3600.1
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 2773.2
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 3438.4
+    },
+    "F4_OOD_TWINS": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 997.4
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 976
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 3114
+    }
+   }
+  },
+  "O2_QUOTIENT_ONLY": {
+   "pos_solved": 16,
+   "pos_n": 40,
+   "pos_rate": 0.4,
+   "pos_ci95": [
+    0.2635,
+    0.554
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 24,
+   "mean_ops_all": 1142.1,
+   "mean_ops_pos": 1106.4,
+   "total_ops": 54821,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1670.5
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1434.2
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1540.2
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 668
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1320.8
+    }
+   }
+  },
+  "O2_UCB_BANDIT": {
+   "pos_solved": 25,
+   "pos_n": 40,
+   "pos_rate": 0.625,
+   "pos_ci95": [
+    0.4703,
+    0.7578
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 5,
+   "total_accepted": 30,
+   "mean_ops_all": 2199.3,
+   "mean_ops_pos": 2107.5,
+   "total_ops": 105566,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 5,
+     "n": 8,
+     "rate": 0.625,
+     "ci95": [
+      0.3057,
+      0.8632
+     ],
+     "fp": 0,
+     "mean_ops": 2914.6
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 5,
+     "n": 8,
+     "rate": 0.625,
+     "ci95": [
+      0.3057,
+      0.8632
+     ],
+     "fp": 0,
+     "mean_ops": 3080.2
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 4,
+     "n": 8,
+     "rate": 0.5,
+     "ci95": [
+      0.2152,
+      0.7848
+     ],
+     "fp": 0,
+     "mean_ops": 3056.6
+    },
+    "F4_OOD_TWINS": {
+     "solved": 3,
+     "n": 8,
+     "rate": 0.375,
+     "ci95": [
+      0.1368,
+      0.6943
+     ],
+     "fp": 5,
+     "mean_ops": 653.5
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 832.4
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 2658.4
+    }
+   }
+  },
+  "O3_EVOLVED": {
+   "pos_solved": 40,
+   "pos_n": 40,
+   "pos_rate": 1.0,
+   "pos_ci95": [
+    0.9124,
+    1.0
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 0,
+   "total_accepted": 40,
+   "mean_ops_all": 2012.2,
+   "mean_ops_pos": 1698.8,
+   "total_ops": 96586,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1392.9
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 2880.9
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1983.6
+    },
+    "F4_OOD_TWINS": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1045.2
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1191.6
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 3579
+    }
+   }
+  },
+  "O3_RANDOM_MUT": {
+   "pos_solved": 16,
+   "pos_n": 40,
+   "pos_rate": 0.4,
+   "pos_ci95": [
+    0.2635,
+    0.554
+   ],
+   "neg_fp": 0,
+   "neg_n": 8,
+   "total_fp": 8,
+   "total_accepted": 24,
+   "mean_ops_all": 823.0,
+   "mean_ops_pos": 792.0,
+   "total_ops": 39505,
+   "by_family": {
+    "F1_MULT_N8": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 1015.1
+    },
+    "F2_AFFINE_COMP": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 945.6
+    },
+    "F3_BRANCH_COMP": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 1006.1
+    },
+    "F4_OOD_TWINS": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 8,
+     "mean_ops": 218.9
+    },
+    "F5_RECALL_SHIFT": {
+     "solved": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.6756,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 774.4
+    },
+    "F6_NEG_CONTROL": {
+     "solved": 0,
+     "n": 8,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.3244
+     ],
+     "fp": 0,
+     "mean_ops": 978
+    }
+   }
+  }
+ },
+ "transfer_pilot": {
+  "graphs": {
+   "summary": {
+    "BASE_STATIC": {
+     "pos_solved": 0,
+     "pos_n": 20,
+     "pos_rate": 0.0,
+     "pos_ci95": [
+      0.0,
+      0.1611
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 4,
+     "total_accepted": 4,
+     "mean_ops_all": 509.0,
+     "mean_ops_pos": 497.4,
+     "total_ops": 12215,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F4_OOD_TWINS": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 4,
+       "mean_ops": 218.8
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      }
+     }
+    },
+    "O2_HAND_QAB": {
+     "pos_solved": 14,
+     "pos_n": 20,
+     "pos_rate": 0.7,
+     "pos_ci95": [
+      0.481,
+      0.8545
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 0,
+     "total_accepted": 14,
+     "mean_ops_all": 2019.8,
+     "mean_ops_pos": 2002.5,
+     "total_ops": 48476,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 4269.8
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 2,
+       "n": 4,
+       "rate": 0.5,
+       "ci95": [
+        0.15,
+        0.85
+       ],
+       "fp": 0,
+       "mean_ops": 1938
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 2484.8
+      },
+      "F4_OOD_TWINS": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 632
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 688.2
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 2106.2
+      }
+     }
+    },
+    "O3_COLD_EVOLVED": {
+     "pos_solved": 20,
+     "pos_n": 20,
+     "pos_rate": 1.0,
+     "pos_ci95": [
+      0.8389,
+      1.0
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 0,
+     "total_accepted": 20,
+     "mean_ops_all": 1883.1,
+     "mean_ops_pos": 1549.5,
+     "total_ops": 45194,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1218
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 2719.5
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1548.5
+      },
+      "F4_OOD_TWINS": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1066.8
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1195
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 3550.8
+      }
+     }
+    },
+    "O3_ZEROSHOT": {
+     "pos_solved": 14,
+     "pos_n": 20,
+     "pos_rate": 0.7,
+     "pos_ci95": [
+      0.481,
+      0.8545
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 0,
+     "total_accepted": 14,
+     "mean_ops_all": 1933.0,
+     "mean_ops_pos": 1860.0,
+     "total_ops": 46391,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 4399.8
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 2,
+       "n": 4,
+       "rate": 0.5,
+       "ci95": [
+        0.15,
+        0.85
+       ],
+       "fp": 0,
+       "mean_ops": 1966
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1467
+      },
+      "F4_OOD_TWINS": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 698.8
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 768.2
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 2298
+      }
+     }
+    }
+   },
+   "cold_final_genome": {
+    "name": "COLD_graphs_G3_FC8+ROU",
+    "ops_enabled": [
+     "DIRECT",
+     "AFFINE",
+     "BRANCH_COMP",
+     "QUOT2"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "D0_P0": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ],
+     "D0_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "AFFINE",
+      "QUOT2"
+     ],
+     "D1_P0": [
+      "DIRECT",
+      "QUOT2",
+      "BRANCH_COMP",
+      "AFFINE"
+     ],
+     "D1_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT2",
+      "AFFINE"
+     ]
+    }
+   },
+   "cold_meta_ops": 319444
+  },
+  "matrices": {
+   "summary": {
+    "BASE_STATIC": {
+     "pos_solved": 2,
+     "pos_n": 20,
+     "pos_rate": 0.1,
+     "pos_ci95": [
+      0.0279,
+      0.301
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 2,
+     "total_accepted": 4,
+     "mean_ops_all": 519.5,
+     "mean_ops_pos": 510.1,
+     "total_ops": 12469,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567.2
+      },
+      "F4_OOD_TWINS": {
+       "solved": 2,
+       "n": 4,
+       "rate": 0.5,
+       "ci95": [
+        0.15,
+        0.85
+       ],
+       "fp": 2,
+       "mean_ops": 282
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 567
+      }
+     }
+    },
+    "O2_HAND_QAB": {
+     "pos_solved": 14,
+     "pos_n": 20,
+     "pos_rate": 0.7,
+     "pos_ci95": [
+      0.481,
+      0.8545
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 0,
+     "total_accepted": 14,
+     "mean_ops_all": 2021.0,
+     "mean_ops_pos": 2007.2,
+     "total_ops": 48503,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 4240.5
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 2,
+       "n": 4,
+       "rate": 0.5,
+       "ci95": [
+        0.15,
+        0.85
+       ],
+       "fp": 0,
+       "mean_ops": 1960
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 2517.8
+      },
+      "F4_OOD_TWINS": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 631.2
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 686.5
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 2089.8
+      }
+     }
+    },
+    "O3_COLD_EVOLVED": {
+     "pos_solved": 20,
+     "pos_n": 20,
+     "pos_rate": 1.0,
+     "pos_ci95": [
+      0.8389,
+      1.0
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 0,
+     "total_accepted": 20,
+     "mean_ops_all": 1793.2,
+     "mean_ops_pos": 1456.8,
+     "total_ops": 43038,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1214.5
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 2459.5
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1340.5
+      },
+      "F4_OOD_TWINS": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1079.8
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1189.5
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 3475.8
+      }
+     }
+    },
+    "O3_ZEROSHOT": {
+     "pos_solved": 14,
+     "pos_n": 20,
+     "pos_rate": 0.7,
+     "pos_ci95": [
+      0.481,
+      0.8545
+     ],
+     "neg_fp": 0,
+     "neg_n": 4,
+     "total_fp": 0,
+     "total_accepted": 14,
+     "mean_ops_all": 1882.6,
+     "mean_ops_pos": 1806.2,
+     "total_ops": 45183,
+     "by_family": {
+      "F1_MULT_N8": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 4370.5
+      },
+      "F2_AFFINE_COMP": {
+       "solved": 2,
+       "n": 4,
+       "rate": 0.5,
+       "ci95": [
+        0.15,
+        0.85
+       ],
+       "fp": 0,
+       "mean_ops": 1914.5
+      },
+      "F3_BRANCH_COMP": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 1258.2
+      },
+      "F4_OOD_TWINS": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 711.8
+      },
+      "F5_RECALL_SHIFT": {
+       "solved": 4,
+       "n": 4,
+       "rate": 1.0,
+       "ci95": [
+        0.5101,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 776.2
+      },
+      "F6_NEG_CONTROL": {
+       "solved": 0,
+       "n": 4,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.4899
+       ],
+       "fp": 0,
+       "mean_ops": 2264.5
+      }
+     }
+    }
+   },
+   "cold_final_genome": {
+    "name": "COLD_matrices_G3_FC8+ROU",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT1",
+     "AFFINE",
+     "BRANCH_COMP"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "D0_P0": [
+      "DIRECT",
+      "AFFINE",
+      "QUOT1",
+      "BRANCH_COMP"
+     ],
+     "D0_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "AFFINE",
+      "QUOT1"
+     ],
+     "D1_P0": [
+      "DIRECT",
+      "QUOT1",
+      "BRANCH_COMP",
+      "AFFINE"
+     ],
+     "D1_P1": [
+      "DIRECT",
+      "BRANCH_COMP",
+      "QUOT1",
+      "AFFINE"
+     ]
+    }
+   },
+   "cold_meta_ops": 316362
+  }
+ }
+}

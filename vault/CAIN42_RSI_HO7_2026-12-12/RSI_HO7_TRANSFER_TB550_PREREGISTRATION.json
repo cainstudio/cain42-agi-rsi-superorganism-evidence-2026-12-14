@@ -1,0 +1,81 @@
+{
+  "schema": "cain42.rsi_ho7.transfer.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T08:02:27Z",
+  "hypothesis": "M2_AB600 retains >= 0.03 advantage over CM on four domains never used in its meta probes, at <= 1.10x ops, zero FP.",
+  "transfer_domains": [
+    "algebraic",
+    "graph",
+    "sequential",
+    "dynamic"
+  ],
+  "meta_probe_domains": [
+    "dynamic",
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding"
+  ],
+  "architecture": {
+    "name": "L4_M2_CURRICULUM_RACING",
+    "level": 4,
+    "mechanism": "difficulty_curriculum_racing",
+    "screen_mode": "entropy_strata",
+    "screen_k": 4,
+    "sequential_racing": true,
+    "max_arity": 2,
+    "agnostic_synergy": true,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": true,
+    "cand_cap": 10
+  },
+  "meta_budget": 5200,
+  "task_budget": 550,
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721050,
+    "randomness": "79a63d32b19f20caea4089301d462ddc170edd166b8f0c1370be3a85fc8c1b4b"
+  },
+  "seeds": [
+    4189903,
+    4185344,
+    4134675,
+    4112837,
+    4113458,
+    4119086,
+    4156821,
+    4152503,
+    4107432,
+    4110872,
+    4176694,
+    4149094,
+    4102800,
+    4125445,
+    4161106,
+    4142158,
+    4109187,
+    4182921,
+    4105111,
+    4130404,
+    4148984,
+    4177317,
+    4151789,
+    4189112,
+    4118069,
+    4147904,
+    4105913,
+    4100009,
+    4104971,
+    4133573,
+    4101944,
+    4162676
+  ],
+  "primary": {
+    "contrast": "M2_AB600 - COMPUTE_MATCHED",
+    "sesoi": 0.03,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

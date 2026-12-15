@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.rsi_ho66.powered_replication.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-66-POWERED-REPLICATION",
+ "frozen_at": "2026-12-13T17:24:43Z",
+ "replicates": {
+  "study": "RSI-HO-65-ERROR-POPULATION",
+  "commit": "07760a5c5",
+  "hypotheses": "H6 (SEQCAT_8 > MID_8) and the 16-label comparison"
+ },
+ "design": {
+  "code": "HO-65 run_task unchanged (hash below)",
+  "tasks": 2400,
+  "seed_source": "fresh drand beacon; seed base derived with suffix |ho66",
+  "arms": [
+   "MID_8",
+   "RAND_8",
+   "PREFIX_8",
+   "CAT_8",
+   "CATCTRL_8",
+   "SEQCAT_8",
+   "SEQCTRL_8",
+   "MID_16",
+   "RAND_16",
+   "PREFIX_16",
+   "CAT_16",
+   "CATCTRL_16",
+   "SEQCAT_16",
+   "SEQCTRL_16"
+  ]
+ },
+ "power_analysis": {
+  "n_tasks": 2400,
+  "method": "simulation, 400 reps, exact one-sided sign test at 0.025",
+  "assumed_from_HO65": {
+   "8": {
+    "p_win": 0.547,
+    "discordant_frac": 0.71
+   },
+   "16": {
+    "p_win": 0.543,
+    "discordant_frac": 0.6
+   }
+  },
+  "power": {
+   "8": 0.9725,
+   "16": 0.905
+  },
+  "caveat": "HO-65 H6 was chosen after a smoke run; if its effect is inflated, true power is lower"
+ },
+ "hypotheses": {
+  "R1": "SEQCAT_8 > MID_8, exact one-sided sign test p < 0.025",
+  "R2": "SEQCAT_16 > MID_16, exact one-sided sign test p < 0.025",
+  "DISJOINT": "battery-truth overlap 0"
+ },
+ "multiplicity": "Bonferroni over R1, R2 (family alpha 0.05)",
+ "decision": "REPLICATED_BOTH iff R1,R2; REPLICATED_8_ONLY iff R1 only; REPLICATED_16_ONLY iff R2 only; else NOT_REPLICATED. Effect sizes with 95% CI reported in all cases.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725055,
+  "randomness": "b915bcab3077384ed13be45f6a5414a9cda8a7060727d94e48374a8e36c5cb0c"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho66_powered_replication.py": "b42fcdd2351ff028eaf7a077666e6390385647ac86c160558c716148e53b0fbc",
+  "cain/ho10_power/phase_ho65_error_population.py": "0cf9b30efaf0b3324b81728cc034cc4e5b2cd21c87a068ff69d43cface7bd7db",
+  "cain/ho10_power/phase_ho64_label_curve.py": "a04c436a21415c83806b0e09aa6a02337757d2092b45d15bceb853abc0d3c315",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

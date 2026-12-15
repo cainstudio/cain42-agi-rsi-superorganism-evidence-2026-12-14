@@ -1,0 +1,761 @@
+{
+  "schema": "cain42.rsi_ho7.rule_proxy_round4.v1",
+  "generated_at": "2026-12-12T07:05:35Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "architectures": [
+    {
+      "name": "S_A",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "entropy_strata",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "S_B",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "entropy_strata",
+      "screen_k": 6,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 10
+    },
+    {
+      "name": "S_C",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 3,
+      "sequential_racing": true,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "S_D",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "entropy_strata",
+      "screen_k": 5,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 10
+    },
+    {
+      "name": "S_E",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "entropy_strata",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "S_F",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 7,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 12
+    },
+    {
+      "name": "S_G",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "full_batch",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "S_H",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 6,
+      "sequential_racing": true,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 12
+    },
+    {
+      "name": "S_I",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "entropy_strata",
+      "screen_k": 3,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "S_J",
+      "level": 4,
+      "mechanism": "ho7_round4",
+      "screen_mode": "entropy_strata",
+      "screen_k": 5,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 10
+    }
+  ],
+  "cap_proxy": {
+    "S_A": 1.86,
+    "S_B": 1.9,
+    "S_C": 1.51,
+    "S_D": 1.35,
+    "S_E": 1.82,
+    "S_F": 1.79,
+    "S_G": 0.36,
+    "S_H": 0.44,
+    "S_I": 0.81,
+    "S_J": 1.85
+  },
+  "board": {
+    "S_A": 0.77381,
+    "S_B": 0.761905,
+    "S_C": 0.395833,
+    "S_D": 0.761905,
+    "S_E": 0.720238,
+    "S_F": 0.761905,
+    "S_G": 0.604167,
+    "S_H": 0.235119,
+    "S_I": 0.494047,
+    "S_J": 0.761905
+  },
+  "actual_ops": {
+    "S_A": 31547.5,
+    "S_B": 31568.0,
+    "S_C": 25036.9,
+    "S_D": 31318.1,
+    "S_E": 30702.5,
+    "S_F": 32361.9,
+    "S_G": 25793.9,
+    "S_H": 20750.4,
+    "S_I": 24021.5,
+    "S_J": 31318.1
+  },
+  "cm_ref_ops": 25852.1,
+  "proxy_selected": "S_B",
+  "board_selected_within_budget": "S_G",
+  "top1_match": false,
+  "cap_proxy_spearman": 0.7191,
+  "board_seeds": [
+    998001,
+    998002,
+    998003,
+    998004,
+    998005,
+    998006,
+    998007,
+    998008
+  ],
+  "raw_board_rows": [
+    {
+      "name": "S_A",
+      "seed": 998001,
+      "solve": 0.880952,
+      "ops": 28797,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998002,
+      "solve": 0.880952,
+      "ops": 25639,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998003,
+      "solve": 0.880952,
+      "ops": 28805,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998005,
+      "solve": 0.857143,
+      "ops": 28594,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998006,
+      "solve": 0.857143,
+      "ops": 29437,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 28916,
+      "fp": 0
+    },
+    {
+      "name": "S_A",
+      "seed": 998008,
+      "solve": 0.52381,
+      "ops": 42001,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998001,
+      "solve": 0.880952,
+      "ops": 28298,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998002,
+      "solve": 0.880952,
+      "ops": 25680,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998003,
+      "solve": 0.880952,
+      "ops": 28805,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998005,
+      "solve": 0.857143,
+      "ops": 29257,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998006,
+      "solve": 0.761905,
+      "ops": 29686,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 28916,
+      "fp": 0
+    },
+    {
+      "name": "S_B",
+      "seed": 998008,
+      "solve": 0.52381,
+      "ops": 41711,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998001,
+      "solve": 0.095238,
+      "ops": 21753,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998002,
+      "solve": 0.142857,
+      "ops": 21965,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998003,
+      "solve": 0.119048,
+      "ops": 21133,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998005,
+      "solve": 0.738095,
+      "ops": 29676,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998006,
+      "solve": 0.380952,
+      "ops": 19548,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 26718,
+      "fp": 0
+    },
+    {
+      "name": "S_C",
+      "seed": 998008,
+      "solve": 0.380952,
+      "ops": 19311,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998001,
+      "solve": 0.880952,
+      "ops": 28194,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998002,
+      "solve": 0.880952,
+      "ops": 25639,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998003,
+      "solve": 0.880952,
+      "ops": 28805,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998005,
+      "solve": 0.857143,
+      "ops": 28594,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998006,
+      "solve": 0.761905,
+      "ops": 28205,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 28916,
+      "fp": 0
+    },
+    {
+      "name": "S_D",
+      "seed": 998008,
+      "solve": 0.52381,
+      "ops": 42001,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998001,
+      "solve": 0.880952,
+      "ops": 28797,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998002,
+      "solve": 0.880952,
+      "ops": 25639,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998003,
+      "solve": 0.357143,
+      "ops": 24461,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998005,
+      "solve": 0.857143,
+      "ops": 28594,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998006,
+      "solve": 0.857143,
+      "ops": 27829,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998007,
+      "solve": 0.880952,
+      "ops": 28108,
+      "fp": 0
+    },
+    {
+      "name": "S_E",
+      "seed": 998008,
+      "solve": 0.52381,
+      "ops": 42001,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998001,
+      "solve": 0.880952,
+      "ops": 28711,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998002,
+      "solve": 0.880952,
+      "ops": 30092,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998003,
+      "solve": 0.880952,
+      "ops": 28805,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998005,
+      "solve": 0.857143,
+      "ops": 29257,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998006,
+      "solve": 0.761905,
+      "ops": 30757,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 28916,
+      "fp": 0
+    },
+    {
+      "name": "S_F",
+      "seed": 998008,
+      "solve": 0.52381,
+      "ops": 42166,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998001,
+      "solve": 0.333333,
+      "ops": 24473,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998002,
+      "solve": 0.547619,
+      "ops": 24456,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998003,
+      "solve": 0.857143,
+      "ops": 31811,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998004,
+      "solve": 0.857143,
+      "ops": 24554,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998005,
+      "solve": 0.142857,
+      "ops": 23209,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998006,
+      "solve": 0.857143,
+      "ops": 26512,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998007,
+      "solve": 0.833333,
+      "ops": 30882,
+      "fp": 0
+    },
+    {
+      "name": "S_G",
+      "seed": 998008,
+      "solve": 0.404762,
+      "ops": 20454,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998001,
+      "solve": 0.285714,
+      "ops": 22813,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998002,
+      "solve": 0.142857,
+      "ops": 20807,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998003,
+      "solve": 0.190476,
+      "ops": 19697,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998004,
+      "solve": 0.142857,
+      "ops": 20966,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998005,
+      "solve": 0.309524,
+      "ops": 22323,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998006,
+      "solve": 0.380952,
+      "ops": 21463,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998007,
+      "solve": 0.214286,
+      "ops": 19859,
+      "fp": 0
+    },
+    {
+      "name": "S_H",
+      "seed": 998008,
+      "solve": 0.214286,
+      "ops": 18075,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998001,
+      "solve": 0.5,
+      "ops": 17793,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998002,
+      "solve": 0.47619,
+      "ops": 23447,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998003,
+      "solve": 0.190476,
+      "ops": 21220,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998004,
+      "solve": 0.214286,
+      "ops": 15280,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998005,
+      "solve": 0.166667,
+      "ops": 20775,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998006,
+      "solve": 0.738095,
+      "ops": 40301,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 25342,
+      "fp": 0
+    },
+    {
+      "name": "S_I",
+      "seed": 998008,
+      "solve": 0.880952,
+      "ops": 28014,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998001,
+      "solve": 0.880952,
+      "ops": 28194,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998002,
+      "solve": 0.880952,
+      "ops": 25639,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998003,
+      "solve": 0.880952,
+      "ops": 28805,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998004,
+      "solve": 0.52381,
+      "ops": 40191,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998005,
+      "solve": 0.857143,
+      "ops": 28594,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998006,
+      "solve": 0.761905,
+      "ops": 28205,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998007,
+      "solve": 0.785714,
+      "ops": 28916,
+      "fp": 0
+    },
+    {
+      "name": "S_J",
+      "seed": 998008,
+      "solve": 0.52381,
+      "ops": 42001,
+      "fp": 0
+    }
+  ],
+  "wall_seconds": 13.0
+}

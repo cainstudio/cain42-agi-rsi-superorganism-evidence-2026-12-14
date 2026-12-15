@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.resid2_failure_register.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "entries": [
+  {
+   "id": "F-RESID1-01",
+   "origin": "RSI-RESID-1 (83719a3ec)",
+   "counterexample": "BURSTY_DISTRACTORS [D1, D2, D1, D2, D3, D3]",
+   "failed_assumption": "Key recurrence inside miss streak implied regime shift.",
+   "alternative_tested": "COMPOSITIONAL_REUSE_SHIFT_DETECTOR (Objective A)",
+   "confirmatory_outcome": {
+    "n": 12,
+    "mean_solve": 1.0,
+    "false_shift_rate": 0,
+    "mean_false_decay": 0,
+    "mean_eval_ops": 5863.6,
+    "mean_total_ops": 8285.8,
+    "mean_retained": 6,
+    "fp": 0
+   },
+   "resolved": true
+  },
+  {
+   "id": "F-RESID1-02",
+   "origin": "RSI-RESID-1 (83719a3ec)",
+   "counterexample": "N12 + +-1 noise and 3*F1 + (sum*max)^2 (out-of-grid coeff)",
+   "failed_assumption": "Exact integer divisibility and hardcoded {+-1, +-2} grid.",
+   "alternative_tested": "NOISE_ROBUST_UNIFIED (rounded-quotient peel + 3x3 Jacobian determinant annihilation + Theil-Sen)",
+   "confirmatory_outcome": {
+    "NOISE_ROBUST_UNIFIED": 1.0,
+    "EXACT_RESID1": 0.0,
+    "FIXED_GRID_APPROX": 0.0,
+    "NONREC_NOISE_CM_2X": 0.0
+   },
+   "resolved": true
+  },
+  {
+   "id": "F-RESID2-NEG-TX",
+   "origin": "RSI-RESID-2 Objective E",
+   "counterexample": "L1 concrete primitives transferred to incompatible Fresh Lineage C (CN12)",
+   "failed_assumption": "Object-level primitives transfer blindly across unrelated factor families.",
+   "alternative_tested": "Third-order meta-policy inheritance (transferring phi* without incompatible object primitives)",
+   "confirmatory_outcome": {
+    "n": 12,
+    "l1_pool_on_incompatible_L3_solve_rate": 1.0,
+    "cold_base_on_L3_solve_rate": 0.0,
+    "l1_mean_ops": 1363.2,
+    "cold_base_mean_ops": 2650.7,
+    "ops_bloat_ratio": 0.514,
+    "finding": "Negative transfer honestly confirmed: forcing L1 concrete primitives onto incompatible Lineage C adds search ops bloat with 0.000 solve gain."
+   },
+   "resolved": false,
+   "note": "Preserved as confirmed negative primitive transfer boundary."
+  },
+  {
+   "id": "F-RESID2-EXT-0",
+   "origin": "RSI-RESID-2 Gate H10",
+   "counterexample": "0 unaffiliated external replications completed.",
+   "failed_assumption": "Internal reproduction or offline verification substitutes for external replication.",
+   "alternative_tested": "Standalone zero-CAIN external reproduction kit published.",
+   "resolved": false
+  }
+ ]
+}

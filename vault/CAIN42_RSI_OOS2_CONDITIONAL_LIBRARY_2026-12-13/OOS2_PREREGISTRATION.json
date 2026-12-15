@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.rsi_oos2.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-OOS-2",
+ "frozen_at": "2026-12-13T16:39:53Z",
+ "question": "Can a solve-time verified-prefix gate keep the library's same-motif saving, remove its tax on unrepresented tasks, and make depth-4 targets reachable?",
+ "library": {
+  "learned_from_dev": [
+   "diff1+win3_sum",
+   "abs_diff1+sign",
+   "prefix_sum+mod3"
+  ],
+  "dev_solved": 36,
+  "stage_counts": {
+   "diff1+win3_sum": 9,
+   "abs_diff1+sign": 7,
+   "prefix_sum+mod3": 4,
+   "abs_diff1+win3_sum": 2,
+   "abs_diff1+parity_mask": 2
+  }
+ },
+ "roles": [
+  "M1",
+  "M2",
+  "M3",
+  "D4M1",
+  "D4M2",
+  "M4",
+  "bin",
+  "bin"
+ ],
+ "represented": [
+  "D4M1",
+  "D4M2",
+  "M1",
+  "M2",
+  "M3"
+ ],
+ "unrepresented": [
+  "M4",
+  "bin"
+ ],
+ "gate": {
+  "proposal_examples": 3,
+  "validation_examples": 6,
+  "rule": "engage iff some A(L(x)) or A(u(L(x))) matches PREFIX disjoint train examples AND VALID further disjoint examples"
+ },
+ "targets": {
+  "dev_seeds": [
+   12001,
+   12002,
+   12003,
+   12004,
+   12005,
+   12006
+  ],
+  "held_seeds": [
+   90993,
+   37543,
+   72426,
+   73388,
+   106979,
+   72010,
+   31167,
+   84636,
+   67441,
+   93255,
+   95797,
+   59149,
+   109997,
+   106179,
+   71425,
+   83448
+  ],
+  "per_seed": 8,
+  "hidden_lengths": [
+   15,
+   20
+  ],
+  "constraint": "no depth-1 expression matches train+val"
+ },
+ "arms": [
+  "BASE",
+  "UNCOND",
+  "GATE",
+  "RAND_GATE"
+ ],
+ "rand_gate_rate": 0.6328125,
+ "hypotheses": {
+  "G1": "gate engages on >=0.90 of represented tasks",
+  "G2": "gate disengages on >=0.80 of unrepresented tasks",
+  "H1": "GATE d4 solve >=0.90 and BASE d4 solve <=0.10",
+  "H2": "GATE ops on represented <=0.60 * BASE ops",
+  "H3": "GATE ops on unrepresented <=1.10 * BASE ops",
+  "H4": "GATE overall ops <=0.85 * BASE and GATE solve >= BASE solve",
+  "H5": "GATE overall ops < RAND_GATE overall ops",
+  "H6": "accepted-but-hidden-wrong rate <=0.02"
+ },
+ "decision": "CONDITIONAL_LIBRARY_SUPPORTED iff G1,G2,H1..H6; PARTIAL iff G1,G2,H1,H2,H3; NOT_SUPPORTED otherwise.",
+ "compute_limit": "held 16 seeds x 8 tasks x 4 arms; every primitive application and every gate probe charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724965,
+  "randomness": "dc4e5c57e5b8e23eab7f9353fe09d12a6c2ae43c8658b29bdfb67a3cd3c44129"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/oos2_conditional_library.py": "aa1c090339bcf8b57d6e88b8d5e1dfe225b5ff888804eb33631173f0284eaf06",
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e"
+ }
+}

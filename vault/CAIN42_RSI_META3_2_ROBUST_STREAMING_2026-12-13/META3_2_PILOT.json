@@ -1,0 +1,441 @@
+{
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "module_a_clean": {
+  "v1_meta_ops": 287339,
+  "v2_meta_ops": 169785,
+  "v1_amort_192": 3467.5,
+  "v2_amort_192": 2892.8,
+  "hq_amort_192": 3567.0,
+  "hb_amort_192": 3292.4
+ },
+ "module_b_robust": {
+  "BASE_STATIC": {
+   "pos_solved": 0,
+   "pos_n": 44,
+   "pos_rate": 0.0,
+   "pos_ci95": [
+    0.0,
+    0.0803
+   ],
+   "neg_fp": 0,
+   "neg_n": 12,
+   "total_fp": 0,
+   "total_accepted": 0,
+   "mean_ops_all": 676.0,
+   "total_ops": 37857,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 675
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 678.5
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 675
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 675.1
+    }
+   }
+  },
+  "CDME32_ROBUST": {
+   "pos_solved": 43,
+   "pos_n": 44,
+   "pos_rate": 0.9773,
+   "pos_ci95": [
+    0.8819,
+    0.996
+   ],
+   "neg_fp": 0,
+   "neg_n": 12,
+   "total_fp": 0,
+   "total_accepted": 43,
+   "mean_ops_all": 12032.8,
+   "total_ops": 673834,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 12,
+     "n": 12,
+     "rate": 1.0,
+     "ci95": [
+      0.7575,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 7370.8
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 15,
+     "n": 16,
+     "rate": 0.9375,
+     "ci95": [
+      0.7167,
+      0.9889
+     ],
+     "fp": 0,
+     "mean_ops": 11853.6
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 16,
+     "n": 16,
+     "rate": 1.0,
+     "ci95": [
+      0.8064,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4610.5
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 26829.9
+    }
+   }
+  },
+  "META3_V1_PREVGEN": {
+   "pos_solved": 12,
+   "pos_n": 44,
+   "pos_rate": 0.2727,
+   "pos_ci95": [
+    0.1635,
+    0.4185
+   ],
+   "neg_fp": 0,
+   "neg_n": 12,
+   "total_fp": 0,
+   "total_accepted": 12,
+   "mean_ops_all": 3564.9,
+   "total_ops": 199632,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 12,
+     "n": 12,
+     "rate": 1.0,
+     "ci95": [
+      0.7575,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 2468.3
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 4003.5
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 3791.7
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 3774.1
+    }
+   }
+  },
+  "NAIVE_L2": {
+   "pos_solved": 0,
+   "pos_n": 44,
+   "pos_rate": 0.0,
+   "pos_ci95": [
+    0.0,
+    0.0803
+   ],
+   "neg_fp": 4,
+   "neg_n": 12,
+   "total_fp": 7,
+   "total_accepted": 7,
+   "mean_ops_all": 1968,
+   "total_ops": 110208,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 1,
+     "mean_ops": 1968
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 1968
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 2,
+     "mean_ops": 1968
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 4,
+     "mean_ops": 1968
+    }
+   }
+  },
+  "O2_BYZ_ONLY": {
+   "pos_solved": 27,
+   "pos_n": 44,
+   "pos_rate": 0.6136,
+   "pos_ci95": [
+    0.4662,
+    0.7428
+   ],
+   "neg_fp": 0,
+   "neg_n": 12,
+   "total_fp": 0,
+   "total_accepted": 27,
+   "mean_ops_all": 13331.0,
+   "total_ops": 746537,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 12,
+     "n": 12,
+     "rate": 1.0,
+     "ci95": [
+      0.7575,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 11740.8
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 15,
+     "n": 16,
+     "rate": 0.9375,
+     "ci95": [
+      0.7167,
+      0.9889
+     ],
+     "fp": 0,
+     "mean_ops": 7424.7
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 17465.4
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 17283.9
+    }
+   }
+  },
+  "O2_HAND_ROBUST": {
+   "pos_solved": 43,
+   "pos_n": 44,
+   "pos_rate": 0.9773,
+   "pos_ci95": [
+    0.8819,
+    0.996
+   ],
+   "neg_fp": 0,
+   "neg_n": 12,
+   "total_fp": 0,
+   "total_accepted": 43,
+   "mean_ops_all": 19463.1,
+   "total_ops": 1089932,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 12,
+     "n": 12,
+     "rate": 1.0,
+     "ci95": [
+      0.7575,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 3281.3
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 15,
+     "n": 16,
+     "rate": 0.9375,
+     "ci95": [
+      0.7167,
+      0.9889
+     ],
+     "fp": 0,
+     "mean_ops": 13892
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 16,
+     "n": 16,
+     "rate": 1.0,
+     "ci95": [
+      0.8064,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 27535.1
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 32310.2
+    }
+   }
+  },
+  "O2_NOISE_ONLY": {
+   "pos_solved": 28,
+   "pos_n": 44,
+   "pos_rate": 0.6364,
+   "pos_ci95": [
+    0.4887,
+    0.7622
+   ],
+   "neg_fp": 0,
+   "neg_n": 12,
+   "total_fp": 0,
+   "total_accepted": 28,
+   "mean_ops_all": 10640.2,
+   "total_ops": 595850,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 12,
+     "n": 12,
+     "rate": 1.0,
+     "ci95": [
+      0.7575,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 8821.3
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 16,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1936
+     ],
+     "fp": 0,
+     "mean_ops": 13132.2
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 16,
+     "n": 16,
+     "rate": 1.0,
+     "ci95": [
+      0.8064,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 7188.9
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 12,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.2425
+     ],
+     "fp": 0,
+     "mean_ops": 13738
+    }
+   }
+  }
+ },
+ "preflight_spread": 0.3818
+}

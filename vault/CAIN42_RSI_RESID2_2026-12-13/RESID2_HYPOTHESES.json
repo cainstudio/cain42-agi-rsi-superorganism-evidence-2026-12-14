@@ -1,0 +1,16 @@
+{
+ "study_id": "RSI-RESID-2-COMPOSITIONAL-REGIME-NOISE-TYPED-META",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "hypotheses": {
+  "H1_COMPOSITIONAL_REGIME_DETECTION": "COMPOSITIONAL_REUSE >= 0.95 on BURSTY_DISTRACTORS (0.0 false shifts), >= 0.90 on ABRUPT_SHIFT, <= 0.02 false-shift rate across no-shift regimes, and strictly beats RESID1_ADAPTIVE, LRU, and LFU_SPAN across all 9 adversarial regimes.",
+  "H2_NOISE_ROBUST_RESIDUAL_INVENTION": "NOISE_ROBUST_UNIFIED >= 0.90 clean shifted structural recovery across noisy/outlier/unseen-coeff families while EXACT_RESID1 <= 0.05, FIXED_GRID_APPROX <= 0.10, NONREC_NOISE_CM_2X <= 0.05 (paired Holm p < 0.001).",
+  "H3_SOUNDNESS": "0 false accepts across all Objective B accepted models (incl. all 3 adversarial mismatch traps), 0 FP in Objectives A, C, D, and exact 95% Clopper-Pearson upper bound <= 0.015.",
+  "H4_UNSEEN_GENERALIZATION": ">= 0.85 exact OOD structural recovery on every unseen-coeff, zero-anchor, sparse-outlier, and unseen Lineage B generator family.",
+  "H5_TYPED_COMBINATOR_TRANSFER": "100% invalid cross-type compositions rejected pre-execution, structural identities pruned, and TYPED_RESIDUAL_RECUR >= 0.90 on all 3 domains (FUNC_PIPE, SEQ_XFORM, TREE_REWRITE) vs <= 0.05 FIXED_BASE_SEARCH, <= 0.15 NONREC_CM_2X, 0 CTRL solves.",
+  "H6_RECURSIVE_INHERITANCE": "Positive primitive transfer >= 0.95 vs <= 0.05 cold base; negative transfer explicitly audited; inherited phi*_L1 improves Fresh Lineage L3 efficiency & solve rate over cold phi^(0).",
+  "H7_GENUINE_THIRD_ORDER_ADAPTATION": "Dev-evolved meta-update law phi* strictly beats COMPUTE_MATCHED_L2_ADAPT, FROZEN_RESID2_L2, and HUMAN_DESIGNED_META on protected 7-phase stream (incl. unseen surprise regime, paired Holm p < 0.01) AND transfers positively into Fresh L3.",
+  "H8_COMPUTATIONAL_EFFICIENCY": "Total charged ops <= 200M; COMPOSITIONAL_REUSE eval ops < NO_FORGET; THIRD_ORDER_META ops/step < FROZEN_RESID2_L2.",
+  "H9_INDEPENDENT_VERIFICATION": "Zero-CAIN-import verifier independently validates all artifacts and catches 10/10 tamper attacks.",
+  "H10_EXTERNAL_REPLICATION": "Explicitly FAIL (0 unaffiliated external replications) until an independent operator runs the frozen kit."
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "schema": "cain42.rsi_oos4.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-OOS-4",
+ "frozen_at": "2026-12-13T17:05:00Z",
+ "question": "Can the system reify a discovered composition into a new primitive and use it to reach strictly deeper programs without degrading existing capabilities?",
+ "libraries": {
+  "A": [
+   "diff1+win3_sum",
+   "prefix_sum+square"
+  ],
+  "B": [
+   "prefix_sum+mod3",
+   "square+diff1"
+  ],
+  "composites": [
+   "diff1+win3_sum+prefix_sum+mod3",
+   "prefix_sum+square+square+diff1"
+  ],
+  "composition_dev_solved": 12,
+  "counts": {
+   "diff1+win3_sum+prefix_sum+mod3": 6,
+   "prefix_sum+square+square+diff1": 6
+  }
+ },
+ "roles": [
+  "A1",
+  "A2",
+  "B1",
+  "B2",
+  "AB1",
+  "AB2",
+  "C1D5",
+  "C2D5",
+  "CC",
+  "U",
+  "bin"
+ ],
+ "targets": {
+  "dev_ab": [
+   15001,
+   15002,
+   15003,
+   15004,
+   15005,
+   15006
+  ],
+  "held": [
+   126940,
+   76790,
+   107703,
+   87442,
+   58224,
+   81179,
+   103020,
+   52070,
+   88489,
+   75698,
+   98172,
+   130656,
+   79067,
+   135942,
+   88367,
+   73787
+  ],
+  "per_seed": 11,
+  "hidden_lengths": [
+   15,
+   20
+  ],
+  "constraint": "no depth-1 expression matches train+val"
+ },
+ "gate": {
+  "proposal_examples": 3,
+  "validation_examples": 10,
+  "candidates": "A(L(x)), A(u(L(x))), A(L2(L1(x)))"
+ },
+ "arms": [
+  "BASE",
+  "LIB_AB",
+  "LIB_C",
+  "GATE_AB",
+  "GATE_C"
+ ],
+ "hypotheses": {
+  "P1": "C-depth5: LIB_C>=0.90, LIB_AB<=0.10, BASE<=0.10",
+  "P2": "CC depth8: LIB_C>=0.90, LIB_AB<=0.10, BASE<=0.10",
+  "P3": "GATE_C C-depth5>=0.90 and CC>=0.90",
+  "P4": "GATE_C overall ops <=0.75*BASE and solve>=BASE",
+  "P5": "A/B/AB tasks: GATE_C ops <=1.10*GATE_AB and solve>=GATE_AB",
+  "P6": "GATE_C selects a composite on >=0.90 of C tasks",
+  "P7": "accepted-but-hidden-wrong rate <=0.02"
+ },
+ "decision": "PRIMITIVES_FROM_PRIMITIVES_SUPPORTED iff P1..P7; PARTIAL iff P1,P2,P4,P7; NOT_SUPPORTED otherwise.",
+ "compute_limit": "dev 6+6+12 tasks; held 16 seeds x 11 tasks x 5 arms; every primitive application and gate probe charged. C-task construction filter (union search) charged separately as construction_ops.",
+ "construction_ops": 725935,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725015,
+  "randomness": "62b1c80a19c0bce2104b8762387105f1ff57c18884268beaadaba18ba8e33f61"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/oos4_primitive_promotion.py": "f4e015c521359ae583b48d67599101d611b9b535866063747ffc9b838c75b4d8",
+  "cain/meta_evo_v10/oos3_compositional_library.py": "8083a8110cf329b8c6fab93a634699c90e9bf71a6e21b544a085179f78572a12",
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e"
+ }
+}

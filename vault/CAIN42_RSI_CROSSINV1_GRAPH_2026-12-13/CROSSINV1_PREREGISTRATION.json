@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rsi_crossinv1.preregistration.v2",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-CROSS-INV-1-GRAPH",
+ "frozen_at": "2026-12-13T15:49:12Z",
+ "question": "RSI-CROSS-INV-1 \u2014 can the invention process transfer to a graph domain?",
+ "families": [
+  "G2_hop1_max",
+  "G3_hop2_min",
+  "G4_hop1_count_max"
+ ],
+ "variants": [
+  0,
+  1
+ ],
+ "held_seeds": [
+  44755,
+  13724,
+  69413,
+  40178,
+  49002,
+  50995,
+  46847,
+  84418,
+  86054,
+  57599,
+  99030,
+  64082
+ ],
+ "budgets": {
+  "BASE": 1000,
+  "BASE_8X": 8000
+ },
+ "arms": [
+  "BASE",
+  "BASE_8X",
+  "SYNTH",
+  "RAND",
+  "ABLATE"
+ ],
+ "hypotheses": {
+  "H1": "BASE_8X <= 0.10",
+  "H2": "SYNTH >= 0.80",
+  "H3": "SYNTH > RAND p<0.05",
+  "H4": "SYNTH > ABLATE p<0.05",
+  "H5": "zero novelty matches on every task",
+  "H6": "SYNTH ops <= 2.0 * BASE_8X ops"
+ },
+ "decision": "CROSS_DOMAIN_PRIMITIVE_INVENTED iff H1-H6; PARTIAL iff H1,H2,H5; NOT_SUPPORTED otherwise.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724864,
+  "randomness": "fb6f7be3492483c3f2c560970f56f4930a89417e82c645e0a7bc0522ced7b634"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/crossinv1_graph.py": "2bbcb379bf47c3d379497e38b8c16b4374ae4f9dd49c01aea34b785d17a2c2cd",
+  "CAIN42_RSI_CROSSINV1_GRAPH_2026-12-13/run_crossinv1.py": "4cc643e6c68bfa7d15b28c6993e07d3d383a514de6398410e66a0dd2e4cefd40",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0"
+ }
+}

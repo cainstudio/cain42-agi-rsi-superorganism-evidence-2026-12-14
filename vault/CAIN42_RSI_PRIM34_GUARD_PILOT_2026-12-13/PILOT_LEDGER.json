@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.rsi_prim34.pilot_ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot": "RSI-PRIM-34-POST-DETECTION-VALIDATION-GUARD",
+ "parent_commit": "cf3cfcd4a",
+ "registration": "REFUSED",
+ "reason": "Both guard variants failed the development bar: blanket guard solve 0.864->0.740; targeted override did not reduce false accepts without raising false alarms.",
+ "arms": {
+  "AW": {
+   "solve": 0.863636,
+   "hidden_wrong": 9,
+   "false_alarm_rate": 0.234391,
+   "ops_per_task": 17632.3
+  },
+  "BLANKET_GUARD": {
+   "solve": 0.733234,
+   "hidden_wrong": 6,
+   "false_alarm_rate": 0.318889,
+   "ops_per_task": 21565.6
+  },
+  "TARGETED_OVERRIDE": {
+   "solve": 0.865872,
+   "hidden_wrong": 6,
+   "false_alarm_rate": 0.361935,
+   "ops_per_task": 18567.6
+  }
+ },
+ "tasks": 1342,
+ "external_replications": 0,
+ "model_calls": 0,
+ "next": "RSI-PRIM-35 active identifiability probes: find witnesses where two visible-consistent programs disagree, acquire labels, accept only the survivor."
+}

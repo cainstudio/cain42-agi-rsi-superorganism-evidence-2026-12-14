@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.rsi_so3r.forensic_baseline.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42",
+ "generated_at": "2026-12-13T14:48:05Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "scope": "V2/V4/V5/V6/RSI-SO-2/RSI-SO-3, E180-E234, KSR-113..116K, KSR-17/18, OAR1-3, KSR-81R, HO-19/20, Dec-13 RSI line",
+ "established": [
+  {
+   "claim": "base DSL primitive-irreducible at depth<=3; recursive construction reproduces depth-4 behaviour set",
+   "evidence": "HO-19: 2411 == 2411",
+   "class": "structural"
+  },
+  {
+   "claim": "vocabulary discovery works when data identify primitives",
+   "evidence": "HO-20 UNIQUE 1.000 vs SINGLE 0.000",
+   "class": "bounded"
+  },
+  {
+   "claim": "macro/AST invention improves held-out solve vs no-invention",
+   "evidence": "OAR2 9/9; OAR3 9/10; A7 0.636 vs ABL_NO_INVENTION 0.404",
+   "class": "internal"
+  },
+  {
+   "claim": "micro-IR primitives outside V0/Cl2(V0) can be synthesized and transferred",
+   "evidence": "KSR-81R 27 primitives, 0 FP, dynamic 0.593 vs 0.297",
+   "class": "internal"
+  },
+  {
+   "claim": "compounding over 6-8 empty-library generations",
+   "evidence": "V4 0.116->0.616 (6 gen); V5 0.000->0.599 (8 gen)",
+   "class": "internal"
+  },
+  {
+   "claim": "nonlinear compositional synergy in factorial tests",
+   "evidence": "V4 2^4 A x B +0.5469; V5 3-way +0.4688",
+   "class": "internal"
+  },
+  {
+   "claim": "static short battery dominates online self-repair",
+   "evidence": "HO-59A/B, LFS-2",
+   "class": "bounded"
+  },
+  {
+   "claim": "human-designed meta beats the best learned meta",
+   "evidence": "KSR-81R 0.767 vs 0.726",
+   "class": "negative"
+  }
+ ],
+ "contested": [
+  {
+   "claim": "second-order RSI",
+   "evidence": [
+    "V2 SECOND_ORDER_RSI_NOT_SUPPORTED (+0.0175, CI -0.003..+0.038 vs 0.05)",
+    "SO2 PARTIALLY_SUPPORTED (E1/E2 pass, E3 fail)",
+    "KSR-81R PASS internal 14/14",
+    "HO-6 NOT_SUPPORTED on new domain (-0.0565 vs Q0)"
+   ],
+   "status": "NOT ESTABLISHED"
+  }
+ ],
+ "not_established": [
+  {
+   "claim": "third-order end-to-end capability",
+   "evidence": {
+    "n": 16,
+    "mean": 0.010416624999999992,
+    "sd": 0.023471736353538043,
+    "se": 0.005867934088384511,
+    "t": 1.775177574100491,
+    "p_one_sided_t": 0.04807867717625745,
+    "p_one_sided_normal_approx": 0.03793428569488005,
+    "ci95_t": [
+     -0.0020905804460618713,
+     0.022923830446061853
+    ],
+    "wins": 5,
+    "ties": 10,
+    "losses": 1,
+    "kind": "primary",
+    "holm_t": {
+     "raw_p": 0.04807867717625745,
+     "holm_adjusted_p": 0.0961573543525149,
+     "significant": false
+    }
+   },
+   "holm": {
+    "raw_p": 0.04807867717625745,
+    "holm_adjusted_p": 0.0961573543525149,
+    "significant": false
+   },
+   "sesoi": 0.03,
+   "status": "FAIL"
+  },
+  {
+   "claim": "open-ended primitive invention outside a supplied substrate",
+   "evidence": "HO-19 closure; KSR-81R bounded micro-IR; OAR macros only",
+   "status": "PARTIAL/UNPROVEN"
+  },
+  {
+   "claim": "unaffiliated external reproduction",
+   "evidence": "0 across all bundles",
+   "status": "FAIL"
+  }
+ ],
+ "defects": [
+  "SO3 p-values use a normal approximation while CIs are t-based; correct primary p=0.0481, Holm=0.0962, CI includes 0, effect 0.0104 < SESOI 0.03",
+  "E184 raw/ empty; E185 shows 62/144 dev-identical and depth-4 control beats G4 in rep3",
+  "E195 uses E180 G4=0.4309; E180 reports 0.48983",
+  "KSR-116K schema says cain43.ksr128",
+  "KSR-18 H4-H7 raw_p = 0.0 exactly",
+  "KSR-113..116K verifier counts 383/384/385",
+  "two public second-order verdicts disagree",
+  "V4 preserved first attempt negative (3/4, 1 FP, Gen6 0.5301); not shown in the V4 report",
+  "V5 L4 == L5 == 0.890625: 'L5 beats L3' is a tie at L4, not a new level",
+  "HO-7 selector PASS later contradicted; E4 rho 0.8697 < rho_A 0.9355",
+  "V7 Gate F labelled FAIL although effect +0.1542 (p=2.58e-16) at 0.800x ops; threshold failure not effect failure"
+ ],
+ "so2_generation_deviation": {
+  "prompt_claim": "5 of 6 executed",
+  "resolved": true,
+  "applies_to": "CAIN_META_EVOLUTION_2026-12-12 (separate from the 2026-12-11 package)",
+  "evidence": [
+   "RSI_SO2_PREREGISTRATION.json: generations=6, frozen 2026-12-12T00:38:14Z",
+   "RSI_SO2_CONFIRM_A/B.json: gens=5, generation IDs [1,2,3,4,5]",
+   "RSI_SO2_RESULTS.json: 5-value trajectory, process_gain = gen5-gen1, no gen6",
+   "DEVIATIONS.json D1: prereg said 6, frozen runner GENS=5, 5 executed",
+   "cain/meta_v3/runner.py:34 GENS=5"
+  ],
+  "not_applicable_to": "CAIN42_META_EVOLUTION_2026-12-11 (genuinely 6 generations; different verdict/design)",
+  "note": "The first baseline wrongly marked this unreconciled because it checked only the 2026-12-11 package. Corrected; no sixth-generation result is manufactured."
+ },
+ "gates": null,
+ "gate_assessment": {
+  "A": "PASS",
+  "B": "PARTIAL",
+  "C": "PARTIAL",
+  "D": "FAIL/BLOCKED",
+  "E": "FAIL",
+  "F": "PARTIAL",
+  "G": "PARTIAL",
+  "H": "CONTESTED/PARTIAL",
+  "I": "FAIL",
+  "J": "PARTIAL",
+  "K": "PARTIAL",
+  "L": "PARTIAL",
+  "M": "PARTIAL",
+  "N": "PARTIAL",
+  "O": "FAIL",
+  "P": "PARTIAL"
+ },
+ "next_experiment": "RSI-SO-3R-H: third-order improvement under headroom; SESOI 0.03; n>=40; fresh beacon; protected headroom family; frozen Q0 + compute-matched + random + human controls.",
+ "disambiguation": {
+  "two_so2_packages": [
+   "CAIN_META_EVOLUTION_2026-12-12: SUPPORTED, 5 gens (deviation D1)",
+   "CAIN42_META_EVOLUTION_2026-12-11: PARTIALLY_SUPPORTED, 6 gens"
+  ],
+  "two_so3_packages": [
+   "CAIN_META_EVOLUTION_2026-12-12: adaptive trigger selection, 3.6-3.8x ops, 6/6 primaries fail -> THIRD_ORDER_MECHANISM_SELECTION_NOT_SUPPORTED",
+   "CAIN42_META_EVOLUTION_2026-12-11: Q1 vs Q0, +0.0104, CI includes 0 -> the package audited here"
+  ]
+ }
+}

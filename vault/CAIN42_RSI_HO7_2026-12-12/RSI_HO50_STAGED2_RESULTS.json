@@ -1,0 +1,220 @@
+{
+  "schema": "cain42.rsi_ho50.staged2.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "717a10f4cdf20bb1fee2e77905a5e56d9d880f359c11a728e6f1d14a91e7ae54",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 8,
+  "arch": {
+    "solve": 0.791667,
+    "ops_per_task": 9982.2,
+    "fp": 0
+  },
+  "per_task": {
+    "density_pct": 1.0,
+    "avg_degree": 1.0,
+    "edges_per_node_pct": 1.0,
+    "deg_var_num": 0.25,
+    "deg_sum_over_edges": 0.5,
+    "tree_flag": 1.0
+  },
+  "programs": {
+    "density_pct": [
+      "st:1*(deg_sum*100)//(n_nodes*(n_nodes-1))"
+    ],
+    "avg_degree": [
+      "st:1*deg_sum//n_nodes"
+    ],
+    "edges_per_node_pct": [
+      "st:1*(n_edges*100)//n_nodes"
+    ],
+    "deg_var_num": [
+      "st:1*deg_sum_sq*n_nodes+-1*deg_sum*deg_sum"
+    ],
+    "deg_sum_over_edges": [
+      "st:1*deg_sum//n_edges"
+    ],
+    "tree_flag": [
+      "st:1*EQ(n_components,n_nodes_minus_edges)"
+    ]
+  },
+  "verdict": "STAGED2_PASS",
+  "raw_rows": [
+    {
+      "seed": 8961881,
+      "solve": 0.666667,
+      "ops": 56046,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 0,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(n_edges*200)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": null,
+        "tree_flag": "st:1*EQ(n_leaves,n_odd_deg)"
+      }
+    },
+    {
+      "seed": 8976111,
+      "solve": 0.833333,
+      "ops": 51246,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 1,
+        "deg_sum_over_edges": 0,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(n_edges*200)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": "st:1*deg_sum_sq*n_nodes+-2*deg_sum*n_edges",
+        "deg_sum_over_edges": null,
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8971918,
+      "solve": 0.833333,
+      "ops": 65262,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(deg_sum*100)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8958168,
+      "solve": 0.666667,
+      "ops": 56040,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 0,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(deg_sum*100)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": null,
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8981383,
+      "solve": 0.833333,
+      "ops": 65106,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(n_edges*200)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8943254,
+      "solve": 0.833333,
+      "ops": 65766,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(deg_sum*100)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_components,n_nodes_minus_edges)"
+      }
+    },
+    {
+      "seed": 8900645,
+      "solve": 1.0,
+      "ops": 63636,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 1,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(n_edges*200)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": "st:1*deg_sum_sq*n_nodes+-1*deg_sum*deg_sum",
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_components,n_nodes_minus_edges)"
+      }
+    },
+    {
+      "seed": 8966728,
+      "solve": 0.666667,
+      "ops": 56046,
+      "fp": 0,
+      "per": {
+        "density_pct": 1,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 0,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": "st:1*(deg_sum*100)//(n_nodes*(n_nodes-1))",
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": null,
+        "tree_flag": "st:1*EQ(n_leaves,n_odd_deg)"
+      }
+    }
+  ]
+}

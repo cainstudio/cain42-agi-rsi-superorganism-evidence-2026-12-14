@@ -1,0 +1,153 @@
+{
+  "schema": "cain42.rsi_ho9_6gen_eff_report.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "completed_utc": "2026-12-12T08:23:59Z",
+  "elapsed_sec": 15.28,
+  "verdict": "RSI_HO9_6GEN_EFF_PARTIAL_2_OF_4",
+  "endpoints_passed": "2/4",
+  "total_runs": 120,
+  "total_false_positives": 0,
+  "preregistration_sha256": "bc6d776ebde37c2a7f17f0832ff30d3a6a9e72a73988709a3d691ebf51415d75",
+  "sectigo_tsr": {
+    "verified": true,
+    "tsa": "https://timestamp.sectigo.com",
+    "tsr_file": "RSI_HO9_6GEN_EFF_PREREGISTRATION.tsr"
+  },
+  "arm_summary": {
+    "V8_CONSOLIDATED_6GEN": {
+      "gen_curve_mean": [
+        0.189583,
+        0.344792,
+        0.519792,
+        0.628125,
+        0.716667,
+        0.807292
+      ],
+      "gen1_mean": 0.189583,
+      "gen6_mean": 0.807292,
+      "mean_compounding_gain": 0.617708,
+      "mean_total_ops": 67110.12,
+      "total_false_positives": 0
+    },
+    "V7_E_EXPANDED_6GEN": {
+      "gen_curve_mean": [
+        0.1625,
+        0.3,
+        0.388542,
+        0.415625,
+        0.455208,
+        0.475
+      ],
+      "gen1_mean": 0.1625,
+      "gen6_mean": 0.475,
+      "mean_compounding_gain": 0.3125,
+      "mean_total_ops": 59046.46,
+      "total_false_positives": 0
+    },
+    "V6_L5_EXPANDED_6GEN": {
+      "gen_curve_mean": [
+        0.148958,
+        0.294792,
+        0.397917,
+        0.478125,
+        0.582292,
+        0.689583
+      ],
+      "gen1_mean": 0.148958,
+      "gen6_mean": 0.689583,
+      "mean_compounding_gain": 0.540625,
+      "mean_total_ops": 66638.83,
+      "total_false_positives": 0
+    },
+    "V5_L4_EXPANDED_6GEN": {
+      "gen_curve_mean": [
+        0.103125,
+        0.185417,
+        0.247917,
+        0.322917,
+        0.372917,
+        0.425
+      ],
+      "gen1_mean": 0.103125,
+      "gen6_mean": 0.425,
+      "mean_compounding_gain": 0.321875,
+      "mean_total_ops": 64178.33,
+      "total_false_positives": 0
+    },
+    "UNIVERSAL_CM_15L_6GEN": {
+      "gen_curve_mean": [
+        0.327083,
+        0.322917,
+        0.355208,
+        0.326042,
+        0.339583,
+        0.335417
+      ],
+      "gen1_mean": 0.327083,
+      "gen6_mean": 0.335417,
+      "mean_compounding_gain": 0.008333,
+      "mean_total_ops": 87243.75,
+      "total_false_positives": 0
+    }
+  },
+  "primary_endpoints": {
+    "G1_V8_6GEN_COMPOUNDING": {
+      "diff": 0.617708,
+      "ci95": [
+        0.545931,
+        0.689486
+      ],
+      "p_raw": 3.2012486252111793e-71,
+      "fp_a": 0,
+      "p_holm": 0.0,
+      "passed": true
+    },
+    "G2_V8_vs_V6_6GEN": {
+      "diff": 0.117708,
+      "ci95": [
+        0.05192,
+        0.183496
+      ],
+      "p_raw": 0.00010700820862469525,
+      "ops_ratio": 1.0071,
+      "fp_a": 0,
+      "p_holm": 0.00010701,
+      "passed": false
+    },
+    "G3_V8_vs_V5_6GEN": {
+      "diff": 0.382292,
+      "ci95": [
+        0.306635,
+        0.457949
+      ],
+      "p_raw": 6.979941611539734e-26,
+      "ops_ratio": 1.0457,
+      "fp_a": 0,
+      "p_holm": 0.0,
+      "passed": false
+    },
+    "G4_V8_vs_CM_6GEN": {
+      "diff": 0.471875,
+      "ci95": [
+        0.408348,
+        0.535402
+      ],
+      "p_raw": 1.3310985522083666e-53,
+      "ops_ratio": 0.7692,
+      "fp_a": 0,
+      "p_holm": 0.0,
+      "passed": true
+    }
+  },
+  "secondary_V8_vs_V7_6GEN": {
+    "diff": 0.332292,
+    "ci95": [
+      0.248953,
+      0.415631
+    ],
+    "p_raw": 7.947153139317495e-17,
+    "ops_ratio": 1.1366,
+    "fp_a": 0
+  }
+}

@@ -1,0 +1,275 @@
+{
+ "schema": "cain42.rsi_ho10.corrected_confirmation.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-10-CORRECTED-CONFIRMATION",
+ "frozen_at": "2026-12-12T07:32:47Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6720991,
+  "randomness": "014d886a732ce7d7849b6067fb1deb412ec6b5b8c4896fc08fc7525a3709155e"
+ },
+ "seeds": {
+  "dev": [
+   2631776,
+   2620366,
+   2661685,
+   2622618,
+   2629960,
+   2629018,
+   2606850,
+   2656997,
+   2646295,
+   2600141,
+   2615851,
+   2667112,
+   2604559,
+   2654117,
+   2664678,
+   2638102,
+   2662985,
+   2685680,
+   2657729,
+   2600116,
+   2671109,
+   2666023,
+   2681359,
+   2680202
+  ],
+  "held": [
+   2643226,
+   2655656,
+   2676834,
+   2657345,
+   2601438,
+   2637584,
+   2623361,
+   2623772,
+   2601677,
+   2662558,
+   2680211,
+   2607677,
+   2630847,
+   2666441,
+   2679198,
+   2674930,
+   2672044,
+   2643673,
+   2688343,
+   2637940,
+   2675435,
+   2620880,
+   2636982,
+   2682973
+  ],
+  "disjoint": true
+ },
+ "disclosure": "HO-9 was frozen and run first. Its frozen verdict was NOT SUPPORTED. A documented post-hoc addendum identified three implementation bugs (rank orientation, unconditional identity, floor-arm spread) and reported corrected values. HO-10 fixes those definitions before any HO-10 run, on fresh seeds, and adds a shift-transfer endpoint. The HO-10 pool, substrates and analysis definitions are fixed here.",
+ "substrates": {
+  "A": {
+   "name": "HO8 homogeneous graded",
+   "arms": [
+    "R1_RS_C8_A2_S3",
+    "R2_RS_C10_A2_S4",
+    "R3_RS_C8_A3_S3",
+    "R4_RS_C12_A3_S5",
+    "R5_RS_C6_A1_S2",
+    "R6_S_C14_A3_S2",
+    "R7_R_C10_A2_S4",
+    "R8_N_C8_A2_S3",
+    "R9_RS_TS_C12_A3_S5",
+    "R10_RS_C10_A2_S6"
+   ],
+   "n_arms": 10
+  },
+  "B": {
+   "name": "V7 modality-heterogeneous + 40-task shift family",
+   "arms": [
+    "V8_0000",
+    "V8_0001",
+    "V8_0010",
+    "V8_0011",
+    "V8_0100",
+    "V8_0101",
+    "V8_0110",
+    "V8_0111",
+    "V8_1000",
+    "V8_1001",
+    "V8_1010",
+    "V8_1011",
+    "V8_1100",
+    "V8_1101",
+    "V8_1110",
+    "V8_1111"
+   ],
+   "n_arms": 16
+  }
+ },
+ "pool_B_flags": {
+  "V8_0000": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_0001": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_0010": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_0011": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": true
+  },
+  "V8_0100": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_0101": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_0110": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_0111": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": true
+  },
+  "V8_1000": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_1001": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_1010": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_1011": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": true
+  },
+  "V8_1100": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_1101": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_1110": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_1111": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": true
+  }
+ },
+ "shift_family": {
+  "n_tasks": 40,
+  "composition": "24 shifted-instance non-list tasks (5-8 grids, depth 3-6 trees, length 18-34 strings) + 16 tasks from two 1D domains absent from both HO-9 boards and the V7 dev probes (physics_conservation_ode, information_theory_coding)",
+  "never_used_in": [
+   "HO-9 dev",
+   "HO-9 held"
+  ]
+ },
+ "definitions": {
+  "empty_mechanism_arm": "an arm whose modal final lever set is empty",
+  "A_functional": "A arm means excluding empty-mechanism arms",
+  "rank": "1 = best; reported for transparency, never used as a gate",
+  "top_tier": "mean within 0.05 of the board best",
+  "conditional_identity": "arm pairs compared only on seeds where both hold the same lever set",
+  "selector": "argmax mean dev solve over the first 12 dev seeds; ties -> lower mean total_ops, then name"
+ },
+ "hypotheses": {
+  "H1p_degeneracy": {
+   "claim": "A largest modal class >=70% and conditional per-task identity ==100%.",
+   "falsifier": "share <0.70 or identity <1.0."
+  },
+  "H2p_functional_signal": {
+   "claim": "std(B dev) >=3x std(A functional) and IQR(B dev) >=3x IQR(A functional).",
+   "falsifier": "either ratio <3."
+  },
+  "H3p_predictability": {
+   "claim": "Spearman(dev,held) >=0.7 with 2000-resample seed-bootstrap CI low >0.3.",
+   "falsifier": "rho <0.7 or CI low <=0.3."
+  },
+  "H4p_causal_lever": {
+   "claim": "held modality_diag effect >0 with CI low >0.05; |auto_synergy|<=0.03; |backward_pruner|<=0.03.",
+   "falsifier": "any condition fails. budget_pacer is exploratory and not a gate."
+  },
+  "H5p_V7E_non_superiority": {
+   "claim": "|held(1111) - held(1110)| <=0.03 (equivalence margin); V7_E is not distinctly superior to the 3-flag arm.",
+   "falsifier": "absolute paired mean >0.03."
+  },
+  "H6p_selector_generalises": {
+   "claim": "k=12 dev argmax lands in the held top tier (<= 0.05 of best), regret <=0.05, beats >=75% of random picks.",
+   "falsifier": "any condition fails."
+  },
+  "H7p_shift_transfer": {
+   "claim": "the same pick lands in the shift top tier (<=0.05 of shift best), shift regret <=0.05, beats >=75% of random picks on shift.",
+   "falsifier": "any condition fails."
+  }
+ },
+ "primary_endpoints": [
+  "H2p_functional_signal",
+  "H3p_predictability",
+  "H6p_selector_generalises",
+  "H7p_shift_transfer"
+ ],
+ "main_verdict_rule": "CORRECTED_IDENTIFIABILITY_CONFIRMED iff H2p and H3p and H6p and H7p; otherwise CORRECTED_IDENTIFIABILITY_NOT_CONFIRMED.",
+ "code_hashes": {
+  "cain/meta_evo_v8/substrate_ho10.py": "1de45bff1731ebd73d597512552f2d2cae27743110a5d3feb97b320cb730932f",
+  "cain/meta_evo_v8/shift_family_ho10.py": "cbb9a81863290b737b024f18aca554d92822ca281d9fac1696dc2a84d1fd4733",
+  "cain/meta_evo_v8/phase_rsi_ho10.py": "4843ed36f36445d865a697755ef0c5305fbc2ed92cb7b1ef670b5878bfc571b7",
+  "cain/meta_evo_v8/substrate_ho9.py": "1ff3bf14a996e09664d26bf8a4e78c2362b518e0e42728e87c96bcba110c5034",
+  "cain/meta_evo_v8/phase_rsi_ho9.py": "1990425d6f1ebf3a29feff7b60a5c118c5a3108c39a2bd19f56043146cb47bd3",
+  "cain/meta_evo_v8/posthoc_ho9.py": "bccd7b36100b3fc8cdd0730ab531f5744314caf1f8a2481b836748bd1a2853fa",
+  "cain/meta_evo_v7/phase_graded_tiebreak.py": "687c27a09adf85ccbe99cc17833912ad545f6400179e4cc04e631d63edc8fd00",
+  "cain/meta_evo_v7/hard_family.py": "6c85ba582e4df58d2300d887c194596190630fb7ea07d8c5805dbac4a1d5d656",
+  "cain/meta_evo_v7/v7_architectures.py": "3cb73f7e29b430637d787854266dad445b8f3ea8597fc0b928e8195b21e682cd",
+  "cain/meta_evo_v7/multimodal_engine_v7.py": "20dfa29eb91f4d3da61adeca63d895c192dd39029a58344067f88be9dd149d2b",
+  "cain/meta_evo_v7/phase_thompson_proxy.py": "122fc4ddce7c8b2b72c3dde5d26c98b00ce6ff3fed01a3105a7658e44703ed5c",
+  "cain/meta_evo_v6/domains_3partition_v6.py": "f3025571466cd0492490c5591c87907ddd164a7c73f4bfca397542d8888a2434"
+ },
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com"
+}

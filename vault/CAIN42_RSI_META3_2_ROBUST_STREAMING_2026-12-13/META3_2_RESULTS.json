@@ -1,0 +1,3849 @@
+{
+ "schema": "cain42.rsi_meta3_2.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-META3-2-ROBUST-STREAMING-DISCOVERY",
+ "prereg_sha256": "62d773e42b80d96a27a645631f51e8928f03c3978d1f84e8b95ad2ca91bc6e60",
+ "completed_at": "2026-12-14T00:01:44Z",
+ "wall_seconds": 85.98,
+ "total_charged_ops": 51756940,
+ "compute_cap_ops": 350000000,
+ "model_calls": 0,
+ "external_replications": 0,
+ "verdict": "PARTIAL",
+ "flags": {
+  "H1_CLOSE_META3_1_H4_AMORTIZATION_GATE": true,
+  "H2_BYZANTINE_20_BREAKTHROUGH": true,
+  "H3_BOUNDED_NOISE_DENOISING_BREAKTHROUGH": true,
+  "H4_ROBUST_EFFICIENCY_VS_HUMAN_STATIC_AND_NONREC": true,
+  "H5_SPECIFICITY_AND_ZERO_HALLUCINATION_VS_NAIVE_L2": true,
+  "H6_MULTI_LINEAGE_ROBUST_CONVERGENCE": true,
+  "H7_FOUR_DOMAIN_CROSS_STRUCTURE_TRANSFER": false,
+  "H8_FRESH_SEED_REPLICATION": true
+ },
+ "module_a_h4_amortization_closure": {
+  "clean_summary": {
+   "CDME32_CLEAN": {
+    "pos_solved": 160,
+    "pos_n": 160,
+    "pos_rate": 1.0,
+    "pos_ci95": [
+     0.9766,
+     1.0
+    ],
+    "neg_fp": 0,
+    "neg_n": 32,
+    "total_fp": 0,
+    "total_accepted": 160,
+    "mean_ops_all": 2042.6,
+    "total_ops": 392180,
+    "by_family": {
+     "F1_MULT_N8": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1424.6
+     },
+     "F2_AFFINE_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 2925.1
+     },
+     "F3_BRANCH_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 2060.5
+     },
+     "F4_OOD_TWINS": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1044.7
+     },
+     "F5_RECALL_SHIFT": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1177.1
+     },
+     "F6_NEG_CONTROL": {
+      "solved": 0,
+      "n": 32,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1072
+      ],
+      "fp": 0,
+      "mean_ops": 3623.6
+     }
+    }
+   },
+   "META3_V1_PREVGEN": {
+    "pos_solved": 160,
+    "pos_n": 160,
+    "pos_rate": 1.0,
+    "pos_ci95": [
+     0.9766,
+     1.0
+    ],
+    "neg_fp": 0,
+    "neg_n": 32,
+    "total_fp": 0,
+    "total_accepted": 160,
+    "mean_ops_all": 1971.5,
+    "total_ops": 378524,
+    "by_family": {
+     "F1_MULT_N8": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1502.3
+     },
+     "F2_AFFINE_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 2977.2
+     },
+     "F3_BRANCH_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1585.5
+     },
+     "F4_OOD_TWINS": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1044.7
+     },
+     "F5_RECALL_SHIFT": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1170.1
+     },
+     "F6_NEG_CONTROL": {
+      "solved": 0,
+      "n": 32,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1072
+      ],
+      "fp": 0,
+      "mean_ops": 3549.1
+     }
+    }
+   },
+   "O2_HAND_CLEAN_BQA": {
+    "pos_solved": 160,
+    "pos_n": 160,
+    "pos_rate": 1.0,
+    "pos_ci95": [
+     0.9766,
+     1.0
+    ],
+    "neg_fp": 0,
+    "neg_n": 32,
+    "total_fp": 0,
+    "total_accepted": 160,
+    "mean_ops_all": 3048.4,
+    "total_ops": 585289,
+    "by_family": {
+     "F1_MULT_N8": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 4342.2
+     },
+     "F2_AFFINE_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 4758.4
+     },
+     "F3_BRANCH_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1963.7
+     },
+     "F4_OOD_TWINS": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1355.6
+     },
+     "F5_RECALL_SHIFT": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1325
+     },
+     "F6_NEG_CONTROL": {
+      "solved": 0,
+      "n": 32,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1072
+      ],
+      "fp": 0,
+      "mean_ops": 4545.3
+     }
+    }
+   },
+   "O2_HAND_CLEAN_QAB": {
+    "pos_solved": 160,
+    "pos_n": 160,
+    "pos_rate": 1.0,
+    "pos_ci95": [
+     0.9766,
+     1.0
+    ],
+    "neg_fp": 0,
+    "neg_n": 32,
+    "total_fp": 0,
+    "total_accepted": 160,
+    "mean_ops_all": 3306.3,
+    "total_ops": 634816,
+    "by_family": {
+     "F1_MULT_N8": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 3484.4
+     },
+     "F2_AFFINE_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 4197.6
+     },
+     "F3_BRANCH_COMP": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 4930.1
+     },
+     "F4_OOD_TWINS": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1355.6
+     },
+     "F5_RECALL_SHIFT": {
+      "solved": 32,
+      "n": 32,
+      "rate": 1.0,
+      "ci95": [
+       0.8928,
+       1.0
+      ],
+      "fp": 0,
+      "mean_ops": 1325
+     },
+     "F6_NEG_CONTROL": {
+      "solved": 0,
+      "n": 32,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.1072
+      ],
+      "fp": 0,
+      "mean_ops": 4545.3
+     }
+    }
+   }
+  },
+  "CDME32_CLEAN_meta_ops": 162261,
+  "META3_V1_PREVGEN_meta_ops": 288992,
+  "O2_HAND_CLEAN_QAB_meta_ops": 48489,
+  "O2_HAND_CLEAN_BQA_meta_ops": 49678,
+  "meta_ops_ratio_v2_over_v1": 0.5615,
+  "CDME32_CLEAN_amort_192": 2887.7,
+  "META3_V1_PREVGEN_amort_192": 3476.6,
+  "O2_HAND_CLEAN_QAB_amort_192": 3558.9,
+  "O2_HAND_CLEAN_BQA_amort_192": 3307.1,
+  "amort_ratio_vs_QAB": 0.8114,
+  "amort_ratio_vs_BQA": 0.8732,
+  "amort_ratio_vs_V1": 0.8306
+ },
+ "global_cdme32_soundness": {
+  "accepted": 725,
+  "fp": 0,
+  "fp_rate": 0.0,
+  "cp95_upper": 0.004124
+ },
+ "paired_statistics": {
+  "byz_CDME32_vs_META3_V1": {
+   "type": "solve",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "META3_V1_PREVGEN",
+   "wins": 60,
+   "losses": 0,
+   "ties": 4,
+   "p_raw": 1.734723475976807e-18,
+   "p_holm": 5.204170427930421e-18
+  },
+  "byz_CDME32_vs_NOISE_ONLY": {
+   "type": "solve",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "O2_NOISE_ONLY",
+   "wins": 60,
+   "losses": 0,
+   "ties": 4,
+   "p_raw": 1.734723475976807e-18,
+   "p_holm": 5.204170427930421e-18
+  },
+  "noise_CDME32_vs_META3_V1": {
+   "type": "solve",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "META3_V1_PREVGEN",
+   "wins": 64,
+   "losses": 0,
+   "ties": 0,
+   "p_raw": 1.0842021724855044e-19,
+   "p_holm": 5.421010862427522e-19
+  },
+  "noise_CDME32_vs_BYZ_ONLY": {
+   "type": "solve",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "O2_BYZ_ONLY",
+   "wins": 64,
+   "losses": 0,
+   "ties": 0,
+   "p_raw": 1.0842021724855044e-19,
+   "p_holm": 5.421010862427522e-19
+  },
+  "all_CDME32_vs_NONREC_2X": {
+   "type": "solve",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "NONREC_CM_2X",
+   "wins": 172,
+   "losses": 0,
+   "ties": 4,
+   "p_raw": 3.3409558876152446e-52,
+   "p_holm": 2.3386691213306712e-51
+  },
+  "all_CDME32_vs_NAIVE_L2": {
+   "type": "solve",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "NAIVE_L2",
+   "wins": 172,
+   "losses": 1,
+   "ties": 3,
+   "p_raw": 2.906631622225263e-50,
+   "p_holm": 1.7439789733351577e-49
+  },
+  "ops_CDME32_vs_HAND_ROBUST": {
+   "type": "ops",
+   "arm_a": "CDME32_ROBUST",
+   "arm_b": "O2_HAND_ROBUST_STATIC",
+   "wins": 176,
+   "losses": 48,
+   "ties": 0,
+   "mean_a": 12543.0,
+   "mean_b": 19434.9,
+   "ratio": 0.6454,
+   "p_raw": 2.310821613517274e-18,
+   "p_holm": 5.204170427930421e-18
+  }
+ },
+ "robust_lineages": {
+  "L1_CBN": {
+   "disc_seed": 292582,
+   "meta_ops": 333135,
+   "final_genome": {
+    "name": "L1_CBN_G3_0+SROU",
+    "ops_enabled": [
+     "DIRECT",
+     "AFFINE",
+     "BRANCH_COMP",
+     "QUOT2",
+     "BYZ_DIRECT",
+     "BYZ_QUOT2",
+     "BYZ_AFFINE",
+     "BYZ_BRANCH",
+     "NOISE_DIRECT",
+     "NOISE_QUOT2",
+     "NOISE_AFFINE",
+     "NOISE_BRANCH"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "E_D0_P0": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "AFFINE",
+      "QUOT2",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "E_D0_P1": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "BRANCH_COMP",
+      "NOISE_DIRECT",
+      "QUOT2",
+      "NOISE_AFFINE",
+      "BYZ_DIRECT",
+      "AFFINE",
+      "BYZ_AFFINE",
+      "BYZ_QUOT2",
+      "NOISE_BRANCH",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P0": [
+      "DIRECT",
+      "BYZ_QUOT2",
+      "NOISE_QUOT2",
+      "QUOT2",
+      "NOISE_DIRECT",
+      "BRANCH_COMP",
+      "NOISE_AFFINE",
+      "BYZ_DIRECT",
+      "AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P1": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "BYZ_QUOT2",
+      "QUOT2",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BRANCH_COMP",
+      "AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "REG_BYZ": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "BYZ_AFFINE",
+      "QUOT2",
+      "AFFINE",
+      "BYZ_QUOT2",
+      "NOISE_BRANCH",
+      "BYZ_BRANCH"
+     ],
+     "REG_NOISE": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "QUOT2",
+      "NOISE_BRANCH",
+      "NOISE_AFFINE",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "AFFINE",
+      "BYZ_AFFINE"
+     ]
+    }
+   },
+   "final_promoted": [
+    "len*len*max*max*min*min*range*range",
+    "min*min*sum*sum",
+    "min*min*sum_sq*sum_sq",
+    "len*len*range*range",
+    "max*max*range*range",
+    "len*len*sum*sum",
+    "min*min*range*sum_sq",
+    "max*range*range*sum_sq"
+   ],
+   "gen_history": [
+    {
+     "gen": 0,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 885.5,
+     "accepted_mutations": [
+      "CAUSAL_ADD_QUOT1_MEM",
+      "CAUSAL_ENABLE_OOD_PROBE"
+     ],
+     "genome": {
+      "name": "L1_CBN_G0_1",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq"
+     ]
+    },
+    {
+     "gen": 1,
+     "train_solve_before": 0.75,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1405.8,
+     "accepted_mutations": [
+      "CAUSAL_ADD_AFFINE",
+      "CAUSAL_COMPOSE_BRANCH_QUOT"
+     ],
+     "genome": {
+      "name": "L1_CBN_G1_1",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "AFFINE",
+       "BRANCH_COMP"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "AFFINE",
+        "BRANCH_COMP"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq",
+      "max*max*range*range",
+      "min*min*sum*sum"
+     ]
+    },
+    {
+     "gen": 2,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 6196.3,
+     "accepted_mutations": [
+      "CAUSAL_UPGRADE_QUOT2",
+      "CAUSAL_UPGRADE_FACTOR_COVERAGE_8",
+      "CAUSAL_ADD_BYZANTINE_QUORUM_SUITE"
+     ],
+     "genome": {
+      "name": "L1_CBN_G2_2",
+      "ops_enabled": [
+       "DIRECT",
+       "AFFINE",
+       "BRANCH_COMP",
+       "QUOT2",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "AFFINE",
+        "BRANCH_COMP",
+        "QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*max*min*min*range*range",
+      "min*min*sum_sq*sum_sq",
+      "min*min*sum*sum",
+      "len*len*range*range",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq",
+      "max*min*min*range",
+      "max*max*range*range"
+     ]
+    },
+    {
+     "gen": 3,
+     "train_solve_before": 0.6667,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 6687.0,
+     "accepted_mutations": [
+      "CAUSAL_ADD_NOISE_DENOISING_SUITE",
+      "STREAMING_ROUTER_COMPILED"
+     ],
+     "genome": {
+      "name": "L1_CBN_G3_0+SROU",
+      "ops_enabled": [
+       "DIRECT",
+       "AFFINE",
+       "BRANCH_COMP",
+       "QUOT2",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_DIRECT",
+        "NOISE_AFFINE",
+        "AFFINE",
+        "QUOT2",
+        "NOISE_BRANCH",
+        "BYZ_AFFINE",
+        "BYZ_DIRECT",
+        "BRANCH_COMP",
+        "BYZ_QUOT2",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "NOISE_QUOT2",
+        "BRANCH_COMP",
+        "NOISE_DIRECT",
+        "QUOT2",
+        "NOISE_AFFINE",
+        "BYZ_DIRECT",
+        "AFFINE",
+        "BYZ_AFFINE",
+        "BYZ_QUOT2",
+        "NOISE_BRANCH",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "BYZ_QUOT2",
+        "NOISE_QUOT2",
+        "QUOT2",
+        "NOISE_DIRECT",
+        "BRANCH_COMP",
+        "NOISE_AFFINE",
+        "BYZ_DIRECT",
+        "AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "NOISE_QUOT2",
+        "BYZ_DIRECT",
+        "NOISE_DIRECT",
+        "NOISE_AFFINE",
+        "BYZ_QUOT2",
+        "QUOT2",
+        "NOISE_BRANCH",
+        "BYZ_AFFINE",
+        "BRANCH_COMP",
+        "AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "NOISE_QUOT2",
+        "BYZ_DIRECT",
+        "BRANCH_COMP",
+        "NOISE_DIRECT",
+        "NOISE_AFFINE",
+        "BYZ_AFFINE",
+        "QUOT2",
+        "AFFINE",
+        "BYZ_QUOT2",
+        "NOISE_BRANCH",
+        "BYZ_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_DIRECT",
+        "QUOT2",
+        "NOISE_BRANCH",
+        "NOISE_AFFINE",
+        "BYZ_DIRECT",
+        "BRANCH_COMP",
+        "BYZ_QUOT2",
+        "BYZ_BRANCH",
+        "AFFINE",
+        "BYZ_AFFINE"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*max*min*min*range*range",
+      "min*min*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*range*range",
+      "max*max*range*range",
+      "len*len*sum*sum",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq"
+     ]
+    }
+   ],
+   "governance_receipts": 16,
+   "governance_tail_hash": "fa3086e5a6ff75a58e97de12660c8c99e34f37c288baa0e375b017f7fd4fb06a"
+  },
+  "L2_NBC": {
+   "disc_seed": 869205,
+   "meta_ops": 411060,
+   "final_genome": {
+    "name": "L2_NBC_G2_0+SROU",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT1",
+     "NOISE_DIRECT",
+     "NOISE_QUOT2",
+     "NOISE_AFFINE",
+     "NOISE_BRANCH",
+     "BYZ_DIRECT",
+     "BYZ_QUOT2",
+     "BYZ_AFFINE",
+     "BYZ_BRANCH"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "E_D0_P0": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_BRANCH",
+      "QUOT1",
+      "NOISE_AFFINE",
+      "BYZ_DIRECT",
+      "BYZ_AFFINE",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "E_D0_P1": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "BYZ_AFFINE",
+      "QUOT1",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "NOISE_QUOT2",
+      "NOISE_BRANCH",
+      "BYZ_BRANCH",
+      "NOISE_AFFINE"
+     ],
+     "E_D1_P0": [
+      "DIRECT",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "BYZ_AFFINE",
+      "NOISE_AFFINE",
+      "BYZ_BRANCH",
+      "BYZ_QUOT2"
+     ],
+     "E_D1_P1": [
+      "DIRECT",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "NOISE_DIRECT",
+      "QUOT1",
+      "BYZ_AFFINE",
+      "NOISE_QUOT2",
+      "BYZ_BRANCH",
+      "BYZ_QUOT2",
+      "NOISE_AFFINE"
+     ],
+     "REG_BYZ": [
+      "DIRECT",
+      "BYZ_DIRECT",
+      "NOISE_DIRECT",
+      "BYZ_AFFINE",
+      "QUOT1",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "NOISE_AFFINE",
+      "NOISE_QUOT2",
+      "NOISE_BRANCH"
+     ],
+     "REG_NOISE": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "BYZ_DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_AFFINE",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_BRANCH",
+      "BYZ_QUOT2"
+     ]
+    }
+   },
+   "final_promoted": [
+    "len*len*max*max*min*min*range*range",
+    "len*len*sum*sum",
+    "min*min*sum_sq*sum_sq",
+    "len*len*range*range",
+    "min*min*sum*sum",
+    "max*max*range*range",
+    "min*min*range*sum_sq",
+    "max*range*range*sum_sq"
+   ],
+   "gen_history": [
+    {
+     "gen": 0,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1713.7,
+     "accepted_mutations": [
+      "CAUSAL_ADD_QUOT1_MEM",
+      "CAUSAL_ENABLE_OOD_PROBE",
+      "CAUSAL_ADD_NOISE_DENOISING_SUITE"
+     ],
+     "genome": {
+      "name": "L2_NBC_G0_2",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*sum*sum",
+      "len*len*range*range",
+      "min*min*sum_sq*sum_sq"
+     ]
+    },
+    {
+     "gen": 1,
+     "train_solve_before": 0.75,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 3709.5,
+     "accepted_mutations": [
+      "CAUSAL_ADD_BYZANTINE_QUORUM_SUITE"
+     ],
+     "genome": {
+      "name": "L2_NBC_G1_0",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*sum*sum",
+      "len*len*range*range",
+      "min*min*sum_sq*sum_sq",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq"
+     ]
+    },
+    {
+     "gen": 2,
+     "train_solve_before": 1.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 6647.3,
+     "accepted_mutations": [
+      "CAUSAL_UPGRADE_FACTOR_COVERAGE_8"
+     ],
+     "genome": {
+      "name": "L2_NBC_G2_0",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*max*min*min*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*range*range",
+      "min*min*sum*sum",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq",
+      "max*min*min*range"
+     ]
+    },
+    {
+     "gen": 3,
+     "train_solve_before": 1.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 6303.2,
+     "accepted_mutations": [
+      "STREAMING_ROUTER_COMPILED"
+     ],
+     "genome": {
+      "name": "L2_NBC_G2_0+SROU",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_BRANCH",
+        "QUOT1",
+        "NOISE_AFFINE",
+        "BYZ_DIRECT",
+        "BYZ_AFFINE",
+        "BYZ_QUOT2",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "BYZ_AFFINE",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "NOISE_QUOT2",
+        "NOISE_BRANCH",
+        "BYZ_BRANCH",
+        "NOISE_AFFINE"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_DIRECT",
+        "BYZ_AFFINE",
+        "NOISE_AFFINE",
+        "BYZ_BRANCH",
+        "BYZ_QUOT2"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT",
+        "NOISE_DIRECT",
+        "QUOT1",
+        "BYZ_AFFINE",
+        "NOISE_QUOT2",
+        "BYZ_BRANCH",
+        "BYZ_QUOT2",
+        "NOISE_AFFINE"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "BYZ_DIRECT",
+        "NOISE_DIRECT",
+        "BYZ_AFFINE",
+        "QUOT1",
+        "BYZ_QUOT2",
+        "BYZ_BRANCH",
+        "NOISE_AFFINE",
+        "NOISE_QUOT2",
+        "NOISE_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "BYZ_DIRECT",
+        "NOISE_QUOT2",
+        "BYZ_AFFINE",
+        "NOISE_AFFINE",
+        "QUOT1",
+        "NOISE_BRANCH",
+        "BYZ_BRANCH",
+        "BYZ_QUOT2"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*max*min*min*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*range*range",
+      "min*min*sum*sum",
+      "max*max*range*range",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq"
+     ]
+    }
+   ],
+   "governance_receipts": 16,
+   "governance_tail_hash": "5d8ade4d4e290ce802d1df336611d04569afa1ce7ef93eeb9a7fb373ca811e7c"
+  },
+  "L3_BCN": {
+   "disc_seed": 316714,
+   "meta_ops": 507666,
+   "final_genome": {
+    "name": "L3_BCN_G2_1+SROU",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT1",
+     "BYZ_DIRECT",
+     "BYZ_QUOT2",
+     "BYZ_AFFINE",
+     "BYZ_BRANCH",
+     "NOISE_DIRECT",
+     "NOISE_QUOT2",
+     "NOISE_AFFINE",
+     "NOISE_BRANCH"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "E_D0_P0": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "NOISE_QUOT2",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "E_D0_P1": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_DIRECT",
+      "NOISE_AFFINE",
+      "BYZ_BRANCH",
+      "QUOT1",
+      "BYZ_QUOT2",
+      "NOISE_BRANCH"
+     ],
+     "E_D1_P0": [
+      "DIRECT",
+      "QUOT1",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_BRANCH",
+      "BYZ_QUOT2",
+      "NOISE_AFFINE",
+      "BYZ_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT"
+     ],
+     "E_D1_P1": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "BYZ_DIRECT",
+      "NOISE_QUOT2",
+      "QUOT1",
+      "BYZ_QUOT2",
+      "NOISE_AFFINE",
+      "BYZ_BRANCH",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE"
+     ],
+     "REG_BYZ": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "BYZ_BRANCH",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE"
+     ],
+     "REG_NOISE": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_BRANCH",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "BYZ_DIRECT",
+      "BYZ_AFFINE",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ]
+    }
+   },
+   "final_promoted": [
+    "len*len*max*max*min*min*range*range",
+    "len*len*sum*sum",
+    "min*min*sum_sq*sum_sq",
+    "len*len*range*range",
+    "min*min*sum*sum",
+    "max*max*range*range",
+    "min*min*range*sum_sq",
+    "max*range*range*sum_sq"
+   ],
+   "gen_history": [
+    {
+     "gen": 0,
+     "train_solve_before": 0.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 1997.4,
+     "accepted_mutations": [
+      "CAUSAL_ADD_QUOT1_MEM",
+      "CAUSAL_ADD_BYZANTINE_QUORUM_SUITE"
+     ],
+     "genome": {
+      "name": "L3_BCN_G0_1",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH"
+      ],
+      "ood_probe_mode": "NONE",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq"
+     ]
+    },
+    {
+     "gen": 1,
+     "train_solve_before": 0.8889,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 2681.2,
+     "accepted_mutations": [
+      "CAUSAL_ENABLE_OOD_PROBE"
+     ],
+     "genome": {
+      "name": "L3_BCN_G1_0",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "APPEND_ALL",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "max*max*range*range",
+      "min*min*sum*sum",
+      "len*len*max*min",
+      "max*range*range*sum_sq",
+      "len*min*min*sum",
+      "max*min*min*range",
+      "len*max*max*sum_sq",
+      "min*min*range*sum_sq"
+     ]
+    },
+    {
+     "gen": 2,
+     "train_solve_before": 0.3333,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 12358.3,
+     "accepted_mutations": [
+      "CAUSAL_UPGRADE_FACTOR_COVERAGE_8",
+      "CAUSAL_ADD_NOISE_DENOISING_SUITE"
+     ],
+     "genome": {
+      "name": "L3_BCN_G2_1",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_AFFINE",
+        "NOISE_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*max*min*min*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*range*range",
+      "min*min*sum*sum",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq",
+      "max*min*min*range"
+     ]
+    },
+    {
+     "gen": 3,
+     "train_solve_before": 1.0,
+     "train_solve_after": 1.0,
+     "val_solve_after": 1.0,
+     "val_fp_after": 0,
+     "val_mean_ops_after": 6907.8,
+     "accepted_mutations": [
+      "STREAMING_ROUTER_COMPILED"
+     ],
+     "genome": {
+      "name": "L3_BCN_G2_1+SROU",
+      "ops_enabled": [
+       "DIRECT",
+       "QUOT1",
+       "BYZ_DIRECT",
+       "BYZ_QUOT2",
+       "BYZ_AFFINE",
+       "BYZ_BRANCH",
+       "NOISE_DIRECT",
+       "NOISE_QUOT2",
+       "NOISE_AFFINE",
+       "NOISE_BRANCH"
+      ],
+      "ood_probe_mode": "ON_DEMAND_MINIMAL",
+      "memory_policy": "FACTOR_COVERAGE_8",
+      "router_table": {
+       "E_D0_P0": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "NOISE_AFFINE",
+        "NOISE_QUOT2",
+        "QUOT1",
+        "NOISE_BRANCH",
+        "BYZ_AFFINE",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "BYZ_BRANCH"
+       ],
+       "E_D0_P1": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "BYZ_AFFINE",
+        "BYZ_DIRECT",
+        "NOISE_AFFINE",
+        "BYZ_BRANCH",
+        "QUOT1",
+        "BYZ_QUOT2",
+        "NOISE_BRANCH"
+       ],
+       "E_D1_P0": [
+        "DIRECT",
+        "QUOT1",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "BYZ_BRANCH",
+        "BYZ_QUOT2",
+        "NOISE_AFFINE",
+        "BYZ_AFFINE",
+        "NOISE_BRANCH",
+        "BYZ_DIRECT"
+       ],
+       "E_D1_P1": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "BYZ_DIRECT",
+        "NOISE_QUOT2",
+        "QUOT1",
+        "BYZ_QUOT2",
+        "NOISE_AFFINE",
+        "BYZ_BRANCH",
+        "NOISE_BRANCH",
+        "BYZ_AFFINE"
+       ],
+       "REG_BYZ": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "BYZ_BRANCH",
+        "NOISE_QUOT2",
+        "BYZ_DIRECT",
+        "BYZ_QUOT2",
+        "NOISE_AFFINE",
+        "QUOT1",
+        "NOISE_BRANCH",
+        "BYZ_AFFINE"
+       ],
+       "REG_NOISE": [
+        "DIRECT",
+        "NOISE_DIRECT",
+        "NOISE_QUOT2",
+        "NOISE_BRANCH",
+        "NOISE_AFFINE",
+        "QUOT1",
+        "BYZ_DIRECT",
+        "BYZ_AFFINE",
+        "BYZ_QUOT2",
+        "BYZ_BRANCH"
+       ]
+      }
+     },
+     "promoted_pool": [
+      "len*len*max*max*min*min*range*range",
+      "len*len*sum*sum",
+      "min*min*sum_sq*sum_sq",
+      "len*len*range*range",
+      "min*min*sum*sum",
+      "max*max*range*range",
+      "min*min*range*sum_sq",
+      "max*range*range*sum_sq"
+     ]
+    }
+   ],
+   "governance_receipts": 16,
+   "governance_tail_hash": "2584436cc6d54216bdc22fbd19ee13a1f67687bcc34633067c0eb30729d0cd85"
+  }
+ },
+ "robust_sequences_summary": {
+  "BASE_STATIC": {
+   "pos_solved": 0,
+   "pos_n": 176,
+   "pos_rate": 0.0,
+   "pos_ci95": [
+    0.0,
+    0.0214
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 0,
+   "total_accepted": 0,
+   "mean_ops_all": 675.6,
+   "total_ops": 151344,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 675
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 677.2
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 675
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 675.1
+    }
+   }
+  },
+  "CDME32_L2_NBC": {
+   "pos_solved": 170,
+   "pos_n": 176,
+   "pos_rate": 0.9659,
+   "pos_ci95": [
+    0.9276,
+    0.9843
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 2,
+   "total_accepted": 172,
+   "mean_ops_all": 14034.0,
+   "total_ops": 3143626,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 46,
+     "n": 48,
+     "rate": 0.9583,
+     "ci95": [
+      0.8602,
+      0.9885
+     ],
+     "fp": 2,
+     "mean_ops": 8802.1
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 60,
+     "n": 64,
+     "rate": 0.9375,
+     "ci95": [
+      0.85,
+      0.9754
+     ],
+     "fp": 0,
+     "mean_ops": 12032.6
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 64,
+     "n": 64,
+     "rate": 1.0,
+     "ci95": [
+      0.9434,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 12004.4
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 24640.8
+    }
+   }
+  },
+  "CDME32_L3_BCN": {
+   "pos_solved": 170,
+   "pos_n": 176,
+   "pos_rate": 0.9659,
+   "pos_ci95": [
+    0.9276,
+    0.9843
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 2,
+   "total_accepted": 172,
+   "mean_ops_all": 10333.6,
+   "total_ops": 2314723,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 46,
+     "n": 48,
+     "rate": 0.9583,
+     "ci95": [
+      0.8602,
+      0.9885
+     ],
+     "fp": 2,
+     "mean_ops": 7383.2
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 60,
+     "n": 64,
+     "rate": 0.9375,
+     "ci95": [
+      0.85,
+      0.9754
+     ],
+     "fp": 0,
+     "mean_ops": 7681.6
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 64,
+     "n": 64,
+     "rate": 1.0,
+     "ci95": [
+      0.9434,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4468.0
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 24640.8
+    }
+   }
+  },
+  "CDME32_ROBUST": {
+   "pos_solved": 172,
+   "pos_n": 176,
+   "pos_rate": 0.9773,
+   "pos_ci95": [
+    0.943,
+    0.9911
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 0,
+   "total_accepted": 172,
+   "mean_ops_all": 12543.0,
+   "total_ops": 2809630,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 48,
+     "n": 48,
+     "rate": 1.0,
+     "ci95": [
+      0.9259,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 6787.7
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 60,
+     "n": 64,
+     "rate": 0.9375,
+     "ci95": [
+      0.85,
+      0.9754
+     ],
+     "fp": 0,
+     "mean_ops": 14097.3
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 64,
+     "n": 64,
+     "rate": 1.0,
+     "ci95": [
+      0.9434,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4568.1
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 26859.1
+    }
+   }
+  },
+  "META3_V1_PREVGEN": {
+   "pos_solved": 48,
+   "pos_n": 176,
+   "pos_rate": 0.2727,
+   "pos_ci95": [
+    0.2123,
+    0.3429
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 0,
+   "total_accepted": 48,
+   "mean_ops_all": 3567.7,
+   "total_ops": 799154,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 48,
+     "n": 48,
+     "rate": 1.0,
+     "ci95": [
+      0.9259,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 2466.8
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 4021.7
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 3772.4
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 3790.1
+    }
+   }
+  },
+  "NAIVE_L2": {
+   "pos_solved": 1,
+   "pos_n": 176,
+   "pos_rate": 0.0057,
+   "pos_ci95": [
+    0.001,
+    0.0315
+   ],
+   "neg_fp": 15,
+   "neg_n": 48,
+   "total_fp": 33,
+   "total_accepted": 34,
+   "mean_ops_all": 1968,
+   "total_ops": 440832,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 8,
+     "mean_ops": 1968
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 1,
+     "n": 64,
+     "rate": 0.0156,
+     "ci95": [
+      0.0028,
+      0.0833
+     ],
+     "fp": 0,
+     "mean_ops": 1968
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 10,
+     "mean_ops": 1968
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 15,
+     "mean_ops": 1968
+    }
+   }
+  },
+  "NONREC_CM_2X": {
+   "pos_solved": 0,
+   "pos_n": 176,
+   "pos_rate": 0.0,
+   "pos_ci95": [
+    0.0,
+    0.0214
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 0,
+   "total_accepted": 0,
+   "mean_ops_all": 28060.0,
+   "total_ops": 6285447,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 28060
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 28060.1
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 28060
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 28060
+    }
+   }
+  },
+  "O2_BYZ_ONLY": {
+   "pos_solved": 105,
+   "pos_n": 176,
+   "pos_rate": 0.5966,
+   "pos_ci95": [
+    0.5228,
+    0.6663
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 2,
+   "total_accepted": 107,
+   "mean_ops_all": 13293.4,
+   "total_ops": 2977711,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 45,
+     "n": 48,
+     "rate": 0.9375,
+     "ci95": [
+      0.8316,
+      0.9785
+     ],
+     "fp": 2,
+     "mean_ops": 11737.2
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 60,
+     "n": 64,
+     "rate": 0.9375,
+     "ci95": [
+      0.85,
+      0.9754
+     ],
+     "fp": 0,
+     "mean_ops": 7387.4
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 17328.8
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 17343.6
+    }
+   }
+  },
+  "O2_HAND_ROBUST_STATIC": {
+   "pos_solved": 172,
+   "pos_n": 176,
+   "pos_rate": 0.9773,
+   "pos_ci95": [
+    0.943,
+    0.9911
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 0,
+   "total_accepted": 172,
+   "mean_ops_all": 19434.9,
+   "total_ops": 4353417,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 48,
+     "n": 48,
+     "rate": 1.0,
+     "ci95": [
+      0.9259,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 3255.6
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 60,
+     "n": 64,
+     "rate": 0.9375,
+     "ci95": [
+      0.85,
+      0.9754
+     ],
+     "fp": 0,
+     "mean_ops": 13927.0
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 64,
+     "n": 64,
+     "rate": 1.0,
+     "ci95": [
+      0.9434,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 27374.1
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 32372.5
+    }
+   }
+  },
+  "O2_NOISE_ONLY": {
+   "pos_solved": 112,
+   "pos_n": 176,
+   "pos_rate": 0.6364,
+   "pos_ci95": [
+    0.5631,
+    0.7038
+   ],
+   "neg_fp": 0,
+   "neg_n": 48,
+   "total_fp": 0,
+   "total_accepted": 112,
+   "mean_ops_all": 10563.6,
+   "total_ops": 2366245,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 48,
+     "n": 48,
+     "rate": 1.0,
+     "ci95": [
+      0.9259,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 8808.9
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 64,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0566
+     ],
+     "fp": 0,
+     "mean_ops": 12913.9
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 64,
+     "n": 64,
+     "rate": 1.0,
+     "ci95": [
+      0.9434,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 7161.3
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 48,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0741
+     ],
+     "fp": 0,
+     "mean_ops": 13721.0
+    }
+   }
+  }
+ },
+ "robust_replication_summary": {
+  "CDME32_ROBUST": {
+   "pos_solved": 85,
+   "pos_n": 88,
+   "pos_rate": 0.9659,
+   "pos_ci95": [
+    0.9045,
+    0.9883
+   ],
+   "neg_fp": 0,
+   "neg_n": 24,
+   "total_fp": 0,
+   "total_accepted": 85,
+   "mean_ops_all": 12773.4,
+   "total_ops": 1430623,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci95": [
+      0.862,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 7024.3
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 29,
+     "n": 32,
+     "rate": 0.9062,
+     "ci95": [
+      0.7578,
+      0.9676
+     ],
+     "fp": 0,
+     "mean_ops": 14669.9
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 32,
+     "n": 32,
+     "rate": 1.0,
+     "ci95": [
+      0.8928,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 4597.9
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 24,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.138
+     ],
+     "fp": 0,
+     "mean_ops": 26894.5
+    }
+   }
+  },
+  "META3_V1_PREVGEN": {
+   "pos_solved": 24,
+   "pos_n": 88,
+   "pos_rate": 0.2727,
+   "pos_ci95": [
+    0.1907,
+    0.3738
+   ],
+   "neg_fp": 0,
+   "neg_n": 24,
+   "total_fp": 0,
+   "total_accepted": 24,
+   "mean_ops_all": 3561.4,
+   "total_ops": 398876,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci95": [
+      0.862,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 2477.3
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 0,
+     "n": 32,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1072
+     ],
+     "fp": 0,
+     "mean_ops": 4004.3
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 0,
+     "n": 32,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1072
+     ],
+     "fp": 0,
+     "mean_ops": 3786.9
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 24,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.138
+     ],
+     "fp": 0,
+     "mean_ops": 3754.3
+    }
+   }
+  },
+  "O2_HAND_ROBUST_STATIC": {
+   "pos_solved": 85,
+   "pos_n": 88,
+   "pos_rate": 0.9659,
+   "pos_ci95": [
+    0.9045,
+    0.9883
+   ],
+   "neg_fp": 0,
+   "neg_n": 24,
+   "total_fp": 0,
+   "total_accepted": 85,
+   "mean_ops_all": 19580.6,
+   "total_ops": 2193028,
+   "by_family": {
+    "R1_CLEAN_COMP": {
+     "solved": 24,
+     "n": 24,
+     "rate": 1.0,
+     "ci95": [
+      0.862,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 3260.2
+    },
+    "R2_BYZANTINE_20": {
+     "solved": 29,
+     "n": 32,
+     "rate": 0.9062,
+     "ci95": [
+      0.7578,
+      0.9676
+     ],
+     "fp": 0,
+     "mean_ops": 14325.2
+    },
+    "R3_BOUNDED_NOISE": {
+     "solved": 32,
+     "n": 32,
+     "rate": 1.0,
+     "ci95": [
+      0.8928,
+      1.0
+     ],
+     "fp": 0,
+     "mean_ops": 27460.7
+    },
+    "R4_NEG_CONTROL": {
+     "solved": 0,
+     "n": 24,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.138
+     ],
+     "fp": 0,
+     "mean_ops": 32401.3
+    }
+   }
+  }
+ },
+ "cross_domain_transfer": {
+  "graphs": {
+   "summary": {
+    "BASE_STATIC": {
+     "pos_solved": 0,
+     "pos_n": 110,
+     "pos_rate": 0.0,
+     "pos_ci95": [
+      0.0,
+      0.0337
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 0,
+     "mean_ops_all": 675.4,
+     "total_ops": 94550,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 675.2
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 676.0
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 675
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 675.1
+      }
+     }
+    },
+    "CDME32_COLD_EVOLVED": {
+     "pos_solved": 105,
+     "pos_n": 110,
+     "pos_rate": 0.9545,
+     "pos_ci95": [
+      0.898,
+      0.9804
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 105,
+     "mean_ops_all": 13702.1,
+     "total_ops": 1918292,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 5773.0
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 35,
+       "n": 40,
+       "rate": 0.875,
+       "ci95": [
+        0.7389,
+        0.9454
+       ],
+       "fp": 0,
+       "mean_ops": 16749.9
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 40,
+       "n": 40,
+       "rate": 1.0,
+       "ci95": [
+        0.9124,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 5880.2
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 27996.5
+      }
+     }
+    },
+    "O2_HAND_CLEAN_ONLY": {
+     "pos_solved": 30,
+     "pos_n": 110,
+     "pos_rate": 0.2727,
+     "pos_ci95": [
+      0.1982,
+      0.3626
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 30,
+     "mean_ops_all": 4205.3,
+     "total_ops": 588737,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 3281.7
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 4808.9
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 4273
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 4233.7
+      }
+     }
+    },
+    "O2_HAND_ROBUST_STATIC": {
+     "pos_solved": 105,
+     "pos_n": 110,
+     "pos_rate": 0.9545,
+     "pos_ci95": [
+      0.898,
+      0.9804
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 105,
+     "mean_ops_all": 19711.2,
+     "total_ops": 2759575,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 3281.7
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 35,
+       "n": 40,
+       "rate": 0.875,
+       "ci95": [
+        0.7389,
+        0.9454
+       ],
+       "fp": 0,
+       "mean_ops": 14738.4
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 40,
+       "n": 40,
+       "rate": 1.0,
+       "ci95": [
+        0.9124,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 26605.9
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 33578.5
+      }
+     }
+    }
+   },
+   "cold_meta_ops": 379223,
+   "hand_rob_meta_ops": 123841,
+   "cold_final_genome": {
+    "name": "COLD_GRAPHS_G3_1+SROU",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT1",
+     "AFFINE",
+     "BRANCH_COMP",
+     "BYZ_DIRECT",
+     "BYZ_QUOT2",
+     "BYZ_AFFINE",
+     "BYZ_BRANCH",
+     "NOISE_DIRECT",
+     "NOISE_QUOT2",
+     "NOISE_AFFINE",
+     "NOISE_BRANCH"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "E_D0_P0": [
+      "DIRECT",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "NOISE_QUOT2",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "AFFINE"
+     ],
+     "E_D0_P1": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "NOISE_DIRECT",
+      "BRANCH_COMP",
+      "AFFINE",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "QUOT1",
+      "BYZ_AFFINE",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P0": [
+      "DIRECT",
+      "QUOT1",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "NOISE_DIRECT",
+      "AFFINE",
+      "NOISE_AFFINE",
+      "BRANCH_COMP",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P1": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "BYZ_QUOT2",
+      "AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "REG_BYZ": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "BYZ_DIRECT",
+      "NOISE_DIRECT",
+      "BYZ_AFFINE",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "BRANCH_COMP",
+      "AFFINE"
+     ],
+     "REG_NOISE": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "AFFINE",
+      "BYZ_AFFINE"
+     ]
+    }
+   },
+   "cold_promoted": [
+    "edges*edges*max_w*max_w*nodes*nodes*total_w*total_w",
+    "max_deg*max_deg*span_w*span_w",
+    "edges*edges*nodes*nodes",
+    "max_w*max_w*total_w*total_w",
+    "max_deg*max_deg*total_w*total_w",
+    "nodes*nodes*span_w*total_w",
+    "max_w*max_w*span_w*span_w",
+    "max_deg*nodes*nodes*total_w"
+   ],
+   "cold_governance_tail_hash": "70888de2610c85c3aad24d9a1a73e5ff5b044b56e0d1cc41b7727e6f841f59b6"
+  },
+  "matrices": {
+   "summary": {
+    "BASE_STATIC": {
+     "pos_solved": 0,
+     "pos_n": 110,
+     "pos_rate": 0.0,
+     "pos_ci95": [
+      0.0,
+      0.0337
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 0,
+     "mean_ops_all": 675.3,
+     "total_ops": 94541,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 675
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 676
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 675
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 675.0
+      }
+     }
+    },
+    "CDME32_COLD_EVOLVED": {
+     "pos_solved": 106,
+     "pos_n": 110,
+     "pos_rate": 0.9636,
+     "pos_ci95": [
+      0.9102,
+      0.9858
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 106,
+     "mean_ops_all": 13131.2,
+     "total_ops": 1838363,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 4724.2
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 36,
+       "n": 40,
+       "rate": 0.9,
+       "ci95": [
+        0.7695,
+        0.9604
+       ],
+       "fp": 0,
+       "mean_ops": 17682.3
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 40,
+       "n": 40,
+       "rate": 1.0,
+       "ci95": [
+        0.9124,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 4117.4
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 27488.3
+      }
+     }
+    },
+    "O2_HAND_CLEAN_ONLY": {
+     "pos_solved": 30,
+     "pos_n": 110,
+     "pos_rate": 0.2727,
+     "pos_ci95": [
+      0.1982,
+      0.3626
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 30,
+     "mean_ops_all": 4018.2,
+     "total_ops": 562549,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 3159.6
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 4321.4
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 4217.7
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 4206.6
+      }
+     }
+    },
+    "O2_HAND_ROBUST_STATIC": {
+     "pos_solved": 106,
+     "pos_n": 110,
+     "pos_rate": 0.9636,
+     "pos_ci95": [
+      0.9102,
+      0.9858
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 106,
+     "mean_ops_all": 19143.3,
+     "total_ops": 2680058,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 3159.6
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 36,
+       "n": 40,
+       "rate": 0.9,
+       "ci95": [
+        0.7695,
+        0.9604
+       ],
+       "fp": 0,
+       "mean_ops": 13902.0
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 40,
+       "n": 40,
+       "rate": 1.0,
+       "ci95": [
+        0.9124,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 26021.5
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 32944.4
+      }
+     }
+    }
+   },
+   "cold_meta_ops": 313004,
+   "hand_rob_meta_ops": 120732,
+   "cold_final_genome": {
+    "name": "COLD_MATRICES_G3_0+SROU",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT1",
+     "AFFINE",
+     "BRANCH_COMP",
+     "BYZ_DIRECT",
+     "BYZ_QUOT2",
+     "BYZ_AFFINE",
+     "BYZ_BRANCH",
+     "NOISE_DIRECT",
+     "NOISE_QUOT2",
+     "NOISE_AFFINE",
+     "NOISE_BRANCH"
+    ],
+    "ood_probe_mode": "ON_DEMAND_MINIMAL",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "E_D0_P0": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "AFFINE",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "BYZ_DIRECT",
+      "NOISE_BRANCH",
+      "BRANCH_COMP",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "BYZ_AFFINE"
+     ],
+     "E_D0_P1": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "BRANCH_COMP",
+      "NOISE_AFFINE",
+      "BYZ_AFFINE",
+      "BYZ_DIRECT",
+      "NOISE_BRANCH",
+      "QUOT1",
+      "BYZ_BRANCH",
+      "BYZ_QUOT2",
+      "AFFINE"
+     ],
+     "E_D1_P0": [
+      "DIRECT",
+      "QUOT1",
+      "NOISE_QUOT2",
+      "BRANCH_COMP",
+      "NOISE_DIRECT",
+      "NOISE_AFFINE",
+      "AFFINE",
+      "BYZ_AFFINE",
+      "BYZ_DIRECT",
+      "NOISE_BRANCH",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P1": [
+      "DIRECT",
+      "BYZ_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "QUOT1",
+      "NOISE_AFFINE",
+      "BRANCH_COMP",
+      "NOISE_BRANCH",
+      "BYZ_AFFINE",
+      "AFFINE",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "REG_BYZ": [
+      "DIRECT",
+      "BYZ_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "BRANCH_COMP",
+      "BYZ_AFFINE",
+      "NOISE_AFFINE",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH"
+     ],
+     "REG_NOISE": [
+      "DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_DIRECT",
+      "QUOT1",
+      "NOISE_BRANCH",
+      "NOISE_AFFINE",
+      "BYZ_DIRECT",
+      "BRANCH_COMP",
+      "BYZ_QUOT2",
+      "BYZ_BRANCH",
+      "AFFINE",
+      "BYZ_AFFINE"
+     ]
+    }
+   },
+   "cold_promoted": [
+    "cell_sq_sum*cell_sq_sum*cell_sum*cell_sum*cols*cols*rows*rows",
+    "cell_span*cell_span*max_cell*max_cell",
+    "cols*cols*rows*rows",
+    "cell_sq_sum*cell_sq_sum*cell_sum*cell_sum",
+    "cell_span*cell_span*cell_sum*cell_sum",
+    "cols*cols*max_cell*max_cell",
+    "cell_sum*max_cell*max_cell*rows",
+    "cell_sum*cell_sum*max_cell*rows"
+   ],
+   "cold_governance_tail_hash": "8a5b5441bc4fd92c7f6c37826b061c7004c71bb05a9e022385d50a16e5252057"
+  },
+  "strings": {
+   "summary": {
+    "BASE_STATIC": {
+     "pos_solved": 0,
+     "pos_n": 110,
+     "pos_rate": 0.0,
+     "pos_ci95": [
+      0.0,
+      0.0337
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 0,
+     "mean_ops_all": 675.8,
+     "total_ops": 94608,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 676
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 676.9
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 675.0
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 675
+      }
+     }
+    },
+    "CDME32_COLD_EVOLVED": {
+     "pos_solved": 97,
+     "pos_n": 110,
+     "pos_rate": 0.8818,
+     "pos_ci95": [
+      0.8082,
+      0.9296
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 97,
+     "mean_ops_all": 16880.7,
+     "total_ops": 2363291,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 5717.1
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 37,
+       "n": 40,
+       "rate": 0.925,
+       "ci95": [
+        0.8014,
+        0.9742
+       ],
+       "fp": 0,
+       "mean_ops": 19594.3
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 30,
+       "n": 40,
+       "rate": 0.75,
+       "ci95": [
+        0.5981,
+        0.8581
+       ],
+       "fp": 0,
+       "mean_ops": 14555.0
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 27526.9
+      }
+     }
+    },
+    "O2_HAND_CLEAN_ONLY": {
+     "pos_solved": 30,
+     "pos_n": 110,
+     "pos_rate": 0.2727,
+     "pos_ci95": [
+      0.1982,
+      0.3626
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 30,
+     "mean_ops_all": 4323.3,
+     "total_ops": 605263,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 3416.2
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 4663.5
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 0,
+       "n": 40,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.0876
+       ],
+       "fp": 0,
+       "mean_ops": 4508.8
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 4529.5
+      }
+     }
+    },
+    "O2_HAND_ROBUST_STATIC": {
+     "pos_solved": 105,
+     "pos_n": 110,
+     "pos_rate": 0.9545,
+     "pos_ci95": [
+      0.898,
+      0.9804
+     ],
+     "neg_fp": 0,
+     "neg_n": 30,
+     "total_fp": 0,
+     "total_accepted": 105,
+     "mean_ops_all": 20122.9,
+     "total_ops": 2817207,
+     "by_family": {
+      "R1_CLEAN_COMP": {
+       "solved": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.8865,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 3416.2
+      },
+      "R2_BYZANTINE_20": {
+       "solved": 35,
+       "n": 40,
+       "rate": 0.875,
+       "ci95": [
+        0.7389,
+        0.9454
+       ],
+       "fp": 0,
+       "mean_ops": 15461.8
+      },
+      "R3_BOUNDED_NOISE": {
+       "solved": 40,
+       "n": 40,
+       "rate": 1.0,
+       "ci95": [
+        0.9124,
+        1.0
+       ],
+       "fp": 0,
+       "mean_ops": 26750.4
+      },
+      "R4_NEG_CONTROL": {
+       "solved": 0,
+       "n": 30,
+       "rate": 0.0,
+       "ci95": [
+        0.0,
+        0.1135
+       ],
+       "fp": 0,
+       "mean_ops": 34207.7
+      }
+     }
+    }
+   },
+   "cold_meta_ops": 480996,
+   "hand_rob_meta_ops": 122008,
+   "cold_final_genome": {
+    "name": "COLD_STRINGS_G2_1",
+    "ops_enabled": [
+     "DIRECT",
+     "QUOT1",
+     "AFFINE",
+     "NOISE_DIRECT",
+     "NOISE_QUOT2",
+     "NOISE_AFFINE",
+     "NOISE_BRANCH",
+     "BYZ_DIRECT",
+     "BYZ_QUOT2",
+     "BYZ_AFFINE",
+     "BYZ_BRANCH"
+    ],
+    "ood_probe_mode": "NONE",
+    "memory_policy": "FACTOR_COVERAGE_8",
+    "router_table": {
+     "E_D0_P0": [
+      "DIRECT",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "E_D0_P1": [
+      "DIRECT",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P0": [
+      "DIRECT",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "E_D1_P1": [
+      "DIRECT",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "REG_BYZ": [
+      "DIRECT",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ],
+     "REG_NOISE": [
+      "DIRECT",
+      "QUOT1",
+      "AFFINE",
+      "NOISE_DIRECT",
+      "NOISE_QUOT2",
+      "NOISE_AFFINE",
+      "NOISE_BRANCH",
+      "BYZ_DIRECT",
+      "BYZ_QUOT2",
+      "BYZ_AFFINE",
+      "BYZ_BRANCH"
+     ]
+    }
+   },
+   "cold_promoted": [
+    "digits*distinct*slen*vowels",
+    "distinct*distinct*ord_sum*ord_sum",
+    "max_ord*slen*vowels*vowels",
+    "ord_sum*ord_sum*slen*slen",
+    "max_ord*max_ord*slen*slen",
+    "distinct*max_ord*max_ord*vowels",
+    "distinct*distinct*max_ord*max_ord",
+    "digits*ord_sum*ord_sum*vowels"
+   ],
+   "cold_governance_tail_hash": "5662a29c139dbd6e5283e5dc0ec56c9a87a2daf20c394b90430f1d5bb244768b"
+  }
+ }
+}

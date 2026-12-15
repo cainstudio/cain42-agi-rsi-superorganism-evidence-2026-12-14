@@ -1,0 +1,37 @@
+{
+  "dev_domains": [
+    "algebraic",
+    "graph",
+    "sequential",
+    "dynamic"
+  ],
+  "seeds": [
+    8501,
+    8502,
+    8503,
+    8504,
+    8505,
+    8506
+  ],
+  "full": 0.7167,
+  "deltas": {
+    "el_adaptive_budget_allocator": 0.0417,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": -0.025,
+    "el_fail_fast": -0.1333,
+    "el_fixpoint_graph_grammar": -0.025,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0042,
+    "el_stage1_beam_abstraction": -0.0333,
+    "el_three_stage_pipeline_synth": 0.0,
+    "el_two_stage_compositional_synth": -0.0375
+  },
+  "bundle": [
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+  ],
+  "rule": "keep levers whose removal lowers dev solve by >0.02"
+}

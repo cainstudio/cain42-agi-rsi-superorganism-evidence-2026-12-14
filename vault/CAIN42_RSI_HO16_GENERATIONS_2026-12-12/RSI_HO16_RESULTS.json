@@ -1,0 +1,2027 @@
+{
+ "schema": "cain42.rsi_ho16.generations.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-16-GENERATIONAL-COMPOUNDING",
+ "prereg_sha256": "fb23d48622828f3aee53118dd11d0988fd0cdf628f1531dbe222738eb8a01463",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 4.1,
+ "catalog": {
+  "gen1": 71,
+  "gen2": 32
+ },
+ "budget_800": {
+  "dev": {
+   "BASE": 0.0,
+   "GEN1": 0.0,
+   "GEN2": 1.0,
+   "GEN2_RANDOM": 0.992188
+  },
+  "held": {
+   "BASE": 0.0,
+   "GEN1": 0.0,
+   "GEN2": 1.0,
+   "GEN2_RANDOM": 1.0
+  },
+  "dev_ops": {
+   "BASE": 957.8,
+   "GEN1": 6373.6,
+   "GEN2": 1693.0,
+   "GEN2_RANDOM": 1759.6
+  }
+ },
+ "budget_400": {
+  "dev": {
+   "BASE": 0.0,
+   "GEN1": 0.0,
+   "GEN2": 0.96875,
+   "GEN2_RANDOM": 0.9375
+  },
+  "dev_ops": {
+   "BASE": 957.8,
+   "GEN1": 3200.0,
+   "GEN2": 1677.2,
+   "GEN2_RANDOM": 1588.6
+  }
+ },
+ "contrasts": {
+  "800_GEN2_minus_GEN1": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  },
+  "800_GEN2_minus_RANDOM": {
+   "mean": 0.007812,
+   "ci95": [
+    -0.008836,
+    0.024461
+   ],
+   "wins": 1,
+   "ties": 15,
+   "losses": 0
+  },
+  "800_held_GEN2_minus_GEN1": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  },
+  "400_GEN2_minus_GEN1": {
+   "mean": 0.96875,
+   "ci95": [
+    0.938968,
+    0.998532
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  }
+ },
+ "hypotheses": {
+  "H1_floor": true,
+  "H2_compounding": true,
+  "H3_transfer": true,
+  "H4_low_budget": true,
+  "H5_policy": false
+ },
+ "policy_verdict": "POLICY_NOT_SUPERIOR",
+ "primary_supported": true,
+ "verdict": "GENERATIONAL_COMPOUNDING_SUPPORTED",
+ "compute": {
+  "runs": 192,
+  "total_ops": 459370,
+  "false_positives": 7
+ },
+ "raw_rows": [
+  {
+   "arm": "BASE",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 973,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 933,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 968,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 964,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 912,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 970,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1020,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 942,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 970,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 981,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 991,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 934,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 942,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 970,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 905,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 950,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6381,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6392,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6382,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6385,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6352,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6385,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6400,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6376,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6362,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6352,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6367,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6385,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6343,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6387,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6347,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6381,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1735,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1448,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1645,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1507,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1705,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1809,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2446,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1290,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1774,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1243,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2180,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1602,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1531,
+   "false_positives": 1
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1696,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1733,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1744,
+   "false_positives": 1
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1855,
+   "false_positives": 1
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1868,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1811,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2263,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1394,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2180,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1941,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1328,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1448,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1808,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1360,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1864,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 800,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1813,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1815,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1469,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1936,
+   "false_positives": 1
+  },
+  {
+   "arm": "BASE",
+   "seed": 3718328,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 983,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3769623,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 958,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3764811,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 965,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3719588,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 977,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3762253,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 944,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3754861,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 921,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3739780,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 931,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3778851,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1012,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3728722,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 928,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3789770,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 925,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3767537,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 934,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3775164,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 903,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3743223,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 939,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3708659,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 969,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3725474,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 953,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3752357,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 918,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3718328,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6399,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3769623,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6379,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3764811,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6389,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3719588,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6383,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3762253,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6384,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3754861,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6362,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3739780,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6359,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3778851,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6356,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3728722,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6375,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3789770,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6394,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3767537,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6347,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3775164,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6367,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3743223,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6385,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3708659,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6400,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3725474,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6375,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3752357,
+   "family": "held",
+   "budget": 800,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 6358,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3718328,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1717,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3769623,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2266,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3764811,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1475,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3719588,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1789,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3762253,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1546,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3754861,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1547,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3739780,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1180,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3778851,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1791,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3728722,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1565,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3789770,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1460,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3767537,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1237,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3775164,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1619,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3743223,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1700,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3708659,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1911,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3725474,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1681,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3752357,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1430,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3718328,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1448,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3769623,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 2051,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3764811,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1697,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3719588,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1775,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3762253,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1216,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3754861,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1394,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3739780,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1394,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3778851,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1861,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3728722,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1151,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3789770,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1548,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3767537,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1427,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3775164,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1520,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3743223,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1884,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3708659,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1408,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3725474,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1903,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3752357,
+   "family": "held",
+   "budget": 800,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1286,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 973,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 933,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 968,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 964,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 912,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 970,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 1020,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 942,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 970,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 981,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 991,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 934,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 942,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 970,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 905,
+   "false_positives": 0
+  },
+  {
+   "arm": "BASE",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 950,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN1",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.0,
+   "n_tasks": 8,
+   "ops": 3200,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1678,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1566,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1911,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1644,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1584,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1202,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1550,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1879,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1990,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1606,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1699,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1899,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1264,
+   "false_positives": 1
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1997,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1607,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1759,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3618328,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1463,
+   "false_positives": 1
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3669623,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1756,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3664811,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1970,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3619588,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1311,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3662253,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1586,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3654861,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1050,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3639780,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.625,
+   "n_tasks": 8,
+   "ops": 2252,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3678851,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1793,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3628722,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1801,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3689770,
+   "family": "dev",
+   "budget": 400,
+   "solve": 0.875,
+   "n_tasks": 8,
+   "ops": 1578,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3667537,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1610,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3675164,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1166,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3643223,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1732,
+   "false_positives": 1
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3608659,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1613,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3625474,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1317,
+   "false_positives": 0
+  },
+  {
+   "arm": "GEN2_RANDOM",
+   "seed": 3652357,
+   "family": "dev",
+   "budget": 400,
+   "solve": 1.0,
+   "n_tasks": 8,
+   "ops": 1420,
+   "false_positives": 0
+  }
+ ]
+}

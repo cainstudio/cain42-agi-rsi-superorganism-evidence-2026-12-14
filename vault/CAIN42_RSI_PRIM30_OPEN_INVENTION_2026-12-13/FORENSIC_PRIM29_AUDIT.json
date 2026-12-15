@@ -1,0 +1,546 @@
+{
+ "schema": "cain42.rsi_prim30.forensic_prim29.v1",
+ "study_audited": "RSI-PRIM-29-ALGEBRAIC-INVENTION-TRANSFER-AND-RECURSION",
+ "source_commit": "86ae358ac",
+ "prereg_sha256": "9ed2dc83669a20c2894005c53da9e2c6eb97947a09cc5be8fc7f8951ea0e2eb7",
+ "replay": {
+  "accepted_rows": 827,
+  "checked": 827,
+  "missing_task": 0,
+  "visible_mismatch": 0,
+  "hidden_mismatch": 0,
+  "visible_examples": [],
+  "hidden_examples": []
+ },
+ "aggregate_recomputed": {
+  "T1_same_family": {
+   "BASELINE": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 4107,
+    "solve_rate": 0.0,
+    "mean_ops": 57.041666666666664
+   },
+   "QUOTIENT_G1": {
+    "n": 72,
+    "solved": 72,
+    "accepted": 72,
+    "fp": 0,
+    "ops": 5907,
+    "solve_rate": 1.0,
+    "mean_ops": 82.04166666666667
+   }
+  },
+  "T2_linear_transfer": {
+   "BASELINE_LIN": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 1015423,
+    "solve_rate": 0.0,
+    "mean_ops": 14103.097222222223
+   },
+   "SINGLE_TERM_G1": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 4320,
+    "solve_rate": 0.0,
+    "mean_ops": 60.0
+   },
+   "WRONG_LINEAGE_PRIM": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 1091403,
+    "solve_rate": 0.0,
+    "mean_ops": 15158.375
+   },
+   "G1_LINEAR_TRANSFER": {
+    "n": 72,
+    "solved": 72,
+    "accepted": 72,
+    "fp": 0,
+    "ops": 130277,
+    "solve_rate": 1.0,
+    "mean_ops": 1809.4027777777778
+   }
+  },
+  "T3_schema_transfer": {
+   "G1_TERMS_ONLY": {
+    "n": 96,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 5796,
+    "solve_rate": 0.0,
+    "mean_ops": 60.375
+   },
+   "PRECOMP_BRUTE": {
+    "n": 96,
+    "solved": 96,
+    "accepted": 96,
+    "fp": 0,
+    "ops": 28090,
+    "solve_rate": 1.0,
+    "mean_ops": 292.6041666666667
+   },
+   "QUOTIENT_COLD": {
+    "n": 96,
+    "solved": 96,
+    "accepted": 96,
+    "fp": 0,
+    "ops": 18318,
+    "solve_rate": 1.0,
+    "mean_ops": 190.8125
+   },
+   "SCHEMA_ONLY": {
+    "n": 96,
+    "solved": 96,
+    "accepted": 96,
+    "fp": 0,
+    "ops": 9270,
+    "solve_rate": 1.0,
+    "mean_ops": 96.5625
+   },
+   "CROSS_LINEAGE_SCHEMA_ONLY": {
+    "n": 96,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 11089,
+    "solve_rate": 0.0,
+    "mean_ops": 115.51041666666667
+   },
+   "SCHEMA_GUIDED": {
+    "n": 96,
+    "solved": 96,
+    "accepted": 96,
+    "fp": 0,
+    "ops": 9270,
+    "solve_rate": 1.0,
+    "mean_ops": 96.5625
+   }
+  },
+  "T4_schema_mismatch": {
+   "PRECOMP_BRUTE": {
+    "n": 72,
+    "solved": 72,
+    "accepted": 72,
+    "fp": 0,
+    "ops": 41604,
+    "solve_rate": 1.0,
+    "mean_ops": 577.8333333333334
+   },
+   "QUOTIENT_COLD": {
+    "n": 72,
+    "solved": 72,
+    "accepted": 72,
+    "fp": 0,
+    "ops": 14455,
+    "solve_rate": 1.0,
+    "mean_ops": 200.76388888888889
+   },
+   "SCHEMA_ONLY": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 8316,
+    "solve_rate": 0.0,
+    "mean_ops": 115.5
+   },
+   "SCHEMA_GUIDED": {
+    "n": 72,
+    "solved": 72,
+    "accepted": 72,
+    "fp": 0,
+    "ops": 18595,
+    "solve_rate": 1.0,
+    "mean_ops": 258.2638888888889
+   }
+  },
+  "T5_depth3_recursive": {
+   "RECURSIVE_G2_QUOTIENT": {
+    "n": 72,
+    "solved": 72,
+    "accepted": 72,
+    "fp": 0,
+    "ops": 14484,
+    "solve_rate": 1.0,
+    "mean_ops": 201.16666666666666
+   },
+   "NONREC_G1_QUOTIENT": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 15016,
+    "solve_rate": 0.0,
+    "mean_ops": 208.55555555555554
+   },
+   "NONREC_D3_1X_MATCHED": {
+    "n": 72,
+    "solved": 1,
+    "accepted": 1,
+    "fp": 0,
+    "ops": 14542,
+    "solve_rate": 0.013888888888888888,
+    "mean_ops": 201.97222222222223
+   },
+   "NONREC_D3_5X_COMPUTE": {
+    "n": 72,
+    "solved": 6,
+    "accepted": 6,
+    "fp": 0,
+    "ops": 69934,
+    "solve_rate": 0.08333333333333333,
+    "mean_ops": 971.3055555555555
+   },
+   "RANDOM_COMPOSE_C1_1X": {
+    "n": 72,
+    "solved": 4,
+    "accepted": 4,
+    "fp": 0,
+    "ops": 14384,
+    "solve_rate": 0.05555555555555555,
+    "mean_ops": 199.77777777777777
+   },
+   "WRONG_LINEAGE_G2": {
+    "n": 72,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 15736,
+    "solve_rate": 0.0,
+    "mean_ops": 218.55555555555554
+   }
+  },
+  "T6_non_composable": {
+   "BASELINE_SINGLE": {
+    "n": 36,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 2093,
+    "solve_rate": 0.0,
+    "mean_ops": 58.138888888888886
+   },
+   "G1A_LINEAR": {
+    "n": 36,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 518139,
+    "solve_rate": 0.0,
+    "mean_ops": 14392.75
+   },
+   "G1B_LINEAR": {
+    "n": 36,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 518025,
+    "solve_rate": 0.0,
+    "mean_ops": 14389.583333333334
+   },
+   "SCHEMA_GUIDED_A": {
+    "n": 36,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 10711,
+    "solve_rate": 0.0,
+    "mean_ops": 297.52777777777777
+   },
+   "SCHEMA_GUIDED_B": {
+    "n": 36,
+    "solved": 0,
+    "accepted": 0,
+    "fp": 0,
+    "ops": 10607,
+    "solve_rate": 0.0,
+    "mean_ops": 294.6388888888889
+   }
+  }
+ },
+ "aggregate_diffs": [],
+ "paired_recomputed": {
+  "T1_quotient_vs_base_solve": {
+   "wins": 72,
+   "losses": 0,
+   "ties": 0,
+   "p_exact": 4.235164736271502e-22,
+   "p_holm": 2.964615315390051e-21,
+   "stored_wins": 72,
+   "stored_losses": 0,
+   "stored_ties": 0,
+   "match": true
+  },
+  "T2_transfer_vs_base_solve": {
+   "wins": 72,
+   "losses": 0,
+   "ties": 0,
+   "p_exact": 4.235164736271502e-22,
+   "p_holm": 2.964615315390051e-21,
+   "stored_wins": 72,
+   "stored_losses": 0,
+   "stored_ties": 0,
+   "match": true
+  },
+  "T2_transfer_vs_wrong_prim": {
+   "wins": 72,
+   "losses": 0,
+   "ties": 0,
+   "p_exact": 4.235164736271502e-22,
+   "p_holm": 2.964615315390051e-21,
+   "stored_wins": 72,
+   "stored_losses": 0,
+   "stored_ties": 0,
+   "match": true
+  },
+  "T3_schema_vs_quotient_ops": {
+   "wins": 96,
+   "losses": 0,
+   "ties": 0,
+   "p_exact": 2.524354896707238e-29,
+   "p_holm": 2.271919407036514e-28,
+   "stored_wins": 96,
+   "stored_losses": 0,
+   "stored_ties": 0,
+   "match": true
+  },
+  "T3_schema_vs_brute_ops": {
+   "wins": 96,
+   "losses": 0,
+   "ties": 0,
+   "p_exact": 2.524354896707238e-29,
+   "p_holm": 2.271919407036514e-28,
+   "stored_wins": 96,
+   "stored_losses": 0,
+   "stored_ties": 0,
+   "match": true
+  },
+  "T4_quotient_vs_brute_ops": {
+   "wins": 72,
+   "losses": 0,
+   "ties": 0,
+   "p_exact": 4.235164736271502e-22,
+   "p_holm": 2.964615315390051e-21,
+   "stored_wins": 72,
+   "stored_losses": 0,
+   "stored_ties": 0,
+   "match": true
+  },
+  "T5_recursive_vs_nonrec_1x": {
+   "wins": 71,
+   "losses": 0,
+   "ties": 1,
+   "p_exact": 8.470329472543003e-22,
+   "p_holm": 2.964615315390051e-21,
+   "stored_wins": 71,
+   "stored_losses": 0,
+   "stored_ties": 1,
+   "match": true
+  },
+  "T5_recursive_vs_nonrec_5x": {
+   "wins": 66,
+   "losses": 0,
+   "ties": 6,
+   "p_exact": 2.710505431213761e-20,
+   "p_holm": 2.710505431213761e-20,
+   "stored_wins": 66,
+   "stored_losses": 0,
+   "stored_ties": 6,
+   "match": true
+  },
+  "T5_recursive_vs_random_1x": {
+   "wins": 68,
+   "losses": 0,
+   "ties": 4,
+   "p_exact": 6.776263578034403e-21,
+   "p_holm": 1.3552527156068805e-20,
+   "stored_wins": 68,
+   "stored_losses": 0,
+   "stored_ties": 4,
+   "match": true
+  }
+ },
+ "schema_audit": {
+  "A": {
+   "schema": "SELF_DIAG",
+   "support": 1.0,
+   "counts": {
+    "SELF_DIAG": 3,
+    "FIXED_FACTOR:len": 2,
+    "FIXED_FACTOR:range": 2,
+    "FIXED_FACTOR:sum": 1,
+    "FIXED_FACTOR:sum_sq": 1
+   },
+   "n_terms": 3,
+   "stored": {
+    "schema": "SELF_DIAG",
+    "support": 1.0,
+    "branching_factor": 57,
+    "counts": {
+     "SELF_DIAG": 3,
+     "FIXED_FACTOR:len": 2,
+     "FIXED_FACTOR:range": 2,
+     "FIXED_FACTOR:sum": 1,
+     "FIXED_FACTOR:sum_sq": 1
+    }
+   }
+  },
+  "B": {
+   "schema": "FIXED_FACTOR:sum_sq",
+   "support": 1.0,
+   "counts": {
+    "FIXED_FACTOR:sum_sq": 3,
+    "FIXED_FACTOR:range": 2,
+    "FIXED_FACTOR:len": 1,
+    "FIXED_FACTOR:max": 1,
+    "FIXED_FACTOR:min": 1,
+    "FIXED_FACTOR:sum": 1,
+    "SELF_DIAG": 0
+   },
+   "n_terms": 3,
+   "stored": {
+    "schema": "FIXED_FACTOR:sum_sq",
+    "support": 1.0,
+    "branching_factor": 57,
+    "counts": {
+     "FIXED_FACTOR:len": 1,
+     "FIXED_FACTOR:range": 2,
+     "FIXED_FACTOR:sum_sq": 3,
+     "FIXED_FACTOR:max": 1,
+     "FIXED_FACTOR:sum": 1,
+     "FIXED_FACTOR:min": 1
+    }
+   }
+  }
+ },
+ "hidden_separation": {
+  "hidden_eval_lines": [
+   45,
+   214,
+   219,
+   230,
+   630,
+   864,
+   1383
+  ],
+  "strip_hidden_lines": [
+   218,
+   270,
+   318,
+   363,
+   414,
+   448,
+   556,
+   631,
+   655
+  ],
+  "note": "hidden_eval appears in task construction, hidden_eval() helper and row serialization; discovery functions call strip_hidden. This is a code-level separation audit, not a proof of information isolation.",
+  "reproduction_kit_exposes_hidden_eval": true,
+  "implication": "PRIM29_TASKS.json ships hidden_eval, so the published kit is a replay package, not a blind confirmatory evaluation surface."
+ },
+ "depth3_challenge": {
+  "n_tasks": 72,
+  "exhaustive_pair_solutions": 0,
+  "linear2_solutions": 0,
+  "random_triple_1x_solutions_by_seed": {
+   "0": 2,
+   "1": 1,
+   "2": 2,
+   "3": 1,
+   "4": 4
+  },
+  "random_triple_5x_solutions_by_seed": {
+   "0": 7,
+   "1": 9,
+   "2": 10,
+   "3": 6,
+   "4": 10
+  },
+  "random_triple_1x_mean": 2.0,
+  "random_triple_5x_mean": 8.4,
+  "prim29_reported_1x": 1,
+  "prim29_reported_5x": 6,
+  "details": [
+   {
+    "task": "A_d3_lrsq_sum|968069",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|849038",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|653670",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|591083",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|953572",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|600553",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|837539",
+    "pair": false,
+    "linear2": false
+   },
+   {
+    "task": "A_d3_lrsq_sum|279054",
+    "pair": false,
+    "linear2": false
+   }
+  ]
+ },
+ "false_positive_cp95": 0.0036158560282773537,
+ "reproduction_kit": {
+  "available": true,
+  "returncode": 0,
+  "wall_seconds": 4.498782634735107,
+  "stdout_tail": "6.6\n  SCHEMA_ONLY                solve=1.0000 ( 96/ 96) mean_ops=    96.6\n\n[T4]\n  PRECOMP_BRUTE              solve=1.0000 ( 72/ 72) mean_ops=   577.8\n  QUOTIENT_COLD              solve=1.0000 ( 72/ 72) mean_ops=   200.8\n  SCHEMA_GUIDED              solve=1.0000 ( 72/ 72) mean_ops=   258.3\n  SCHEMA_ONLY                solve=0.0000 (  0/ 72) mean_ops=   115.5\n\n[T5]\n  NONREC_D3_1X_MATCHED       solve=0.0139 (  1/ 72) mean_ops=   202.0\n  NONREC_D3_5X_COMPUTE       solve=0.0833 (  6/ 72) mean_ops=   971.3\n  NONREC_G1_QUOTIENT         solve=0.0000 (  0/ 72) mean_ops=   208.6\n  RANDOM_COMPOSE_C1_1X       solve=0.0556 (  4/ 72) mean_ops=   199.8\n  RECURSIVE_G2_QUOTIENT      solve=1.0000 ( 72/ 72) mean_ops=   201.2\n  WRONG_LINEAGE_G2           solve=0.0000 (  0/ 72) mean_ops=   218.6\n\n[T6]\n  BASELINE_SINGLE            solve=0.0000 (  0/ 36) mean_ops=    58.1\n  G1A_LINEAR                 solve=0.0000 (  0/ 36) mean_ops= 14392.8\n  G1B_LINEAR                 solve=0.0000 (  0/ 36) mean_ops= 14389.6\n  SCHEMA_GUIDED_A            solve=0.0000 (  0/ 36) mean_ops=   297.5\n  SCHEMA_GUIDED_B            solve=0.0000 (  0/ 36) mean_ops=   294.6\n\nTotal accepted=827 | False positives=0\nREPRODUCTION PASS\n",
+  "stderr_tail": ""
+ },
+ "checks": {
+  "prereg_sha256": "9ed2dc83669a20c2894005c53da9e2c6eb97947a09cc5be8fc7f8951ea0e2eb7",
+  "prereg_sha_matches_results": true,
+  "external_replications_zero": true,
+  "status_line_preserved": true,
+  "replay_no_visible_mismatch": true,
+  "replay_no_hidden_mismatch": true,
+  "aggregate_matches": true,
+  "paired_tests_match": true,
+  "depth_pair_zero": true,
+  "depth_linear2_zero": true,
+  "schema_A_self_diag": true,
+  "schema_B_fixed_sum_sq": true,
+  "external_kit_reproduces": true
+ },
+ "verdict": "PRIM29_REPRODUCED_WITH_BOUNDED_DEPTH_CLAIM",
+ "interpretation": {
+  "depth_claim": "The absolute 'unreachable' wording is too strong. At ~202 ops a random nonrecursive triple search solves 1/24 audited tasks; at ~971 ops (~5x) it solves more. PRIM29's own 5x control solved 6/72. The defensible claim is 'unreachable at the 1x pair/triple budget tested', not 'unreachable in principle'.",
+  "op_accounting": "Reported ops are an algorithm-level proxy, not CPU instructions; the reproduction kit takes seconds, and the op counter does not measure Python-level work.",
+  "template_dependence": "The two-template inducer can only name SELF_DIAG or FIXED_FACTOR:u. Every additive/mixed schema family in PRIM-30 is outside that grammar, so PRIM-29's schema capability is template-bounded."
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "cain42.rsi_ho41b.strings.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:25:18Z",
+  "hypothesis": "With non-degenerate percentage targets, the unchanged procedure reaches >=0.75 on the string suite.",
+  "tasks": [
+    "vowel_minus_digit",
+    "distinct_plus_space",
+    "upper_pct",
+    "max_run_plus_len",
+    "digit_pct",
+    "cons_minus_upper"
+  ],
+  "base_features": [
+    "len",
+    "n_vowel",
+    "n_cons",
+    "n_digit",
+    "n_upper",
+    "n_space",
+    "n_distinct",
+    "max_run",
+    "sum_ord",
+    "first_ord",
+    "last_ord",
+    "n_alpha"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722656,
+    "randomness": "ad3ee32b6a6b99c7c51445141e4aadfe686de9d9823c7483c174e6e552211a95"
+  },
+  "seeds": [
+    7982388,
+    7946901,
+    7955323,
+    7967104,
+    7946481,
+    7912901,
+    7902196,
+    7945606
+  ],
+  "primary": {
+    "sesoi": 0.75,
+    "require_zero_fp": true
+  }
+}

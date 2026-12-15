@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.rsi_ho11.prior_transfer.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-11-PRIOR-TRANSFER",
+ "frozen_at": "2026-12-12T07:41:05Z",
+ "disclosure": "Prior built from sequential+graph+dynamic; automata family and one schema were added for this transfer test.",
+ "prior_full": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth",
+  "el_graph_bfs",
+  "el_dynamic_schema",
+  "el_automata_schema"
+ ],
+ "prior_no_schema": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth"
+ ],
+ "n_seeds": 24,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721008,
+  "randomness": "46315f737dcc90fbbb86b74a184c6607808ae571d9ba99e0a3486fc6f51b7352"
+ },
+ "seeds": [
+  1727760,
+  1706107,
+  1671739,
+  1680186,
+  1665833,
+  1680590,
+  1692645,
+  1736224,
+  1679960,
+  1669560,
+  1687956,
+  1660308,
+  1718797,
+  1683245,
+  1664326,
+  1682037,
+  1719928,
+  1687395,
+  1660687,
+  1705695,
+  1722398,
+  1712658,
+  1684416,
+  1720842
+ ],
+ "arms": [
+  "PRIOR_FULL",
+  "PRIOR_NO_SCHEMA",
+  "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+ ],
+ "primary": {
+  "contrast": "PRIOR_FULL - COMPUTE_MATCHED_UNIVERSAL_NONREC",
+  "sesoi": 0.03,
+  "max_ops_ratio": 1.1,
+  "require_zero_fp": true,
+  "require_all_domains_nonzero": true
+ },
+ "decision_rule": "PRIOR_TRANSFER_SUPPORTED iff primary mean >= +0.03, CI low > 0, ops ratio <= 1.10, 0 FP, all four domains non-zero.",
+ "code_hashes": {
+  "cain/meta_evo_v7/prior_transfer_confirm.py": "0647a70491a3ea4c9aa206a2ed2821834192edef291240b86dd779ae1947eb7b",
+  "cain/meta_evo_v7/expanded_engine.py": "42eb37e0900046d28de34df6a292445ddbe0dfa155e0b1138d309fb624df0d04",
+  "cain/meta_evo_v7/automata_family.py": "8f2155c6d09da2ae1699d1bfb8a72c2aaf42335b0331d7f2cae2e9e3f76b646d",
+  "cain/meta_evo_v7/ext_automata.py": "92ae3064acbc166da12f4349086ab1183eea4317e78a0f273abc3e10609ac48d"
+ }
+}

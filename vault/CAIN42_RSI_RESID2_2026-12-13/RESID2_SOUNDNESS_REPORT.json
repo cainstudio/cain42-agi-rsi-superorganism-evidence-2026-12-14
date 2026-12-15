@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.resid2_soundness.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "calibrated_bounds": {
+  "max_inlier_abs_resid": 8.0,
+  "max_rel_l1_error": 0.002,
+  "min_inlier_frac": 0.8,
+  "max_int_round_gap": 0.06,
+  "min_exact_scale": 20.0
+ },
+ "soundness": {
+  "obj_b_accepted": 128,
+  "obj_b_fp": 0,
+  "obj_b_trap_false_accepts": 0,
+  "obj_c_accepted": 144,
+  "obj_c_fp": 0,
+  "total_accepted_primary": 272,
+  "total_fp_primary": 0,
+  "cp_95_upper_bound": 0.010953
+ },
+ "trap_breakdown": {
+  "TRAP_SYSTEMATIC_MISMATCH": {
+   "n": 16,
+   "solved": 0,
+   "solve_rate": 0.0,
+   "accepted": 0,
+   "fp": 0,
+   "mean_ops": 42142.9
+  },
+  "TRAP_PURE_NOISE": {
+   "n": 16,
+   "solved": 0,
+   "solve_rate": 0.0,
+   "accepted": 0,
+   "fp": 0,
+   "mean_ops": 51598.6
+  },
+  "TRAP_SCALE_BIAS": {
+   "n": 16,
+   "solved": 0,
+   "solve_rate": 0.0,
+   "accepted": 0,
+   "fp": 0,
+   "mean_ops": 36244.1
+  }
+ },
+ "typed_safety_and_controls": {
+  "type_safety": {
+   "invalid_compositions_tested": 4,
+   "invalid_compositions_rejected": 4,
+   "seq_identities_pruned": true,
+   "tree_identities_pruned": true
+  },
+  "ctrl_solves_by_domain": {
+   "FUNC_PIPE": 0,
+   "SEQ_XFORM": 0,
+   "TREE_REWRITE": 0
+  }
+ },
+ "caveat": "Zero observed false positives does not prove p_fp = 0; report the exact Clopper-Pearson 95% upper bound."
+}

@@ -1,0 +1,101 @@
+{
+ "schema": "cain42.rsi_ho16.synth.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-16-SYNTH",
+ "frozen_at": "2026-12-12T08:45:54Z",
+ "question": "Can the system infer hidden representation parameters from a diagnostic task and synthesize a reusable family that generalizes to fresh instances?",
+ "diagnostic": "at_final_state (train split)",
+ "inference_grid": {
+  "a": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "m": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "aggregations": [
+  "final",
+  "distinct",
+  "transitions",
+  "longest_run",
+  "freq_max",
+  "sum",
+  "even_count",
+  "cycle_len"
+ ],
+ "dev_seeds": [
+  9546353,
+  9515667,
+  9588244,
+  9525848,
+  9525258,
+  9576436,
+  9518302,
+  9511402,
+  9528929,
+  9521552,
+  9532463,
+  9587477
+ ],
+ "held_seeds": [
+  9635192,
+  9636405,
+  9628811,
+  9560679,
+  9609996,
+  9632621,
+  9635217,
+  9560668,
+  9608455,
+  9618569,
+  9570987,
+  9554500,
+  9575366,
+  9579921,
+  9628027,
+  9587893,
+  9628367,
+  9603467,
+  9551826,
+  9581260,
+  9597353,
+  9618329,
+  9569678,
+  9553022
+ ],
+ "beacons": {
+  "dev": {
+   "source": "drand_public_latest",
+   "round": 6721137,
+   "randomness": "150671a0f0e53a83d10c4bfe58815daadbc821175f80ff7c6768177bc1c91ecf"
+  },
+  "held": {
+   "source": "drand_public_latest",
+   "round": 6721137,
+   "randomness": "150671a0f0e53a83d10c4bfe58815daadbc821175f80ff7c6768177bc1c91ecf"
+  }
+ },
+ "primary": {
+  "P1_inferred_rate": 0.9,
+  "P2_random_rate_max": 0.125
+ },
+ "decision_rule": "SYNTH_PARAM_INFERENCE_SUPPORTED iff inferred held rate >= 0.90 and random control <= 0.125 and inferred >= oracle - 0.0.",
+ "code_hashes": {
+  "cain/meta_evo_v10/phase_ho16_confirm.py": "78e4254d98f0a7fb308f216c27a61f9da08db86da04c5f16630ad0ecd5cbfba8",
+  "cain/meta_evo_v10/primitive_synth.py": "62ce9d766bf409d53c9a331ba44016bac6f4efacf13f962850e46c5a5c464022",
+  "cain/meta_evo_v7/automata_family.py": "8f2155c6d09da2ae1699d1bfb8a72c2aaf42335b0331d7f2cae2e9e3f76b646d"
+ }
+}

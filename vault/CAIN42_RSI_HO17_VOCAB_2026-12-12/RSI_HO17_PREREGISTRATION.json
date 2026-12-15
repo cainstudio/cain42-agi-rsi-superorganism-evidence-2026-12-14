@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.rsi_ho17.vocab.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-17-GUIDED-CONSTRUCTION",
+ "frozen_at": "2026-12-12T08:29:42Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721105,
+  "randomness": "b6546ab24c76f0a2c0a6b91e235e757e8dc0ae9fc2cef113c344a2dc7b9f52a1"
+ },
+ "disclosure": "A latent vocabulary of 8 Gen-2 atoms is shared by dev and held tasks; held uses different reducers. Dev tasks are calibrated against Gen-1 (visible splits only). No pilot was run for this exact design; the calibration and budget follow HO-16.",
+ "seeds": [
+  3809933,
+  3879858,
+  3801314,
+  3838463,
+  3839707,
+  3836473,
+  3841237,
+  3888029,
+  3857052,
+  3883213,
+  3839429,
+  3870394,
+  3865146,
+  3856422,
+  3856444,
+  3801828
+ ],
+ "latent_atoms": [
+  "(diff_o_abs)o(sort_o_diff)",
+  "(sort_o_prefix_sum)o(sign_o_cummax)",
+  "(diff_o_diff)o(sign_o_diff)",
+  "(sign_o_rle)o(diff_o_abs)",
+  "(sign_o_cummax)o(cummin_o_abs)",
+  "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+  "(abs_o_prefix_sum)o(diff_o_sign)",
+  "(rle_o_cummax)o(diff_o_cummin)"
+ ],
+ "catalog": {
+  "gen1": 71,
+  "gen2": 32,
+  "K": 8,
+  "latent_rule": "first 8 Gen-2 atoms by sha256('latent|name') that have >=4 calibratable reducers; first 2 calibratable reducers = dev, next 2 = held"
+ },
+ "budget": 600,
+ "operators": [
+  "GEN1",
+  "GUIDED",
+  "RANDOM",
+  "FULL"
+ ],
+ "hypotheses": {
+  "H1_predecessor": "GEN1 held <= 0.05",
+  "H2_selection": "GUIDED held - RANDOM held >= 0.30",
+  "H3_capability": "GUIDED held >= 0.75",
+  "H4_efficiency": "GUIDED held >= 0.80 * FULL held and K <= 0.5 * |GEN2|",
+  "H5_recovery": "GUIDED contains >= 6 of 8 latent atoms"
+ },
+ "primary_endpoints": [
+  "H1_predecessor",
+  "H2_selection",
+  "H3_capability",
+  "H4_efficiency"
+ ],
+ "main_verdict_rule": "GUIDED_CONSTRUCTION_SUPPORTED iff H1..H4. H5 is secondary.",
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=15"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho17.py": "0f2215843546506fae4ddfdb307ce21a600e53f3673a1fa4d8dfbd531f03bbb1",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

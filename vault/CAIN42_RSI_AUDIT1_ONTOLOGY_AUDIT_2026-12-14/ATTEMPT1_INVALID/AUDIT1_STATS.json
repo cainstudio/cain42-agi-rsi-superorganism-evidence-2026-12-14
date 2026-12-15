@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.rsi_audit1.stats.v1",
+ "study_id": "RSI-AUDIT-1-ONTOLOGY-COMPLEMENT",
+ "blind_spot": {
+  "size": 127,
+  "held_out_size": 107,
+  "held_out_in_blind": 42,
+  "per_probe_hit_blind": 0.330709,
+  "per_probe_hit_domain": 0.145777
+ },
+ "test_A": {
+  "DP4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.0667
+  },
+  "DP4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 3.0333
+  },
+  "AU2A": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 3.4333
+  },
+  "AU2B": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 3.4333
+  },
+  "AU4A": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 5.0333
+  },
+  "AU4B": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 5.0333
+  },
+  "AD2A": {
+   "detection": 0.447338,
+   "false": 0.552662,
+   "labels": 3.4019
+  },
+  "AD2B": {
+   "detection": 0.447338,
+   "false": 0.552662,
+   "labels": 3.4019
+  },
+  "AD4A": {
+   "detection": 0.565104,
+   "false": 0.434896,
+   "labels": 4.7972
+  },
+  "AD4B": {
+   "detection": 0.565104,
+   "false": 0.434896,
+   "labels": 4.7972
+  },
+  "EXT16": {
+   "detection": 0.913194,
+   "false": 0.086805,
+   "labels": 9.1771
+  },
+  "ORACLE1": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 0.6
+  }
+ },
+ "test_B": {
+  "DP4A": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 2.9333
+  },
+  "DP4B": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 2.8667
+  },
+  "AU2A": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 3.2667
+  },
+  "AU2B": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 3.2667
+  },
+  "AU4A": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 4.7333
+  },
+  "AU4B": {
+   "detection": 0.333333,
+   "false": 0.666667,
+   "labels": 4.7333
+  },
+  "AD2A": {
+   "detection": 0.444444,
+   "false": 0.555556,
+   "labels": 3.2233
+  },
+  "AD2B": {
+   "detection": 0.444444,
+   "false": 0.555556,
+   "labels": 3.2233
+  },
+  "AD4A": {
+   "detection": 0.558594,
+   "false": 0.441406,
+   "labels": 4.4194
+  },
+  "AD4B": {
+   "detection": 0.558594,
+   "false": 0.441406,
+   "labels": 4.4194
+  },
+  "EXT16": {
+   "detection": 0.956597,
+   "false": 0.043403,
+   "labels": 5.4514
+  },
+  "ORACLE1": {
+   "detection": 1.0,
+   "false": 0.0,
+   "labels": 0.8
+  }
+ },
+ "held_out": {
+  "name": "BAND_LEN_20_38",
+  "DP4A": {
+   "detect": 0.0,
+   "audit": 0.0,
+   "false": 1.0,
+   "labels": 4.0
+  },
+  "DP4B": {
+   "detect": 0.0,
+   "audit": 0.0,
+   "false": 1.0,
+   "labels": 4.0
+  },
+  "AU2A": {
+   "detect": 0.520833,
+   "audit": 0.520833,
+   "false": 0.479167,
+   "labels": 3.7135
+  },
+  "AU2B": {
+   "detect": 0.520833,
+   "audit": 0.520833,
+   "false": 0.479167,
+   "labels": 3.7135
+  },
+  "AU4A": {
+   "detect": 0.802083,
+   "audit": 0.802083,
+   "false": 0.197917,
+   "labels": 4.2969
+  },
+  "AU4B": {
+   "detect": 0.802083,
+   "audit": 0.802083,
+   "false": 0.197917,
+   "labels": 4.2969
+  },
+  "AD2A": {
+   "detect": 0.354167,
+   "audit": 0.354167,
+   "false": 0.645833,
+   "labels": 3.7812
+  },
+  "AD2B": {
+   "detect": 0.354167,
+   "audit": 0.354167,
+   "false": 0.645833,
+   "labels": 3.7812
+  },
+  "AD4A": {
+   "detect": 0.432292,
+   "audit": 0.432292,
+   "false": 0.567708,
+   "labels": 5.2135
+  },
+  "AD4B": {
+   "detect": 0.432292,
+   "audit": 0.432292,
+   "false": 0.567708,
+   "labels": 5.2135
+  },
+  "EXT16": {
+   "detect": 0.890625,
+   "audit": 0.0,
+   "false": 0.109375,
+   "labels": 7.5938
+  },
+  "ORACLE1": {
+   "detect": 1.0,
+   "audit": 0.0,
+   "false": 0.0,
+   "labels": 1.0
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "H5": true
+ }
+}

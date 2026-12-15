@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.rsi_package1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PACKAGE-1-PREREG-AUDIT",
+ "frozen_at": "2026-12-14T00:04:07Z",
+ "question": "Can a package-level audit of pre-registrations detect the historical invalid attempts from the preserved files, without false-alarming on sealed valid packages?",
+ "packages": {
+  "historical_invalid": {
+   "OBS1_ATT1": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/ATTEMPT1_INVALID/OBS1_PREREGISTRATION.json",
+   "POL1_ATT1": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/ATTEMPT1_INVALID/POL1_PREREGISTRATION.json",
+   "AUDIT1_ATT1": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/ATTEMPT1_INVALID/AUDIT1_PREREGISTRATION.json"
+  },
+  "valid_task": {
+   "OBS1_ATT2": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/OBS1_PREREGISTRATION.json",
+   "POL1_ATT2": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/POL1_PREREGISTRATION.json",
+   "AUDIT1_ATT2": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/AUDIT1_PREREGISTRATION.json",
+   "AUDIT2": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14/AUDIT2_PREREGISTRATION.json",
+   "BOUND1": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14/BOUND1_PREREGISTRATION.json",
+   "AUDIT3": "CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14/AUDIT3_PREREGISTRATION.json"
+  },
+  "valid_other": {
+   "PREFLIGHT1": "CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14/PREFLIGHT1_PREREGISTRATION.json"
+  }
+ },
+ "expected_findings": {
+  "OBS1_ATT1": "CODE_HASH_MISMATCH",
+  "POL1_ATT1": "IMPOSSIBLE_FLOOR",
+  "AUDIT1_ATT1": "CODE_HASH_MISMATCH"
+ },
+ "checks": {
+  "CODE_HASH_MISMATCH": "prereg hash differs from the current module",
+  "SEED_OVERLAP": "test and dev seeds intersect",
+  "IMPOSSIBLE_FLOOR": "full-mixture detection floor > 1 - no-error mass",
+  "NO_NEGATIVE_CONTROL": "no coincident/head control in the package"
+ },
+ "hypotheses": {
+  "H1": "3/3 historical invalid packages are flagged, with the expected finding.",
+  "H2": "0 semantic false alarms on the 6 valid task packages.",
+  "H3": "The valid a2 counterparts of the historical studies are clean.",
+  "H4": "Context findings are reported and explained: BOUND1 module drift after BOUND2 extended label_bound.py; PREFLIGHT1 is a non-task mutation benchmark, so the negative-control check is not applicable."
+ },
+ "decision": "PACKAGE_AUDIT_SUPPORTED iff H1, H2, H3; PARTIAL if H1 but H2 fails; else NOT_SUPPORTED.  H4 is a scope report.",
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/package_audit.py": "5be6ea6726b5f6086acbd77d45ced624ee046c68446aaecc16786390445f4544"
+ }
+}

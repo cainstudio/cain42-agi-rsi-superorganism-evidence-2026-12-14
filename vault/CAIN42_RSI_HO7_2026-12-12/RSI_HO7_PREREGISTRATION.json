@@ -1,0 +1,411 @@
+{
+  "schema": "cain42.rsi_ho7.preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-HO-7",
+  "frozen_at": "2026-12-12T06:34:17Z",
+  "partition2_selector_results_frozen_pre_confirmation": {
+    "val_seeds": [
+      9501,
+      9502,
+      9503,
+      9504
+    ],
+    "validation_families": [
+      "combinatorial_number_theory",
+      "discrete_signal_filtering",
+      "combinatorial_games_invariants"
+    ],
+    "candidate_profiles": {
+      "L1_STATIC_P0": {
+        "name": "L1_STATIC_P0",
+        "level": 1,
+        "zero_shot_p2_solve": 0.0,
+        "f1_cold_start_solve": 0.166667,
+        "cold_start_se": 0.077951,
+        "f2_cold_start_cap_per_10k": 1.051359,
+        "f3_synergy_crossing_rate": 0.0,
+        "f4_cross_family_stability": 0.963916,
+        "f5_causal_intervention_score": 0.5,
+        "f6_worst_family_minimax": 0.125,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.166667,
+        "val_ops_mean": 1585.2,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.125,
+          "discrete_signal_filtering": 0.1875,
+          "combinatorial_games_invariants": 0.1875
+        },
+        "false_positives": 0
+      },
+      "L2_Q0_GREEDY": {
+        "name": "L2_Q0_GREEDY",
+        "level": 2,
+        "zero_shot_p2_solve": 0.0,
+        "f1_cold_start_solve": 0.40625,
+        "cold_start_se": 0.09375,
+        "f2_cold_start_cap_per_10k": 0.517022,
+        "f3_synergy_crossing_rate": 0.0,
+        "f4_cross_family_stability": 0.891747,
+        "f5_causal_intervention_score": 1.0,
+        "f6_worst_family_minimax": 0.28125,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.40625,
+        "val_ops_mean": 7857.5,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.2812,
+          "discrete_signal_filtering": 0.4688,
+          "combinatorial_games_invariants": 0.4688
+        },
+        "false_positives": 0
+      },
+      "L2_NOISY_1PROBE": {
+        "name": "L2_NOISY_1PROBE",
+        "level": 2,
+        "zero_shot_p2_solve": 0.0,
+        "f1_cold_start_solve": 0.34375,
+        "cold_start_se": 0.118311,
+        "f2_cold_start_cap_per_10k": 1.248071,
+        "f3_synergy_crossing_rate": 0.0,
+        "f4_cross_family_stability": 0.891747,
+        "f5_causal_intervention_score": 0.833333,
+        "f6_worst_family_minimax": 0.28125,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.34375,
+        "val_ops_mean": 2754.2,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.2812,
+          "discrete_signal_filtering": 0.2812,
+          "combinatorial_games_invariants": 0.4688
+        },
+        "false_positives": 0
+      },
+      "L3_Q1_COUPLED": {
+        "name": "L3_Q1_COUPLED",
+        "level": 3,
+        "zero_shot_p2_solve": 0.260417,
+        "f1_cold_start_solve": 0.770833,
+        "cold_start_se": 0.099913,
+        "f2_cold_start_cap_per_10k": 0.378653,
+        "f3_synergy_crossing_rate": 0.75,
+        "f4_cross_family_stability": 0.981958,
+        "f5_causal_intervention_score": 1.0,
+        "f6_worst_family_minimax": 0.75,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.770833,
+        "val_ops_mean": 20357.2,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.75,
+          "discrete_signal_filtering": 0.7812,
+          "combinatorial_games_invariants": 0.7812
+        },
+        "false_positives": 0
+      },
+      "L4_V4_SPECIALIST": {
+        "name": "L4_V4_SPECIALIST",
+        "level": 4,
+        "zero_shot_p2_solve": 0.041667,
+        "f1_cold_start_solve": 0.8125,
+        "cold_start_se": 0.113473,
+        "f2_cold_start_cap_per_10k": 0.451709,
+        "f3_synergy_crossing_rate": 0.75,
+        "f4_cross_family_stability": 0.96875,
+        "f5_causal_intervention_score": 1.0,
+        "f6_worst_family_minimax": 0.78125,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.395833,
+        "val_ops_mean": 17987.2,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.7812,
+          "discrete_signal_filtering": 0.8125,
+          "combinatorial_games_invariants": 0.8438
+        },
+        "false_positives": 0
+      },
+      "L4_M1_EIG_STRATIFIED": {
+        "name": "L4_M1_EIG_STRATIFIED",
+        "level": 4,
+        "zero_shot_p2_solve": 0.625,
+        "f1_cold_start_solve": 0.9375,
+        "cold_start_se": 0.049593,
+        "f2_cold_start_cap_per_10k": 0.41543,
+        "f3_synergy_crossing_rate": 1.0,
+        "f4_cross_family_stability": 0.96875,
+        "f5_causal_intervention_score": 1.0,
+        "f6_worst_family_minimax": 0.90625,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.270833,
+        "val_ops_mean": 22567.0,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.9688,
+          "discrete_signal_filtering": 0.9062,
+          "combinatorial_games_invariants": 0.9375
+        },
+        "false_positives": 0
+      },
+      "L4_M2_CURRICULUM_RACING": {
+        "name": "L4_M2_CURRICULUM_RACING",
+        "level": 4,
+        "zero_shot_p2_solve": 0.625,
+        "f1_cold_start_solve": 0.9375,
+        "cold_start_se": 0.049593,
+        "f2_cold_start_cap_per_10k": 0.410702,
+        "f3_synergy_crossing_rate": 1.0,
+        "f4_cross_family_stability": 0.96875,
+        "f5_causal_intervention_score": 1.0,
+        "f6_worst_family_minimax": 0.90625,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.270833,
+        "val_ops_mean": 22826.8,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.9688,
+          "discrete_signal_filtering": 0.9062,
+          "combinatorial_games_invariants": 0.9375
+        },
+        "false_positives": 0
+      },
+      "L4_M3_THOMPSON_DISTILL": {
+        "name": "L4_M3_THOMPSON_DISTILL",
+        "level": 4,
+        "zero_shot_p2_solve": 0.625,
+        "f1_cold_start_solve": 0.9375,
+        "cold_start_se": 0.049593,
+        "f2_cold_start_cap_per_10k": 0.41543,
+        "f3_synergy_crossing_rate": 1.0,
+        "f4_cross_family_stability": 0.96875,
+        "f5_causal_intervention_score": 1.0,
+        "f6_worst_family_minimax": 0.90625,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": 0.270833,
+        "val_ops_mean": 22567.0,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.9688,
+          "discrete_signal_filtering": 0.9062,
+          "combinatorial_games_invariants": 0.9375
+        },
+        "false_positives": 0
+      },
+      "L5_PREDICTIVE_META_CONTROLLER": {
+        "name": "L5_PREDICTIVE_META_CONTROLLER",
+        "level": 5,
+        "zero_shot_p2_solve": 0.989583,
+        "f1_cold_start_solve": 0.96875,
+        "cold_start_se": 0.03125,
+        "f2_cold_start_cap_per_10k": 0.641822,
+        "f3_synergy_crossing_rate": 1.0,
+        "f4_cross_family_stability": 0.96875,
+        "f5_causal_intervention_score": 0.833333,
+        "f6_worst_family_minimax": 0.9375,
+        "f7_zero_fp": 1.0,
+        "meta_velocity": -0.03125,
+        "val_ops_mean": 15093.8,
+        "per_val_family": {
+          "combinatorial_number_theory": 0.9375,
+          "discrete_signal_filtering": 1.0,
+          "combinatorial_games_invariants": 0.9688
+        },
+        "false_positives": 0
+      }
+    },
+    "selector_scores": {
+      "SEL_A_ZERO_SHOT": {
+        "L1_STATIC_P0": 0.0,
+        "L2_Q0_GREEDY": 0.0,
+        "L2_NOISY_1PROBE": 0.0,
+        "L3_Q1_COUPLED": 0.260417,
+        "L4_V4_SPECIALIST": 0.041667,
+        "L4_M1_EIG_STRATIFIED": 0.625,
+        "L4_M2_CURRICULUM_RACING": 0.625,
+        "L4_M3_THOMPSON_DISTILL": 0.625,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.989583
+      },
+      "SEL_B_COLD_START_DISCOVERY": {
+        "L1_STATIC_P0": 0.166667,
+        "L2_Q0_GREEDY": 0.40625,
+        "L2_NOISY_1PROBE": 0.34375,
+        "L3_Q1_COUPLED": 0.770833,
+        "L4_V4_SPECIALIST": 0.8125,
+        "L4_M1_EIG_STRATIFIED": 0.9375,
+        "L4_M2_CURRICULUM_RACING": 0.9375,
+        "L4_M3_THOMPSON_DISTILL": 0.9375,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.96875
+      },
+      "SEL_C_META_LEARNING_CAPACITY": {
+        "L1_STATIC_P0": 0.541667,
+        "L2_Q0_GREEDY": 0.456097,
+        "L2_NOISY_1PROBE": 0.639063,
+        "L3_Q1_COUPLED": 0.594352,
+        "L4_V4_SPECIALIST": 0.420977,
+        "L4_M1_EIG_STRATIFIED": 0.335902,
+        "L4_M2_CURRICULUM_RACING": 0.333774,
+        "L4_M3_THOMPSON_DISTILL": 0.335902,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.271632
+      },
+      "SEL_D_CAUSAL_MECHANISM": {
+        "L1_STATIC_P0": 0.366667,
+        "L2_Q0_GREEDY": 0.7625,
+        "L2_NOISY_1PROBE": 0.6375,
+        "L3_Q1_COUPLED": 0.908333,
+        "L4_V4_SPECIALIST": 0.925,
+        "L4_M1_EIG_STRATIFIED": 0.975,
+        "L4_M2_CURRICULUM_RACING": 0.975,
+        "L4_M3_THOMPSON_DISTILL": 0.975,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.8875
+      },
+      "SEL_E_COMPOSITIONAL_DISCOVERY": {
+        "L1_STATIC_P0": 0.35,
+        "L2_Q0_GREEDY": 0.180958,
+        "L2_NOISY_1PROBE": 0.35,
+        "L3_Q1_COUPLED": 0.620029,
+        "L4_V4_SPECIALIST": 0.645598,
+        "L4_M1_EIG_STRATIFIED": 0.7954,
+        "L4_M2_CURRICULUM_RACING": 0.793746,
+        "L4_M3_THOMPSON_DISTILL": 0.7954,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.874638
+      },
+      "SEL_F_PREDICTIVE_META_DISCOVERER": {
+        "L1_STATIC_P0": 0.428892,
+        "L2_Q0_GREEDY": 0.45292,
+        "L2_NOISY_1PROBE": 0.523758,
+        "L3_Q1_COUPLED": 0.722749,
+        "L4_V4_SPECIALIST": 0.753126,
+        "L4_M1_EIG_STRATIFIED": 0.840145,
+        "L4_M2_CURRICULUM_RACING": 0.839104,
+        "L4_M3_THOMPSON_DISTILL": 0.840145,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.885784
+      },
+      "SEL_G_ADAPTIVE_HYBRID_LCB": {
+        "L1_STATIC_P0": 0.288711,
+        "L2_Q0_GREEDY": 0.335436,
+        "L2_NOISY_1PROBE": 0.39838,
+        "L3_Q1_COUPLED": 0.662625,
+        "L4_V4_SPECIALIST": 0.700748,
+        "L4_M1_EIG_STRATIFIED": 0.820365,
+        "L4_M2_CURRICULUM_RACING": 0.819419,
+        "L4_M3_THOMPSON_DISTILL": 0.820365,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.891646
+      },
+      "HUMAN_HEURISTIC_SELECTOR": {
+        "L1_STATIC_P0": 0.5,
+        "L2_Q0_GREEDY": 0.5,
+        "L2_NOISY_1PROBE": 0.5,
+        "L3_Q1_COUPLED": 1.0,
+        "L4_V4_SPECIALIST": 0.5,
+        "L4_M1_EIG_STRATIFIED": 0.5,
+        "L4_M2_CURRICULUM_RACING": 0.5,
+        "L4_M3_THOMPSON_DISTILL": 0.5,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.5
+      },
+      "RANDOM_SELECTOR": {
+        "L1_STATIC_P0": 0.81184,
+        "L2_Q0_GREEDY": 0.912472,
+        "L2_NOISY_1PROBE": 0.791534,
+        "L3_Q1_COUPLED": 0.999857,
+        "L4_V4_SPECIALIST": 0.893785,
+        "L4_M1_EIG_STRATIFIED": 0.997148,
+        "L4_M2_CURRICULUM_RACING": 0.980739,
+        "L4_M3_THOMPSON_DISTILL": 0.609645,
+        "L5_PREDICTIVE_META_CONTROLLER": 0.241077
+      }
+    },
+    "selector_top1_picks": {
+      "SEL_A_ZERO_SHOT": "L5_PREDICTIVE_META_CONTROLLER",
+      "SEL_B_COLD_START_DISCOVERY": "L5_PREDICTIVE_META_CONTROLLER",
+      "SEL_C_META_LEARNING_CAPACITY": "L2_NOISY_1PROBE",
+      "SEL_D_CAUSAL_MECHANISM": "L4_M1_EIG_STRATIFIED",
+      "SEL_E_COMPOSITIONAL_DISCOVERY": "L5_PREDICTIVE_META_CONTROLLER",
+      "SEL_F_PREDICTIVE_META_DISCOVERER": "L5_PREDICTIVE_META_CONTROLLER",
+      "SEL_G_ADAPTIVE_HYBRID_LCB": "L5_PREDICTIVE_META_CONTROLLER",
+      "HUMAN_HEURISTIC_SELECTOR": "L3_Q1_COUPLED",
+      "RANDOM_SELECTOR": "L3_Q1_COUPLED"
+    }
+  },
+  "partition3_protected_domains": [
+    "dynamic",
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "n_seeds": 24,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720874,
+    "randomness": "e789deef1c2eb0f84a1089e9edae51785b5d321744fccfe9e11755300ba92697"
+  },
+  "seeds": [
+    962654,
+    977950,
+    919553,
+    968830,
+    943050,
+    978908,
+    943749,
+    944888,
+    946441,
+    954616,
+    904239,
+    978243,
+    974399,
+    901931,
+    946871,
+    897128,
+    949891,
+    901062,
+    972183,
+    914784,
+    961920,
+    905528,
+    896823,
+    972836
+  ],
+  "arms": [
+    "L1_STATIC_P0",
+    "L2_Q0_GREEDY",
+    "L2_NOISY_1PROBE",
+    "L3_Q1_COUPLED",
+    "L4_V4_SPECIALIST",
+    "L4_M1_EIG_STRATIFIED",
+    "L4_M2_CURRICULUM_RACING",
+    "L4_M3_THOMPSON_DISTILL",
+    "L5_PREDICTIVE_META_CONTROLLER",
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+  ],
+  "primary_endpoints": {
+    "E1_PREDICTIVE_PICK_BEATS_L3_Q1": {
+      "sesoi": 0.05,
+      "max_ops_ratio": 1.05,
+      "require_zero_fp": true
+    },
+    "E2_PREDICTIVE_PICK_BEATS_HO6_SPECIALIST": {
+      "sesoi": 0.08
+    },
+    "E3_PREDICTIVE_PICK_BEATS_UNIVERSAL_CM": {
+      "sesoi": 0.2,
+      "max_ops_ratio": 1.0
+    },
+    "E4_PREDICTIVE_SPEARMAN_RHO": {
+      "min_spearman_rho": 0.75,
+      "must_beat_zero_shot_rho": true
+    },
+    "E5_LEVEL5_CONTROLLER_VS_BEST_L4": {
+      "sesoi_solve": 0.02,
+      "or_ops_ratio_le_085_noninferior": true
+    }
+  },
+  "multiplicity_correction": "Holm-Bonferroni FWER control at alpha=0.05 across all 6 pairwise hypotheses",
+  "decision_rule": "RSI_HO7_PREDICTIVE_META_DISCOVERY_SUPPORTED iff E1, E2, E3, and E4 ALL pass with 0 FP and Holm p<0.05. If >=2 pass with 0 FP -> PARTIALLY_SUPPORTED. Else NOT_SUPPORTED. E5 evaluates Level-5 separately.",
+  "code_hashes": {
+    "cain/meta_evo_v6/domains_3partition_v6.py": "f3025571466cd0492490c5591c87907ddd164a7c73f4bfca397542d8888a2434",
+    "cain/meta_evo_v6/predictive_selectors_v6.py": "731dce7b55ed19bb791ee575dd9effdba712a44931e86072308a2978004e4b4e",
+    "cain/meta_evo_v6/phase_rsi_ho7_confirmatory.py": "a43b64e9eb608ffb0198093a70e9caa17cc5051f04e9bcb0afd1c1c4f33c3247",
+    "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5",
+    "cain/meta_evo_v5/universal_nonrec_control_v5.py": "076462df0e8060968de3e0fa2cdb3155a88c01035c4c534a9d179717be0d9c86",
+    "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+    "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+  }
+}

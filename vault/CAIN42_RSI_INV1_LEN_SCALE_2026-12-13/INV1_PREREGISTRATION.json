@@ -1,0 +1,135 @@
+{
+ "schema": "cain42.rsi_inv1.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-INV-1-LEN-SCALE",
+ "frozen_at": "2026-12-13T15:16:09Z",
+ "question": "Can a genuinely new length-gated scaling primitive solve tasks that no existing engine candidate can represent, and transfer to held-out inputs?",
+ "primitive": "LEN_SCALE(T,k,reducer): reducer(x) if len(x)<T else reducer([k*v])",
+ "combos_admitted": [
+  [
+   10,
+   2,
+   "sum"
+  ],
+  [
+   10,
+   2,
+   "max"
+  ],
+  [
+   10,
+   2,
+   "last"
+  ],
+  [
+   10,
+   2,
+   "abs_max"
+  ],
+  [
+   10,
+   -2,
+   "sum"
+  ],
+  [
+   10,
+   -2,
+   "max"
+  ],
+  [
+   10,
+   -2,
+   "last"
+  ],
+  [
+   10,
+   -2,
+   "abs_max"
+  ],
+  [
+   12,
+   2,
+   "sum"
+  ],
+  [
+   12,
+   2,
+   "max"
+  ],
+  [
+   12,
+   2,
+   "last"
+  ],
+  [
+   12,
+   2,
+   "abs_max"
+  ],
+  [
+   12,
+   -2,
+   "sum"
+  ],
+  [
+   12,
+   -2,
+   "max"
+  ],
+  [
+   12,
+   -2,
+   "last"
+  ],
+  [
+   12,
+   -2,
+   "abs_max"
+  ]
+ ],
+ "held_seeds": [
+  8383330,
+  8311248,
+  8355103,
+  8340658,
+  8317136,
+  8328366,
+  8371978,
+  8302000,
+  8359135,
+  8360028,
+  8371561,
+  8349885
+ ],
+ "dev_seeds": [
+  9401,
+  9402,
+  9403
+ ],
+ "arms": [
+  "BASE",
+  "BASE_8X",
+  "INVENT",
+  "ABLATE",
+  "RAND_PRIM",
+  "ORACLE"
+ ],
+ "hypotheses": {
+  "H1": "BASE_8X <= 0.10 (representational gap)",
+  "H2": "INVENT >= 0.80",
+  "H3": "INVENT > RAND_PRIM p<0.05",
+  "H4": "INVENT > ABLATE p<0.05",
+  "H5": "INVENT total ops <= 2.0 * BASE_8X actual ops"
+ },
+ "decision": "PRIMITIVE_INVENTED iff H1,H2,H3,H4,H5; PARTIAL iff H1,H2,H4; else NOT_SUPPORTED",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724798,
+  "randomness": "d36eccbdbee06ca1f584565e75f66c9f03612e7d8678c99afb686e95770f1f9b"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inv1_len_scale.py": "d7209a44bf29027f733cc56baa8a6ae392c49a3695dca4a065d98454c224b636",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

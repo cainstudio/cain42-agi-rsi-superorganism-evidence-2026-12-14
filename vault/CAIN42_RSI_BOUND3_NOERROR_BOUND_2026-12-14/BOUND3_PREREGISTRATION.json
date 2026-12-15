@@ -1,0 +1,23 @@
+{
+ "schema": "cain42.rsi_bound3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-BOUND-3-NO-ERROR-CERTIFICATION-BOUND",
+ "kind": "deterministic exact computation (no seeds, no sampling)",
+ "question": "What is the minimum number of probe patterns that certifies no-error under the declared OBS-1 ontology, and is BOUND-2's 4-label head cost a lower bound?",
+ "mechanism": "A no-error certificate is a set of probe patterns whose union covers all nonempty declared divergence candidates; exhaustive set cover over the 32 unique hit patterns.",
+ "hypotheses": {
+  "H1": "kappa = 4",
+  "H2": "no cover of size 1, 2 or 3 exists (exhaustive)",
+  "H3": "a 4-pattern cover exists and its union is the full nonempty set",
+  "H4": "BOUND-2's sealed head-only STOP_B labels = 4.0 and stop rate = 0.0 are consistent with the bound",
+  "H5": "therefore the BOUND-2 H7 target (stop rate >= 0.50 on head-only) is unattainable under the declared ontology at <4 labels; a head-specific observable probe or cost-aware synthesis is required"
+ },
+ "decision": "NO_ERROR_CERTIFICATION_BOUND_ESTABLISHED iff H1,H2,H3 and H4 are consistent.",
+ "compute_accounting": "deterministic; no labels, no model calls; set-cover enumeration only",
+ "code_sha256": {
+  "bound3_cover.py": "d2113445301f6580baaa63f67cf770f890f36a6e59b74e4a5664c98a2dc0dd8a"
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "cain42.rsi_ho16b.topup.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T14:55:03Z",
+  "hypothesis": "Engine600 + learned library + engine top-up to 1000 is non-inferior to engine1000 at equal ops.",
+  "library": [
+    [
+      "abs_diff1",
+      "pos_mask",
+      "sum"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "abs_max"
+    ],
+    [
+      "abs_diff1",
+      "nz_filter",
+      "sum"
+    ],
+    [
+      "diff1",
+      "diff1",
+      "abs_max"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "sign_changes"
+    ],
+    [
+      "diff1",
+      "pos_mask",
+      "sum"
+    ]
+  ],
+  "arms": {
+    "A_ENGINE1000": 1000,
+    "B_TOPOUT": 1000
+  },
+  "n_seeds": 24,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721876,
+    "randomness": "72298ff9cebe0b958d2f5a4f2e062d5789ebb17dac35adffe15aea45cd9564c1"
+  },
+  "seeds": [
+    4713391,
+    4780872,
+    4731223,
+    4742158,
+    4714926,
+    4733990,
+    4768981,
+    4768121,
+    4737871,
+    4761866,
+    4779934,
+    4762819,
+    4752154,
+    4755342,
+    4719425,
+    4756564,
+    4754450,
+    4765701,
+    4773791,
+    4731805,
+    4749350,
+    4750044,
+    4704731,
+    4723801
+  ],
+  "primary": {
+    "contrast": "B - A",
+    "noninferiority": -0.02,
+    "max_ops_ratio": 1.05,
+    "require_zero_fp": true
+  }
+}

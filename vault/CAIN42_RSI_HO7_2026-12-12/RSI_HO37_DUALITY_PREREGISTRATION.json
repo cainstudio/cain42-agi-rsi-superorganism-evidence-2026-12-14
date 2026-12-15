@@ -1,0 +1,35 @@
+{
+  "schema": "cain42.rsi_ho37.duality.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:17:20Z",
+  "hypothesis": "A generic complement/duality rule adds the missing base features, covering tasks that failed in HO-36.",
+  "rule": "n_pos -> n_neg,n_zero ; (sum,sum_abs) -> sum_pos,sum_neg",
+  "tasks": [
+    "pos_minus_neg",
+    "zero_count",
+    "sum_pos_minus_neg",
+    "mean_pos",
+    "pos_over_zero_plus1",
+    "abs_mean"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722640,
+    "randomness": "16b07b39d3cb1d49923d7af00865a1523aaeda2accb3dac508853d1c60c5fa0e"
+  },
+  "seeds": [
+    7273605,
+    7203305,
+    7257238,
+    7240191,
+    7248295,
+    7212474,
+    7280010,
+    7208449
+  ],
+  "primary": {
+    "sesoi": 0.9,
+    "require_zero_fp": true
+  }
+}

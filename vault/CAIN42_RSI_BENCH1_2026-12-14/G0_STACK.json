@@ -1,0 +1,146 @@
+{
+ "schema": "cain42.rsi_bench1.g0.v1",
+ "bench_sha256": "4f3c3e55a1ca8dc0904a821a5564110c3429f15733e49e25c53fd096130e97f2",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "g0": {
+  "name": "G0_BASELINE",
+  "order": [
+   "REL2"
+  ],
+  "guard_n": 0
+ },
+ "baselines": {
+  "G0_BASELINE": {
+   "train": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 47.833333333333336,
+    "ops": 768.0
+   },
+   "validation": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 46.333333333333336,
+    "ops": 965.3333333333334
+   },
+   "dev": {
+    "n": 768,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 47.083333333333336,
+    "ops": 866.6666666666666
+   }
+  },
+  "B7": {
+   "train": {
+    "n": 384,
+    "solve": 0.6666666666666666,
+    "false": 0.16666666666666666,
+    "abstain": 0.16666666666666666,
+    "labels": 16.833333333333332,
+    "ops": 263.6666666666667
+   },
+   "validation": {
+    "n": 384,
+    "solve": 0.16666666666666666,
+    "false": 0.3333333333333333,
+    "abstain": 0.5,
+    "labels": 14.833333333333334,
+    "ops": 259.6666666666667
+   },
+   "dev": {
+    "n": 768,
+    "solve": 0.4166666666666667,
+    "false": 0.25,
+    "abstain": 0.3333333333333333,
+    "labels": 15.833333333333334,
+    "ops": 261.6666666666667
+   }
+  },
+  "C": {
+   "train": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 38.333333333333336,
+    "ops": 586.0
+   },
+   "validation": {
+    "n": 384,
+    "solve": 0.16666666666666666,
+    "false": 0.3333333333333333,
+    "abstain": 0.5,
+    "labels": 19.5,
+    "ops": 643.3333333333334
+   },
+   "dev": {
+    "n": 768,
+    "solve": 0.5833333333333334,
+    "false": 0.16666666666666666,
+    "abstain": 0.25,
+    "labels": 28.916666666666668,
+    "ops": 614.6666666666666
+   }
+  },
+  "R1": {
+   "train": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 47.833333333333336,
+    "ops": 762.0
+   },
+   "validation": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 43.666666666666664,
+    "ops": 960.0
+   },
+   "dev": {
+    "n": 768,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 45.75,
+    "ops": 861.0
+   }
+  },
+  "REL2": {
+   "train": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 47.833333333333336,
+    "ops": 768.0
+   },
+   "validation": {
+    "n": 384,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 46.333333333333336,
+    "ops": 965.3333333333334
+   },
+   "dev": {
+    "n": 768,
+    "solve": 1.0,
+    "false": 0.0,
+    "abstain": 0.0,
+    "labels": 47.083333333333336,
+    "ops": 866.6666666666666
+   }
+  }
+ },
+ "excluded_tier5": "T5_STRUCTURALLY_DISTINCT is a declared held-out domain slot; no list-domain solver is claimed.",
+ "protected_evaluated": false
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "cain42.rsi_ho55.fresh_transfer.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-55-FRESH-TRANSFER",
+ "frozen_at": "2026-12-13T00:10:52Z",
+ "question": "Does online self-repair (HO-53/54) hold on fresh family-B tasks and on a different family (A)?",
+ "families": {
+  "B": "depth 5, ops diff/cummax/reverse/rle/prefix_sum, 6 reducers",
+  "A": "HO-22/29 generator: depth 4 over ALL base ops and ALL reducers, short train inputs, budget 3200 (the regime of HO-29's documented gap)"
+ },
+ "seeds": {
+  "B": [
+   55041487,
+   55022104,
+   55052913,
+   55081082,
+   55013038,
+   55061220,
+   55043733,
+   55021076,
+   55018645,
+   55072848,
+   55083510,
+   55089600,
+   55085730,
+   55033412,
+   55058221,
+   55077773
+  ],
+  "A": [
+   56074382,
+   56011718,
+   56079763,
+   56005652,
+   56018163,
+   56037831,
+   56002554,
+   56049410,
+   56054841,
+   56023816,
+   56063754,
+   56006120,
+   56036191,
+   56014532,
+   56024736,
+   56062485
+  ]
+ },
+ "stream_length_per_family": 96,
+ "budgets": {
+  "B": 51200,
+  "A": 3200
+ },
+ "arms": {
+  "BASE": "pool(task)",
+  "ONLINE": "pool(task) + accumulated counterexamples (starts EMPTY)",
+  "RANDACC": "pool(task) + volume-matched random probe inputs"
+ },
+ "hypotheses": {
+  "R1": "family B fresh tasks: second-half mean(ONLINE-BASE) >= 0.05, task-bootstrap CI excl 0",
+  "R2": "family A: second-half mean(ONLINE-BASE) >= 0.05, task-bootstrap CI excl 0",
+  "R3": "pooled second-half mean(ONLINE-RANDACC) task-bootstrap CI excl 0",
+  "R4": "mean ops(ONLINE) <= 3.0 * mean ops(BASE) in each family"
+ },
+ "decision": "TRANSFER_SUPPORTED iff R1,R2,R4; FRESH_ONLY iff R1,R4 not R2; else NOT_SUPPORTED. R3 -> CONTENT_SPECIFIC else VOLUME_NOT_EXCLUDED.",
+ "pilot_disclosure": "BASE-only headroom pilots on non-sealed seeds 1..12 (24 tasks). A new family C was tried in two vocabularies and had 0/24 accepted-but-wrong programs both times (nothing to repair), so it was abandoned and the pre-existing family A was used instead (3/24 accepted-but-wrong). See RSI_HO55_PILOT.txt. Hypotheses and thresholds were not changed.",
+ "prediction": "R1 passes (family B mechanism robust in HO-54). R2 is genuinely uncertain: family A's pilot false-accept rate was 3/24 and its solve rate is low at budget 3200, so the harvest may be small and the second-half gain below 0.05.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6722987,
+  "randomness": "cf4284572730401cf6d3a0ca8b89783ea4e5cde485f7518ae1fcd1fa3f11589e"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho55_fresh_transfer.py": "4e895e00b5712f77279de8a57ee8593a6d92b2797502637d2746b53e9686160c",
+  "cain/ho10_power/family_a.py": "2734115b48a4607e4fc158cd9c6eb07db1bb71908d1d4b1aa583b0c5477fca51",
+  "cain/ho10_power/phase_ho47_calibration_transfer.py": "c50dae59b2140ae85e6b4dfb458dca5625a5c7ff8ba4a384d250b655098acbb3",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

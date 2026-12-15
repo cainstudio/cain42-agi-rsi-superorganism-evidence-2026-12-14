@@ -1,0 +1,199 @@
+{
+ "schema": "cain42.rsi_inh2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-INH-2-PRIMITIVE-SELECTION",
+ "frozen_at": "2026-12-13T15:35:03Z",
+ "question": "Does cost-aware backward selection inherit the invented LEN_SCALE primitive on a mixed family and prune pure-overhead levers without losing any task type?",
+ "family": {
+  "L": [
+   [
+    10,
+    2,
+    "sum"
+   ],
+   [
+    10,
+    -2,
+    "max"
+   ],
+   [
+    12,
+    2,
+    "sum"
+   ]
+  ],
+  "D3": [
+   "d3_absmax_d2",
+   "d3_signchg_nz_d1",
+   "d3_tv_absx0"
+  ],
+  "D2": [
+   "d2_max_diff1",
+   "d2_sum_prefix"
+  ],
+  "sel_seeds": [
+   9701,
+   9702,
+   9703,
+   9704,
+   9705,
+   9706
+  ],
+  "val_seeds": [
+   9711,
+   9712,
+   9713,
+   9714,
+   9715,
+   9716
+  ],
+  "held_seeds": [
+   51003,
+   84857,
+   77861,
+   39130,
+   48520,
+   25550,
+   92458,
+   99687,
+   21896,
+   34452,
+   87408,
+   76809
+  ],
+  "budget": 1000
+ },
+ "selection": {
+  "bundle": [
+   "el_adaptive_budget_allocator",
+   "el_fail_fast",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "prim": true,
+  "steps": [
+   {
+    "removed": "el_dual_register_grammar",
+    "prim": false,
+    "solve": {
+     "L": 1.0,
+     "D3": 1.0,
+     "D2": 1.0
+    },
+    "ops": 1076.9
+   },
+   {
+    "removed": "el_cegis_residual_repair",
+    "prim": false,
+    "solve": {
+     "L": 1.0,
+     "D3": 1.0,
+     "D2": 1.0
+    },
+    "ops": 1076.9
+   },
+   {
+    "removed": "el_fixpoint_graph_grammar",
+    "prim": false,
+    "solve": {
+     "L": 1.0,
+     "D3": 1.0,
+     "D2": 1.0
+    },
+    "ops": 1076.9
+   },
+   {
+    "removed": "el_semantic_dedup",
+    "prim": false,
+    "solve": {
+     "L": 1.0,
+     "D3": 1.0,
+     "D2": 1.0
+    },
+    "ops": 1077.0
+   }
+  ]
+ },
+ "arms": {
+  "ALL11": {
+   "levers": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "prim": true
+  },
+  "SELECTED": {
+   "levers": [
+    "el_adaptive_budget_allocator",
+    "el_fail_fast",
+    "el_io_signature_prior",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "prim": true
+  },
+  "ALL10": {
+   "levers": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "prim": false
+  },
+  "SELECTED_NO_PRIM": {
+   "levers": [
+    "el_adaptive_budget_allocator",
+    "el_fail_fast",
+    "el_io_signature_prior",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "prim": false
+  },
+  "ONLY_PRIM": {
+   "levers": [],
+   "prim": true
+  }
+ },
+ "hypotheses": {
+  "H1": "SELECTED L,D3,D2 each >= 0.95",
+  "H2": "SELECTED includes the primitive",
+  "H3": "SELECTED ops < ALL11 ops (>=5% lower)",
+  "H4": "ALL10 L solve <= 0.05",
+  "H5": "SELECTED D3/D2 >= ALL11 - 0.02"
+ },
+ "decision": "PRIMITIVE_INHERITED_AND_SELECTED iff H1-H5; PARTIAL iff H1,H2,H4; NOT_SUPPORTED otherwise.",
+ "prediction": "The selector keeps LEN_SCALE (L tasks), three_stage (D3) and beam+two_stage (D2), prunes dual/gfix/cegis and some efficiency levers, and covers all three types at lower ops than ALL11.",
+ "compute_limit": "selection/validation 6+6 seeds x 8 tasks x <=11 removals; held 12 seeds x 8 tasks x 5 arms; all ops charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724836,
+  "randomness": "7c899a231b2052ff21492cc1db6da08fc6363190b48ab1abeca89ea5e534af3f"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inh2_primitive_selection.py": "d8c6c41b7618fc7a35a3d05e0aa9b162f379d31a500b8ca097e39d972c7064b8",
+  "cain/meta_evo_v10/comp2_depth3.py": "0b10771721a7827456d3f472ee5008ea689ec46c2205397a5b6d7ba02035f0c7",
+  "cain/meta_evo_v10/inv1_len_scale.py": "d7209a44bf29027f733cc56baa8a6ae392c49a3695dca4a065d98454c224b636",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

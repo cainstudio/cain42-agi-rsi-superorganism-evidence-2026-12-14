@@ -1,0 +1,99 @@
+{
+  "schema": "cain42.rsi_ho7.r2g_lowmeta.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T07:13:55Z",
+  "hypothesis": "R2_G at meta budget 2400 retains a >= 0.03 advantage over the compute-matched nonrecursive control at <= 1.10x measured ops, cutting the board amortization break-even by ~3x.",
+  "architecture": {
+    "name": "R2_G",
+    "level": 4,
+    "mechanism": "ho7_round2",
+    "screen_mode": "full_batch",
+    "screen_k": 2,
+    "sequential_racing": false,
+    "max_arity": 3,
+    "agnostic_synergy": false,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": true,
+    "cand_cap": 6
+  },
+  "meta_budget": 2400,
+  "dev_reference": {
+    "seeds": "999901-999908",
+    "2400": {
+      "solve": 0.4524,
+      "ops": 16135
+    },
+    "4000": {
+      "solve": 0.5208,
+      "ops": 21565
+    },
+    "5200": {
+      "solve": 0.5685,
+      "ops": 26329
+    }
+  },
+  "n_seeds": 48,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720953,
+    "randomness": "29e586ac24e91ca9d94c0688dc4d7dd76aa9e25639b6ef664d4660d5057da2ed"
+  },
+  "seeds": [
+    2375107,
+    2325956,
+    2325658,
+    2302183,
+    2383060,
+    2306092,
+    2305781,
+    2332258,
+    2382102,
+    2338201,
+    2326230,
+    2354972,
+    2302218,
+    2321845,
+    2385318,
+    2350254,
+    2339964,
+    2323067,
+    2313764,
+    2369770,
+    2387027,
+    2309178,
+    2338607,
+    2329636,
+    2358203,
+    2337955,
+    2364005,
+    2365561,
+    2372692,
+    2349271,
+    2325582,
+    2340253,
+    2327791,
+    2320812,
+    2361479,
+    2375389,
+    2301193,
+    2388889,
+    2301031,
+    2354330,
+    2359031,
+    2389674,
+    2375670,
+    2367689,
+    2329802,
+    2363942,
+    2303572,
+    2335097
+  ],
+  "primary": {
+    "contrast": "R2_G_2400 - COMPUTE_MATCHED",
+    "sesoi": 0.03,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  },
+  "secondary": "R2_G_2400 vs R2_G_5200 on the same seeds (descriptive)."
+}

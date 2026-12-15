@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.rsi_ho18.candgen.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-18-CANDIDATE-GENERATION",
+ "frozen_at": "2026-12-12T08:44:37Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721135,
+  "randomness": "c6919ae00d3581f786405b1e77c17fa4b16f4db10551cc3e62ef22ca4515c352"
+ },
+ "seeds": [
+  3909698,
+  3920158,
+  3934917,
+  3943019,
+  3979300,
+  3983344,
+  3978205,
+  3976622,
+  3961164,
+  3978154,
+  3949429,
+  3936099,
+  3986218,
+  3953551,
+  3966156,
+  3927870
+ ],
+ "latent_atoms": [
+  "(diff_o_abs)o(sort_o_diff)",
+  "(sort_o_prefix_sum)o(sign_o_cummax)",
+  "(diff_o_diff)o(sign_o_diff)",
+  "(sign_o_rle)o(diff_o_abs)",
+  "(sign_o_cummax)o(cummin_o_abs)",
+  "(prefix_sum_o_cummin)o(sort_o_prefix_sum)",
+  "(abs_o_prefix_sum)o(diff_o_sign)",
+  "(rle_o_cummax)o(diff_o_cummin)"
+ ],
+ "design": "held targets are reducer(l_j(l_i(x))) over the 8 dev-discovered atoms; PROPOSED samples 32 of 64 LxL compositions, RANDOM samples 32 of 1024 G2xG2 compositions; visible-split calibration against G1\u222aG2; hidden_eval never consulted.",
+ "K": 32,
+ "budget": 600,
+ "hypotheses": {
+  "H1_predecessors": "GEN1 held <=0.10 and G2 held <=0.10",
+  "H2_generation": "PROPOSED held - RANDOM held >=0.25",
+  "H3_capability": "PROPOSED held >=0.40",
+  "H4_control": "|PROPOSED| == |RANDOM| == 32"
+ },
+ "primary_endpoints": [
+  "H1_predecessors",
+  "H2_generation",
+  "H3_capability",
+  "H4_control"
+ ],
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=15"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho18.py": "97666aaa4d5ec0d02156ffeceffc12dea7fc6d54bb0df16dca208c28930910d7",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.rsi_ho16b.nodiag.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-16B-NODIAG",
+ "frozen_at": "2026-12-12T08:47:56Z",
+ "question": "Can the synthesizer infer (a,m) from aggregate tasks only, without the final-state diagnostic?",
+ "inference_grid": {
+  "a": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "m": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "excluded_task": "at_final_state",
+ "dev_seeds": [
+  9645786,
+  9623585,
+  9625672,
+  9613644,
+  9688191,
+  9661376,
+  9645055,
+  9643335,
+  9645439,
+  9622274,
+  9619330,
+  9689911
+ ],
+ "held_seeds": [
+  9738966,
+  9684285,
+  9698292,
+  9692012,
+  9671426,
+  9680035,
+  9734786,
+  9702861,
+  9729472,
+  9730440,
+  9682505,
+  9702894,
+  9706779,
+  9652206,
+  9679659,
+  9726383,
+  9737994,
+  9655101,
+  9656876,
+  9700384,
+  9670420,
+  9696182,
+  9693082,
+  9701633
+ ],
+ "beacons": {
+  "dev": {
+   "source": "drand_public_latest",
+   "round": 6721141,
+   "randomness": "762b1a2fd30e06300f54253277eb9d84c147de332add5875eff199920aa7411a"
+  },
+  "held": {
+   "source": "drand_public_latest",
+   "round": 6721141,
+   "randomness": "762b1a2fd30e06300f54253277eb9d84c147de332add5875eff199920aa7411a"
+  }
+ },
+ "primary": {
+  "P1_inferred_rate": 0.9,
+  "P2_random_rate_max": 0.125
+ },
+ "decision_rule": "SYNTH_NO_DIAG_SUPPORTED iff inferred held rate >= 0.90 and random <= 0.125 and inferred >= oracle - 0.0.",
+ "code_hashes": {
+  "cain/meta_evo_v10/phase_ho16b_no_diag.py": "98693dcb1b79c7a13f89cd5df997ee4a7a4cb3e365f0d1c0f294ca001c6f1c16",
+  "cain/meta_evo_v10/primitive_synth.py": "62ce9d766bf409d53c9a331ba44016bac6f4efacf13f962850e46c5a5c464022",
+  "cain/meta_evo_v7/automata_family.py": "8f2155c6d09da2ae1699d1bfb8a72c2aaf42335b0331d7f2cae2e9e3f76b646d"
+ }
+}

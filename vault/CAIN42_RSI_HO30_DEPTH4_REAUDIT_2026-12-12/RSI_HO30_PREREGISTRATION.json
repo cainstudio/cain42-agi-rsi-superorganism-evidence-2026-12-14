@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.rsi_ho30.depth4_reauth.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-30-DEPTH4-REAUDIT",
+ "frozen_at": "2026-12-12T15:38:09Z",
+ "question": "Does HO-19's published 0.812 depth-4 capability survive the calibrated evaluator that HO-29 showed removes a 22pp in-loop inflation?",
+ "published_figure": 0.812,
+ "seeds": [
+  25056789,
+  25004860,
+  25040597,
+  25038322,
+  25083251,
+  25026827,
+  25075385,
+  25016625
+ ],
+ "tasks": 64,
+ "budget_ops": 51200,
+ "arms": [
+  "OLD",
+  "UNION_BATTERY"
+ ],
+ "ground_truth": "agreement with the generator's function on 140 fresh labelled probes",
+ "hypotheses": {
+  "R0": "|reported(OLD) - 0.812| <= 0.10 (replication)",
+  "R1": "calibrated true(UNION_BATTERY) vs 0.762 (= 0.812 - 0.05)"
+ },
+ "decision": "PUBLISHED_CLAIM_INFLATED iff R0 and true <= 0.762; PUBLISHED_CLAIM_ROBUST iff R0 and true > 0.762; else NOT_COMPARABLE.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721962,
+  "randomness": "ec20f208a453e9c0ca3997ba05affe5f5d149b7c58b1e2ea9a34e02cfea78349"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho30_depth4_reauth.py": "bf3a04ce7aae7feec169f1b5c8be31da8b44e20cc0ce78f8505ede52244e01c1",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076"
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "cain42.rsi_ho46.ab.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:37:46Z",
+  "hypothesis": "A predeclared automata/boolean primitive layer beneath composition raises solve by >=0.02 at <=1.10x ops.",
+  "features": [
+    "alt_sum",
+    "and_adj",
+    "distinct_2grams",
+    "distinct_3grams",
+    "max_run",
+    "n_01",
+    "n_10",
+    "n_runs",
+    "n_trans",
+    "or_adj",
+    "parity_len",
+    "period",
+    "sum_mod2",
+    "sum_mod3",
+    "sum_mod5",
+    "xor_adj"
+  ],
+  "arms": {
+    "ALL": 1000,
+    "ALL_AB": "engine + AB layer <=250"
+  },
+  "domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722681,
+    "randomness": "7d26fdb61ff9d2ae2c7089a259a16dc40b40d334a712baf78be5d8a01280056c"
+  },
+  "seeds": [
+    8551914,
+    8569971,
+    8586120,
+    8513211,
+    8586837,
+    8531386,
+    8580694,
+    8551848
+  ],
+  "primary": {
+    "sesoi": 0.02,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

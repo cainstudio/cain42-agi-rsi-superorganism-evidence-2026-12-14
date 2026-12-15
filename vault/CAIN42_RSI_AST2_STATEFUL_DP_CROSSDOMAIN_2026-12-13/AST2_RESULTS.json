@@ -1,0 +1,5362 @@
+{
+  "study_id": "RSI-AST-2-STATEFUL-DP-LGG-CROSS-DOMAIN",
+  "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "6712527f0fc24bdb0108e8de9becdf300838cb79bd8b6fec312f96a146c3ed05",
+  "n_held_seeds": 12,
+  "n_unique_held_tasks": 564,
+  "n_evaluations": 2796,
+  "total_ops_charged": 4110778,
+  "model_calls": 0,
+  "external_replications": 0,
+  "wall_s": 122.55,
+  "lis_rescue_rate": 1.0,
+  "governance_chain_intact": true,
+  "summary": {
+    "F1_1D_TRANSFER": {
+      "COLD_G0": {
+        "n": 144,
+        "solved": 142,
+        "solve_rate": 0.986111,
+        "wilson_ci95": [
+          0.950777,
+          0.996183
+        ],
+        "false_positives": 2,
+        "fp_rate": 0.013889,
+        "fp_cp95_upper": 0.043073,
+        "mean_ops": 648.38,
+        "median_ops": 527.0,
+        "total_ops": 93366,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 15.209
+      },
+      "CONCRETE": {
+        "n": 144,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.025984
+        ],
+        "false_positives": 2,
+        "fp_rate": 0.013889,
+        "fp_cp95_upper": 0.043073,
+        "mean_ops": 10.37,
+        "median_ops": 10.0,
+        "total_ops": 1493,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      },
+      "LGG_CROSS": {
+        "n": 144,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.025984
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.020589,
+        "mean_ops": 148.6,
+        "median_ops": 149.5,
+        "total_ops": 21398,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      },
+      "LGG_OWN": {
+        "n": 144,
+        "solved": 142,
+        "solve_rate": 0.986111,
+        "wilson_ci95": [
+          0.950777,
+          0.996183
+        ],
+        "false_positives": 2,
+        "fp_rate": 0.013889,
+        "fp_cp95_upper": 0.043073,
+        "mean_ops": 54.01,
+        "median_ops": 38.0,
+        "total_ops": 7777,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 182.5897
+      },
+      "LGG_UNP": {
+        "n": 144,
+        "solved": 142,
+        "solve_rate": 0.986111,
+        "wilson_ci95": [
+          0.950777,
+          0.996183
+        ],
+        "false_positives": 2,
+        "fp_rate": 0.013889,
+        "fp_cp95_upper": 0.043073,
+        "mean_ops": 193.25,
+        "median_ops": 56.5,
+        "total_ops": 27828,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 51.0277
+      }
+    },
+    "F2_DAG_XFER": {
+      "COLD_DAG": {
+        "n": 72,
+        "solved": 72,
+        "solve_rate": 1.0,
+        "wilson_ci95": [
+          0.949349,
+          1.0
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 643.85,
+        "median_ops": 840.5,
+        "total_ops": 46357,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 15.5316
+      },
+      "CONCRETE": {
+        "n": 72,
+        "solved": 1,
+        "solve_rate": 0.013889,
+        "wilson_ci95": [
+          0.002456,
+          0.074566
+        ],
+        "false_positives": 5,
+        "fp_rate": 0.069444,
+        "fp_cp95_upper": 0.14048,
+        "mean_ops": 11.29,
+        "median_ops": 11.0,
+        "total_ops": 813,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 12.3001
+      },
+      "LGG_CROSS_S": {
+        "n": 72,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.050651
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 0,
+        "median_ops": 0.0,
+        "total_ops": 0,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      },
+      "LGG_D_ZS": {
+        "n": 72,
+        "solved": 72,
+        "solve_rate": 1.0,
+        "wilson_ci95": [
+          0.949349,
+          1.0
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 49.17,
+        "median_ops": 49.0,
+        "total_ops": 3540,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 203.3898
+      },
+      "RANDOM_DP": {
+        "n": 72,
+        "solved": 7,
+        "solve_rate": 0.097222,
+        "wilson_ci95": [
+          0.047896,
+          0.18735
+        ],
+        "false_positives": 1,
+        "fp_rate": 0.013889,
+        "fp_cp95_upper": 0.064199,
+        "mean_ops": 73.9,
+        "median_ops": 72.0,
+        "total_ops": 5321,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 13.1554
+      }
+    },
+    "F3_GRID_XFER": {
+      "COLD_GRID": {
+        "n": 72,
+        "solved": 72,
+        "solve_rate": 1.0,
+        "wilson_ci95": [
+          0.949349,
+          1.0
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 668.31,
+        "median_ops": 842.0,
+        "total_ops": 48118,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 14.9632
+      },
+      "CONCRETE": {
+        "n": 72,
+        "solved": 1,
+        "solve_rate": 0.013889,
+        "wilson_ci95": [
+          0.002456,
+          0.074566
+        ],
+        "false_positives": 2,
+        "fp_rate": 0.027778,
+        "fp_cp95_upper": 0.084869,
+        "mean_ops": 10.79,
+        "median_ops": 10.0,
+        "total_ops": 777,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 12.87
+      },
+      "LGG_CROSS_S": {
+        "n": 72,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.050651
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 0,
+        "median_ops": 0.0,
+        "total_ops": 0,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      },
+      "LGG_D_ZS": {
+        "n": 72,
+        "solved": 48,
+        "solve_rate": 0.666667,
+        "wilson_ci95": [
+          0.551796,
+          0.764654
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 79.08,
+        "median_ops": 68.0,
+        "total_ops": 5694,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 84.2993
+      },
+      "LGG_D_ZS+FB": {
+        "n": 72,
+        "solved": 72,
+        "solve_rate": 1.0,
+        "wilson_ci95": [
+          0.949349,
+          1.0
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 460.71,
+        "median_ops": 68.0,
+        "total_ops": 33171,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 21.7057
+      },
+      "RANDOM_DP": {
+        "n": 72,
+        "solved": 5,
+        "solve_rate": 0.069444,
+        "wilson_ci95": [
+          0.030025,
+          0.15248
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 71.56,
+        "median_ops": 72.0,
+        "total_ops": 5152,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 9.705
+      }
+    },
+    "F4_GEN2_COMP": {
+      "G2_CROSS": {
+        "n": 144,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.025984
+        ],
+        "false_positives": 4,
+        "fp_rate": 0.027778,
+        "fp_cp95_upper": 0.062435,
+        "mean_ops": 3789.66,
+        "median_ops": 3839.5,
+        "total_ops": 545711,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      },
+      "G2_NONREC_1X": {
+        "n": 144,
+        "solved": 57,
+        "solve_rate": 0.395833,
+        "wilson_ci95": [
+          0.319665,
+          0.477415
+        ],
+        "false_positives": 8,
+        "fp_rate": 0.055556,
+        "fp_cp95_upper": 0.098006,
+        "mean_ops": 3658.67,
+        "median_ops": 5000.0,
+        "total_ops": 526848,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 1.0819
+      },
+      "G2_NONREC_5X": {
+        "n": 144,
+        "solved": 113,
+        "solve_rate": 0.784722,
+        "wilson_ci95": [
+          0.710659,
+          0.843989
+        ],
+        "false_positives": 18,
+        "fp_rate": 0.125,
+        "fp_cp95_upper": 0.179711,
+        "mean_ops": 8211.4,
+        "median_ops": 5606.5,
+        "total_ops": 1182441,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.9557
+      },
+      "G2_RAND": {
+        "n": 144,
+        "solved": 30,
+        "solve_rate": 0.208333,
+        "wilson_ci95": [
+          0.150011,
+          0.281813
+        ],
+        "false_positives": 8,
+        "fp_rate": 0.055556,
+        "fp_cp95_upper": 0.098006,
+        "mean_ops": 1559.97,
+        "median_ops": 1881.0,
+        "total_ops": 224635,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 1.3355
+      },
+      "G2_REC": {
+        "n": 144,
+        "solved": 134,
+        "solve_rate": 0.930556,
+        "wilson_ci95": [
+          0.876891,
+          0.961845
+        ],
+        "false_positives": 10,
+        "fp_rate": 0.069444,
+        "fp_cp95_upper": 0.114946,
+        "mean_ops": 557.81,
+        "median_ops": 265.0,
+        "total_ops": 80324,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 16.6824
+      },
+      "G2_REC_TRIG": {
+        "n": 144,
+        "solved": 143,
+        "solve_rate": 0.993056,
+        "wilson_ci95": [
+          0.961715,
+          0.998773
+        ],
+        "false_positives": 1,
+        "fp_rate": 0.006944,
+        "fp_cp95_upper": 0.032518,
+        "mean_ops": 696.03,
+        "median_ops": 448.0,
+        "total_ops": 100229,
+        "mean_queries": 0.2014,
+        "solves_per_10k_ops": 14.2673
+      },
+      "G2_UNP": {
+        "n": 144,
+        "solved": 118,
+        "solve_rate": 0.819444,
+        "wilson_ci95": [
+          0.748588,
+          0.873701
+        ],
+        "false_positives": 2,
+        "fp_rate": 0.013889,
+        "fp_cp95_upper": 0.043073,
+        "mean_ops": 1310.47,
+        "median_ops": 553.5,
+        "total_ops": 188708,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 6.253
+      }
+    },
+    "F5_ALIASING": {
+      "FULL_CLD_OOD": {
+        "n": 72,
+        "solved": 72,
+        "solve_rate": 1.0,
+        "wilson_ci95": [
+          0.949349,
+          1.0
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 2398.82,
+        "median_ops": 2224.5,
+        "total_ops": 172715,
+        "mean_queries": 2.4722,
+        "solves_per_10k_ops": 4.1687
+      },
+      "NAIVE": {
+        "n": 72,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.050651
+        ],
+        "false_positives": 72,
+        "fp_rate": 1.0,
+        "fp_cp95_upper": 1.0,
+        "mean_ops": 15.64,
+        "median_ops": 18.0,
+        "total_ops": 1126,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      },
+      "TRIG_SCH_OOD": {
+        "n": 72,
+        "solved": 72,
+        "solve_rate": 1.0,
+        "wilson_ci95": [
+          0.949349,
+          1.0
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.040754,
+        "mean_ops": 613.1,
+        "median_ops": 615.5,
+        "total_ops": 44143,
+        "mean_queries": 2.1667,
+        "solves_per_10k_ops": 16.3106
+      }
+    },
+    "F6_COINCIDENT_F0": {
+      "TRIG_SCH_OOD": {
+        "n": 12,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.242494
+        ],
+        "false_positives": 12,
+        "fp_rate": 1.0,
+        "fp_cp95_upper": 1.0,
+        "mean_ops": 314.92,
+        "median_ops": 296.5,
+        "total_ops": 3779,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      }
+    },
+    "F6_NEG_CTRL": {
+      "FULL_SYSTEM": {
+        "n": 48,
+        "solved": 0,
+        "solve_rate": 0.0,
+        "wilson_ci95": [
+          0.0,
+          0.0741
+        ],
+        "false_positives": 0,
+        "fp_rate": 0.0,
+        "fp_cp95_upper": 0.060503,
+        "mean_ops": 5000.06,
+        "median_ops": 5000.0,
+        "total_ops": 240003,
+        "mean_queries": 0,
+        "solves_per_10k_ops": 0.0
+      }
+    }
+  },
+  "contrasts": {
+    "C1_F1_LGG_vs_CONCRETE_solve": {
+      "n_pairs": 144,
+      "wins_a": 142,
+      "wins_b": 0,
+      "ties": 2,
+      "p_raw": 3.587324068671532e-43,
+      "p_holm": 2.5111268480700722e-42
+    },
+    "C2_F1_LGG_vs_COLD_ops": {
+      "n_pairs": 144,
+      "a_cheaper": 144,
+      "b_cheaper": 0,
+      "ties": 0,
+      "p_raw": 8.96831017167883e-44,
+      "p_holm": 7.174648137343064e-43
+    },
+    "C3_F2_DAG_LGG_vs_CONCRETE_solve": {
+      "n_pairs": 72,
+      "wins_a": 71,
+      "wins_b": 0,
+      "ties": 1,
+      "p_raw": 8.470329472543003e-22,
+      "p_holm": 2.541098841762901e-21
+    },
+    "C4_F3_GRID_LGG_vs_CONCRETE_solve": {
+      "n_pairs": 72,
+      "wins_a": 47,
+      "wins_b": 0,
+      "ties": 25,
+      "p_raw": 1.4210854715202004e-14,
+      "p_holm": 2.842170943040401e-14
+    },
+    "C5_F4_G2_TRIG_vs_NONREC_1X_solve": {
+      "n_pairs": 144,
+      "wins_a": 86,
+      "wins_b": 0,
+      "ties": 58,
+      "p_raw": 2.5849394142282115e-26,
+      "p_holm": 1.550963648536927e-25
+    },
+    "C6_F4_G2_REC_vs_UNP_ops": {
+      "n_pairs": 144,
+      "a_cheaper": 85,
+      "b_cheaper": 59,
+      "ties": 0,
+      "p_raw": 0.03685226452283739,
+      "p_holm": 0.03685226452283739
+    },
+    "C7_F5_TRIG_vs_NAIVE_solve": {
+      "n_pairs": 72,
+      "wins_a": 72,
+      "wins_b": 0,
+      "ties": 0,
+      "p_raw": 4.235164736271502e-22,
+      "p_holm": 2.117582368135751e-21
+    },
+    "C8_F5_TRIG_vs_FULL_COLD_ops": {
+      "n_pairs": 72,
+      "a_cheaper": 72,
+      "b_cheaper": 0,
+      "ties": 0,
+      "p_raw": 4.235164736271502e-22,
+      "p_holm": 2.117582368135751e-21
+    }
+  },
+  "secondary_contrasts": {
+    "S1_F2_DAG_LGG_vs_COLD_ops": {
+      "n_pairs": 72,
+      "a_cheaper": 48,
+      "b_cheaper": 12,
+      "ties": 12,
+      "p_raw": 3.183628737933597e-06
+    },
+    "S2_F3_GRID_LGGFB_vs_COLD_ops": {
+      "n_pairs": 72,
+      "a_cheaper": 24,
+      "b_cheaper": 48,
+      "ties": 0,
+      "p_raw": 0.006309827313666048
+    },
+    "S3_F4_G2_TRIG_vs_NONREC_5X_solve": {
+      "n_pairs": 144,
+      "wins_a": 30,
+      "wins_b": 0,
+      "ties": 114,
+      "p_raw": 1.862645149230957e-09
+    },
+    "S4_F4_G2_TRIG_vs_NONREC_5X_ops": {
+      "n_pairs": 144,
+      "a_cheaper": 132,
+      "b_cheaper": 12,
+      "ties": 0,
+      "p_raw": 1.0205641903217274e-26
+    },
+    "S5_F4_G2_TRIG_vs_RAND_solve": {
+      "n_pairs": 144,
+      "wins_a": 113,
+      "wins_b": 0,
+      "ties": 31,
+      "p_raw": 1.925929944387236e-34
+    }
+  },
+  "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": true,
+    "H5": false,
+    "H6": true,
+    "H7": true,
+    "H8": true
+  },
+  "verdict": "NOT_SUPPORTED",
+  "g1_discovery_summary": [
+    {
+      "seed": 357624,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 17293,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 70,
+        "oracle_queries": 3,
+        "total_ops": 18617
+      },
+      "ledger_D": {
+        "search_eval_ops": 20402,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 80,
+        "oracle_queries": 1,
+        "total_ops": 22928
+      }
+    },
+    {
+      "seed": 268557,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 16820,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 60,
+        "oracle_queries": 2,
+        "total_ops": 18133
+      },
+      "ledger_D": {
+        "search_eval_ops": 20367,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 22872
+      }
+    },
+    {
+      "seed": 495986,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 16531,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 90,
+        "oracle_queries": 3,
+        "total_ops": 17875
+      },
+      "ledger_D": {
+        "search_eval_ops": 20447,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 22952
+      }
+    },
+    {
+      "seed": 930741,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 16654,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 90,
+        "oracle_queries": 4,
+        "total_ops": 17999
+      },
+      "ledger_D": {
+        "search_eval_ops": 20568,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 118,
+        "oracle_queries": 2,
+        "total_ops": 23133
+      }
+    },
+    {
+      "seed": 450871,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 17674,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 40,
+        "oracle_queries": 2,
+        "total_ops": 18967
+      },
+      "ledger_D": {
+        "search_eval_ops": 20884,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 23389
+      }
+    },
+    {
+      "seed": 922345,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 16569,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 60,
+        "oracle_queries": 2,
+        "total_ops": 17882
+      },
+      "ledger_D": {
+        "search_eval_ops": 20507,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 23012
+      }
+    },
+    {
+      "seed": 641452,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 18414,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 80,
+        "oracle_queries": 3,
+        "total_ops": 19748
+      },
+      "ledger_D": {
+        "search_eval_ops": 20937,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 23442
+      }
+    },
+    {
+      "seed": 554834,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 17666,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 100,
+        "oracle_queries": 4,
+        "total_ops": 19021
+      },
+      "ledger_D": {
+        "search_eval_ops": 20572,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 88,
+        "oracle_queries": 1,
+        "total_ops": 23106
+      }
+    },
+    {
+      "seed": 901768,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 17857,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 50,
+        "oracle_queries": 2,
+        "total_ops": 19160
+      },
+      "ledger_D": {
+        "search_eval_ops": 20281,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 22786
+      }
+    },
+    {
+      "seed": 980110,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 17281,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 70,
+        "oracle_queries": 3,
+        "total_ops": 18605
+      },
+      "ledger_D": {
+        "search_eval_ops": 20456,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 22961
+      }
+    },
+    {
+      "seed": 478806,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 16789,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 70,
+        "oracle_queries": 3,
+        "total_ops": 18113
+      },
+      "ledger_D": {
+        "search_eval_ops": 21163,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 60,
+        "oracle_queries": 0,
+        "total_ops": 23668
+      }
+    },
+    {
+      "seed": 939205,
+      "g1S_solved": 8,
+      "g1S_total": 8,
+      "g1D_solved": 10,
+      "g1D_total": 10,
+      "schemas_S": [
+        {
+          "schema_id": "LGG_S_03",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0",
+            "h1": "agg2"
+          },
+          "support": 4,
+          "fixed_nodes": 5,
+          "branching_factor": 30,
+          "mdl_gain": 30.5466,
+          "utility": 20.6854,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_09",
+          "template": [
+            "scan2",
+            [
+              "hole",
+              "h0",
+              "scan_init"
+            ],
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h1",
+                "agg2"
+              ]
+            ],
+            [
+              "hole",
+              "h2",
+              "step1"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "scan_init",
+            "h1": "agg2",
+            "h2": "step1"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_02",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "hole",
+              "h0",
+              "step0"
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "step0"
+          },
+          "support": 3,
+          "fixed_nodes": 6,
+          "branching_factor": 15,
+          "mdl_gain": 25.0466,
+          "utility": 15.3131,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_04",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_clamp_add",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 2,
+          "mdl_gain": 11.5,
+          "utility": 11.5,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_01",
+          "template": [
+            "scan2",
+            "first_zero",
+            [
+              "s0_agg_x",
+              [
+                "hole",
+                "h0",
+                "agg2"
+              ]
+            ],
+            [
+              "s1_agg_diff",
+              "max",
+              [
+                "hole",
+                "h1",
+                "diff_dir"
+              ]
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "agg2",
+            "h1": "diff_dir"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 4,
+          "mdl_gain": 14.0,
+          "utility": 9.3333,
+          "lineage": "S"
+        },
+        {
+          "schema_id": "LGG_S_05",
+          "template": [
+            "scan2",
+            "zero_zero",
+            [
+              "s0_reset_inc",
+              [
+                "hole",
+                "h0",
+                "pred1"
+              ]
+            ],
+            [
+              "s1_agg_s0",
+              "max"
+            ],
+            "s1",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "pred1"
+          },
+          "support": 2,
+          "fixed_nodes": 7,
+          "branching_factor": 10,
+          "mdl_gain": 13.339,
+          "utility": 6.1727,
+          "lineage": "S"
+        }
+      ],
+      "schemas_D": [
+        {
+          "schema_id": "LGG_D_16",
+          "template": [
+            "dp_fold",
+            [
+              "hole",
+              "h0",
+              "dp_base"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_edge_pred"
+            ],
+            [
+              "hole",
+              "h2",
+              "dp_combine"
+            ],
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_base",
+            "h1": "dp_edge_pred",
+            "h2": "dp_combine"
+          },
+          "support": 4,
+          "fixed_nodes": 4,
+          "branching_factor": 72,
+          "mdl_gain": 20.915,
+          "utility": 11.6682,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_01",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_only",
+            "sum_plus_base",
+            "sum",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_08",
+          "template": [
+            "dp_fold",
+            "val_i",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus_v",
+            "min_or_base",
+            "min",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_04",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "ge",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_06",
+          "template": [
+            "dp_fold",
+            "val_i",
+            "le",
+            "dp_plus_v",
+            [
+              "hole",
+              "h0",
+              "dp_agg"
+            ],
+            [
+              "hole",
+              "h1",
+              "dp_readout"
+            ],
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_agg",
+            "h1": "dp_readout"
+          },
+          "support": 2,
+          "fixed_nodes": 5,
+          "branching_factor": 20,
+          "mdl_gain": 6.839,
+          "utility": 2.5701,
+          "lineage": "D"
+        },
+        {
+          "schema_id": "LGG_D_02",
+          "template": [
+            "dp_fold",
+            "const1",
+            [
+              "hole",
+              "h0",
+              "dp_edge_pred"
+            ],
+            "dp_plus1",
+            "max_or_base",
+            "max",
+            "id"
+          ],
+          "hole_types": {
+            "h0": "dp_edge_pred"
+          },
+          "support": 2,
+          "fixed_nodes": 6,
+          "branching_factor": 12,
+          "mdl_gain": 10.2075,
+          "utility": 4.4526,
+          "lineage": "D"
+        }
+      ],
+      "raw_count_S": 10,
+      "raw_count_D": 18,
+      "unpruned_count_S": 10,
+      "unpruned_count_D": 18,
+      "ledger_S": {
+        "search_eval_ops": 16490,
+        "lgg_invention_ops": 1251,
+        "probe_cert_ops": 90,
+        "oracle_queries": 3,
+        "total_ops": 17834
+      },
+      "ledger_D": {
+        "search_eval_ops": 20564,
+        "lgg_invention_ops": 2445,
+        "probe_cert_ops": 98,
+        "oracle_queries": 1,
+        "total_ops": 23108
+      }
+    }
+  ]
+}

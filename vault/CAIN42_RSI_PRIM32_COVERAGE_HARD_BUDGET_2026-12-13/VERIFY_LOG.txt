@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.rsi_prim32.offline_verify.v1",
+ "checks": {
+  "prereg_payload_hash": true,
+  "source_hashes": true,
+  "aggregates_recomputed": true,
+  "paired_recomputed": true,
+  "inheritance_replayed": true,
+  "failure_cases_verified": true,
+  "gates_recomputed": true,
+  "external_replications_zero": true,
+  "status_line": true
+ },
+ "errors": [],
+ "n_errors": 0,
+ "verified": true
+}
+{
+ "schema": "cain42.rsi_prim32.tamper_tests.v1",
+ "total": 4,
+ "caught": 4,
+ "all_caught": true,
+ "cases": [
+  {
+   "id": "T1_prereg_edit",
+   "caught": true
+  },
+  {
+   "id": "T2_inheritance_flag",
+   "caught": true
+  },
+  {
+   "id": "T3_aggregate_edit",
+   "caught": true
+  },
+  {
+   "id": "T4_forged_replication",
+   "caught": true
+  }
+ ]
+}
+PRIM32 VERIFIED

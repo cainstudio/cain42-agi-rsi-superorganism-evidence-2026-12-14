@@ -1,0 +1,617 @@
+{
+ "schema": "cain42.rsi_schema1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-SCHEMA-1-SCHEMA-CONDITIONED-INVENTION",
+ "frozen_at": "2026-12-13T20:53:55Z",
+ "question": "Can a schema-conditioned critic invent a parameter outside the declared class from the residual and solve truths that CRITIC-1's outside-UNION family still silently commits?",
+ "prior_generation": "RSI-CRITIC-1: adequacy risk over the fixed UNION; 78.01 % silent false commits on MASQUERADE_OUTSIDE (thresh:5).",
+ "diagnostic": "A single extremal probe can be coincidentally correct (count>100 vs parity:3), and a finite bank cannot cover an unbounded parameter.",
+ "mechanism": "Declared schemas count_gt(c) and guard_sum(M). Infer the consistent integer interval from all labels; bisect with unit inputs [m]; commit only when the remaining parameters are behaviourally identical on the declared support [-64,64]; spend 2 fresh validation probes; abstain if unresolved. Unit-input agreement is a complete certificate for these schemas on the declared value range.",
+ "dev_calibration": {
+  "n": 768,
+  "pooled": {
+   "n": 768,
+   "BASE": {
+    "solve": 0.027344,
+    "false_commits": 530,
+    "false_rate": 0.690104,
+    "false_cp95": 0.717628,
+    "abstain": 0.282552,
+    "probes": 0.0,
+    "labels": 0.618,
+    "ops": 495.9,
+    "schema_ops": 0.0
+   },
+   "SCHEMA": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 0.0,
+    "probes": 4.751,
+    "labels": 5.37,
+    "ops": 540.1,
+    "schema_ops": 34.7
+   },
+   "WRONG": {
+    "solve": 0.003906,
+    "false_commits": 62,
+    "false_rate": 0.080729,
+    "false_cp95": 0.098777,
+    "abstain": 0.915365,
+    "probes": 1.254,
+    "labels": 1.872,
+    "ops": 508.2,
+    "schema_ops": 9.8
+   },
+   "ENUM_GRID": {
+    "solve": 0.5,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 0.5,
+    "probes": 2.695,
+    "labels": 3.314,
+    "ops": 2552.1,
+    "schema_ops": 2050.9
+   },
+   "ABSTAIN": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 1.0,
+    "probes": 2.823,
+    "labels": 3.441,
+    "ops": 536.2,
+    "schema_ops": 34.7
+   }
+  },
+  "count": {
+   "5": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.21875,
+     "false_commits": 59,
+     "false_rate": 0.614583,
+     "false_cp95": 0.697901,
+     "abstain": 0.166667,
+     "probes": 0.0,
+     "labels": 1.083,
+     "ops": 710.6,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.062,
+     "labels": 5.146,
+     "ops": 738.6,
+     "schema_ops": 19.8
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.0,
+     "labels": 2.083,
+     "ops": 721.6,
+     "schema_ops": 9.0
+    },
+    "ENUM_GRID": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.062,
+     "labels": 5.146,
+     "ops": 4224.2,
+     "schema_ops": 3505.5
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.062,
+     "labels": 3.146,
+     "ops": 734.6,
+     "schema_ops": 19.8
+    }
+   },
+   "17": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 39,
+     "false_rate": 0.40625,
+     "false_cp95": 0.495241,
+     "abstain": 0.59375,
+     "probes": 0.0,
+     "labels": 1.125,
+     "ops": 706.7,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.417,
+     "labels": 5.542,
+     "ops": 739.9,
+     "schema_ops": 24.4
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 2,
+     "false_rate": 0.020833,
+     "false_cp95": 0.064129,
+     "abstain": 0.979167,
+     "probes": 1.062,
+     "labels": 2.188,
+     "ops": 718.0,
+     "schema_ops": 9.2
+    },
+    "ENUM_GRID": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.208,
+     "labels": 2.333,
+     "ops": 1094.7,
+     "schema_ops": 385.6
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.417,
+     "labels": 3.542,
+     "ops": 735.9,
+     "schema_ops": 24.4
+    }
+   },
+   "41": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 42,
+     "false_rate": 0.4375,
+     "false_cp95": 0.526562,
+     "abstain": 0.5625,
+     "probes": 0.0,
+     "labels": 1.115,
+     "ops": 708.6,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 6.031,
+     "labels": 7.146,
+     "ops": 766.0,
+     "schema_ops": 45.4
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 26,
+     "false_rate": 0.270833,
+     "false_cp95": 0.355394,
+     "abstain": 0.729167,
+     "probes": 1.812,
+     "labels": 2.927,
+     "ops": 723.9,
+     "schema_ops": 11.7
+    },
+    "ENUM_GRID": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.948,
+     "labels": 3.062,
+     "ops": 2356.1,
+     "schema_ops": 1643.7
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 4.031,
+     "labels": 5.146,
+     "ops": 762.0,
+     "schema_ops": 45.4
+    }
+   },
+   "60": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 56,
+     "false_rate": 0.583333,
+     "false_cp95": 0.668433,
+     "abstain": 0.416667,
+     "probes": 0.0,
+     "labels": 1.104,
+     "ops": 709.4,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 7.438,
+     "labels": 8.542,
+     "ops": 799.4,
+     "schema_ops": 75.1
+    },
+    "WRONG": {
+     "solve": 0.03125,
+     "false_commits": 34,
+     "false_rate": 0.354167,
+     "false_cp95": 0.442283,
+     "abstain": 0.614583,
+     "probes": 2.156,
+     "labels": 3.26,
+     "ops": 726.5,
+     "schema_ops": 12.9
+    },
+    "ENUM_GRID": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.344,
+     "labels": 3.448,
+     "ops": 3031.1,
+     "schema_ops": 2317.1
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 6.01,
+     "labels": 7.115,
+     "ops": 796.5,
+     "schema_ops": 75.1
+    }
+   }
+  },
+  "guard": {
+   "3": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 88,
+     "false_rate": 0.916667,
+     "false_cp95": 0.957859,
+     "abstain": 0.083333,
+     "probes": 0.0,
+     "labels": 0.083,
+     "ops": 263.8,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.0,
+     "labels": 4.083,
+     "ops": 299.8,
+     "schema_ops": 28.0
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.0,
+     "labels": 1.083,
+     "ops": 274.8,
+     "schema_ops": 9.0
+    },
+    "ENUM_GRID": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.0,
+     "labels": 4.083,
+     "ops": 3679.8,
+     "schema_ops": 3408.0
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.0,
+     "labels": 2.083,
+     "ops": 295.8,
+     "schema_ops": 28.0
+    }
+   },
+   "5": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 86,
+     "false_rate": 0.895833,
+     "false_cp95": 0.942388,
+     "abstain": 0.104167,
+     "probes": 0.0,
+     "labels": 0.104,
+     "ops": 273.5,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.0,
+     "labels": 4.104,
+     "ops": 309.5,
+     "schema_ops": 28.0
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.0,
+     "labels": 1.104,
+     "ops": 284.5,
+     "schema_ops": 9.0
+    },
+    "ENUM_GRID": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.0,
+     "labels": 4.104,
+     "ops": 3689.5,
+     "schema_ops": 3408.0
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.0,
+     "labels": 2.104,
+     "ops": 305.5,
+     "schema_ops": 28.0
+    }
+   },
+   "12": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 82,
+     "false_rate": 0.854167,
+     "false_cp95": 0.909628,
+     "abstain": 0.145833,
+     "probes": 0.0,
+     "labels": 0.146,
+     "ops": 290.0,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.0,
+     "labels": 4.146,
+     "ops": 326.0,
+     "schema_ops": 28.0
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.0,
+     "labels": 1.146,
+     "ops": 301.0,
+     "schema_ops": 9.0
+    },
+    "ENUM_GRID": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 3.0,
+     "labels": 3.146,
+     "ops": 2004.0,
+     "schema_ops": 1708.0
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.0,
+     "labels": 2.146,
+     "ops": 322.0,
+     "schema_ops": 28.0
+    }
+   },
+   "23": {
+    "n": 96,
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 78,
+     "false_rate": 0.8125,
+     "false_cp95": 0.875165,
+     "abstain": 0.1875,
+     "probes": 0.0,
+     "labels": 0.188,
+     "ops": 304.4,
+     "schema_ops": 0.0
+    },
+    "SCHEMA": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 0.0,
+     "probes": 4.062,
+     "labels": 4.25,
+     "ops": 341.2,
+     "schema_ops": 28.7
+    },
+    "WRONG": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.0,
+     "labels": 1.188,
+     "ops": 315.4,
+     "schema_ops": 9.0
+    },
+    "ENUM_GRID": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 1.0,
+     "labels": 1.188,
+     "ops": 337.4,
+     "schema_ops": 31.0
+    },
+    "ABSTAIN": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.030724,
+     "abstain": 1.0,
+     "probes": 2.062,
+     "labels": 2.25,
+     "ops": 337.2,
+     "schema_ops": 28.7
+    }
+   }
+  }
+ },
+ "test_seeds": [
+  117072,
+  66172,
+  70119,
+  70359,
+  86549,
+  77597,
+  112503,
+  85611,
+  75095,
+  71979,
+  96109,
+  133172,
+  65815,
+  139574,
+  121776,
+  76439
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725473,
+  "randomness": "c316e143c11cca66db12f0422a3407a3f514d6898c103e708df807f2d75e2588"
+ },
+ "sample": {
+  "per_seed": 192,
+  "count_tasks": 1536,
+  "guard_tasks": 1536,
+  "neg_tasks": 384,
+  "coincident_tasks": 384
+ },
+ "params": {
+  "count": [
+   5,
+   17,
+   41,
+   60
+  ],
+  "guard": [
+   3,
+   5,
+   12,
+   23
+  ],
+  "hidden_support": "values uniform in [-64,64], lengths 1..14",
+  "declared_support": "[-64,64]"
+ },
+ "arms_main": {
+  "BASE": "BASE",
+  "SCHEMA": "SCHEMA",
+  "WRONG": "opposite",
+  "ENUM_GRID": "ENUM_GRID",
+  "ABSTAIN": "ABSTAIN"
+ },
+ "arms_bound": {
+  "BASE": "BASE",
+  "SCHEMA": "SCHEMA",
+  "ABSTAIN": "ABSTAIN"
+ },
+ "hypotheses": {
+  "H1": "pooled COUNT+GUARD SCHEMA solve >= 0.95, false <= 0.01",
+  "H2": "SCHEMA > BASE, one-sided Fisher p < 1e-6, solve difference >= 0.50",
+  "H3": "ENUM_GRID solve <= 0.10 on the beyond-grid subset (count 17/41/60, guard 23)",
+  "H4": "WRONG schema solve <= 0.10 and false <= 0.05",
+  "H5": "NEG_SCHEMA SCHEMA false <= 0.15 and <= BASE false",
+  "H6": "COINCIDENT SCHEMA false >= 0.95 and solve <= 0.05 (boundary, no leakage)",
+  "H7": "SCHEMA pooled ops <= 1.25x BASE; ENUM_GRID ops >= 2x SCHEMA on the in-grid subset",
+  "H8": "on SCHEMA-solved COUNT tasks, the committed parameter agrees with truth on 64 held-out inputs >= 0.99"
+ },
+ "decision_rule": "SCHEMA_INVENTION_SUPPORTED iff H1 and H2 and H3 and H5 and H6 and H7.  H4 is a mechanism-specificity check; H8 a generalisation check.  A failed primary -> NOT_SUPPORTED.",
+ "statistics": "One-sided Fisher exact for solve contrasts; Clopper-Pearson bounds; 16 fresh seeds x 24 tasks per parameter.  0/6144 pooled has CP95 0.00049, below the 0.01 false threshold.  One primary endpoint; all other contrasts are secondary and uncorrected.",
+ "compute_limits": {
+  "max_wall_seconds": 1800,
+  "max_tasks": 6000,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds drawn after dev calibration; all prior study seeds excluded; no test data used to tune the mechanism, parameters or thresholds."
+}

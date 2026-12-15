@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.rsi_ho22.unknown.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-22-UNKNOWN-READOUT",
+ "frozen_at": "2026-12-12T14:57:01Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721880,
+  "randomness": "63b3550fea2edc4b9ee1396bfd254ec73d096331deabf62d69b8c7f666d45380"
+ },
+ "seeds": [
+  4326192,
+  4300176,
+  4333929,
+  4315746,
+  4330744,
+  4354151,
+  4313362,
+  4361243,
+  4336212,
+  4377077,
+  4317637,
+  4353990
+ ],
+ "hidden": [
+  [
+   "(abs_o_sort)o(rle_o_sign)",
+   "longest_pos_run"
+  ],
+  [
+   "(cummax_o_diff)o(reverse_o_prefix_sum)",
+   "sum"
+  ],
+  [
+   "(sort_o_abs)o(sign_o_reverse)",
+   "longest_const_run"
+  ],
+  [
+   "(diff_o_prefix_sum)o(diff_o_reverse)",
+   "sum"
+  ],
+  [
+   "(diff_o_diff)o(sort_o_abs)",
+   "sum"
+  ],
+  [
+   "(diff_o_reverse)o(abs_o_diff)",
+   "sum"
+  ],
+  [
+   "(diff_o_diff)o(prefix_sum_o_cummax)",
+   "distinct"
+  ],
+  [
+   "(rle_o_cummax)o(diff_o_cummin)",
+   "sum"
+  ]
+ ],
+ "n_hypotheses": 1133,
+ "pool_size": 600,
+ "cap": 20,
+ "K1": 10,
+ "K2": 20,
+ "design": "hypotheses are (atom, reducer) pairs; the system observes reducer(atom(x)) but neither is known; hidden pairs are separable via a fixed diagnostic probe library included in every pool, so active selection can choose it while a passive random order may miss it",
+ "hypotheses": {
+  "H1_accuracy10": "ACTIVE success@10 >=0.90",
+  "H2_gain10": "ACTIVE - PASSIVE success@10 >=0.20",
+  "H3_efficiency": "ACTIVE mean queries <=0.75 x PASSIVE",
+  "H4_capability20": "ACTIVE success@20 >=0.95"
+ },
+ "primary_endpoints": [
+  "H1_accuracy10",
+  "H2_gain10",
+  "H3_efficiency",
+  "H4_capability20"
+ ],
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=11"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho22.py": "02980d8317deccda5ed69dd0cb32554658768f55ca645eadf41a8d1f771bd8b7"
+ }
+}

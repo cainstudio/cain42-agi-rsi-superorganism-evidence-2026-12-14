@@ -1,0 +1,116 @@
+{
+ "schema": "cain42.rsi_meta3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-META3-1-CAUSAL-THIRD-ORDER-DISCOVERY",
+ "frozen_at": "2026-12-13T22:35:06Z",
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725676,
+  "randomness": "132feaf0602eebf5a4035496093fcd69a8bda52825ea40ba9dd71a1c7b83ba9c"
+ },
+ "seeds": {
+  "discovery_lineages": [
+   273797,
+   607864,
+   697818
+  ],
+  "confirmatory_sequences": [
+   544436,
+   1177549,
+   778419,
+   938687,
+   849963,
+   825132,
+   977941,
+   777506,
+   1170446,
+   669685,
+   824615,
+   401118,
+   881322,
+   621054,
+   804208,
+   847164
+  ],
+  "replication_sequences": [
+   1191520,
+   1029065,
+   1149036,
+   670893,
+   954672,
+   836410,
+   884484,
+   408909
+  ],
+  "protected_graphs": [
+   887557,
+   886317,
+   1160081,
+   585560,
+   957113,
+   695306,
+   1343247,
+   784585,
+   586252,
+   1058239,
+   743387,
+   501869
+  ],
+  "protected_matrices": [
+   764538,
+   1454824,
+   1121029,
+   1299574,
+   1178446,
+   985084,
+   795495,
+   652443,
+   1275305,
+   799256,
+   756890,
+   742396
+  ]
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/meta3_causal_discovery.py": "784361918ffe82e63aa882a85b61674d76813839f3a17fc616ac7501c80142e7",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a",
+  "CAIN42_RSI_META3_CAUSAL_DISCOVERY_2026-12-13/run_meta3.py": "4b004ce543d22aa8e719c7496a3ccb339c9bb2d2689346877d09f23936e98fad"
+ },
+ "compute_cap_ops": 150000000,
+ "sample_sizes": {
+  "confirmatory_seq_seeds": 16,
+  "confirmatory_seq_tasks": 192,
+  "confirmatory_seq_pos_tasks": 160,
+  "replication_seq_seeds": 8,
+  "protected_graph_seeds": 12,
+  "protected_matrix_seeds": 12,
+  "cp95_upper_0fp_at_160": 0.01855
+ },
+ "arms": [
+  "BASE_STATIC",
+  "INV2_STYLE",
+  "O2_QUOTIENT_ONLY",
+  "O2_AFFINE_ONLY",
+  "O2_BRANCH_ONLY",
+  "O2_HAND_QAB",
+  "O2_HAND_BQA",
+  "O2_HAND_RECENCY",
+  "O2_UCB_BANDIT",
+  "O3_RANDOM_MUT",
+  "NONREC_CM_1X",
+  "NONREC_CM_2X",
+  "O3_EVOLVED"
+ ],
+ "hypotheses": {
+  "H1_SELF_ASSEMBLY_VS_STATIC_AND_PREVGEN": "Starting from bare Gen-0 (DIRECT only), O3_EVOLVED achieves >= 0.90 solve on protected Domain-A positive tasks (n=160), beating BASE_STATIC, INV2_STYLE, and every single-operator Order-2 arm (O2_QUOTIENT_ONLY, O2_AFFINE_ONLY, O2_BRANCH_ONLY) by >= +0.40 solve rate with Holm-adjusted exact paired sign-test p < 0.001.",
+  "H2_N8_BOUNDARY_CRACKED": "On F1_MULT_N8 (including INV-2's unsolved N8 = (len*range*sum*max)^2), O3_EVOLVED achieves >= 0.90 solve while INV2_STYLE achieves <= 0.10.",
+  "H3_CAUSAL_VS_RANDOM_AND_NONREC_COMPUTE_MATCHED": "O3_EVOLVED beats O3_RANDOM_MUT, O2_UCB_BANDIT, NONREC_CM_1X, and NONREC_CM_2X on protected Domain-A positive solve rate by >= +0.20 (Holm-adjusted p < 0.001), demonstrating causal meta-diagnosis rather than random search or extra compute.",
+  "H4_EFFICIENCY_VS_HUMAN_ORDER2_PIPELINES": "At non-inferior solve rate (O3_EVOLVED >= max(O2_HAND_QAB, O2_HAND_BQA) - 0.02), O3_EVOLVED uses <= 0.70x the deployment mean ops of BOTH O2_HAND_QAB and O2_HAND_BQA (Holm-adjusted paired sign-test p < 0.001) AND <= 0.90x deployment mean ops of O2_HAND_RECENCY, AND <= 0.95x fully amortized ops vs O2_HAND_QAB on the 192 tasks.",
+  "H5_OOD_TWIN_CERTIFICATION_AND_NEGATIVE_CONTROLS": "On F4_OOD_TWINS (PRIM-30 degenerate visible -> OOD hidden), O3_EVOLVED achieves >= 0.95 solve and <= 0.02 OOD false commits; on F6_NEG_CONTROL, 0 false accepts; global O3_EVOLVED hidden-wrong false-accept rate <= 0.01 (CP 95% upper bound <= 0.02).",
+  "H6_MULTI_LINEAGE_CONVERGENCE": "All 3 independent lineages with distinct regime arrival orders (L1_MABO, L2_BMOA, L3_OMAB) independently evolve >= 0.90 positive solve rate on protected Domain A.",
+  "H7_CROSS_DOMAIN_ZEROSHOT_AND_COLDSTART_TRANSFER": "Without modifying a single line of code, the Sequence-evolved O3 genome transfers zero-shot to Protected Domain B (Weighted Graphs, n=120 pos) and Protected Domain C (2D Integer Matrices, n=120 pos) matching O2_HAND_QAB solve (>= O2_HAND_QAB - 0.02) at <= 0.98x deployment ops; AND cold-start Gen0->Gen3 evolution directly on Graphs and Matrices achieves >= 0.90 solve (beating static-pool O2_HAND_QAB by >= +0.15).",
+  "H8_FRESH_SEED_REPLICATION": "On the 8 disjoint fresh replication seeds on Domain A (n=80 pos), O3_EVOLVED replicates >= 0.90 solve, 0 negative-control FPs, and <= 0.70x deployment ops of O2_HAND_QAB."
+ },
+ "decision_rule": "THIRD_ORDER_CAUSAL_DISCOVERY_SUPPORTED iff all H1..H8 pass; PARTIAL if H1, H2, H3, H5 pass with any of H4/H6/H7/H8 failing; NOT_SUPPORTED otherwise."
+}

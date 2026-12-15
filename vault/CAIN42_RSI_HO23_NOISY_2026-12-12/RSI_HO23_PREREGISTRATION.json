@@ -1,0 +1,84 @@
+{
+ "schema": "cain42.rsi_ho23.noisy.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-23-NOISY-COST",
+ "frozen_at": "2026-12-12T15:00:19Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721886,
+  "randomness": "2644fa9f8c9ce7cb78636a4c60d5ad778ef8c907d4f1efb92b1f76b422d3dfc3"
+ },
+ "seeds": [
+  4463376,
+  4418315,
+  4459892,
+  4477041,
+  4431699,
+  4418971,
+  4412062,
+  4407374,
+  4444514,
+  4467665
+ ],
+ "hidden": [
+  [
+   "(diff_o_abs)o(sort_o_diff)",
+   "sum"
+  ],
+  [
+   "(diff_o_prefix_sum)o(diff_o_reverse)",
+   "sum"
+  ],
+  [
+   "(diff_o_diff)o(sign_o_cummax)",
+   "sum"
+  ],
+  [
+   "(sign_o_prefix_sum)o(rle_o_abs)",
+   "distinct"
+  ],
+  [
+   "(cummax_o_diff)o(reverse_o_prefix_sum)",
+   "sum"
+  ],
+  [
+   "(prefix_sum_o_sort)o(cummax_o_rle)",
+   "sum"
+  ],
+  [
+   "(sort)o(abs_o_cummax)",
+   "distinct"
+  ],
+  [
+   "(abs_o_diff)o(rle_o_sort)",
+   "last"
+  ]
+ ],
+ "hypotheses_n": 264,
+ "pool_n": 240,
+ "budget": 80,
+ "noise": "uniform{-1,0,+1}",
+ "design": "unknown (atom,reducer) readout; noisy observations; cost=len(x); cost-aware vs cost-blind active and passive",
+ "hypotheses": {
+  "H1_accuracy": "COST success >=0.80",
+  "H2_gain": "COST - PASSIVE success >=0.15",
+  "H3_cost": "COST mean cost <=0.80 x PASSIVE",
+  "H4_cost_aware": "COST mean cost <=0.90 x IG"
+ },
+ "primary_endpoints": [
+  "H1_accuracy",
+  "H2_gain",
+  "H3_cost",
+  "H4_cost_aware"
+ ],
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=9"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho23.py": "dd7bf595dc0e2a95dc49a847d30a7297e13002b436ab1f87e6532d662ccc24ad"
+ }
+}

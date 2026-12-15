@@ -1,0 +1,172 @@
+{
+ "schema": "cain42.rsi_comp2.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-COMP-2-DEPTH3",
+ "frozen_at": "2026-12-13T14:58:16Z",
+ "starting_boundary": {
+  "COMP-1": "5bc66075f",
+  "V8 forensic/gate-K": "94ce6b3c2"
+ },
+ "question": "Does forward selection recover the depth-3 complement when the dev family exposes it, or does static all-lever remain strongest?",
+ "family": {
+  "recipes": {
+   "d3_absmax_d2": "d3",
+   "d3_signchg_nz_d1": "d3",
+   "d3_tv_absx0": "d3",
+   "d2_max_diff1": "d2",
+   "d2_sum_prefix": "d2",
+   "d1_max": "d1",
+   "rand": "rand"
+  },
+  "dev_seeds": [
+   9201,
+   9202,
+   9203
+  ],
+  "held_seeds": [
+   8251043,
+   8204699,
+   8281117,
+   8256706,
+   8279319,
+   8249931,
+   8246644,
+   8248153,
+   8225331,
+   8255732,
+   8257228,
+   8203793
+  ],
+  "budget": 1000,
+  "primary_group": "d3"
+ },
+ "dev": {
+  "full": {
+   "d3": 1.0,
+   "d2": 1.0,
+   "d1": 1.0,
+   "rand": 0.0
+  },
+  "lodo": [
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "fwd_from_lodo": {
+   "bundle": [
+    "el_fail_fast",
+    "el_io_signature_prior",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "units": 11,
+   "steps": [
+    {
+     "lever": "el_fail_fast",
+     "gain": 0.5,
+     "units": 6
+    }
+   ]
+  },
+  "fwd_from_empty": {
+   "bundle": [
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "units": 27,
+   "steps": [
+    {
+     "lever": "el_three_stage_pipeline_synth",
+     "gain": 0.25,
+     "units": 10
+    },
+    {
+     "lever": "el_two_stage_compositional_synth",
+     "gain": 0.25,
+     "units": 19
+    }
+   ]
+  }
+ },
+ "arms": {
+  "ALL10": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "FWD": [
+   "el_fail_fast",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "FWD_EMPTY": [
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "LODO": [
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "LODO_PLUS3": [
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "ONLY3": [
+   "el_three_stage_pipeline_synth"
+  ],
+  "NO3": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ],
+  "RAND": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction"
+  ],
+  "DEPTH2_ONLY": [
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ]
+ },
+ "cost_unit": "one candidate-bundle evaluation on the frozen dev family; cost is the number of such evaluations (forward steps reported separately)",
+ "recovery_rule": "a lever in the final bundle is strictly recovered iff removing it drops held-out d3 solve >=0.02 or raises mean ops >=10% at equal solve",
+ "hypotheses": {
+  "H2": "FWD contains all 10 levers, every lever strictly recovered, cost <=6 selection units, d3 solve >=0.90",
+  "H2b": "FWD reaches the ALL10 d3 ceiling with fewer levers (exploratory)"
+ },
+ "decision": "If H2 holds, recursive selection demonstrates value. Otherwise record Outcome B: static all-lever execution is the strongest demonstrated architecture in this family; recursive selection has no demonstrated value under the tested conditions.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724762,
+  "randomness": "6f369e3b08d672de37b05a83e2f3bde44093e4f3a01ee14bd166ad5921622f04"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp2_depth3.py": "0b10771721a7827456d3f472ee5008ea689ec46c2205397a5b6d7ba02035f0c7",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

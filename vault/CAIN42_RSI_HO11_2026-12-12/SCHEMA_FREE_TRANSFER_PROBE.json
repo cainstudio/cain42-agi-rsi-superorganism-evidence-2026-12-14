@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.rsi_ho11.schema_free_transfer.v1",
+ "seeds": [
+  4801,
+  4802,
+  4803
+ ],
+ "prior": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth",
+  "el_graph_bfs",
+  "el_dynamic_schema",
+  "el_automata_schema"
+ ],
+ "solve_mean": 0.0833,
+ "per_task_rate": {
+  "cs_max_prefix_fit": 0.0,
+  "cs_peak_count": 0.0,
+  "cs_longest_increasing": 0.333,
+  "cs_inversion_count": 0.0,
+  "cs_max_overlap": 0.0,
+  "cs_min_abs_diff": 0.0,
+  "cs_alternating_max": 0.0,
+  "cs_weighted_sum": 0.333
+ },
+ "verdict": "SCHEMA_FREE_TRANSFER_NOT_SUPPORTED",
+ "interpretation": "The constraint/scheduling family has no dedicated schema; the unchanged prior solves only a small fraction, so the architecture is schema-dependent."
+}

@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.rsi_prim37.pilot_ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot": "RSI-PRIM-37-DOMAIN-EQUIVALENCE-CERTIFICATION",
+ "parent_commit": "3c9a045a0",
+ "registration": "REFUSED",
+ "reason": "Characterization pilot, not a new capability: 130 of 427 ambiguous pairs are distinct on the domain; 297 no-witness pairs are domain-equivalent on 5,000 samples and 0 are OOD-only.",
+ "stats": {
+  "pairs": 427,
+  "witnessed": 130,
+  "no_witness": 297,
+  "domain_separated": 130,
+  "domain_equivalent_5000": 297,
+  "ood_only": 0
+ },
+ "next": "RSI-PRIM-38 exhaustive/symbolic equivalence, string-domain transfer, OOD relevance, query-budget selection.",
+ "external_replications": 0,
+ "model_calls": 0
+}

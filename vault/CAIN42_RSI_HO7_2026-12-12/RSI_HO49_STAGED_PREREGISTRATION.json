@@ -1,0 +1,35 @@
+{
+  "schema": "cain42.rsi_ho49.staged.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:52:47Z",
+  "hypothesis": "Staged top-40 search with product-denominator and equality constructs reaches >=0.75 at <=20000 ops/task.",
+  "tasks": [
+    "density_pct",
+    "avg_degree",
+    "edges_per_node_pct",
+    "deg_var_num",
+    "deg_sum_over_edges",
+    "tree_flag"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722711,
+    "randomness": "a78c38bc9f3bf1d8bec0355849430c9e2358a23be7f08cff758610f036355930"
+  },
+  "seeds": [
+    8822957,
+    8838860,
+    8881159,
+    8868696,
+    8885074,
+    8827944,
+    8868908,
+    8886212
+  ],
+  "primary": {
+    "sesoi": 0.75,
+    "max_ops_per_task": 20000,
+    "require_zero_fp": true
+  }
+}

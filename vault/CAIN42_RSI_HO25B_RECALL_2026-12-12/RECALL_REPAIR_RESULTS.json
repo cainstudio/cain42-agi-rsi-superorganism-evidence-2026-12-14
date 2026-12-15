@@ -1,0 +1,1860 @@
+{
+ "schema": "cain42.rsi_ho25b.recall_repair.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "catalog_sizes": {
+  "std": 2411,
+  "rich": 2755
+ },
+ "tasks": [
+  {
+   "seed": 20089729,
+   "k_i": 0,
+   "true_atom": [
+    "prefix_sum",
+    "reverse",
+    "cummax",
+    "sort"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 5,
+   "truth_std": true,
+   "C_rich": 6,
+   "truth_rich": true
+  },
+  {
+   "seed": 20089729,
+   "k_i": 1,
+   "true_atom": [
+    "id",
+    "sort",
+    "rle",
+    "cummin"
+   ],
+   "reducer": "drawdown",
+   "C_std": 815,
+   "truth_std": true,
+   "C_rich": 972,
+   "truth_rich": true
+  },
+  {
+   "seed": 20003576,
+   "k_i": 0,
+   "true_atom": [
+    "diff",
+    "prefix_sum",
+    "sort",
+    "abs"
+   ],
+   "reducer": "max_prefix_zero",
+   "C_std": 1,
+   "truth_std": true,
+   "C_rich": 1,
+   "truth_rich": true
+  },
+  {
+   "seed": 20003576,
+   "k_i": 1,
+   "true_atom": [
+    "diff",
+    "cummin",
+    "prefix_sum",
+    "rle"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 1,
+   "truth_std": true,
+   "C_rich": 1,
+   "truth_rich": true
+  },
+  {
+   "seed": 20054245,
+   "k_i": 0,
+   "true_atom": [
+    "sort",
+    "id",
+    "diff",
+    "rle"
+   ],
+   "reducer": "drawdown",
+   "C_std": 811,
+   "truth_std": true,
+   "C_rich": 959,
+   "truth_rich": true
+  },
+  {
+   "seed": 20054245,
+   "k_i": 1,
+   "true_atom": [
+    "cummin",
+    "cummax",
+    "rle",
+    "sort"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 4,
+   "truth_std": true,
+   "C_rich": 4,
+   "truth_rich": true
+  },
+  {
+   "seed": 20006212,
+   "k_i": 0,
+   "true_atom": [
+    "cummin",
+    "diff",
+    "sign",
+    "abs"
+   ],
+   "reducer": "val_changes",
+   "C_std": 1,
+   "truth_std": true,
+   "C_rich": 1,
+   "truth_rich": true
+  },
+  {
+   "seed": 20006212,
+   "k_i": 1,
+   "true_atom": [
+    "diff",
+    "abs",
+    "sign",
+    "id"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 3,
+   "truth_std": true,
+   "C_rich": 3,
+   "truth_rich": true
+  },
+  {
+   "seed": 20014862,
+   "k_i": 0,
+   "true_atom": [
+    "diff",
+    "id",
+    "abs",
+    "sign"
+   ],
+   "reducer": "sign_changes",
+   "C_std": 3,
+   "truth_std": true,
+   "C_rich": 3,
+   "truth_rich": true
+  },
+  {
+   "seed": 20014862,
+   "k_i": 1,
+   "true_atom": [
+    "diff",
+    "sort",
+    "reverse",
+    "cummin"
+   ],
+   "reducer": "distinct",
+   "C_std": 14,
+   "truth_std": true,
+   "C_rich": 14,
+   "truth_rich": true
+  },
+  {
+   "seed": 20077083,
+   "k_i": 0,
+   "true_atom": [
+    "cummin",
+    "cummin",
+    "abs",
+    "abs"
+   ],
+   "reducer": "last",
+   "C_std": 20,
+   "truth_std": true,
+   "C_rich": 25,
+   "truth_rich": true
+  },
+  {
+   "seed": 20077083,
+   "k_i": 1,
+   "true_atom": [
+    "rle",
+    "abs",
+    "sign",
+    "cummin"
+   ],
+   "reducer": "sign_changes",
+   "C_std": 17,
+   "truth_std": true,
+   "C_rich": 24,
+   "truth_rich": true
+  },
+  {
+   "seed": 20061810,
+   "k_i": 0,
+   "true_atom": [
+    "sort",
+    "sort",
+    "cummax",
+    "diff"
+   ],
+   "reducer": "distinct",
+   "C_std": 7,
+   "truth_std": true,
+   "C_rich": 7,
+   "truth_rich": true
+  },
+  {
+   "seed": 20061810,
+   "k_i": 1,
+   "true_atom": [
+    "prefix_sum",
+    "cummin",
+    "cummin",
+    "abs"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 3,
+   "truth_std": true,
+   "C_rich": 3,
+   "truth_rich": true
+  },
+  {
+   "seed": 20015923,
+   "k_i": 0,
+   "true_atom": [
+    "cummin",
+    "cummin",
+    "reverse",
+    "cummin"
+   ],
+   "reducer": "abs_max",
+   "C_std": 17,
+   "truth_std": true,
+   "C_rich": 18,
+   "truth_rich": true
+  },
+  {
+   "seed": 20015923,
+   "k_i": 1,
+   "true_atom": [
+    "cummin",
+    "id",
+    "abs",
+    "abs"
+   ],
+   "reducer": "sign_changes",
+   "C_std": 15,
+   "truth_std": true,
+   "C_rich": 18,
+   "truth_rich": true
+  },
+  {
+   "seed": 20044701,
+   "k_i": 0,
+   "true_atom": [
+    "prefix_sum",
+    "sort",
+    "sign",
+    "sort"
+   ],
+   "reducer": "distinct",
+   "C_std": 5,
+   "truth_std": true,
+   "C_rich": 5,
+   "truth_rich": true
+  },
+  {
+   "seed": 20044701,
+   "k_i": 1,
+   "true_atom": [
+    "id",
+    "rle",
+    "cummax",
+    "id"
+   ],
+   "reducer": "max",
+   "C_std": 89,
+   "truth_std": true,
+   "C_rich": 124,
+   "truth_rich": true
+  },
+  {
+   "seed": 20078800,
+   "k_i": 0,
+   "true_atom": [
+    "abs",
+    "prefix_sum",
+    "cummax",
+    "id"
+   ],
+   "reducer": "last",
+   "C_std": 18,
+   "truth_std": true,
+   "C_rich": 20,
+   "truth_rich": true
+  },
+  {
+   "seed": 20078800,
+   "k_i": 1,
+   "true_atom": [
+    "id",
+    "abs",
+    "diff",
+    "abs"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 2,
+   "truth_std": true,
+   "C_rich": 2,
+   "truth_rich": true
+  },
+  {
+   "seed": 20010336,
+   "k_i": 0,
+   "true_atom": [
+    "id",
+    "cummin",
+    "reverse",
+    "prefix_sum"
+   ],
+   "reducer": "sign_changes",
+   "C_std": 7,
+   "truth_std": true,
+   "C_rich": 8,
+   "truth_rich": true
+  },
+  {
+   "seed": 20010336,
+   "k_i": 1,
+   "true_atom": [
+    "id",
+    "rle",
+    "cummin",
+    "sort"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 316,
+   "truth_std": true,
+   "C_rich": 362,
+   "truth_rich": true
+  },
+  {
+   "seed": 20044162,
+   "k_i": 0,
+   "true_atom": [
+    "cummax",
+    "sign",
+    "cummax",
+    "diff"
+   ],
+   "reducer": "abs_max",
+   "C_std": 262,
+   "truth_std": true,
+   "C_rich": 329,
+   "truth_rich": true
+  },
+  {
+   "seed": 20044162,
+   "k_i": 1,
+   "true_atom": [
+    "reverse",
+    "sign",
+    "id",
+    "rle"
+   ],
+   "reducer": "last",
+   "C_std": 39,
+   "truth_std": true,
+   "C_rich": 42,
+   "truth_rich": true
+  },
+  {
+   "seed": 20012609,
+   "k_i": 0,
+   "true_atom": [
+    "diff",
+    "abs",
+    "rle",
+    "rle"
+   ],
+   "reducer": "sum",
+   "C_std": 7,
+   "truth_std": true,
+   "C_rich": 10,
+   "truth_rich": true
+  },
+  {
+   "seed": 20012609,
+   "k_i": 1,
+   "true_atom": [
+    "sign",
+    "abs",
+    "cummax",
+    "prefix_sum"
+   ],
+   "reducer": "abs_max",
+   "C_std": 266,
+   "truth_std": true,
+   "C_rich": 340,
+   "truth_rich": true
+  },
+  {
+   "seed": 20004423,
+   "k_i": 0,
+   "true_atom": [
+    "sign",
+    "prefix_sum",
+    "abs",
+    "reverse"
+   ],
+   "reducer": "val_changes",
+   "C_std": 130,
+   "truth_std": false,
+   "C_rich": 157,
+   "truth_rich": true
+  },
+  {
+   "seed": 20004423,
+   "k_i": 1,
+   "true_atom": [
+    "reverse",
+    "cummax",
+    "cummin",
+    "rle"
+   ],
+   "reducer": "longest_pos_run",
+   "C_std": 5,
+   "truth_std": true,
+   "C_rich": 5,
+   "truth_rich": true
+  },
+  {
+   "seed": 20053928,
+   "k_i": 0,
+   "true_atom": [
+    "rle",
+    "cummin",
+    "sort",
+    "sign"
+   ],
+   "reducer": "val_changes",
+   "C_std": 121,
+   "truth_std": true,
+   "C_rich": 149,
+   "truth_rich": true
+  },
+  {
+   "seed": 20053928,
+   "k_i": 1,
+   "true_atom": [
+    "abs",
+    "cummax",
+    "sort",
+    "prefix_sum"
+   ],
+   "reducer": "longest_pos_run",
+   "C_std": 5,
+   "truth_std": true,
+   "C_rich": 8,
+   "truth_rich": true
+  },
+  {
+   "seed": 20085157,
+   "k_i": 0,
+   "true_atom": [
+    "prefix_sum",
+    "cummin",
+    "id",
+    "sign"
+   ],
+   "reducer": "longest_const_run",
+   "C_std": 8,
+   "truth_std": true,
+   "C_rich": 8,
+   "truth_rich": true
+  },
+  {
+   "seed": 20085157,
+   "k_i": 1,
+   "true_atom": [
+    "id",
+    "cummax",
+    "sort",
+    "sign"
+   ],
+   "reducer": "abs_max",
+   "C_std": 263,
+   "truth_std": true,
+   "C_rich": 328,
+   "truth_rich": true
+  },
+  {
+   "seed": 20067930,
+   "k_i": 0,
+   "true_atom": [
+    "sign",
+    "diff",
+    "sign",
+    "id"
+   ],
+   "reducer": "distinct",
+   "C_std": 5,
+   "truth_std": true,
+   "C_rich": 5,
+   "truth_rich": true
+  },
+  {
+   "seed": 20067930,
+   "k_i": 1,
+   "true_atom": [
+    "prefix_sum",
+    "cummin",
+    "abs",
+    "id"
+   ],
+   "reducer": "drawdown",
+   "C_std": 825,
+   "truth_std": true,
+   "C_rich": 979,
+   "truth_rich": true
+  },
+  {
+   "seed": 20022333,
+   "k_i": 0,
+   "true_atom": [
+    "id",
+    "cummax",
+    "cummax",
+    "prefix_sum"
+   ],
+   "reducer": "last",
+   "C_std": 19,
+   "truth_std": true,
+   "C_rich": 23,
+   "truth_rich": true
+  },
+  {
+   "seed": 20022333,
+   "k_i": 1,
+   "true_atom": [
+    "abs",
+    "abs",
+    "id",
+    "cummin"
+   ],
+   "reducer": "max_prefix_zero",
+   "C_std": 4,
+   "truth_std": true,
+   "C_rich": 4,
+   "truth_rich": true
+  },
+  {
+   "seed": 20052225,
+   "k_i": 0,
+   "true_atom": [
+    "sign",
+    "cummin",
+    "prefix_sum",
+    "sort"
+   ],
+   "reducer": "abs_max",
+   "C_std": 8,
+   "truth_std": true,
+   "C_rich": 10,
+   "truth_rich": true
+  },
+  {
+   "seed": 20052225,
+   "k_i": 1,
+   "true_atom": [
+    "abs",
+    "diff",
+    "id",
+    "sign"
+   ],
+   "reducer": "sum",
+   "C_std": 6,
+   "truth_std": true,
+   "C_rich": 6,
+   "truth_rich": true
+  },
+  {
+   "seed": 20002752,
+   "k_i": 0,
+   "true_atom": [
+    "sign",
+    "sign",
+    "abs",
+    "abs"
+   ],
+   "reducer": "sum",
+   "C_std": 7,
+   "truth_std": true,
+   "C_rich": 7,
+   "truth_rich": true
+  },
+  {
+   "seed": 20002752,
+   "k_i": 1,
+   "true_atom": [
+    "cummax",
+    "reverse",
+    "prefix_sum",
+    "rle"
+   ],
+   "reducer": "last",
+   "C_std": 9,
+   "truth_std": true,
+   "C_rich": 9,
+   "truth_rich": true
+  },
+  {
+   "seed": 20028979,
+   "k_i": 0,
+   "true_atom": [
+    "sign",
+    "reverse",
+    "cummin",
+    "sort"
+   ],
+   "reducer": "val_changes",
+   "C_std": 148,
+   "truth_std": true,
+   "C_rich": 181,
+   "truth_rich": true
+  },
+  {
+   "seed": 20028979,
+   "k_i": 1,
+   "true_atom": [
+    "sign",
+    "reverse",
+    "rle",
+    "sign"
+   ],
+   "reducer": "sum",
+   "C_std": 4,
+   "truth_std": true,
+   "C_rich": 4,
+   "truth_rich": true
+  },
+  {
+   "seed": 20081768,
+   "k_i": 0,
+   "true_atom": [
+    "rle",
+    "abs",
+    "reverse",
+    "sort"
+   ],
+   "reducer": "last",
+   "C_std": 18,
+   "truth_std": true,
+   "C_rich": 21,
+   "truth_rich": true
+  },
+  {
+   "seed": 20081768,
+   "k_i": 1,
+   "true_atom": [
+    "cummin",
+    "rle",
+    "diff",
+    "abs"
+   ],
+   "reducer": "max",
+   "C_std": 6,
+   "truth_std": true,
+   "C_rich": 7,
+   "truth_rich": true
+  },
+  {
+   "seed": 20006940,
+   "k_i": 0,
+   "true_atom": [
+    "sort",
+    "diff",
+    "cummax",
+    "prefix_sum"
+   ],
+   "reducer": "max",
+   "C_std": 8,
+   "truth_std": true,
+   "C_rich": 8,
+   "truth_rich": true
+  },
+  {
+   "seed": 20006940,
+   "k_i": 1,
+   "true_atom": [
+    "rle",
+    "prefix_sum",
+    "diff",
+    "diff"
+   ],
+   "reducer": "last",
+   "C_std": 4,
+   "truth_std": true,
+   "C_rich": 5,
+   "truth_rich": true
+  },
+  {
+   "seed": 20082212,
+   "k_i": 0,
+   "true_atom": [
+    "cummax",
+    "diff",
+    "sign",
+    "abs"
+   ],
+   "reducer": "sum",
+   "C_std": 1,
+   "truth_std": true,
+   "C_rich": 1,
+   "truth_rich": true
+  },
+  {
+   "seed": 20082212,
+   "k_i": 1,
+   "true_atom": [
+    "abs",
+    "id",
+    "diff",
+    "id"
+   ],
+   "reducer": "distinct",
+   "C_std": 16,
+   "truth_std": true,
+   "C_rich": 16,
+   "truth_rich": true
+  }
+ ],
+ "stage1": {
+  "n_tasks": 48,
+  "recall_defects_std": [
+   [
+    20004423,
+    0
+   ]
+  ],
+  "n_recall_defects_std": 1,
+  "recall_defects_rich": [],
+  "n_recall_defects_rich": 0
+ },
+ "stage2": {
+  "recovered": [
+   [
+    20004423,
+    0
+   ]
+  ],
+  "curves": [
+   {
+    "seed": 20004423,
+    "k_i": 0,
+    "C_rich": 157,
+    "truth_present": true,
+    "curve": [
+     0.993631,
+     0.933333,
+     0.8,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ },
+ "stage3": {
+  "k8_mean_std": 0.020833,
+  "k8_mean_rich": 0.0,
+  "k4_mean_std": 0.020991,
+  "k4_mean_rich": 0.000391,
+  "curves": {
+   "std": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.020859,
+     0.012453,
+     0.005019,
+     0.003769,
+     0.002516,
+     0.001259,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.020962,
+     0.012438,
+     0.006258,
+     0.003764,
+     0.002513,
+     0.001258,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.294118,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.066667,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.58427,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.777778,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.428571,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.063291,
+     0.106145,
+     0.018405,
+     0.006211,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.645038,
+     0.162162,
+     0.025641,
+     0.014706,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.368421,
+     0.019481,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.024793,
+     0.008403,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.6,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.361217,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.037576,
+     0.017327,
+     0.005013,
+     0.003769,
+     0.002516,
+     0.001259,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.421053,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.25,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.222222,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.202703,
+     0.078125,
+     0.016667,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "rich": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.02572,
+     0.014706,
+     0.006356,
+     0.004246,
+     0.003188,
+     0.002128,
+     0.001065,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.019812,
+     0.012605,
+     0.007392,
+     0.004237,
+     0.002123,
+     0.001064,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.333333,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.055556,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.693548,
+     0.321429,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.7,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.375,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.063536,
+     0.101852,
+     0.025126,
+     0.010204,
+     0.010256,
+     0.005155,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.705167,
+     0.163793,
+     0.02439,
+     0.014085,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.326471,
+     0.053812,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.993631,
+     0.933333,
+     0.8,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.067114,
+     0.028369,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.625,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.301829,
+     0.004717,
+     0.00625,
+     0.008264,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.038815,
+     0.019792,
+     0.006349,
+     0.004242,
+     0.003188,
+     0.002128,
+     0.001065,
+     0.0,
+     0.0
+    ],
+    [
+     0.478261,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.222222,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.237569,
+     0.098039,
+     0.021429,
+     0.007246,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.142857,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.125,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ "stage4_fresh_seeds": {
+  "source": "HO-26 seeds",
+  "n_tasks": 48,
+  "recall_defects_std": [],
+  "recall_defects_rich": [],
+  "k8_mean_std": 0.008681,
+  "k8_mean_rich": 0.007687,
+  "per_task_rich_worse": 1,
+  "per_task_rich_better": 1,
+  "delta": [
+   [
+    12,
+    0.25,
+    0.2
+   ],
+   [
+    40,
+    0.0,
+    0.002315
+   ]
+  ]
+ },
+ "verdict": "RECALL_REPAIR_NOT_SUPPORTED",
+ "decision": "RECALL_REPAIR_SUPPORTED iff (discovery) std has >=1 defect, rich has 0, recovered tasks reach over=0 by k<=8, AND (fresh seeds) rich is no worse than std"
+}

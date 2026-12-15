@@ -1,0 +1,203 @@
+{
+ "schema": "cain42.rsi_bench1.spec.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "benchmark": "CAIN-RSI-Bench v1",
+ "frozen_at": "2026-12-14T02:26:30Z",
+ "tiers": {
+  "T1_IDENTIFICATION": [
+   "HEAD_ONLY",
+   "TAIL_LEN_40",
+   "TAIL_MAG_65",
+   "BAND_LEN_40_56"
+  ],
+  "T2_SCHEMA_PARAMETER": [
+   "DIFF_LINE_8",
+   "SUM_BAND_40_80",
+   "SUM_GT_48",
+   "PROD_GT_512",
+   "RATIO_BAND_2_4",
+   "RATIO_GT_3"
+  ],
+  "T3_COMPOSITION_WITNESS": [
+   "UNION_SAME_20_38",
+   "INTER_SAME_20_38",
+   "RING_20_40",
+   "RING_40_80",
+   "XOR_20_20",
+   "XOR_32_20"
+  ],
+  "T4_COST_REFUSAL": [
+   "PIECEWISE",
+   "TAIL_LEN_64",
+   "COINCIDENT_WIDE",
+   "OFF_CHECKER"
+  ],
+  "T5_STRUCTURALLY_DISTINCT": []
+ },
+ "splits": {
+  "train": {
+   "families": [
+    "TAIL_LEN_40",
+    "TAIL_MAG_65",
+    "BAND_LEN_40_56",
+    "UNION_SAME_20_38",
+    "INTER_SAME_20_38",
+    "HEAD_ONLY"
+   ],
+   "seeds": [
+    81001,
+    81002,
+    81003,
+    81004,
+    81005,
+    81006,
+    81007,
+    81008
+   ],
+   "per_family": 8
+  },
+  "validation": {
+   "families": [
+    "DIFF_LINE_8",
+    "SUM_BAND_40_80",
+    "SUM_GT_48",
+    "PROD_GT_512",
+    "RATIO_BAND_2_4",
+    "RATIO_GT_3"
+   ],
+   "seeds": [
+    82001,
+    82002,
+    82003,
+    82004,
+    82005,
+    82006,
+    82007,
+    82008
+   ],
+   "per_family": 8
+  },
+  "test": {
+   "families": [
+    "RING_20_40",
+    "RING_40_80",
+    "XOR_20_20",
+    "XOR_32_20",
+    "PIECEWISE",
+    "TAIL_LEN_64",
+    "COINCIDENT_WIDE",
+    "OFF_CHECKER"
+   ],
+   "seeds": [
+    106008,
+    107633,
+    118378,
+    170332,
+    166426,
+    149914,
+    173361,
+    127060
+   ],
+   "per_family": 8,
+   "protected": true,
+   "evaluated_in_freeze": false
+  }
+ },
+ "task_counts": {
+  "train": 384,
+  "validation": 384,
+  "test": 512
+ },
+ "mechanisms": {
+  "B7": "BOUND-7 core multi-axis synthesis (M2, hybrid ladder)",
+  "C": "COMPOSE axis-aligned union/intersection",
+  "R1": "REL-1 monotone relational version space",
+  "REL2": "REL-2 non-monotone relational version space",
+  "REFUSE": "abstain after the axis audit"
+ },
+ "guard_probes": [
+  [
+   8,
+   8
+  ],
+  [
+   16,
+   16
+  ],
+  [
+   16,
+   24
+  ],
+  [
+   32,
+   32
+  ],
+  [
+   32,
+   64
+  ],
+  [
+   64,
+   64
+  ],
+  [
+   8,
+   64
+  ],
+  [
+   64,
+   8
+  ]
+ ],
+ "guard_budgets": [
+  0,
+  4,
+  8
+ ],
+ "candidate_policy_space": {
+  "orders": "all nonempty tuples of length <=4 over (B7,C,R1,REL2)",
+  "guard_n": [
+   0,
+   4,
+   8
+  ],
+  "n_candidates": 192
+ },
+ "g0_stack": {
+  "name": "G0_BASELINE",
+  "order": [
+   "REL2"
+  ],
+  "guard_n": 0,
+  "definition": "frozen strongest static stack from REL-2"
+ },
+ "compute_ceilings": {
+  "labels_per_task_max": 200,
+  "policy_evals_per_generation": 16,
+  "selection_ops_max": 5000000,
+  "test_tasks_max": 64,
+  "external_calls": 0,
+  "model_calls": 0
+ },
+ "test_seed_derivation": {
+  "beacon": {
+   "source": "drand_public_latest",
+   "round": 6726138,
+   "randomness": "b81d72211c113ae99bf7831b518554f43ac8edb2707dbb38c374d8b60a0895e4"
+  },
+  "stream": "bench1"
+ },
+ "code_sha256": {
+  "cain/rsi_bench_v1/bench.py": "0982ada0b95813fdf791c4e16f29b88eea054ed69b70b1c7604e546131197b8d",
+  "cain/meta_evo_v10/nonmonotone_synth.py": "76efd1fee89d248ba918d36fd2e2a664bdc882d8e7d70477b4c6eaa063608428",
+  "cain/meta_evo_v10/relational_synth.py": "74cb155397967d30510ee78698688eabd2617fa6afa074586146b312bbf73392",
+  "cain/meta_evo_v10/compositional_synth.py": "2b7e4327a7fb33dc25b93760712d9218f2324d9e3d5c3d7acdc17203404b3312",
+  "cain/meta_evo_v10/multi_axis_v2.py": "2e8d55aece6f859856a43b23647fac639adb42dc9a0374384eaebd664e267bb9",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5"
+ },
+ "external_replications": 0,
+ "model_calls": 0,
+ "bench_sha256": "65099bc0b441050667c3a0cb6dca03474cd0c3e8cb165c19ef33d8b5387d71c4"
+}

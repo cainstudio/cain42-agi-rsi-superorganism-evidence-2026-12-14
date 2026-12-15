@@ -1,0 +1,690 @@
+{
+  "arms": {
+    "ALL": {
+      "solve": 0.957,
+      "delta_vs_all": 0.0,
+      "ops": 11601,
+      "fp": 0
+    },
+    "el_adaptive_budget_allocator": {
+      "solve": 0.957,
+      "delta_vs_all": 0.0,
+      "ops": 11601,
+      "fp": 0
+    },
+    "el_cegis_residual_repair": {
+      "solve": 0.9551,
+      "delta_vs_all": -0.002,
+      "ops": 11599,
+      "fp": 0
+    },
+    "el_dual_register_grammar": {
+      "solve": 0.8945,
+      "delta_vs_all": -0.0625,
+      "ops": 12710,
+      "fp": 0
+    },
+    "el_fail_fast": {
+      "solve": 0.957,
+      "delta_vs_all": 0.0,
+      "ops": 16565,
+      "fp": 0
+    },
+    "el_fixpoint_graph_grammar": {
+      "solve": 0.957,
+      "delta_vs_all": 0.0,
+      "ops": 11601,
+      "fp": 0
+    },
+    "el_io_signature_prior": {
+      "solve": 0.9512,
+      "delta_vs_all": -0.0059,
+      "ops": 11272,
+      "fp": 0
+    },
+    "el_semantic_dedup": {
+      "solve": 0.9707,
+      "delta_vs_all": 0.0137,
+      "ops": 11682,
+      "fp": 0
+    },
+    "el_stage1_beam_abstraction": {
+      "solve": 0.5977,
+      "delta_vs_all": -0.3594,
+      "ops": 2527,
+      "fp": 0
+    },
+    "el_three_stage_pipeline_synth": {
+      "solve": 0.8535,
+      "delta_vs_all": -0.1035,
+      "ops": 11419,
+      "fp": 0
+    },
+    "el_two_stage_compositional_synth": {
+      "solve": 0.3906,
+      "delta_vs_all": -0.5664,
+      "ops": 2658,
+      "fp": 0
+    }
+  },
+  "wall": 2.5,
+  "raw": [
+    {
+      "arm": "ALL",
+      "seed": 8401,
+      "solve": 0.96875,
+      "ops": 11265,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8402,
+      "solve": 0.953125,
+      "ops": 11299,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8403,
+      "solve": 0.953125,
+      "ops": 12271,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8404,
+      "solve": 0.96875,
+      "ops": 11242,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8405,
+      "solve": 0.9375,
+      "ops": 11746,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8406,
+      "solve": 0.96875,
+      "ops": 11696,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8407,
+      "solve": 0.9375,
+      "ops": 12264,
+      "fp": 0
+    },
+    {
+      "arm": "ALL",
+      "seed": 8408,
+      "solve": 0.96875,
+      "ops": 11026,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8401,
+      "solve": 0.96875,
+      "ops": 11265,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8402,
+      "solve": 0.953125,
+      "ops": 11299,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8403,
+      "solve": 0.953125,
+      "ops": 12271,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8404,
+      "solve": 0.96875,
+      "ops": 11242,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8405,
+      "solve": 0.9375,
+      "ops": 11746,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8406,
+      "solve": 0.96875,
+      "ops": 11696,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8407,
+      "solve": 0.9375,
+      "ops": 12264,
+      "fp": 0
+    },
+    {
+      "arm": "el_adaptive_budget_allocator",
+      "seed": 8408,
+      "solve": 0.96875,
+      "ops": 11026,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8401,
+      "solve": 0.96875,
+      "ops": 11265,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8402,
+      "solve": 0.953125,
+      "ops": 11299,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8403,
+      "solve": 0.953125,
+      "ops": 12271,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8404,
+      "solve": 0.96875,
+      "ops": 11242,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8405,
+      "solve": 0.9375,
+      "ops": 11746,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8406,
+      "solve": 0.953125,
+      "ops": 11677,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8407,
+      "solve": 0.9375,
+      "ops": 12264,
+      "fp": 0
+    },
+    {
+      "arm": "el_cegis_residual_repair",
+      "seed": 8408,
+      "solve": 0.96875,
+      "ops": 11026,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8401,
+      "solve": 0.90625,
+      "ops": 12444,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8402,
+      "solve": 0.890625,
+      "ops": 12438,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8403,
+      "solve": 0.890625,
+      "ops": 13368,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8404,
+      "solve": 0.90625,
+      "ops": 12434,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8405,
+      "solve": 0.875,
+      "ops": 12811,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8406,
+      "solve": 0.90625,
+      "ops": 12894,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8407,
+      "solve": 0.875,
+      "ops": 13246,
+      "fp": 0
+    },
+    {
+      "arm": "el_dual_register_grammar",
+      "seed": 8408,
+      "solve": 0.90625,
+      "ops": 12044,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8401,
+      "solve": 0.96875,
+      "ops": 16150,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8402,
+      "solve": 0.953125,
+      "ops": 16189,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8403,
+      "solve": 0.953125,
+      "ops": 17361,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8404,
+      "solve": 0.96875,
+      "ops": 16152,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8405,
+      "solve": 0.9375,
+      "ops": 16911,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8406,
+      "solve": 0.96875,
+      "ops": 16556,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8407,
+      "solve": 0.9375,
+      "ops": 17134,
+      "fp": 0
+    },
+    {
+      "arm": "el_fail_fast",
+      "seed": 8408,
+      "solve": 0.96875,
+      "ops": 16066,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8401,
+      "solve": 0.96875,
+      "ops": 11265,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8402,
+      "solve": 0.953125,
+      "ops": 11299,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8403,
+      "solve": 0.953125,
+      "ops": 12271,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8404,
+      "solve": 0.96875,
+      "ops": 11242,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8405,
+      "solve": 0.9375,
+      "ops": 11746,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8406,
+      "solve": 0.96875,
+      "ops": 11696,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8407,
+      "solve": 0.9375,
+      "ops": 12264,
+      "fp": 0
+    },
+    {
+      "arm": "el_fixpoint_graph_grammar",
+      "seed": 8408,
+      "solve": 0.96875,
+      "ops": 11026,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8401,
+      "solve": 0.9375,
+      "ops": 11783,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8402,
+      "solve": 0.953125,
+      "ops": 11013,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8403,
+      "solve": 0.953125,
+      "ops": 12010,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8404,
+      "solve": 0.953125,
+      "ops": 11236,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8405,
+      "solve": 0.921875,
+      "ops": 11342,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8406,
+      "solve": 0.96875,
+      "ops": 10853,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8407,
+      "solve": 0.96875,
+      "ops": 11435,
+      "fp": 0
+    },
+    {
+      "arm": "el_io_signature_prior",
+      "seed": 8408,
+      "solve": 0.953125,
+      "ops": 10505,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8401,
+      "solve": 0.96875,
+      "ops": 11423,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8402,
+      "solve": 0.96875,
+      "ops": 11367,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8403,
+      "solve": 0.96875,
+      "ops": 12320,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8404,
+      "solve": 0.96875,
+      "ops": 11351,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8405,
+      "solve": 0.96875,
+      "ops": 11798,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8406,
+      "solve": 0.984375,
+      "ops": 11775,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8407,
+      "solve": 0.96875,
+      "ops": 12313,
+      "fp": 0
+    },
+    {
+      "arm": "el_semantic_dedup",
+      "seed": 8408,
+      "solve": 0.96875,
+      "ops": 11107,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8401,
+      "solve": 0.59375,
+      "ops": 2509,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8402,
+      "solve": 0.59375,
+      "ops": 2504,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8403,
+      "solve": 0.59375,
+      "ops": 2572,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8404,
+      "solve": 0.609375,
+      "ops": 2494,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8405,
+      "solve": 0.609375,
+      "ops": 2528,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8406,
+      "solve": 0.59375,
+      "ops": 2542,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8407,
+      "solve": 0.59375,
+      "ops": 2630,
+      "fp": 0
+    },
+    {
+      "arm": "el_stage1_beam_abstraction",
+      "seed": 8408,
+      "solve": 0.59375,
+      "ops": 2434,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8401,
+      "solve": 0.859375,
+      "ops": 11065,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8402,
+      "solve": 0.84375,
+      "ops": 11111,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8403,
+      "solve": 0.859375,
+      "ops": 12102,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8404,
+      "solve": 0.859375,
+      "ops": 11067,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8405,
+      "solve": 0.84375,
+      "ops": 11574,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8406,
+      "solve": 0.859375,
+      "ops": 11508,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8407,
+      "solve": 0.828125,
+      "ops": 12068,
+      "fp": 0
+    },
+    {
+      "arm": "el_three_stage_pipeline_synth",
+      "seed": 8408,
+      "solve": 0.875,
+      "ops": 10855,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8401,
+      "solve": 0.390625,
+      "ops": 2645,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8402,
+      "solve": 0.390625,
+      "ops": 2677,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8403,
+      "solve": 0.390625,
+      "ops": 2645,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8404,
+      "solve": 0.390625,
+      "ops": 2659,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8405,
+      "solve": 0.390625,
+      "ops": 2710,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8406,
+      "solve": 0.390625,
+      "ops": 2600,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8407,
+      "solve": 0.390625,
+      "ops": 2695,
+      "fp": 0
+    },
+    {
+      "arm": "el_two_stage_compositional_synth",
+      "seed": 8408,
+      "solve": 0.390625,
+      "ops": 2630,
+      "fp": 0
+    }
+  ],
+  "max_single_lever_drop": -0.5664
+}

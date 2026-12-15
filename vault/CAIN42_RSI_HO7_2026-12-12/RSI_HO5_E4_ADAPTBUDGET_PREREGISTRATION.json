@@ -1,0 +1,87 @@
+{
+  "schema": "cain42.rsi_ho5.e4_adaptbudget.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T07:31:55Z",
+  "study": "HO5-E4 repair via adaptive per-task budget",
+  "hypothesis": "L4_AB720 (frozen L4 architecture, meta budget 5200, task budget 720) beats the universal compute-matched nonrecursive control by >= 0.15 at ops ratio <= 1.00 with zero false positives (frozen E4 gate).",
+  "architecture": {
+    "name": "L4_M2_CURRICULUM_RACING",
+    "level": 4,
+    "mechanism": "difficulty_curriculum_racing",
+    "screen_mode": "entropy_strata",
+    "screen_k": 4,
+    "sequential_racing": true,
+    "max_arity": 2,
+    "agnostic_synergy": true,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": true,
+    "cand_cap": 10
+  },
+  "meta_budget": 5200,
+  "task_budget": 720,
+  "dev_grid": {
+    "850": {
+      "solve": 0.8438,
+      "ops_ratio": 1.0125
+    },
+    "780": {
+      "solve": 0.8613,
+      "ops_ratio": 0.9795
+    },
+    "720": {
+      "solve": 0.8574,
+      "ops_ratio": 0.9505
+    },
+    "650": {
+      "solve": 0.8691,
+      "ops_ratio": 0.943
+    }
+  },
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720989,
+    "randomness": "e5bab3ea5f88749d04f34668abc5df01a4820cd86bb1c5212967aa6928a9ddf4"
+  },
+  "seeds": [
+    3141311,
+    3126205,
+    3158353,
+    3100013,
+    3104634,
+    3183988,
+    3182933,
+    3148381,
+    3163356,
+    3163937,
+    3165641,
+    3118229,
+    3111886,
+    3146577,
+    3185756,
+    3169340,
+    3121028,
+    3173799,
+    3111716,
+    3156532,
+    3160713,
+    3175264,
+    3159270,
+    3120623,
+    3122719,
+    3154998,
+    3136761,
+    3128594,
+    3105684,
+    3169893,
+    3165978,
+    3189122
+  ],
+  "primary": {
+    "contrast": "L4_AB720 - COMPUTE_MATCHED",
+    "sesoi": 0.15,
+    "max_ops_ratio": 1.0,
+    "require_zero_fp": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.rsi_comp1.diag.v1",
+ "dev_domains": [
+  "algebraic",
+  "graph",
+  "sequential",
+  "dynamic"
+ ],
+ "dev_seeds": [
+  9101,
+  9102,
+  9103,
+  9104,
+  9105,
+  9106,
+  9107,
+  9108,
+  9109,
+  9110,
+  9111,
+  9112
+ ],
+ "lodo_bundle": [
+  "el_dual_register_grammar",
+  "el_fail_fast",
+  "el_fixpoint_graph_grammar",
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth"
+ ],
+ "lodo_mean": 0.7646,
+ "marginal_gain_of_adding_to_lodo": {
+  "el_adaptive_budget_allocator": -0.0292,
+  "el_cegis_residual_repair": 0.0,
+  "el_io_signature_prior": 0.0,
+  "el_semantic_dedup": 0.0,
+  "el_three_stage_pipeline_synth": 0.0
+ },
+ "note": "non-sealed diagnostic; all dropped levers are at or below the +0.02 forward threshold"
+}

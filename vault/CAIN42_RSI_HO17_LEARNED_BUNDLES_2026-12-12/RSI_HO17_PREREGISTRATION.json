@@ -1,0 +1,54 @@
+{
+ "schema": "cain42.rsi_ho17.learned_bundles.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-17-LEARNED-BUNDLES",
+ "frozen_at": "2026-12-12T08:09:04Z",
+ "question": "Can a prior-free combinatorial pair search replace the hand-authored lever bundle?",
+ "seeds": [
+  11081350,
+  11050893,
+  11002307,
+  11039800,
+  11055555,
+  11072509,
+  11016029,
+  11000943,
+  11077614,
+  11079074,
+  11063046,
+  11016900,
+  11006889,
+  11019599,
+  11033564,
+  11073793
+ ],
+ "arms": [
+  "A_HAND",
+  "L_PAIRSEARCH",
+  "L_RANDOMPAIR",
+  "D_NONE"
+ ],
+ "screening": {
+  "n_probes": 12,
+  "budget_ops": 850,
+  "pairs_screened": 45,
+  "bundles_proposed": 3
+ },
+ "hypotheses": {
+  "P1": "held(L_PAIRSEARCH) >= 0.70*held(A_HAND)",
+  "P2": "held(L_PAIRSEARCH)-held(L_RANDOMPAIR) >= +0.15"
+ },
+ "decision": "LEARNED_BUNDLES_REPLACE_PRIOR iff P1 and P2.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721064,
+  "randomness": "aa8dfc680708cc4f77ef6182dce922803a36e307ca8eff7e4ecf0847b00690f5"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho17_learned_bundles.py": "788f1044178f1429a346c91faa97f1ae0a4ee39b57bbabf1ea2c912e31a2a2da",
+  "cain/meta_evo_v9/compositional_family.py": "1c49fa89e6a2d70307dccaac9d026225ce5473e6e5eff5018d6e47b8541356f5",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5"
+ }
+}

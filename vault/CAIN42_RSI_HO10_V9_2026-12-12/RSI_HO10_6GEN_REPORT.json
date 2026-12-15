@@ -1,0 +1,127 @@
+{
+  "schema": "cain42.rsi_ho10_6gen_report.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "completed_utc": "2026-12-12T15:18:08Z",
+  "elapsed_sec": 133.2,
+  "verdict": "RSI_HO10_6GEN_SUPPORTED_2_OF_2",
+  "endpoints_passed": "2/2",
+  "total_runs": 64,
+  "preregistration_sha256": "1e5e7822b2aef3c5733ec323dabf30b8aa79c0c13ceaa38e1261a68cffc19710",
+  "sectigo_tsr": {
+    "verified": true,
+    "tsa": "https://timestamp.sectigo.com",
+    "tsr_file": "RSI_HO10_6GEN_PREREGISTRATION.tsr"
+  },
+  "arm_summary": {
+    "V9_AUTONOMOUS_6GEN": {
+      "gen_solve_curve": [
+        0.0,
+        0.049479,
+        0.104167,
+        0.182292,
+        0.25,
+        0.315104
+      ],
+      "gen_net_curve": [
+        -0.089714,
+        -0.107943,
+        -0.07526,
+        0.014713,
+        0.065495,
+        0.15599
+      ],
+      "gen1_solve": 0.0,
+      "gen6_solve": 0.315104,
+      "gen6_net": 0.15599,
+      "mean_total_ops": 2610439.6
+    },
+    "V9_A_NO_SYNERGY_6GEN": {
+      "gen_solve_curve": [
+        0.002604,
+        0.015625,
+        0.013021,
+        0.044271,
+        0.054688,
+        0.078125
+      ],
+      "gen_net_curve": [
+        -0.083724,
+        -0.089323,
+        -0.081771,
+        -0.02513,
+        -0.040104,
+        -0.028516
+      ],
+      "gen1_solve": 0.002604,
+      "gen6_solve": 0.078125,
+      "gen6_net": -0.028516,
+      "mean_total_ops": 1188600.2
+    },
+    "HUMAN_POLY_OLS_6GEN": {
+      "gen_solve_curve": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gen_net_curve": [
+        -0.082943,
+        -0.082943,
+        -0.082943,
+        -0.082943,
+        -0.082943,
+        -0.082943
+      ],
+      "gen1_solve": 0.0,
+      "gen6_solve": 0.0,
+      "gen6_net": -0.082943,
+      "mean_total_ops": 354527.6
+    },
+    "CM_NONREC_6GEN": {
+      "gen_solve_curve": [
+        0.140625,
+        0.158854,
+        0.153646,
+        0.111979,
+        0.106771,
+        0.130208
+      ],
+      "gen_net_curve": [
+        -0.32487,
+        -0.404818,
+        -0.347396,
+        -0.477083,
+        -0.438281,
+        -0.465625
+      ],
+      "gen1_solve": 0.140625,
+      "gen6_solve": 0.130208,
+      "gen6_net": -0.465625,
+      "mean_total_ops": 3503555.4
+    }
+  },
+  "primary_endpoints": {
+    "G1_V9_GEN6_MINUS_GEN1_SOLVE": {
+      "diff": 0.315104,
+      "ci95": [
+        0.186952,
+        0.443256
+      ],
+      "p_holm": 8e-08,
+      "passed": true
+    },
+    "G2_V9_vs_CM_6GEN_NET_AND_OPS": {
+      "diff": 0.621614,
+      "ci95": [
+        0.435425,
+        0.807804
+      ],
+      "p_holm": 0.0,
+      "ops_ratio": 0.7451,
+      "passed": true
+    }
+  }
+}

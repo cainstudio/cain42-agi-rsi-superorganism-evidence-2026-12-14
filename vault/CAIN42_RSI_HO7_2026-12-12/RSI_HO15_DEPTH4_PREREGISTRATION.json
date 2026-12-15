@@ -1,0 +1,63 @@
+{
+  "schema": "cain42.rsi_ho15.depth4.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T09:13:13Z",
+  "hypothesis": "Depth-4 chains beat 400 more ops of engine search at equal budget.",
+  "arms": {
+    "A_ENGINE1000": 1000,
+    "B_ENGINE600_D4": [
+      600,
+      400
+    ]
+  },
+  "modal_map": {
+    "el_fail_fast": false,
+    "el_semantic_dedup": false,
+    "el_io_signature_prior": false,
+    "el_stage1_beam_abstraction": true,
+    "el_two_stage_compositional_synth": true,
+    "el_cegis_residual_repair": false,
+    "el_dual_register_grammar": true,
+    "el_fixpoint_graph_grammar": false,
+    "el_three_stage_pipeline_synth": true,
+    "el_adaptive_budget_allocator": false
+  },
+  "n_seeds": 24,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721192,
+    "randomness": "2011008cad9f8498a2c55f590dbf0247b99fd032b2173a73267d91688bcd333b"
+  },
+  "seeds": [
+    4559774,
+    4507228,
+    4501880,
+    4523134,
+    4568776,
+    4560090,
+    4571387,
+    4513627,
+    4563526,
+    4501618,
+    4574599,
+    4544383,
+    4525028,
+    4537369,
+    4537160,
+    4509670,
+    4558710,
+    4524880,
+    4532828,
+    4547039,
+    4537948,
+    4544647,
+    4525748,
+    4533069
+  ],
+  "primary": {
+    "contrast": "B - A",
+    "sesoi": 0.02,
+    "max_ops_ratio": 1.05,
+    "require_zero_fp": true
+  }
+}

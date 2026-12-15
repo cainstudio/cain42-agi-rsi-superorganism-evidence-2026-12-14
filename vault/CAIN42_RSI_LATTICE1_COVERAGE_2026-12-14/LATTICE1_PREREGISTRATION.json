@@ -1,0 +1,351 @@
+{
+ "schema": "cain42.rsi_lattice1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LATTICE-1-DECLARATION-COVERAGE",
+ "frozen_at": "2026-12-14T00:49:42Z",
+ "question": "Which undeclared bands are silently false-committed because no declared cover/audit probe lies in them, and does declaring two probes close the gap? Does the f=0 coincident boundary move with the declaration?",
+ "prior_generation": "BOUND-6 closes specific magnitude-ladder gaps; AUDIT-4/TIER-2 vary order only. Declaration coverage is untested.",
+ "mechanism": "Standard order (cover + ladder) vs DENSE (extra probes 110,150). COINCIDENT_EXT is defined over the extended observable set.",
+ "bands": [
+  [
+   "MAG20_38",
+   [
+    "mag",
+    20,
+    38
+   ]
+  ],
+  [
+   "MAG60_72",
+   [
+    "mag",
+    60,
+    72
+   ]
+  ],
+  [
+   "MAG100_120",
+   [
+    "mag",
+    100,
+    120
+   ]
+  ],
+  [
+   "MAG140_160",
+   [
+    "mag",
+    140,
+    160
+   ]
+  ],
+  [
+   "LEN20_38",
+   [
+    "len",
+    20,
+    38
+   ]
+  ]
+ ],
+ "dev_calibration": {
+  "n": 448,
+  "bands": {
+   "MAG20_38": {
+    "n": 64,
+    "DECL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 16.0
+    },
+    "DENSE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 18.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 64,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG60_72": {
+    "n": 64,
+    "DECL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 20.0
+    },
+    "DENSE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 22.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 64,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG100_120": {
+    "n": 64,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 1.0,
+     "detect": 1.0,
+     "labels": 2.0
+    },
+    "DENSE": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 1.0,
+     "detect": 1.0,
+     "labels": 2.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 64,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG140_160": {
+    "n": 64,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 64,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 21.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 64,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN20_38": {
+    "n": 64,
+    "DECL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 20.0
+    },
+    "DENSE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 22.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.04573,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 64,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   }
+  },
+  "coin": {
+   "n": 64,
+   "DECL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0
+   },
+   "DENSE": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 27.0
+   }
+  },
+  "head": {
+   "n": 64,
+   "DECL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0
+   },
+   "DENSE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 27.0
+   },
+   "NORMAL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 0.0
+   }
+  }
+ },
+ "test_seeds": [
+  114689,
+  88081,
+  103844,
+  87531,
+  109465,
+  117270,
+  133259,
+  88921,
+  103751,
+  126723,
+  130238,
+  106649
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725945,
+  "randomness": "cc031c6d84e368b6bc92cfdfd319013ca5eb2c108eef60005bc565b75d755b59"
+ },
+ "sample": {
+  "band_tasks": 960,
+  "coin_tasks": 192,
+  "head_tasks": 192
+ },
+ "arms": [
+  "DECL",
+  "DENSE",
+  "ORACLE",
+  "NORMAL"
+ ],
+ "hypotheses": {
+  "H1": "DECL on MAG140_160: solve <= 0.05, false >= 0.90 (silent gap)",
+  "H2": "DENSE on MAG140_160: solve >= 0.90, false <= 0.05",
+  "H3": "MAG100_120 is cover-detectable: DECL/DENSE detect >= 0.95, solve <= 0.05, false <= 0.05 (detection is not solve)",
+  "H4": "aligned bands MAG20_38/MAG60_72/LEN20_38: DECL and DENSE solve >= 0.90; DENSE labels <= DECL + 3",
+  "H5": "COIN_DECL false >= 0.95; COIN_EXT DENSE false >= 0.95 (boundary moves with the declaration)",
+  "H6": "HEAD_ONLY DECL/DENSE solve >= 0.95, false <= 0.01",
+  "H7": "ORACLE >= 0.95 on every band"
+ },
+ "decision_rule": "LATTICE_EXTENSION_SUPPORTED iff H1,H2,H4,H5,H6,H7.",
+ "statistics": "Clopper-Pearson bounds; 12 fresh seeds x 16 tasks/family.",
+ "compute_limits": {
+  "max_wall_seconds": 1200,
+  "max_tasks": 1500,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; only the declared probe set changes."
+}

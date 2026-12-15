@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rsi_ho31.calibration_curve.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-31-CALIBRATION-CURVE",
+ "frozen_at": "2026-12-12T20:39:52Z",
+ "question": "How does the in-loop reported-vs-true gap depend on search budget, and is the calibrated evaluator gap-free at every budget?",
+ "seeds": [
+  26041267,
+  26025246,
+  26017712,
+  26076441,
+  26004533,
+  26082424,
+  26003984,
+  26045745
+ ],
+ "tasks": 48,
+ "budgets": [
+  800,
+  3200,
+  12800,
+  51200
+ ],
+ "arms": [
+  "OLD",
+  "UNION_BATTERY"
+ ],
+ "ground_truth": "agreement with the generator's function on 140 fresh labelled probes",
+ "hypotheses": {
+  "V1": "Spearman(budget, gap_OLD) <= -0.8",
+  "V2": "|gap_UNION| <= 1pp at every budget",
+  "V3": "gap_OLD(800) - gap_OLD(51200) >= 0.10"
+ },
+ "decision": "CALIBRATION_CURVE_SUPPORTED iff V1 and V2 and V3.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6722565,
+  "randomness": "ced173fd877c29c25967f52db42ce61499ff65295723e8e5c641369229357f75"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho31_calibration_curve.py": "79b48b5f15aba5de01049721efedb6420349ed9b2195bc25d36d58d2ffef7433",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

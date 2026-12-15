@@ -1,0 +1,138 @@
+{
+ "schema": "cain42.rsi_prim33.evidence_ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-33-ADAPTIVE-WINDOW-CHANGE-DETECTION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "parent_commit": "a64284c6d",
+ "prereg_payload_sha256": "554217b163fc11745addcd720290c30d0794b21b605cf3c57629b268a0cc86f5",
+ "prereg_file_sha256": "59d188a89fe79aac1f5d4dd3a1078ce8747cb3eb0dadbf7f43898be03321bbe4",
+ "rfc3161": {
+  "verified": true,
+  "tsa": "https://timestamp.sectigo.com"
+ },
+ "external_replications": 0,
+ "verdict": "ADAPTIVE_WINDOW_CHANGE_DETECTION_SUPPORTED",
+ "claims": [
+  {
+   "claim_id": "PRIM33-H1",
+   "claim": "Adaptive window preserves S1/S2 solve and cuts false alarms.",
+   "raw_evidence": [
+    "PRIM33_RESULTS.json#aggregates.hold",
+    "PRIM33_RESULTS.json#paired"
+   ],
+   "statistics": {
+    "AW_solve": 0.864,
+    "S2_solve": 0.847,
+    "AW_fa": 0.234,
+    "S2_fa": 0.433,
+    "wins": 15,
+    "losses": 1,
+    "ties": 8,
+    "p": 0.000519
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM33-H2",
+   "claim": "Independent S3 solve and reliability are preserved.",
+   "raw_evidence": [
+    "PRIM33_RESULTS.json#aggregates.indep"
+   ],
+   "statistics": {
+    "AW_solve": 0.884,
+    "S2_solve": 0.878,
+    "AW_fa": 0.415,
+    "S2_fa": 0.58
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM33-H3",
+   "claim": "New S5 order solve and reliability are preserved.",
+   "raw_evidence": [
+    "PRIM33_RESULTS.json#aggregates.s5"
+   ],
+   "statistics": {
+    "AW_solve": 0.847,
+    "S2_solve": 0.831,
+    "AW_fa": 0.388,
+    "S2_fa": 0.518,
+    "wins": 5,
+    "losses": 0,
+    "ties": 1
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM33-H4",
+   "claim": "Adaptive window recovers the capability global-128 lost on S5.",
+   "raw_evidence": [
+    "PRIM33_RESULTS.json#aggregates.s5"
+   ],
+   "statistics": {
+    "AW_solve": 0.847,
+    "global128_solve": 0.838,
+    "AW_fa": 0.388,
+    "global128_fa": 0.496,
+    "STATEFUL_AW": 1.0,
+    "ADD_AW": 0.97
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM33-H5",
+   "claim": "Known failure probes remain fixed.",
+   "raw_evidence": [
+    "PRIM33_RESULTS.json#fp_probe"
+   ],
+   "statistics": {
+    "false_positives": 0,
+    "tasks": 2,
+    "strategy": "BRQ"
+   },
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM33-ABLATION",
+   "claim": "A pure short window during recovery forgets STATEFUL; the two-timescale blend preserves it.",
+   "raw_evidence": [
+    "PRIM33_REPORT.md#3.3"
+   ],
+   "statistics": {
+    "pure_short_stateful": 0.14,
+    "two_timescale_stateful": 1.0
+   },
+   "classification": "DEVELOPMENT_ABLATION"
+  },
+  {
+   "claim_id": "PRIM33-EXTERNAL",
+   "claim": "Unaffiliated external replication.",
+   "raw_evidence": [
+    "PUBLIC_DISCLOSURE.md",
+    "verify_prim33_offline.py"
+   ],
+   "statistics": {
+    "external_replications": 0
+   },
+   "classification": "BLOCKED"
+  },
+  {
+   "claim_id": "PRIM33-SOUNDNESS-COST",
+   "claim": "The adaptive controller increases hidden-wrong accepts on hold streams.",
+   "raw_evidence": [
+    "PRIM33_RESULTS.json#aggregates.hold",
+    "PRIM33_RESULTS.json#aggregates.indep"
+   ],
+   "statistics": {
+    "AW_hold_fp_per_stream": 0.375,
+    "S2_hold_fp_per_stream": 0.208,
+    "global128_hold_fp_per_stream": 0.083,
+    "AW_S3_fp_per_stream": 0.167,
+    "approx_total_AW_fp": 10,
+    "approx_total_S2_fp": 5,
+    "approx_total_global128_fp": 2
+   },
+   "classification": "FAIL_POSTHOC"
+  }
+ ]
+}

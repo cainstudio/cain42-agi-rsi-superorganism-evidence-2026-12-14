@@ -1,0 +1,196 @@
+{
+ "schema": "cain42.rsi_inv2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-INV-2-REPRESENTATION-RECURSION",
+ "frozen_at": "2026-12-13T19:45:40Z",
+ "question": "Can invented representations be validated, retained and promoted recursively, and does the resulting pool transfer to an unseen composition operator and to unseen pairings under distribution shift?",
+ "mechanism": "round-1: products of two declared candidates that exactly fit depth-2 dev families and validate on dev hidden; round-2: products of two round-1/declared terms that fit depth-3 dev families; dedupe by factor multiset; test-time pair search over the retained pool.",
+ "declared_basis": {
+  "count": 57,
+  "construction": "6 singles, 6 squares, 15 products, 30 ratios (basis_invention.CANDS)"
+ },
+ "selections": {
+  "round1": [
+   {
+    "name": "len*len*range*range",
+    "concept": [
+     "len",
+     "len",
+     "range",
+     "range"
+    ]
+   },
+   {
+    "name": "len*len*sum*sum",
+    "concept": [
+     "len",
+     "len",
+     "sum",
+     "sum"
+    ]
+   },
+   {
+    "name": "min*min*sum_sq*sum_sq",
+    "concept": [
+     "min",
+     "min",
+     "sum_sq",
+     "sum_sq"
+    ]
+   }
+  ],
+  "round2": [
+   {
+    "name": "len*len*range*range*len*len*sum*sum",
+    "concept": [
+     "len",
+     "len",
+     "len",
+     "len",
+     "range",
+     "range",
+     "sum",
+     "sum"
+    ]
+   },
+   {
+    "name": "len*len*sum*sum*min*min*sum_sq*sum_sq",
+    "concept": [
+     "len",
+     "len",
+     "min",
+     "min",
+     "sum",
+     "sum",
+     "sum_sq",
+     "sum_sq"
+    ]
+   }
+  ],
+  "random2": [
+   {
+    "name": "range*range*sum//len",
+    "concept": [
+     "range",
+     "range",
+     "sum//len"
+    ]
+   },
+   {
+    "name": "range*range*max//len",
+    "concept": [
+     "max//len",
+     "range",
+     "range"
+    ]
+   }
+  ],
+  "round1_ops": 1732,
+  "round2_ops": 7520,
+  "flat_pool_concepts": 1478
+ },
+ "seeds": {
+  "dev1": [
+   279160,
+   216777,
+   247519,
+   277884
+  ],
+  "dev2": [
+   288957,
+   230879
+  ],
+  "pilot": [
+   259647,
+   255587,
+   326875,
+   319321
+  ],
+  "confirmatory": [
+   343095,
+   280170,
+   346509,
+   335821,
+   303789,
+   278918,
+   322012,
+   337834,
+   267165,
+   292510,
+   308874,
+   345329,
+   276734,
+   276889,
+   265677,
+   274280
+  ],
+  "replication": [
+   337985,
+   315034,
+   326792,
+   347718,
+   356252,
+   323963,
+   323450,
+   340750,
+   366780,
+   293594,
+   307049,
+   320476,
+   319117,
+   317951,
+   361270,
+   303726
+  ]
+ },
+ "families": {
+  "H8": "F1*F3 (unseen pairing, weight 8)",
+  "H12": "F1*F2*F3 (depth 3, weight 12)",
+  "H8s/H12s": "same with lists 20-40 and values -100..100",
+  "L1": "F1+F2 (additive operator)",
+  "L2": "2*F1-F3 (additive with coefficients)",
+  "N8": "(len*range*sum*max)^2 (factor-share boundary)",
+  "CTRL": "parity_count, alt_product"
+ },
+ "arms": [
+  "BASE57",
+  "QUAD57",
+  "FLAT2",
+  "ITER1",
+  "ITER2",
+  "TRIPLE1",
+  "FLAT_CM",
+  "RAND2",
+  "LIN_BASE",
+  "LIN_ITER1"
+ ],
+ "sample_plan": "confirmatory 16 seeds and replication 16 seeds for BASE57/ITER1/ITER2/LIN_*; 6 seeds for the expensive arms FLAT2/QUAD57/TRIPLE1/FLAT_CM/RAND2 on H8/H12/H12s/N8 and controls.",
+ "hypotheses": {
+  "P1": "H8: ITER1>=0.90 and BASE57<=0.10",
+  "P2": "H12: ITER2>=0.90 and ITER1<=0.10 and FLAT2<=0.10 and QUAD57<=0.10",
+  "P3": "H12: ITER2 mean ops <=0.20*TRIPLE1 mean ops at equal solve (both>=0.90)",
+  "P4": "H8: ITER1 mean ops <=0.10*FLAT2 mean ops at equal solve; FLAT_CM solve<=0.10",
+  "P5": "L1/L2: LIN_ITER1>=0.90 and LIN_BASE<=0.10",
+  "P6": "N8: ITER2<=0.10 and FLAT2>=0.90 (predicted boundary)",
+  "P7": "H8s/H12s: ITER1/ITER2>=0.90 under shift",
+  "P8": "CTRL: 0 solves in every arm",
+  "P9": "accepted-but-hidden-wrong rate <=0.02",
+  "P10": "P1,P2,P5,P7 hold on the replication batch"
+ },
+ "decision": "SELECTIVE_REPRESENTATION_RECURSION_SUPPORTED iff P1,P2,P5,P7,P8,P9,P10; PARTIAL iff P1,P2,P5; else NOT_SUPPORTED. P3,P4,P6 are mechanism/efficiency analyses.",
+ "statistics": "Clopper-Pearson one-sided bounds for solve rates; Fisher exact tests for the main contrasts; Holm correction across P1,P2,P5,P7.",
+ "compute_cap": 400000000,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725336,
+  "randomness": "e6c1f58276968105392c4cb3303bd4f77a25797e64be2b92d9dd576ae9368040"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inv2_representation_recursion.py": "80ca1d202f4312761312fe5a9f5248fc2683be86164db53343f3267123682b0c",
+  "cain/meta_evo_v10/basis_invention.py": "65da38036f1b14eff43121b709d6809218e89cc81b3bd64982030d5257fba4cd",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ },
+ "external_replications": 0,
+ "status_claim": "No AGI/RSI/Level-E promotion is claimed by this study."
+}

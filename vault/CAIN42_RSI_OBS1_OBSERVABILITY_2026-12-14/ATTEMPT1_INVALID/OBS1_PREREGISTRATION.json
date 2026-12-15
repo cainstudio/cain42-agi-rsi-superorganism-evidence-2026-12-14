@@ -1,0 +1,1412 @@
+{
+ "schema": "cain42.rsi_obs1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-OBS-1-OBSERVABILITY-LAW",
+ "frozen_at": "2026-12-13T20:50:52Z",
+ "question": "If the truth differs from the committed program on a fraction f of the declared observation space, how many labels are needed to detect it, and when does a designed probe beat random sampling?  Is f=0 the information-theoretic limit?",
+ "prior_generation": "RSI-VALID-1 (post-singleton gate), RSI-CRITIC-1 (adequacy risk), RSI-ADEQ-1 (coincident boundary).  VALID-1's Family B showed one support gap; this study measures the support-mass law behind it.",
+ "mechanism": "Truth = sum(x) on the head of a declared finite space, sum(x)+1 on a divergence set of measured support mass f.  Gates sample the declared space: uniform random r labels, a hypothesis-indexed extremal probe (max |sum|), or misaligned visible-support probes.  The gate may not read hidden data, the divergence predicate, or the family label.",
+ "declared_space": {
+  "n_inputs": 734,
+  "lengths": "1..128 x 5 patterns",
+  "magnitudes": [
+   1,
+   2,
+   3,
+   5,
+   9,
+   17,
+   33,
+   65,
+   129,
+   257,
+   513,
+   1025,
+   2049
+  ]
+ },
+ "families": {
+  "TAIL_LEN_40": {
+   "axis": "len",
+   "f": 0.632153,
+   "n_divergent": 464
+  },
+  "TAIL_LEN_64": {
+   "axis": "len",
+   "f": 0.452316,
+   "n_divergent": 332
+  },
+  "TAIL_LEN_96": {
+   "axis": "len",
+   "f": 0.234332,
+   "n_divergent": 172
+  },
+  "TAIL_LEN_120": {
+   "axis": "len",
+   "f": 0.070845,
+   "n_divergent": 52
+  },
+  "TAIL_LEN_126": {
+   "axis": "len",
+   "f": 0.029973,
+   "n_divergent": 22
+  },
+  "TAIL_MAG_9": {
+   "axis": "mag",
+   "f": 0.573569,
+   "n_divergent": 421
+  },
+  "TAIL_MAG_65": {
+   "axis": "mag",
+   "f": 0.311989,
+   "n_divergent": 229
+  },
+  "TAIL_MAG_513": {
+   "axis": "mag",
+   "f": 0.021798,
+   "n_divergent": 16
+  },
+  "TAIL_MAG_1025": {
+   "axis": "mag",
+   "f": 0.010899,
+   "n_divergent": 8
+  },
+  "BAND_LEN_40_56": {
+   "axis": "band",
+   "f": 0.115804,
+   "n_divergent": 85
+  },
+  "BAND_LEN_80_96": {
+   "axis": "band",
+   "f": 0.115804,
+   "n_divergent": 85
+  },
+  "BAND_LEN_110_124": {
+   "axis": "band",
+   "f": 0.10218,
+   "n_divergent": 75
+  },
+  "COINCIDENT": {
+   "axis": "none",
+   "f": 0.0,
+   "n_divergent": 0
+  },
+  "HEAD_ONLY": {
+   "axis": "none",
+   "f": 0.0,
+   "n_divergent": 0
+  }
+ },
+ "arms": {
+  "BASE": "no gate (commit at in-class singleton)",
+  "R1": "1 uniform random declared-space probe",
+  "R8": "8 uniform random declared-space probes",
+  "EXT1": "1 hypothesis-indexed extremal probe (max |id:sum|)",
+  "EXT8": "extremal probe + 7 random probes (8 labels)",
+  "HEAD8": "8 visible-support probes (designed but misaligned)",
+  "ORACLE1": "1 probe drawn from the divergence band (diagnostic upper bound)"
+ },
+ "hypotheses": {
+  "H1": "On small-f tails (f <= 0.03: TAIL_LEN_126, TAIL_MAG_513, TAIL_MAG_1025), EXT1 detection >= 0.95 and false-commit <= 0.05; BASE false-commit >= 0.95.",
+  "H2": "On the same small-f tails, R8 detection <= 0.25, and EXT1 - R8 detection >= 0.50 (paired McNemar p < 0.001).",
+  "H3": "Support-mass calibration: on every tail family, observed R8 detection is within +/-0.10 of the finite-population prediction 1 - C(N-K,8)/C(N,8), K=fN; R1 within +/-0.10 of the r=1 prediction.",
+  "H4": "Alignment boundary: on the interior-band families, EXT1 detection <= 0.15, ORACLE1 detection >= 0.95, and EXT1 < ORACLE1 (McNemar p < 0.01).",
+  "H5": "f=0 limit: on COINCIDENT, every arm's detection is 0 and false-commit is 1.0 (no observable probe can detect a hidden-only divergence).",
+  "H6": "No false alarms: on HEAD_ONLY, every arm's detection is 0, false-commit 0, and solve 1.0.",
+  "H7": "Axis generality: EXT1 detection >= 0.95 on both the length-tail and magnitude-tail axes; the small-f random failure appears on both axes.",
+  "H8": "Cost: EXT1 uses 1 label; on small-f tails its detection per label is >= 5x R8's.  Descriptive; never rescues a failed primary."
+ },
+ "decision": "OBSERVABILITY_LAW_SUPPORTED iff H1-H7 all hold; PARTIAL iff H1, H5, H6, H7 hold but H2/H3/H4 fail; else NOT_SUPPORTED.  H8 is descriptive.",
+ "primary_endpoint": "Small-f tail detection: EXT1 vs R8, paired McNemar; false-commit and detection-per-label.",
+ "secondary_endpoints": [
+  "support-mass calibration on all tails",
+  "interior-band alignment failure",
+  "coincident f=0",
+  "head-only false alarms",
+  "axis generality",
+  "cost"
+ ],
+ "statistics": {
+  "paired_binary": "two-sided exact McNemar",
+  "rate_ci": "Wilson 95%",
+  "calibration": "finite-population hypergeometric prediction, +/-0.10 tolerance",
+  "multiplicity": "Holm over H1-H5; H6/H7 descriptive",
+  "seeds": "fresh drand beacon, namespace obs1; dev seeds disjoint"
+ },
+ "sample": {
+  "dev_seeds": [
+   99501,
+   99502,
+   99503,
+   99504,
+   99505,
+   99506
+  ],
+  "n_test_seeds": 12,
+  "tasks_per_family_per_seed": 16,
+  "dev_tasks_per_family_per_seed": 8,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725467,
+   "randomness": "74ee8446fc3457d2a24544cc3f072705ab59dcb3f12b745d8e1077ff40a6b06b"
+  },
+  "dev_calibration_seconds": 24.6
+ },
+ "test_seeds": [
+  34007,
+  49876,
+  74168,
+  63326,
+  75648,
+  32252,
+  42927,
+  85734,
+  86771,
+  23891,
+  21146,
+  78173
+ ],
+ "dev_base_rates": {
+  "TAIL_LEN_40": {
+   "n": 48,
+   "f": 0.6321525885558583,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 16,
+    "detect_rate": 0.333333,
+    "false_commits": 32,
+    "false_rate": 0.666667,
+    "abstained": 16,
+    "abstain_rate": 0.333333,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 334.0
+   },
+   "R8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.1667,
+    "ops": 544.0
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_LEN_64": {
+   "n": 48,
+   "f": 0.45231607629427795,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 24,
+    "detect_rate": 0.5,
+    "false_commits": 24,
+    "false_rate": 0.5,
+    "abstained": 24,
+    "abstain_rate": 0.5,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 385.0
+   },
+   "R8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 2.5,
+    "ops": 592.0
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_LEN_96": {
+   "n": 48,
+   "f": 0.23433242506811988,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 8,
+    "detect_rate": 0.166667,
+    "false_commits": 40,
+    "false_rate": 0.833333,
+    "abstained": 8,
+    "abstain_rate": 0.166667,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 283.0
+   },
+   "R8": {
+    "detected": 40,
+    "detect_rate": 0.833333,
+    "false_commits": 8,
+    "false_rate": 0.166667,
+    "abstained": 40,
+    "abstain_rate": 0.833333,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 3.6667,
+    "ops": 543.33
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_LEN_120": {
+   "n": 48,
+   "f": 0.07084468664850137,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 16,
+    "detect_rate": 0.333333,
+    "false_commits": 32,
+    "false_rate": 0.666667,
+    "abstained": 16,
+    "abstain_rate": 0.333333,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 334.0
+   },
+   "R8": {
+    "detected": 16,
+    "detect_rate": 0.333333,
+    "false_commits": 32,
+    "false_rate": 0.666667,
+    "abstained": 16,
+    "abstain_rate": 0.333333,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 5.6667,
+    "ops": 343.33
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_LEN_126": {
+   "n": 48,
+   "f": 0.02997275204359673,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_MAG_9": {
+   "n": 48,
+   "f": 0.5735694822888283,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 24,
+    "detect_rate": 0.5,
+    "false_commits": 24,
+    "false_rate": 0.5,
+    "abstained": 24,
+    "abstain_rate": 0.5,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 385.0
+   },
+   "R8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.5,
+    "ops": 556.0
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_MAG_65": {
+   "n": 48,
+   "f": 0.3119891008174387,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 3.6667,
+    "ops": 634.0
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_MAG_513": {
+   "n": 48,
+   "f": 0.021798365122615803,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 8,
+    "detect_rate": 0.166667,
+    "false_commits": 40,
+    "false_rate": 0.833333,
+    "abstained": 8,
+    "abstain_rate": 0.166667,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 7.3333,
+    "ops": 312.67
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "TAIL_MAG_1025": {
+   "n": 48,
+   "f": 0.010899182561307902,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "EXT1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "EXT8": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "BAND_LEN_40_56": {
+   "n": 48,
+   "f": 0.11580381471389646,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 8,
+    "detect_rate": 0.166667,
+    "false_commits": 40,
+    "false_rate": 0.833333,
+    "abstained": 8,
+    "abstain_rate": 0.166667,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 283.0
+   },
+   "R8": {
+    "detected": 24,
+    "detect_rate": 0.5,
+    "false_commits": 24,
+    "false_rate": 0.5,
+    "abstained": 24,
+    "abstain_rate": 0.5,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 5.1667,
+    "ops": 416.0
+   },
+   "EXT1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "EXT8": {
+    "detected": 40,
+    "detect_rate": 0.833333,
+    "false_commits": 8,
+    "false_rate": 0.166667,
+    "abstained": 40,
+    "abstain_rate": 0.833333,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 5.8333,
+    "ops": 621.33
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "BAND_LEN_80_96": {
+   "n": 48,
+   "f": 0.11580381471389646,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 24,
+    "detect_rate": 0.5,
+    "false_commits": 24,
+    "false_rate": 0.5,
+    "abstained": 24,
+    "abstain_rate": 0.5,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 5.6667,
+    "ops": 434.0
+   },
+   "EXT1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "EXT8": {
+    "detected": 24,
+    "detect_rate": 0.5,
+    "false_commits": 24,
+    "false_rate": 0.5,
+    "abstained": 24,
+    "abstain_rate": 0.5,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 6.6667,
+    "ops": 470.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "BAND_LEN_110_124": {
+   "n": 48,
+   "f": 0.10217983651226158,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 24,
+    "detect_rate": 0.5,
+    "false_commits": 24,
+    "false_rate": 0.5,
+    "abstained": 24,
+    "abstain_rate": 0.5,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 6.5,
+    "ops": 464.0
+   },
+   "EXT1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "EXT8": {
+    "detected": 32,
+    "detect_rate": 0.666667,
+    "false_commits": 16,
+    "false_rate": 0.333333,
+    "abstained": 32,
+    "abstain_rate": 0.666667,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 6.1667,
+    "ops": 542.67
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 48,
+    "detect_rate": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 48,
+    "abstain_rate": 1.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0
+   }
+  },
+  "COINCIDENT": {
+   "n": 48,
+   "f": 0.0,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "EXT1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "EXT8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 48,
+    "false_rate": 1.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  },
+  "HEAD_ONLY": {
+   "n": 48,
+   "f": 0.0,
+   "BASE": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 0.0,
+    "ops": 230.0
+   },
+   "R1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "R8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "EXT1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 1.0,
+    "ops": 232.0
+   },
+   "EXT8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "HEAD8": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 8.0,
+    "ops": 246.0
+   },
+   "ORACLE1": {
+    "detected": 0,
+    "detect_rate": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "abstained": 0,
+    "abstain_rate": 0.0,
+    "correct": 48,
+    "solve": 1.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  }
+ },
+ "compute_policy": "every fit, certificate behaviour check, query-design scan, probe program evaluation and oracle label is charged.",
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/observability_limit.py": "bfaf37c0765ef59cf324b072389ab023f2869b6897ee029e24de8a3714cc4075",
+  "cain/meta_evo_v10/query_or_invent.py": "3e42e12ce3ae9ebe4f9fcebeceaa4f1a5fe58668c940ccf9b0a61882f11a229d",
+  "cain/meta_evo_v10/separating_certificate.py": "f8e7b633725a32a28250e554bb76e549d7ef7da94fd21d513039c4c144d8fba6"
+ }
+}

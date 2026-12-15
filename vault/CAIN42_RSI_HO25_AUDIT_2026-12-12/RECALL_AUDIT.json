@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.rsi_ho25.recall_audit.v1",
+ "class": "INDEPENDENT ADVERSARIAL AUDIT (read-only over frozen rows)",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "note": "Does not alter any frozen verdict; it corrects causal attribution.",
+ "studies": {
+  "HO-25-UNION-WITNESS": {
+   "tasks": 48,
+   "recall_defect_tasks": [
+    [
+     20004423,
+     0
+    ]
+   ],
+   "n_recall_defect": 1,
+   "frozen_verdict": "UNION_WITNESS_NOT_SUPPORTED \u00b7 COST_HIGH",
+   "curves": {
+    "FIXED": {
+     "k8_all": 0.026191,
+     "k8_valid_only": 0.005471,
+     "k4_valid_only": 0.006038,
+     "residual_wrong_tasks_valid": 5
+    },
+    "UNION_RANDOM": {
+     "k8_all": 0.103648,
+     "k8_valid_only": 0.105854,
+     "k4_valid_only": 0.10898,
+     "residual_wrong_tasks_valid": 18
+    },
+    "UNION_WITNESS": {
+     "k8_all": 0.020833,
+     "k8_valid_only": 0.0,
+     "k4_valid_only": 0.000285,
+     "residual_wrong_tasks_valid": 0
+    }
+   }
+  },
+  "HO-26-BALANCED-WITNESS": {
+   "tasks": 48,
+   "recall_defect_tasks": [],
+   "n_recall_defect": 0,
+   "frozen_verdict": "BALANCED_WITNESS_NOT_SUPPORTED \u00b7 COST_HIGH \u00b7 RESIDUAL_OK",
+   "curves": {
+    "FIXED": {
+     "k8_all": 0.024105,
+     "k8_valid_only": 0.024105,
+     "k4_valid_only": 0.026225,
+     "residual_wrong_tasks_valid": 10
+    },
+    "UNION_MAXDIST": {
+     "k8_all": 0.009946,
+     "k8_valid_only": 0.009946,
+     "k4_valid_only": 0.01224,
+     "residual_wrong_tasks_valid": 4
+    },
+    "UNION_BALANCED": {
+     "k8_all": 0.008681,
+     "k8_valid_only": 0.008681,
+     "k4_valid_only": 0.009687,
+     "residual_wrong_tasks_valid": 2
+    }
+   }
+  }
+ },
+ "causal_confirmation": [
+  {
+   "task_seed": 20004423,
+   "true_atom": [
+    "sign",
+    "prefix_sum",
+    "abs",
+    "reverse"
+   ],
+   "reducer": "val_changes",
+   "true_atom_depth": 4,
+   "catalog_size": 2411,
+   "catalog_atoms_matching_truth_on_ground": 0,
+   "truth_absent_from_catalog": true
+  }
+ ],
+ "finding": {
+  "HO25_floor_is_recall_defect": true,
+  "HO25_k8_floor_equals_1_over_48": 0.020833,
+  "HO25_valid_task_residual_at_k8": 0.0,
+  "HO26_residual_is_real_ambiguity": true,
+  "HO26_residual_inseparable_within_union": true,
+  "explanation": "HO-25's entire k=8 over-report is one task whose true function is absent from the depth-4 catalog (recall defect); on its 47 valid tasks max-distinctness reaches 0.000. HO-26 (fresh seeds) has no recall defects and its 2 residual tasks are truth-present but union-inseparable: a genuine information limit, matching the HO-24 addendum's prediction of ~2 inseparable tasks."
+ }
+}

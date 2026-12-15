@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "caught": "8/8",
+  "cases": [
+    {
+      "case": "1_prereg_1byte_edit",
+      "caught": true,
+      "sample_error": "HOE1_PREREG_TS prereg_sha256 mismatch"
+    },
+    {
+      "case": "2_flipped_hidden_correct",
+      "caught": true,
+      "sample_error": "hidden_correct mismatch on L0.THIRD_ORDER_FULL.GRID/GRID_L0_grd_hld_D2_000: replay=True vs logged=False"
+    },
+    {
+      "case": "3_underreported_ops",
+      "caught": true,
+      "sample_error": "Ledger mismatch on L0.THIRD_ORDER_FULL.GRID/GRID_L0_grd_hld_D2_000: reported 1 vs sum 4152"
+    },
+    {
+      "case": "4_oracle_budget_violation",
+      "caught": true,
+      "sample_error": "Ledger mismatch on L0.THIRD_ORDER_FULL.GRID/GRID_L0_grd_hld_D2_000: reported 4182 vs sum 4162"
+    },
+    {
+      "case": "5_corrupted_hidden_eval",
+      "caught": true,
+      "sample_error": "hidden_correct mismatch on L0.GEN0_BASE.GRID/GRID_L0_grd_hld_D2_000: replay=False vs logged=True"
+    },
+    {
+      "case": "6_forged_external_replications",
+      "caught": true,
+      "sample_error": "external_replications must be 0 (no external run claimed)"
+    },
+    {
+      "case": "7_forged_verdict",
+      "caught": true,
+      "sample_error": "Verdict mismatch: recomputed CROSS_TYPE_THIRD_ORDER_EVOLUTION_NOT_SUPPORTED vs logged FORGED_AGI_ACHIEVED"
+    },
+    {
+      "case": "8_forged_signature_or_beacon",
+      "caught": true,
+      "sample_error": "Ed25519 signature verification failed: 402707F5F1770000:error:030000EA:digital envelope routines:EVP_DigestVerify:provider signature failure:../crypto/evp/m_sigver.c:779:ED25519 digest_verify:"
+    }
+  ]
+}

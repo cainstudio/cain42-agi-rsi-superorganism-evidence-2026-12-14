@@ -1,0 +1,100 @@
+{
+ "schema": "cain42.rsi_preflight1.stats.v1",
+ "study_id": "RSI-PREFLIGHT-1-MUTATION-GATE",
+ "per_type": {
+  "RNG_INDEPENDENCE": {
+   "held_out": false,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "RNG_INDEPENDENCE"
+   ]
+  },
+  "STATE_WIDTH": {
+   "held_out": false,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "STATE_WIDTH"
+   ]
+  },
+  "METRIC_DENOMINATOR": {
+   "held_out": false,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "METRIC_DENOMINATOR"
+   ]
+  },
+  "ARM_KEY": {
+   "held_out": false,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "ARM_KEY"
+   ]
+  },
+  "HIDDEN_READ": {
+   "held_out": true,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "HIDDEN_READ"
+   ]
+  },
+  "OPS_UNDERCHARGE": {
+   "held_out": true,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "OPS_UNDERCHARGE"
+   ]
+  },
+  "SEED_COLLISION": {
+   "held_out": true,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "SEED_COLLISION"
+   ]
+  },
+  "NONDETERMINISM": {
+   "held_out": true,
+   "n": 5,
+   "detected": 5,
+   "rate": 1.0,
+   "findings": [
+    "NONDETERMINISM"
+   ]
+  }
+ },
+ "design_detection": 1.0,
+ "held_out_detection": 1.0,
+ "false_alarms": 0,
+ "clean_n": 40,
+ "false_alarm_rate": 0.0,
+ "controls": {
+  "FLAG_ALL": {
+   "detection": 1.0,
+   "false_alarm": 1.0
+  },
+  "FLAG_NONE": {
+   "detection": 0.0,
+   "false_alarm": 0.0
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ }
+}

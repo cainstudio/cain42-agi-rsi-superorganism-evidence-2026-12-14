@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.rsi_gram1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-GRAM-1-AXIS-SELECTION-WITH-REFUSAL",
+ "frozen_at": "2026-12-13T22:35:44Z",
+ "question": "Can a declared ladder battery make the support axis identifiable, so a selector recovers the right axis from several declared axes and refuses when the truth lies on an undeclared axis?",
+ "prior_generation": "EXT-1: single maxabs axis; minimal-threshold prior is causal; SCHEMA-1: parameter inference for a declared schema, H4 failed under schema misspecification.",
+ "mechanism": "Declared axes maxabs/len/sumabs/firstabs; 27-input ladder battery; threshold interval per axis from all labels; minimal consistent theta; 6 shared validation probes; commit the narrowest surviving axis or abstain.",
+ "declared_axes": [
+  "maxabs",
+  "len",
+  "sumabs",
+  "firstabs"
+ ],
+ "heldout_axes": [
+  "range",
+  "posneg"
+ ],
+ "battery": {
+  "n": 27,
+  "description": "ladder over length, magnitude, sign, sum, increasing sequences"
+ },
+ "dev_calibration": {
+  "n": 1088,
+  "in": {
+   "n": 768,
+   "SELECTOR": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 33.0,
+    "ops": 221.0
+   },
+   "ORACLE_AXIS": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 33.0,
+    "ops": 220.0
+   },
+   "NORMAL_BRANCH": {
+    "solve": 0.00651,
+    "false_commits": 763,
+    "false_rate": 0.99349,
+    "false_cp95": 0.997431,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 0.0,
+    "ops": 202.0
+   }
+  },
+  "held": {
+   "n": 256,
+   "SELECTOR": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 1.0,
+    "axis_recovery": 0.0,
+    "labels": 27.0,
+    "ops": 211.0
+   },
+   "ORACLE_AXIS": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 33.0,
+    "ops": 255.0
+   },
+   "ABSTAIN": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 1.0,
+    "axis_recovery": 0.0,
+    "labels": 27.0,
+    "ops": 202.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "SELECTOR": {
+    "solve": 0.0,
+    "false_commits": 63,
+    "false_rate": 0.984375,
+    "false_cp95": 0.999199,
+    "abstain": 0.015625,
+    "axis_recovery": 0.0,
+    "labels": 32.906,
+    "ops": 238.0
+   },
+   "NORMAL_BRANCH": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 0.0,
+    "ops": 202.0
+   },
+   "ABSTAIN": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "axis_recovery": 0.0,
+    "labels": 27.0,
+    "ops": 202.0
+   }
+  }
+ },
+ "test_seeds": [
+  124430,
+  96913,
+  67090,
+  130263,
+  99905,
+  72727,
+  82685,
+  139753,
+  76514,
+  67014,
+  124235,
+  129508,
+  71299,
+  92228,
+  63395,
+  90592
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725677,
+  "randomness": "572a1adf0fc1813f9cd7aca6978aa9a7cc688e676fae04896fc222d6ae65193e"
+ },
+ "cells_in": {
+  "maxabs": [
+   3,
+   8,
+   15
+  ],
+  "len": [
+   3,
+   6,
+   10
+  ],
+  "sumabs": [
+   8,
+   20,
+   35
+  ],
+  "firstabs": [
+   2,
+   5,
+   9
+  ]
+ },
+ "cells_held": {
+  "range": [
+   12,
+   20
+  ],
+  "posneg": [
+   2,
+   5
+  ]
+ },
+ "sample": {
+  "in_tasks": 3072,
+  "held_tasks": 1024,
+  "coincident_tasks": 256
+ },
+ "arms": [
+  "SELECTOR",
+  "FIXED_MAXABS",
+  "FIXED_LEN",
+  "FIXED_SUMABS",
+  "FIXED_FIRSTABS",
+  "ORACLE_AXIS",
+  "RANDOM_AXIS",
+  "NORMAL_BRANCH",
+  "ABSTAIN"
+ ],
+ "hypotheses": {
+  "H1": "SELECTOR in-library pooled solve >= 0.95, false <= 0.01",
+  "H2": "SELECTOR per-axis solve >= 0.90 on each of the four declared axes",
+  "H3": "SELECTOR pooled solve >= max fixed-axis pooled solve + 0.50",
+  "H4": "held-out refusal: SELECTOR solve <= 0.05 and false <= 0.02 on range and posneg; ORACLE_AXIS held-out solve >= 0.95 (information present)",
+  "H5": "NORMAL_BRANCH in-library false >= 0.90 (predecessor fails)",
+  "H6": "COINCIDENT SELECTOR false >= 0.95 (boundary)",
+  "H7": "SELECTOR ops <= 1.5x the mean fixed-arm ops",
+  "H8": "axis recovery on in-library solved tasks >= 0.95",
+  "H9": "multi-candidate rate is measured (exploratory, no direction)"
+ },
+ "decision_rule": "GRAMMAR_SELECTION_SUPPORTED iff H1, H2, H3, H4, H5, H7.  H6 is the boundary, H8 a diagnostic, H9 exploratory.",
+ "statistics": "Fisher exact for SELECTOR vs each fixed arm; Clopper-Pearson bounds; 16 fresh seeds x 16 tasks per cell. 0/3072 has CP95 0.00098.",
+ "compute_limits": {
+  "max_wall_seconds": 900,
+  "max_tasks": 5000,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; every seed in any prior preregistration excluded; no test data used to tune the mechanism."
+}

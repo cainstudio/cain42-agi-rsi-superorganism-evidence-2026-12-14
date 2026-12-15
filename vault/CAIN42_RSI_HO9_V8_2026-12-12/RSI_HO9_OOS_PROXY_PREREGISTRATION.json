@@ -1,0 +1,128 @@
+{
+  "schema": "cain42.rsi_ho9_oos_proxy_preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "created_utc": "2026-12-12T08:24:00Z",
+  "drand_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721093,
+    "randomness": "8908ef34c6b3d2197d4328798ebf63776e9182ec6cf8a241c285bf77950abe68"
+  },
+  "oos_pool": [
+    {
+      "id": "OOS8_01_SHALLOW_BLIND",
+      "cross_syn": false,
+      "eff_hunt": false,
+      "mod_diag": false,
+      "memo": false,
+      "prune": "aggressive",
+      "max_g": 3,
+      "es": 0.5
+    },
+    {
+      "id": "OOS8_02_WIDE_UNPACED",
+      "cross_syn": false,
+      "eff_hunt": false,
+      "mod_diag": false,
+      "memo": false,
+      "prune": "none",
+      "max_g": 6,
+      "es": 1.01
+    },
+    {
+      "id": "OOS8_03_EARLY_CUTOFF_DIAG",
+      "cross_syn": false,
+      "eff_hunt": false,
+      "mod_diag": true,
+      "memo": true,
+      "prune": "none",
+      "max_g": 3,
+      "es": 0.5
+    },
+    {
+      "id": "OOS8_04_SYN_NO_EFF_PRUNE",
+      "cross_syn": true,
+      "eff_hunt": false,
+      "mod_diag": true,
+      "memo": false,
+      "prune": "aggressive",
+      "max_g": 5,
+      "es": 0.85
+    },
+    {
+      "id": "OOS8_05_DIAG_ONLY_6G",
+      "cross_syn": false,
+      "eff_hunt": false,
+      "mod_diag": true,
+      "memo": true,
+      "prune": "none",
+      "max_g": 6,
+      "es": 0.9
+    },
+    {
+      "id": "OOS8_06_EFF_ONLY_NO_SYN",
+      "cross_syn": false,
+      "eff_hunt": true,
+      "mod_diag": false,
+      "memo": true,
+      "prune": "none",
+      "max_g": 6,
+      "es": 0.9
+    },
+    {
+      "id": "OOS8_07_SYN_AND_EFF_NO_DIAG",
+      "cross_syn": true,
+      "eff_hunt": true,
+      "mod_diag": false,
+      "memo": true,
+      "prune": "none",
+      "max_g": 6,
+      "es": 0.9
+    },
+    {
+      "id": "OOS8_08_EFF_DIAG_NO_SYN",
+      "cross_syn": false,
+      "eff_hunt": true,
+      "mod_diag": true,
+      "memo": true,
+      "prune": "conservative",
+      "max_g": 6,
+      "es": 0.9
+    },
+    {
+      "id": "OOS8_09_FULL_4G_HORIZON",
+      "cross_syn": true,
+      "eff_hunt": true,
+      "mod_diag": true,
+      "memo": true,
+      "prune": "conservative",
+      "max_g": 4,
+      "es": 0.875
+    },
+    {
+      "id": "OOS8_10_COMPOSER_OOS_6G_OPT",
+      "cross_syn": true,
+      "eff_hunt": true,
+      "mod_diag": true,
+      "memo": true,
+      "prune": "conservative",
+      "max_g": 6,
+      "es": 0.95
+    }
+  ],
+  "oracle_n_seeds": 12,
+  "confirmatory_n_seeds": 24,
+  "pass_criteria": {
+    "top1_match_or_regret_le": 0.015,
+    "min_spearman_rho": 0.7,
+    "min_diff_vs_cm": 0.25,
+    "max_ops_ratio_vs_cm": 1.0,
+    "max_fp": 0,
+    "alpha_holm": 0.05
+  },
+  "source_sha256": {
+    "cain/meta_evo_v8/compositional_multimodal_v8.py": "54912bbe1590061110a1f8861c5c9bbfd8769d465cc3828708464449841a47c8",
+    "cain/meta_evo_v8/v8_architectures.py": "8ce8021de27c520ed7c113f7dcf5dddc5f09fe2f7d4ba1856837863c5a895f30",
+    "cain/meta_evo_v8/phase_rsi_ho9_all_confirmatory.py": "67b02cd625d247cac30b8dd0c1065019770adfeb7682d7d5469355a7bfbbf73e"
+  }
+}

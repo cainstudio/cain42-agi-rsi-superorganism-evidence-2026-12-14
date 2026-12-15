@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.rsi_ho23.query_frontier.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-23-QUERY-FRONTIER",
+ "frozen_at": "2026-12-12T09:11:27Z",
+ "question": "How many labelled oracle queries does witness search need to drive evaluator over-report to <=1%, versus random probing?",
+ "seeds": [
+  18046259,
+  18047468,
+  18034229,
+  18062182,
+  18002668,
+  18083400,
+  18087959,
+  18089202,
+  18088930,
+  18083475,
+  18046596,
+  18024222,
+  18016431,
+  18011887,
+  18039154,
+  18050860,
+  18061105,
+  18017434,
+  18001035,
+  18087694,
+  18079635,
+  18055611,
+  18054656,
+  18080518
+ ],
+ "tasks": 48,
+ "k_grid": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "threshold": 0.01,
+ "hypotheses": {
+  "E1": "WITNESS mean over-report <= 1% at k <= 8",
+  "E2": "WITNESS crossing <= 0.5 * RANDOM crossing (RANDOM censored at >12 passes)"
+ },
+ "decision": "WITNESS_EFFICIENT iff E1 and E2.",
+ "stats": "cluster bootstrap over 48 tasks, 2000 resamples",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721188,
+  "randomness": "8189679e9ad89358f0584abb9ddaff61888a91d65bdf17113e2b05e8b87a4d87"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho23_query_frontier.py": "0df2cda5e0a5ba27d952a59bce2e4d779bc13bd6938b5eb403b8cd7fe5f7fa96",
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

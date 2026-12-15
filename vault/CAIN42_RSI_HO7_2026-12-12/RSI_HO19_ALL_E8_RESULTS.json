@@ -1,0 +1,878 @@
+{
+  "schema": "cain42.rsi_ho19.e8.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "345494748e2f54f78f3b2eecb1b4fbabc9c02edadb7ca8eea7bc612fd0db6a28",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 24,
+  "domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "arms": {
+    "ALL": {
+      "solve": 0.94401,
+      "ops": 11764.3,
+      "per_domain": {
+        "automata_pattern": 0.8958,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.849,
+        "optimization_scheduling": 0.974,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.8385,
+        "adversarial_nonstationary": 0.9948
+      },
+      "fp": 0
+    },
+    "CM": {
+      "solve": 0.383464,
+      "ops": 38950.9,
+      "per_domain": {
+        "automata_pattern": 0.474,
+        "symbolic_logic_boolean": 0.5208,
+        "physics_conservation_ode": 0.2917,
+        "information_theory_coding": 0.3281,
+        "optimization_scheduling": 0.5312,
+        "causal_counterfactual": 0.401,
+        "program_transformation": 0.3021,
+        "adversarial_nonstationary": 0.2188
+      },
+      "fp": 0
+    }
+  },
+  "mean_diff": 0.560547,
+  "ci95": [
+    0.533213,
+    0.587881
+  ],
+  "wins": 24,
+  "losses": 0,
+  "ops_ratio": 0.302,
+  "fp": 0,
+  "verdict": "ALL_E8_PASS",
+  "raw_rows": [
+    {
+      "arm": "ALL",
+      "seed": 5037502,
+      "solve": 0.9375,
+      "ops": 11365,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5007331,
+      "solve": 0.953125,
+      "ops": 11637,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5037155,
+      "solve": 0.953125,
+      "ops": 11913,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5002404,
+      "solve": 0.9375,
+      "ops": 11517,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5038380,
+      "solve": 0.953125,
+      "ops": 12048,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5078720,
+      "solve": 0.953125,
+      "ops": 11607,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 1.0,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5003452,
+      "solve": 0.953125,
+      "ops": 12110,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5035884,
+      "solve": 0.9375,
+      "ops": 11244,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5089279,
+      "solve": 0.9375,
+      "ops": 12076,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5018669,
+      "solve": 0.953125,
+      "ops": 11747,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5030480,
+      "solve": 0.9375,
+      "ops": 11830,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5009345,
+      "solve": 0.953125,
+      "ops": 11309,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5079711,
+      "solve": 0.921875,
+      "ops": 11911,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5029150,
+      "solve": 0.96875,
+      "ops": 11753,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5031597,
+      "solve": 0.953125,
+      "ops": 10788,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 1.0,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5057026,
+      "solve": 0.953125,
+      "ops": 12062,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5059102,
+      "solve": 0.921875,
+      "ops": 11639,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5089431,
+      "solve": 0.9375,
+      "ops": 11343,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5022130,
+      "solve": 0.9375,
+      "ops": 11852,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5086195,
+      "solve": 0.953125,
+      "ops": 11847,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5006137,
+      "solve": 0.96875,
+      "ops": 11734,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5031855,
+      "solve": 0.921875,
+      "ops": 12497,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5003282,
+      "solve": 0.9375,
+      "ops": 11867,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.75,
+        "adversarial_nonstationary": 0.875
+      }
+    },
+    {
+      "arm": "ALL",
+      "seed": 5068617,
+      "solve": 0.921875,
+      "ops": 12648,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 1.0,
+        "program_transformation": 0.875,
+        "adversarial_nonstationary": 1.0
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5037502,
+      "solve": 0.328125,
+      "ops": 40525,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.25,
+        "optimization_scheduling": 0.5,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5007331,
+      "solve": 0.390625,
+      "ops": 37167,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.5,
+        "optimization_scheduling": 0.125,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5037155,
+      "solve": 0.328125,
+      "ops": 40396,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.0,
+        "optimization_scheduling": 0.25,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5002404,
+      "solve": 0.5,
+      "ops": 36361,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.625,
+        "optimization_scheduling": 0.625,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.625,
+        "adversarial_nonstationary": 0.5
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5038380,
+      "solve": 0.375,
+      "ops": 37783,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.5,
+        "optimization_scheduling": 0.625,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5078720,
+      "solve": 0.453125,
+      "ops": 36687,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.125,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.5,
+        "optimization_scheduling": 0.75,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5003452,
+      "solve": 0.359375,
+      "ops": 40233,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.25,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.375
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5035884,
+      "solve": 0.453125,
+      "ops": 36355,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.5,
+        "optimization_scheduling": 0.75,
+        "causal_counterfactual": 0.25,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5089279,
+      "solve": 0.421875,
+      "ops": 38873,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.75,
+        "causal_counterfactual": 0.25,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5018669,
+      "solve": 0.3125,
+      "ops": 42305,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.25,
+        "optimization_scheduling": 0.5,
+        "causal_counterfactual": 0.25,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.375
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5030480,
+      "solve": 0.328125,
+      "ops": 39491,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125,
+        "optimization_scheduling": 0.375,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5009345,
+      "solve": 0.34375,
+      "ops": 41136,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.375,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.0,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5079711,
+      "solve": 0.375,
+      "ops": 40952,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.25,
+        "causal_counterfactual": 0.25,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5029150,
+      "solve": 0.296875,
+      "ops": 40468,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.125,
+        "optimization_scheduling": 0.25,
+        "causal_counterfactual": 0.25,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5031597,
+      "solve": 0.328125,
+      "ops": 39576,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125,
+        "optimization_scheduling": 0.5,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5057026,
+      "solve": 0.453125,
+      "ops": 39921,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.875,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5059102,
+      "solve": 0.359375,
+      "ops": 38963,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.25,
+        "optimization_scheduling": 0.25,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5089431,
+      "solve": 0.34375,
+      "ops": 40574,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.375,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.125,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5022130,
+      "solve": 0.34375,
+      "ops": 38552,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.5,
+        "causal_counterfactual": 0.25,
+        "program_transformation": 0.375,
+        "adversarial_nonstationary": 0.0
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5086195,
+      "solve": 0.359375,
+      "ops": 38412,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.25,
+        "optimization_scheduling": 0.5,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.25,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5006137,
+      "solve": 0.375,
+      "ops": 37833,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.25,
+        "optimization_scheduling": 0.625,
+        "causal_counterfactual": 0.375,
+        "program_transformation": 0.5,
+        "adversarial_nonstationary": 0.125
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5031855,
+      "solve": 0.453125,
+      "ops": 37703,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125,
+        "optimization_scheduling": 1.0,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.25,
+        "adversarial_nonstationary": 0.625
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5003282,
+      "solve": 0.453125,
+      "ops": 37194,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.375,
+        "optimization_scheduling": 0.625,
+        "causal_counterfactual": 0.5,
+        "program_transformation": 0.5,
+        "adversarial_nonstationary": 0.25
+      }
+    },
+    {
+      "arm": "CM",
+      "seed": 5068617,
+      "solve": 0.46875,
+      "ops": 37361,
+      "fp": 0,
+      "per_domain": {
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.625,
+        "optimization_scheduling": 0.5,
+        "causal_counterfactual": 0.75,
+        "program_transformation": 0.5,
+        "adversarial_nonstationary": 0.125
+      }
+    }
+  ]
+}

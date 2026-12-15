@@ -1,0 +1,23 @@
+{
+ "schema": "cain42.rsi_ho15.tamper_tests.v1",
+ "all_detected": true,
+ "records": [
+  {
+   "scenario": "results_value_mutation",
+   "exit_code": 1,
+   "detected": true,
+   "first_fails": [
+    "FAIL 800 dev DSL_STRUCT"
+   ]
+  },
+  {
+   "scenario": "prereg_seed_mutation",
+   "exit_code": 1,
+   "detected": true,
+   "first_fails": [
+    "FAIL RFC3161 verifies stamped prereg",
+    "FAIL prereg sha matches results"
+   ]
+  }
+ ]
+}

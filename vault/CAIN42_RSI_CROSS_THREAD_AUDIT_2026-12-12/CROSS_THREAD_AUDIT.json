@@ -1,0 +1,390 @@
+{
+ "schema": "cain42.rsi.cross_thread_audit.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-12T15:09:38Z",
+ "entries": [
+  {
+   "id": "HO13_two_stage|beam",
+   "thread": "representation",
+   "class": "representation",
+   "claim": "two-stage composition given beam lifts solve",
+   "source": "CAIN42_RSI_HO13_COMPOSE_2026-12-12/RSI_HO13_POSTHOC_ADDENDUM.json",
+   "metrics": [
+    {
+     "key": "conditional_effects.two_stage_given_beam.effect",
+     "expected": 0.614583,
+     "source_value": 0.614583,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO14_depth3",
+   "thread": "representation",
+   "class": "representation",
+   "claim": "hand-added depth-3 primitives lift solve over v4",
+   "source": "CAIN42_RSI_HO14_DEPTH3_2026-12-12/RSI_HO14_RESULTS.json",
+   "metrics": [
+    {
+     "key": "contrasts.600_NEW_minus_V4.mean",
+     "expected": 0.9375,
+     "source_value": 0.9375,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO15_atoms",
+   "thread": "representation",
+   "class": "representation",
+   "claim": "constructed depth-2 atoms lift solve over the base catalog",
+   "source": "CAIN42_RSI_HO15_PRIMITIVES_2026-12-12/RSI_HO15_RESULTS.json",
+   "metrics": [
+    {
+     "key": "contrasts.800_NEW_minus_BASE.mean",
+     "expected": 0.892361,
+     "source_value": 0.892361,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO16_gen2",
+   "thread": "representation",
+   "class": "representation",
+   "claim": "Gen-2 deeper catalog covers what the larger Gen-1 cannot",
+   "source": "CAIN42_RSI_HO16_GENERATIONS_2026-12-12/RSI_HO16_RESULTS.json",
+   "metrics": [
+    {
+     "key": "contrasts.800_GEN2_minus_GEN1.mean",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO20_identifiable",
+   "thread": "representation",
+   "class": "representation",
+   "claim": "under separability, discovered vocabulary beats equal-size random",
+   "source": "CAIN42_RSI_HO20_IDENTIFIABLE_2026-12-12/RSI_HO20_RESULTS.json",
+   "metrics": [
+    {
+     "key": "contrasts.UNIQUE_minus_RANDOM.mean",
+     "expected": 0.976562,
+     "source_value": 0.976562,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO19_nonidentifiable",
+   "thread": "boundary",
+   "class": "boundary",
+   "claim": "aliased dev tasks defeat frequency discovery (recovery of 6)",
+   "source": "CAIN42_RSI_HO19_PILOT_2026-12-12/RSI_HO19_PILOT_RESULTS.json",
+   "metrics": [
+    {
+     "key": "summary.A_hash.mean_recovery",
+     "expected": 3.5,
+     "source_value": 3.5,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO14_policy300",
+   "thread": "boundary",
+   "class": "boundary",
+   "claim": "structured policy does not beat random at a tight budget",
+   "source": "CAIN42_RSI_HO14_DEPTH3_2026-12-12/RSI_HO14_RESULTS.json",
+   "metrics": [
+    {
+     "key": "contrasts.300_NEW_minus_RANDOM.mean",
+     "expected": -0.0625,
+     "source_value": -0.0625,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO15_policy800",
+   "thread": "boundary",
+   "class": "boundary",
+   "claim": "structured policy does not beat random at 800 ops",
+   "source": "CAIN42_RSI_HO15_PRIMITIVES_2026-12-12/RSI_HO15_RESULTS.json",
+   "metrics": [
+    {
+     "key": "contrasts.800_NEW_minus_RANDOM.mean",
+     "expected": -0.048611,
+     "source_value": -0.048611,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO21_active",
+   "thread": "mine_active",
+   "class": "consensus",
+   "claim": "active probes raise success@5 and cut queries",
+   "source": "CAIN42_RSI_HO21_ACTIVE_2026-12-12/RSI_HO21_RESULTS.json",
+   "metrics": [
+    {
+     "key": "success.ACTIVE.ok5",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    },
+    {
+     "key": "success.PASSIVE.ok5",
+     "expected": 0.833333,
+     "source_value": 0.8333333333333334,
+     "match": true
+    },
+    {
+     "key": "mean_queries.ACTIVE",
+     "expected": 1.812,
+     "source_value": 1.812,
+     "match": true
+    },
+    {
+     "key": "mean_queries.PASSIVE",
+     "expected": 3.865,
+     "source_value": 3.865,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO22_unknown_readout",
+   "thread": "mine_active",
+   "class": "consensus",
+   "claim": "active probes scale to an unknown readout (1,133 hypotheses)",
+   "source": "CAIN42_RSI_HO22_UNKNOWN_2026-12-12/RSI_HO22_RESULTS.json",
+   "metrics": [
+    {
+     "key": "success.ACTIVE.ok10",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    },
+    {
+     "key": "success.PASSIVE.ok10",
+     "expected": 0.708333,
+     "source_value": 0.7083333333333334,
+     "match": true
+    },
+    {
+     "key": "mean_queries.ACTIVE",
+     "expected": 3.0,
+     "source_value": 3.0,
+     "match": true
+    },
+    {
+     "key": "mean_queries.PASSIVE",
+     "expected": 8.0,
+     "source_value": 8.0,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO23_cost_aware",
+   "thread": "mine_active",
+   "class": "conflict",
+   "claim": "simple entropy/cost active selection beats passive under noise",
+   "source": "CAIN42_RSI_HO23_NOISY_2026-12-12/RSI_HO23_RESULTS.json",
+   "metrics": [
+    {
+     "key": "success.COST",
+     "expected": 0.9875,
+     "source_value": 0.9875,
+     "match": true
+    },
+    {
+     "key": "success.PASSIVE",
+     "expected": 0.775,
+     "source_value": 0.775,
+     "match": true
+    },
+    {
+     "key": "mean_cost.COST",
+     "expected": 16.525,
+     "source_value": 16.525,
+     "match": true
+    },
+    {
+     "key": "mean_cost.PASSIVE",
+     "expected": 39.3,
+     "source_value": 39.3,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO25_bayes",
+   "thread": "mine_active",
+   "class": "conflict",
+   "claim": "joint noise averaging is cheaper but not more accurate than passive",
+   "source": "CAIN42_RSI_HO25_BAYES_2026-12-12/RSI_HO25_RESULTS.json",
+   "metrics": [
+    {
+     "key": "success.JOINT",
+     "expected": 0.75,
+     "source_value": 0.75,
+     "match": true
+    },
+    {
+     "key": "success.PASSIVE",
+     "expected": 0.8125,
+     "source_value": 0.8125,
+     "match": true
+    },
+    {
+     "key": "mean_cost.JOINT",
+     "expected": 25.262,
+     "source_value": 25.262,
+     "match": true
+    },
+    {
+     "key": "mean_cost.PASSIVE",
+     "expected": 32.725,
+     "source_value": 32.725,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO16E_active",
+   "thread": "concurrent",
+   "class": "consensus",
+   "claim": "targeted discrimination uses fewer evaluations",
+   "source": "CAIN42_RSI_HO16E_ACTIVE_2026-12-12/ACTIVE_RESULTS.json",
+   "metrics": [
+    {
+     "key": "targeted_mean_evals",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    },
+    {
+     "key": "random_mean_evals",
+     "expected": 1.5,
+     "source_value": 1.5,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO16F_scaled",
+   "thread": "concurrent",
+   "class": "consensus",
+   "claim": "scaled active design reaches success@1 = 1.0",
+   "source": "CAIN42_RSI_HO16F_ENTROPY_2026-12-12/ENTROPY_RESULTS.json",
+   "metrics": [
+    {
+     "key": "results.targeted.mean_evals",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    },
+    {
+     "key": "results.random.mean_evals",
+     "expected": 1.909,
+     "source_value": 1.909,
+     "match": true
+    },
+    {
+     "key": "results.targeted.success_at_1",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    },
+    {
+     "key": "results.random.success_at_1",
+     "expected": 0.417,
+     "source_value": 0.417,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO16G_cost_not_superior",
+   "thread": "concurrent",
+   "class": "conflict",
+   "claim": "cost-aware targeted selection is NOT superior to random",
+   "source": "CAIN42_RSI_HO16G_COST_2026-12-12/COST_RESULTS.json",
+   "metrics": [
+    {
+     "key": "results.targeted.success_rate",
+     "expected": 0.833,
+     "source_value": 0.833,
+     "match": true
+    },
+    {
+     "key": "results.random.success_rate",
+     "expected": 0.917,
+     "source_value": 0.917,
+     "match": true
+    },
+    {
+     "key": "results.targeted.mean_cost_censored",
+     "expected": 9.5,
+     "source_value": 9.5,
+     "match": true
+    },
+    {
+     "key": "results.random.mean_cost_censored",
+     "expected": 8.083,
+     "source_value": 8.083,
+     "match": true
+    }
+   ]
+  },
+  {
+   "id": "HO16H_MI_superior",
+   "thread": "concurrent",
+   "class": "resolution",
+   "claim": "mutual-information-per-cost selection is superior",
+   "source": "CAIN42_RSI_HO16H_MI_2026-12-12/MI_RESULTS.json",
+   "metrics": [
+    {
+     "key": "results.targeted.success_rate",
+     "expected": 1.0,
+     "source_value": 1.0,
+     "match": true
+    },
+    {
+     "key": "results.random.success_rate",
+     "expected": 0.958,
+     "source_value": 0.958,
+     "match": true
+    },
+    {
+     "key": "results.targeted.mean_cost_censored",
+     "expected": 1.819,
+     "source_value": 1.819,
+     "match": true
+    },
+    {
+     "key": "results.random.mean_cost_censored",
+     "expected": 5.931,
+     "source_value": 5.931,
+     "match": true
+    }
+   ]
+  }
+ ],
+ "verified_metrics": 38,
+ "failures": [],
+ "synthesis": {
+  "representation": "Large, consistent effects across five independent studies: two-stage (+0.615), hand depth-3 (+0.938), constructed atoms (+0.892), generational depth (+1.000), identifiability (+0.977).",
+  "boundary": "Aliased dev tasks defeat discovery (HO-19, 3.5/6); structured search order does not beat random at tight budgets (HO-14/15).",
+  "consensus": "Active/targeted probe selection reduces evaluations or cost and often improves low-budget success (HO-21, HO-22, HO16E, HO16F, HO16H).",
+  "conflict": "Simple entropy/cost selection is not universally superior: HO16G finds it worse than random on success and cost; HO-25 finds cost savings but lower accuracy than passive; HO-23 finds it superior under a known noise model with short informative probes.",
+  "resolution": "Mutual-information-per-cost selection restores superiority (HO16H: 1.000 @1.82 vs 0.958 @5.93). The correct claim is conditional: cost-aware selection wins only when the metric preserves discriminability per unit cost.",
+  "program_limitation": "All records are constructed-substrate results. No independent replication (0), no external task generator, and multiple concurrent loops have overlapping active-design experiments. The binding limitation is external validity and cross-thread coordination, not another internal variant.",
+  "recommendation": "Freeze further internal active-design cycles until a canonical register reconciles threads and an external reproduction package is executed by an unaffiliated party."
+ }
+}

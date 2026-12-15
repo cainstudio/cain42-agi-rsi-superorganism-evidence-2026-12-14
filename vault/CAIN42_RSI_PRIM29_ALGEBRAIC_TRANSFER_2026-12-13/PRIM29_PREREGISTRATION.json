@@ -1,0 +1,276 @@
+{
+ "schema": "cain42.rsi_prim29.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-29-ALGEBRAIC-INVENTION-TRANSFER-AND-RECURSION",
+ "frozen_at": "2026-12-13T19:48:42Z",
+ "question": "Can exact algebraic residual-quotient factorization with canonical factor-multiset deduplication and automatic higher-order AST schema induction (1) eliminate PRIM-28's redundancy and cut discovery cost, (2) enable zero-shot linear compositional transfer and lineage-specific schema transfer across unseen factor substitutions while surviving schema mismatch, and (3) unlock depth-3 recursive compounding beyond 5x-compute-matched non-recursive search and random composition, with zero false accepts?",
+ "base_basis_size": 57,
+ "base_basis_names": [
+  "len",
+  "len*len",
+  "max",
+  "max*max",
+  "min",
+  "min*min",
+  "range",
+  "range*range",
+  "sum",
+  "sum*sum",
+  "sum_sq",
+  "sum_sq*sum_sq",
+  "len*max",
+  "len*min",
+  "len*range",
+  "len*sum",
+  "len*sum_sq",
+  "max*min",
+  "max*range",
+  "max*sum",
+  "max*sum_sq",
+  "min*range",
+  "min*sum",
+  "min*sum_sq",
+  "range*sum",
+  "range*sum_sq",
+  "sum*sum_sq",
+  "(len//max)",
+  "(len//min)",
+  "(len//range)",
+  "(len//sum)",
+  "(len//sum_sq)",
+  "(max//len)",
+  "(max//min)",
+  "(max//range)",
+  "(max//sum)",
+  "(max//sum_sq)",
+  "(min//len)",
+  "(min//max)",
+  "(min//range)",
+  "(min//sum)",
+  "(min//sum_sq)",
+  "(range//len)",
+  "(range//max)",
+  "(range//min)",
+  "(range//sum)",
+  "(range//sum_sq)",
+  "(sum//len)",
+  "(sum//max)",
+  "(sum//min)",
+  "(sum//range)",
+  "(sum//sum_sq)",
+  "(sum_sq//len)",
+  "(sum_sq//max)",
+  "(sum_sq//min)",
+  "(sum_sq//range)",
+  "(sum_sq//sum)"
+ ],
+ "dev_discovery_seeds": [
+  41001,
+  41002
+ ],
+ "dev_preflight_seed": 41003,
+ "test_seeds": [
+  968069,
+  849038,
+  653670,
+  591083,
+  953572,
+  600553,
+  837539,
+  279054,
+  143158,
+  860231,
+  248889,
+  909486
+ ],
+ "n_test_seeds": 12,
+ "probe_k": 6,
+ "lineages": {
+  "A": {
+   "description": "Square-structured G1 discovery -> induces SELF_DIAG Phi(t)=t*t",
+   "expected_schema": "SELF_DIAG",
+   "g1_train": [
+    "A_len_range_sq",
+    "A_sum_len_sq",
+    "A_sumsq_range_sq"
+   ],
+   "t2_linear": [
+    "A_lin_len_range_sq",
+    "A_lin_sum_len_sq",
+    "A_lin_sumsq_range_sq"
+   ],
+   "t3_schema_transfer": [
+    "A_unseen_max_range_sq",
+    "A_unseen_sum_range_sq",
+    "A_unseen_min_len_sq",
+    "A_unseen_min_max_sq"
+   ],
+   "t4_schema_mismatch": [
+    "A_mis_lr_sm",
+    "A_mis_sl_mr",
+    "A_mis_sql_mr"
+   ],
+   "t5_depth3": [
+    "A_d3_lrsq_sum",
+    "A_d3_slsq_range",
+    "A_d3_sqrsq_max"
+   ]
+  },
+  "B": {
+   "description": "Shared-factor G1 discovery -> induces FIXED_FACTOR(sum_sq) Phi(t)=sum_sq*t",
+   "expected_schema": "FIXED_FACTOR:sum_sq",
+   "g1_train": [
+    "B_sumsq_len_range",
+    "B_sumsq_sum_max",
+    "B_sumsq_min_range"
+   ],
+   "t2_linear": [
+    "B_lin_sumsq_lr",
+    "B_lin_sumsq_sm",
+    "B_lin_sumsq_mr"
+   ],
+   "t3_schema_transfer": [
+    "B_unseen_sumsq_max_range",
+    "B_unseen_sumsq_min_len",
+    "B_unseen_sumsq_sum_range",
+    "B_unseen_sumsq_len_max"
+   ],
+   "t4_schema_mismatch": [
+    "B_mis_len_range_sq",
+    "B_mis_sum_len_sq",
+    "B_mis_max_min_lr"
+   ],
+   "t5_depth3": [
+    "B_d3_sslr_sumsq2",
+    "B_d3_sssm_lensq",
+    "B_d3_ssmr_maxsq"
+   ]
+  }
+ },
+ "non_composable_controls": [
+  "nc_parity_count",
+  "nc_alt_product",
+  "nc_alt_sum"
+ ],
+ "frozen_g1_discovery": {
+  "A": {
+   "lineage": "A",
+   "prim28_brute": {
+    "raw_terms": [
+     "len*len*range*range",
+     "len*range*len*range",
+     "len*len*sum*sum",
+     "len*sum*len*sum",
+     "range*range*sum_sq*sum_sq",
+     "range*sum_sq*range*sum_sq"
+    ],
+    "distinct_concepts": 3,
+    "honest_ops": 15726,
+    "prim28_nominal_ops": 119016
+   },
+   "precomp_brute": {
+    "terms": [
+     "len*len*range*range",
+     "len*len*sum*sum",
+     "range*range*sum_sq*sum_sq"
+    ],
+    "distinct_concepts": 3,
+    "ops": 1110
+   },
+   "quotient_invent": {
+    "terms": [
+     "len*len*range*range",
+     "len*len*sum*sum",
+     "range*range*sum_sq*sum_sq"
+    ],
+    "distinct_concepts": 3,
+    "ops": 786
+   },
+   "schema_induced": {
+    "schema": "SELF_DIAG",
+    "support": 1.0,
+    "branching_factor": 57,
+    "counts": {
+     "SELF_DIAG": 3,
+     "FIXED_FACTOR:len": 2,
+     "FIXED_FACTOR:range": 2,
+     "FIXED_FACTOR:sum": 1,
+     "FIXED_FACTOR:sum_sq": 1
+    }
+   }
+  },
+  "B": {
+   "lineage": "B",
+   "prim28_brute": {
+    "raw_terms": [
+     "len*range*sum_sq",
+     "range*len*sum_sq",
+     "sum_sq*len*range",
+     "max*sum*sum_sq",
+     "sum*max*sum_sq",
+     "sum_sq*max*sum",
+     "min*range*sum_sq",
+     "range*min*sum_sq",
+     "sum_sq*min*range"
+    ],
+    "distinct_concepts": 3,
+    "honest_ops": 6075,
+    "prim28_nominal_ops": 38448
+   },
+   "precomp_brute": {
+    "terms": [
+     "len*range*sum_sq",
+     "max*sum*sum_sq",
+     "min*range*sum_sq"
+    ],
+    "distinct_concepts": 3,
+    "ops": 1005
+   },
+   "quotient_invent": {
+    "terms": [
+     "len*range*sum_sq",
+     "max*sum*sum_sq",
+     "min*range*sum_sq"
+    ],
+    "distinct_concepts": 3,
+    "ops": 782
+   },
+   "schema_induced": {
+    "schema": "FIXED_FACTOR:sum_sq",
+    "support": 1.0,
+    "branching_factor": 57,
+    "counts": {
+     "FIXED_FACTOR:len": 1,
+     "FIXED_FACTOR:range": 2,
+     "FIXED_FACTOR:sum_sq": 3,
+     "FIXED_FACTOR:max": 1,
+     "FIXED_FACTOR:sum": 1,
+     "FIXED_FACTOR:min": 1
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": "T1 replication + deduplication + efficiency: QUOTIENT_G1 solve>=0.95, BASELINE<=0.05, zero commutative duplicates (3/3 per lineage), quotient_ops <= 0.80*precomp_brute and <= 0.15*prim28_honest, and T4 QUOTIENT_COLD <= 0.50*PRECOMP_BRUTE",
+  "H2": "T2 zero-shot linear transfer: G1_LINEAR_TRANSFER>=0.95, BASELINE_LIN<=0.05, SINGLE_TERM_G1<=0.05, WRONG_LINEAGE_PRIM<=0.05, Holm p<0.001",
+  "H3": "T3 lineage-specific schema transfer + object-level boundary: Lineage A induces SELF_DIAG & Lineage B induces FIXED_FACTOR:sum_sq; G1_TERMS_ONLY<=0.05; SCHEMA_ONLY>=0.95; CROSS_LINEAGE_SCHEMA_ONLY<=0.05; SCHEMA_GUIDED>=0.95 at <=0.60x QUOTIENT_COLD and <=0.45x PRECOMP_BRUTE ops, Holm p<0.001",
+  "H4": "T4 schema-mismatch robustness: SCHEMA_ONLY<=0.05, SCHEMA_GUIDED>=0.95 at <=1.40x QUOTIENT_COLD ops and <=0.60x PRECOMP_BRUTE ops",
+  "H5": "T5 depth-3 recursive compounding vs compute-matched controls: RECURSIVE_G2_QUOTIENT>=0.95, NONREC_G1_QUOTIENT<=0.05, WRONG_LINEAGE_G2<=0.05, NONREC_D3_1X_MATCHED<=0.10, NONREC_D3_5X_COMPUTE<=0.35, RANDOM_COMPOSE_C1_1X<=0.25, Holm p<0.001 for all three contrasts",
+  "H6": "T6 non-composable negative controls: 0 solves and 0 false positives across ALL arms",
+  "H7": "Global soundness: 0 hidden-wrong false accepts across all families & arms, CP95 upper<=0.01"
+ },
+ "decision": "ALGEBRAIC_INVENTION_TRANSFER_AND_RECURSION_SUPPORTED iff H1..H7; PARTIAL iff H1,H6,H7 and at least one of H2,H3,H5; else NOT_SUPPORTED.",
+ "compute_policy": "Every candidate evaluation, divisibility/quotient/mul op, index lookup, Cramer step, and visible verification check charged +1 to ops. hidden_eval strictly isolated.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725343,
+  "randomness": "dda1c60be247653f3408d21eeb925e54eac27b01d99071396639affdb391f164"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/prim29_algebraic_invention.py": "340cb25c3ec5a2d9fdb851b147f208e3f0d8274c18bcbbd3e348fdcc34bf84e5",
+  "cain/meta_evo_v10/basis_invention.py": "65da38036f1b14eff43121b709d6809218e89cc81b3bd64982030d5257fba4cd",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ },
+ "external_replications": 0
+}

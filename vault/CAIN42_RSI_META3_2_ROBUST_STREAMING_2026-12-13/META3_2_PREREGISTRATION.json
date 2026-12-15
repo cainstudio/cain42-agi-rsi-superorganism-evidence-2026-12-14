@@ -1,0 +1,122 @@
+{
+ "schema": "cain42.rsi_meta3_2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-META3-2-ROBUST-STREAMING-DISCOVERY",
+ "frozen_at": "2026-12-13T23:59:56Z",
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725845,
+  "randomness": "e14c8b2d999be9c8cfcf410e523e854aeb3ad6f7db516d91a83304f32595b71e"
+ },
+ "seeds": {
+  "clean_disc": [
+   810342
+  ],
+  "clean_confirm": [
+   820683,
+   619066,
+   762050,
+   1026367,
+   892549,
+   836154,
+   252264,
+   859428,
+   869908,
+   1078603,
+   864308,
+   602633,
+   379408,
+   353922,
+   1056241,
+   446593
+  ],
+  "rob_disc_lineages": [
+   292582,
+   869205,
+   316714
+  ],
+  "rob_confirm_seq": [
+   711089,
+   871781,
+   733477,
+   405052,
+   908474,
+   908955,
+   1148670,
+   863182,
+   400320,
+   486686,
+   578932,
+   808914,
+   824773,
+   1096758,
+   1113373,
+   684692
+  ],
+  "rob_repl_seq": [
+   308148,
+   332281,
+   530651,
+   424723,
+   1093847,
+   671338,
+   462794,
+   878915
+  ],
+  "rob_graphs": [
+   823558,
+   1105883,
+   996377,
+   574899,
+   390871,
+   967301,
+   549635,
+   1055644,
+   337295,
+   810810
+  ],
+  "rob_matrices": [
+   550983,
+   720966,
+   669016,
+   800894,
+   1079230,
+   589288,
+   1036454,
+   1089832,
+   787961,
+   968980
+  ],
+  "rob_strings": [
+   1223326,
+   1236627,
+   893416,
+   503979,
+   480547,
+   899147,
+   643617,
+   645088,
+   514733,
+   1244909
+  ]
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/meta3_causal_discovery.py": "784361918ffe82e63aa882a85b61674d76813839f3a17fc616ac7501c80142e7",
+  "cain/meta_evo_v10/meta3_v2_robust_streaming.py": "8505f7daa83ffddb55ba69398efa8cac46faa8e69c18681f66003a2ccd9b6a7b",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a",
+  "CAIN42_RSI_META3_2_ROBUST_STREAMING_2026-12-13/run_meta3_v2.py": "c4b576895d228386ef3afec6e42794991f54c347b6c66437e94112bebce12c20"
+ },
+ "compute_cap_ops": 350000000,
+ "hypotheses": {
+  "H1_CLOSE_META3_1_H4_AMORTIZATION_GATE": "On the exact 16-seed Domain-A clean protocol (192 tasks), CDME32_CLEAN achieves >= 0.98 solve with 0 FP, cuts upfront meta_ops to <= 0.65x of META3_V1_PREVGEN, and achieves fully amortized mean ops <= 0.85x of O2_HAND_CLEAN_QAB, <= 0.90x of O2_HAND_CLEAN_BQA, and <= 0.88x of META3_V1_PREVGEN at N=192, closing META3-1's failed H4.",
+  "H2_BYZANTINE_20_BREAKTHROUGH": "On protected Domain-A R2_BYZANTINE_20 tasks (20% arbitrary +-50k label corruption, n=64), CDME32_ROBUST achieves >= 0.90 exact recovery on clean hidden_eval while META3_V1_PREVGEN and O2_NOISE_ONLY achieve <= 0.15 (Holm-adjusted paired sign-test p < 0.001).",
+  "H3_BOUNDED_NOISE_DENOISING_BREAKTHROUGH": "On protected Domain-A R3_BOUNDED_NOISE tasks (100% nonzero eps in {-2,-1,+1,+2}, n=64), CDME32_ROBUST achieves >= 0.90 exact recovery on clean hidden_eval while META3_V1_PREVGEN and O2_BYZ_ONLY achieve <= 0.15 (Holm-adjusted paired sign-test p < 0.001).",
+  "H4_ROBUST_EFFICIENCY_VS_HUMAN_STATIC_AND_NONREC": "Across all 16-seed Domain-A robust tasks (n=224; 176 positive), CDME32_ROBUST matches or exceeds O2_HAND_ROBUST_STATIC solve (>= -0.02) at <= 0.72x deployment mean ops (Holm-adjusted paired sign-test p < 0.001) AND beats NONREC_CM_2X and NAIVE_L2 by >= +0.40 solve rate.",
+  "H5_SPECIFICITY_AND_ZERO_HALLUCINATION_VS_NAIVE_L2": "On R4_NEG_CONTROL (clean + Byzantine + noisy adversarial non-expressible tasks, n=48), CDME32_ROBUST has <= 1 false positive (<= 0.021) while NAIVE_L2 hallucinates >= 0.25 FP; global CDME32 hidden-wrong FP rate across all 4 domains + replication <= 0.01 (CP95 <= 0.02).",
+  "H6_MULTI_LINEAGE_ROBUST_CONVERGENCE": "All 3 independent lineages with distinct Clean/Byzantine/Noise arrival orders (L1_CBN, L2_NBC, L3_BCN) independently achieve >= 0.90 positive solve on protected Domain A.",
+  "H7_FOUR_DOMAIN_CROSS_STRUCTURE_TRANSFER": "With zero domain-specific code, cold-start Gen0->Gen3 CDME-3.2 achieves >= 0.90 exact recovery across Clean + Byzantine-20% + Bounded-Noise-2 on Protected Domain B (Graphs, n=110 pos), Protected Domain C (Matrices, n=110 pos), AND NEW Protected Domain D (Alphanumeric Strings, n=110 pos), beating O2_HAND_ROBUST_STATIC in deployment ops on all 3.",
+  "H8_FRESH_SEED_REPLICATION": "On 8 fresh disjoint replication seeds on Domain A (n=112; 88 positive), CDME32_ROBUST replicates >= 0.90 solve, <= 1 neg-control FP, and <= 0.72x deployment ops of O2_HAND_ROBUST_STATIC."
+ },
+ "decision_rule": "CDME32_ROBUST_STREAMING_SUPPORTED iff all H1..H8 pass; PARTIAL if H1, H2, H3, H5 pass with any of H4/H6/H7/H8 failing; NOT_SUPPORTED otherwise."
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.resid3.soundness.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "thresholds": {},
+ "result": {
+  "traps": 40,
+  "detected": 36,
+  "detection_rate": 0.9,
+  "detection_wilson": [
+   0.769482247724777,
+   0.9604204713173937
+  ],
+  "parity_detected": 16,
+  "parity_n": 20,
+  "feature_detected": 20,
+  "feature_n": 20,
+  "cert_detected": 20,
+  "clean": 499,
+  "false_rejections": 51,
+  "false_rejection_rate": 0.10220440881763528,
+  "fr_wilson": [
+   0.07859330570629273,
+   0.13189343313366367
+  ]
+ },
+ "interpretation": "Structural audit detects 90% of adversarial mismatches at 10.2% FRR; the RESID-2 magnitude certificate detects 50% because it accepts all balanced-parity traps.",
+ "limitations": [
+  "4/20 balanced-parity traps remain undetected",
+  "statistical detector, not a proof",
+  "thresholds dev-calibrated and frozen"
+ ]
+}

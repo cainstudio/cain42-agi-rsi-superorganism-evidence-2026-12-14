@@ -1,0 +1,21 @@
+RSI-HO-57 headroom pilot (non-sealed seeds; written before the preregistration was frozen)
+
+PILOT 1 - does the family-A search budget create headroom? seeds 1..8 x 6 tasks = 48 tasks, one stream
+budget   3200 BASE : n=48 true=26 wrong_accepts=5 own_harvest=0
+budget   3200 EMPTY: n=48 true=26 wrong_accepts=2 own_harvest=44
+budget  12800 BASE : n=48 true=35 wrong_accepts=5
+budget  12800 EMPTY: n=48 true=37 wrong_accepts=2 own_harvest=44
+budget  51200 BASE : n=48 true=42 wrong_accepts=5
+budget  51200 EMPTY: n=48 true=45 wrong_accepts=2 own_harvest=44
+-> No. EMPTY repairs itself within a few tasks; one long stream leaves ~2 wrong accepts.
+
+PILOT 2 - thinner battery, same single stream (pool truncated to k inputs)
+pool_k 0/2/4/8 BASE: wrong 13/13/12/12 ; EMPTY: wrong 2/2/2/2 (own harvest 69)
+-> Self-repair still saturates. Headroom must come from more cold starts, not a weaker battery alone.
+
+PILOT 3 - 24 independent cold-start streams x 12 tasks (seeds 100+7*i+j//6), budget 3200
+full pool  BASE  wrong 25 true 132 ; EMPTY wrong 22 true 135
+pool_k=0   BASE  wrong 67 true 111 ; EMPTY wrong 40 true 128  (EMPTY wrong by position 4,5,5,4,2,5,2,2,3,4,3,1)
+-> Design chosen: 32 cold-start streams x 12 tasks; primary regime THIN (pool_k=0); FULL reported
+   as secondary. Gate set at EMPTY THIN wrong >= 20 (half the pilot rate, scaled to 384 tasks ~53).
+No carry arm was run in any pilot; H_B was not harvested; sealed seeds unseen.

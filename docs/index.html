@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAIN-42 Research Observatory — evidence to 2026-12-14</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f6f6f4;--text-primary:#191919;--text-secondary:#666666;--border:#e6e6e6;
+  --series-1:#257de0;--series-2:#f47230;--series-3:#00b894;--series-4:#6a4ce2;--neutral:#9c9c9c;--good:#0aac23;--critical:#dc3c3d}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222222;
+  --text-primary:#efefef;--text-secondary:#9c9c9c;--border:#333333;--series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--series-4:#9887ef}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.viz-root{background:var(--surface-2);color:var(--text-primary);min-height:100vh}
+header{padding:28px 32px 18px;background:var(--surface-1);border-bottom:1px solid var(--border)}
+h1{margin:0 0 4px;font-size:26px}
+.sub{color:var(--text-secondary);margin:0}
+.status{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.badge{border:1px solid var(--border);border-radius:8px;padding:8px 12px;background:var(--surface-2)}
+.badge b{display:block;font-size:12px;color:var(--text-secondary);font-weight:500}
+.doctrine{margin-top:12px;font-weight:600;letter-spacing:.2px}
+main{max-width:1200px;margin:0 auto;padding:24px 20px 60px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:24px}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:14px}
+.tile .v{font-size:28px;font-weight:650}
+.tile .l{color:var(--text-secondary);font-size:13px}
+section{background:var(--surface-1);border:1px solid var(--border);border-radius:10px;padding:18px;margin-bottom:20px}
+section h2{margin:0 0 10px;font-size:18px}
+.fig{width:100%;height:auto;border-radius:8px;background:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.filters input,.filters select{font:inherit;padding:7px 10px;border:1px solid var(--border);border-radius:7px;background:var(--surface-1);color:var(--text-primary)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--border);vertical-align:top}
+th{position:sticky;top:0;background:var(--surface-1);color:var(--text-secondary);font-weight:600}
+tr:hover td{background:var(--surface-2)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+code{font-size:12.5px}
+a{color:var(--series-1)}
+.note{color:var(--text-secondary);font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<header>
+  <h1>CAIN-42 Research Observatory</h1>
+  <p class="sub">Experimental AGI–RSI Research Superorganism · FIRME AI CORPORATION · evidence cutoff <b>2026-12-14</b>. A static snapshot of historical data, <b>not</b> live telemetry.</p>
+  <div class="status">
+    <div class="badge"><b>AGI</b>NOT ESTABLISHED</div>
+    <div class="badge"><b>RSI</b>EXPERIMENTAL</div>
+    <div class="badge"><b>LEVEL E</b>NOT ESTABLISHED</div>
+    <div class="badge"><b>Independent external replications</b>0</div>
+  </div>
+  <div class="doctrine">AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS · NO AUTHORIZATION → NO EXECUTION</div>
+</header>
+<main>
+  <div class="tiles" id="tiles"></div>
+
+  <section>
+    <h2>Every study, by category and outcome</h2>
+    <img class="fig" src="figures/registry_outcomes_by_category.svg" alt="Stacked bars of study outcomes per research category">
+  </section>
+  <section>
+    <h2>Improving the improver — RSI-SO-2 (24 seeds per arm)</h2>
+    <img class="fig" src="figures/rsi_so2_arms.svg" alt="RSI-SO-2 final solve by arm">
+    <img class="fig" src="figures/rsi_so2_generations.svg" alt="RSI-SO-2 solve by generation" style="margin-top:12px">
+    <p class="note">Second-order RSI partially supported (3/4 endpoints). Generational compounding NOT established: every arm declines; the full system declines least.</p>
+  </section>
+  <section>
+    <h2>First-order: Stream V2 vs human design</h2>
+    <img class="fig" src="figures/stream_v2.svg" alt="Stream V2 vs HUMAN">
+  </section>
+  <section>
+    <h2>E155 superorganism test — NAME_RULE_NOT_MET</h2>
+    <img class="fig" src="figures/e155_funnel.svg" alt="E155 candidate funnel">
+  </section>
+  <section>
+    <h2>Timeline</h2>
+    <img class="fig" src="figures/research_timeline.svg" alt="Bundles per day">
+  </section>
+
+  <section>
+    <h2>Experiment registry</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search id, title, verdict…" aria-label="Search">
+      <select id="fs" aria-label="Status"><option value="">All statuses</option></select>
+      <select id="fc" aria-label="Category"><option value="">All categories</option></select>
+      <select id="fx" aria-label="Cutoff"><option value="in">At cutoff (≤ 2026-12-14)</option><option value="">All rows</option><option value="post">After cutoff only</option></select>
+    </div>
+    <p class="note" id="count"></p>
+    <div style="max-height:620px;overflow:auto">
+      <table><thead><tr><th>ID</th><th>Date</th><th>Category</th><th>Original verdict</th><th>Audit status</th><th>Title</th></tr></thead><tbody id="tb"></tbody></table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Read the evidence</h2>
+    <div class="links">
+      <a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/README.md">Headquarters</a><a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/ARCHITECTURE.md">Architecture</a><a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/RSI_RESEARCH.md">RSI laboratory</a>
+      <a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/INVENTION_REGISTRY.md">Invention registry</a><a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/FRONTIER_2026-12-14.md">Dec 14 frontier</a>
+      <a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md">Negative results</a><a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/main/vault">Evidence vault</a><a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/FINAL_REPORT.md">Final report</a>
+      <a href="https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEXT_EXPERIMENT_PREREGISTRATION.md">Next experiment</a>
+    </div>
+    <p class="note">Integrity is not validity: hashes and seals prove the bytes are unchanged, not that a hypothesis is true.</p>
+  </section>
+</main>
+</div>
+<script>
+const DIR_COLOR={positive:'var(--series-1)',partial:'var(--series-3)',negative:'var(--series-2)',development:'var(--series-4)',unverified:'var(--neutral)'};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+Promise.all([fetch('data/registry.json').then(r=>r.json()),fetch('data/registry_stats.json').then(r=>r.json())]).then(([rows,st])=>{
+  const d=st.by_direction;
+  const tiles=[[st.vault_packages,'sealed RSI packages in the vault'],[st.rows_at_cutoff,'registry rows at cutoff'],[d.positive||0,'supported / positive (own gates)'],
+    [d.partial||0,'partial'],[d.negative||0,'not supported / null'],[st.with_preregistration,'preregistered packages'],[st.with_rfc3161,'RFC-3161 timestamped'],[0,'independent replications']];
+  document.getElementById('tiles').innerHTML=tiles.map(([v,l])=>`<div class="tile"><div class="v">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join('');
+  const fs=document.getElementById('fs'),fc=document.getElementById('fc');
+  [...new Set(rows.map(r=>r.audit_status))].sort().forEach(s=>fs.add(new Option(s,s)));
+  [...new Set(rows.map(r=>r.category))].sort().forEach(s=>fc.add(new Option(s,s)));
+  const render=()=>{
+    const q=document.getElementById('q').value.toLowerCase(),x=document.getElementById('fx').value;
+    const out=rows.filter(r=>(!fs.value||r.audit_status===fs.value)&&(!fc.value||r.category===fc.value)&&
+      (x===''||(x==='in'?!r.after_cutoff:r.after_cutoff))&&(!q||[r.id,r.title,r.verdict,r.verdict_detail].join(' ').toLowerCase().includes(q)));
+    document.getElementById('count').textContent=`${out.length} of ${rows.length} rows`;
+    document.getElementById('tb').innerHTML=out.map(r=>{
+      const href=r.artifact.startsWith('vault/')?'https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/main/'+r.artifact:r.artifact;
+      return `<tr title="${esc(r.verdict_detail)}"><td><a href="${esc(href)}"><code>${esc(r.id)}</code></a></td><td>${esc(r.date)}</td><td>${esc(r.category)}</td>`+
+        `<td><code>${esc(r.verdict)}</code></td><td><span class="dot" style="background:${DIR_COLOR[r.direction]}"></span>${esc(r.audit_status)}</td><td>${esc(r.title)}</td></tr>`}).join('');
+  };
+  ['q','fs','fc','fx'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+  render();
+}).catch(e=>{document.getElementById('count').textContent='Could not load data files: '+e});
+</script>
+</body>
+</html>

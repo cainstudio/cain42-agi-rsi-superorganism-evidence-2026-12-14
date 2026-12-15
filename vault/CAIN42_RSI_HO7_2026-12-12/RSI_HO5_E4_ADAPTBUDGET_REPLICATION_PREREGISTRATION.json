@@ -1,0 +1,87 @@
+{
+  "schema": "cain42.rsi_ho5.e4_adaptbudget_replication.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T07:34:51Z",
+  "study": "HO5-E4 adaptive-budget internal replication",
+  "hypothesis": "L4_AB720 (frozen L4 architecture, meta budget 5200, task budget 720) again beats the universal compute-matched nonrecursive control by >= 0.15 at ops ratio <= 1.00 with zero false positives on a disjoint fresh seed family (frozen E4 gate).",
+  "architecture": {
+    "name": "L4_M2_CURRICULUM_RACING",
+    "level": 4,
+    "mechanism": "difficulty_curriculum_racing",
+    "screen_mode": "entropy_strata",
+    "screen_k": 4,
+    "sequential_racing": true,
+    "max_arity": 2,
+    "agnostic_synergy": true,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": true,
+    "cand_cap": 10
+  },
+  "meta_budget": 5200,
+  "task_budget": 720,
+  "dev_grid": {
+    "850": {
+      "solve": 0.8438,
+      "ops_ratio": 1.0125
+    },
+    "780": {
+      "solve": 0.8613,
+      "ops_ratio": 0.9795
+    },
+    "720": {
+      "solve": 0.8574,
+      "ops_ratio": 0.9505
+    },
+    "650": {
+      "solve": 0.8691,
+      "ops_ratio": 0.943
+    }
+  },
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720995,
+    "randomness": "71219be617ff83d37f8f7124ba8f867294983035ba80f318b46b8aee53eb1598"
+  },
+  "seeds": [
+    3251779,
+    3233345,
+    3219758,
+    3204231,
+    3247158,
+    3277505,
+    3214098,
+    3262782,
+    3279207,
+    3283770,
+    3242609,
+    3289772,
+    3226145,
+    3236672,
+    3217683,
+    3281268,
+    3207258,
+    3211951,
+    3205958,
+    3277292,
+    3253570,
+    3228372,
+    3247417,
+    3259958,
+    3221347,
+    3248593,
+    3226437,
+    3234881,
+    3278381,
+    3259626,
+    3240370,
+    3268514
+  ],
+  "primary": {
+    "contrast": "L4_AB720 - COMPUTE_MATCHED",
+    "sesoi": 0.15,
+    "max_ops_ratio": 1.0,
+    "require_zero_fp": true
+  }
+}

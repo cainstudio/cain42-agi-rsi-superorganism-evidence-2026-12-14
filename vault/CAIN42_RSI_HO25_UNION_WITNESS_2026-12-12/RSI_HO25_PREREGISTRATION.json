@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.rsi_ho25.union_witness.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-25-UNION-WITNESS",
+ "frozen_at": "2026-12-12T14:59:57Z",
+ "question": "Does max-disagreement witness selection over pool UNION short close the 3% over-report floor predicted separable by the HO-24 addendum?",
+ "seeds": [
+  20089729,
+  20003576,
+  20054245,
+  20006212,
+  20014862,
+  20077083,
+  20061810,
+  20015923,
+  20044701,
+  20078800,
+  20010336,
+  20044162,
+  20012609,
+  20004423,
+  20053928,
+  20085157,
+  20067930,
+  20022333,
+  20052225,
+  20002752,
+  20028979,
+  20081768,
+  20006940,
+  20082212
+ ],
+ "tasks": 48,
+ "k_max": 8,
+ "union_space": {
+  "pool": 48,
+  "short": 155,
+  "size": 203
+ },
+ "arms": [
+  "FIXED",
+  "UNION_RANDOM",
+  "UNION_WITNESS"
+ ],
+ "hypotheses": {
+  "U1": "UNION_WITNESS over-report <= 1% at k <= 8",
+  "U2": "UNION_WITNESS <= FIXED - 2pp at k=8",
+  "U3": "UNION_WITNESS precompute evals <= 4x FIXED"
+ },
+ "decision": "UNION_WITNESS_SUPPORTED iff U1 and U2; COST_OK iff U3.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721885,
+  "randomness": "23b133efc7beecd4855f679ac384a2679708dcc43fb6853081826ee84b16d651"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho25_union_witness.py": "1926730443b0174afd122b4fa912384c343e22118e207111dcebca4b931ae4ca",
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

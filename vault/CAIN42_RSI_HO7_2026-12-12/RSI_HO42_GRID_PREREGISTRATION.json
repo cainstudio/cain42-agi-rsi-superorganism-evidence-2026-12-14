@@ -1,0 +1,54 @@
+{
+  "schema": "cain42.rsi_ho42.grid.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:29:41Z",
+  "hypothesis": "A generic typed extractor plus unchanged pair selection reaches >=0.75 on an integer-grid suite.",
+  "tasks": [
+    "grid_sum",
+    "grid_range",
+    "diag_sum",
+    "row_range",
+    "pos_minus_neg",
+    "corner_sum"
+  ],
+  "features": [
+    "anti",
+    "col_max",
+    "col_min",
+    "cols",
+    "corners",
+    "diag",
+    "distinct",
+    "max",
+    "min",
+    "n",
+    "n_neg",
+    "n_pos",
+    "n_zero",
+    "row_max",
+    "row_min",
+    "rows",
+    "sum",
+    "sum_sq"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722665,
+    "randomness": "df278604b002e8b4659c6fb42329c7ef2ded377b54e575e0828322d0b2795fc7"
+  },
+  "seeds": [
+    8108007,
+    8180033,
+    8189263,
+    8111542,
+    8161151,
+    8108117,
+    8113917,
+    8101091
+  ],
+  "primary": {
+    "sesoi": 0.75,
+    "require_zero_fp": true
+  }
+}

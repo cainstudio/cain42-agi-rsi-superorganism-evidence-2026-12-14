@@ -1,0 +1,292 @@
+{
+ "schema": "cain42.rsi_ho9.identifiability.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-9-SUBSTRATE-IDENTIFIABILITY",
+ "frozen_at": "2026-12-12T07:23:51Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6720973,
+  "randomness": "2ac26fd178201dcc990e1b9dffcdbbb44fcf5ee8a0c269a8f9bc0dd2544a78fd"
+ },
+ "disclosure": "A 3-seed feasibility pilot on non-overlapping seeds (dev 3701-3703, held 8801-8803) was run before freezing to confirm that the B board has non-zero spread and that per-task telemetry can be collected. No main-run seed is a pilot seed. Pilot data are not used in any reported endpoint.",
+ "seeds": {
+  "dev": [
+   2417614,
+   2437145,
+   2417865,
+   2473564,
+   2478817,
+   2438015,
+   2466045,
+   2421312,
+   2451980,
+   2416029,
+   2469458,
+   2407468,
+   2471925,
+   2424106,
+   2481443,
+   2465102,
+   2426104,
+   2460558,
+   2483273,
+   2460902,
+   2431775,
+   2468743,
+   2450792,
+   2419444
+  ],
+  "held": [
+   2482071,
+   2472325,
+   2441501,
+   2414494,
+   2434401,
+   2451545,
+   2442033,
+   2412764,
+   2442594,
+   2426921,
+   2473114,
+   2456627,
+   2420355,
+   2416368,
+   2445693,
+   2478694,
+   2471868,
+   2458421,
+   2469018,
+   2449431,
+   2437046,
+   2406096,
+   2409333,
+   2413495
+  ],
+  "disjoint": true
+ },
+ "substrates": {
+  "A": {
+   "name": "HO8 homogeneous graded (8 cnt + 8 deep composition)",
+   "arms": [
+    "R1_RS_C8_A2_S3",
+    "R2_RS_C10_A2_S4",
+    "R3_RS_C8_A3_S3",
+    "R4_RS_C12_A3_S5",
+    "R5_RS_C6_A1_S2",
+    "R6_S_C14_A3_S2",
+    "R7_R_C10_A2_S4",
+    "R8_N_C8_A2_S3",
+    "R9_RS_TS_C12_A3_S5",
+    "R10_RS_C10_A2_S6"
+   ],
+   "n_arms": 10,
+   "task_budget": 850,
+   "meta_budget": 5200,
+   "generations": 3
+  },
+  "A2": {
+   "name": "HO8 Thompson proxy pool (S1..S10) on the same graded family",
+   "arms": [
+    "S1_TS_RS_C12_A3_S5",
+    "S2_TS_RS_C10_A2_S4",
+    "S3_TS_RS_C8_A2_S3",
+    "S4_TS_S_C12_A3_S5",
+    "S5_TS_C10_A2_S4",
+    "S6_RS_C8_A3_S3",
+    "S7_RS_C10_A2_S4",
+    "S8_N_C8_A2_S3",
+    "S9_TS_RS_C14_A3_S6",
+    "S10_TS_RS_C6_A1_S2"
+   ],
+   "n_arms": 10,
+   "task_budget": 850,
+   "meta_budget": 5200,
+   "generations": 3
+  },
+  "B": {
+   "name": "V7 modality-heterogeneous (grid/tree/string + 2 held-out 1D)",
+   "arms": [
+    "V8_0000",
+    "V8_0001",
+    "V8_0010",
+    "V8_0011",
+    "V8_0100",
+    "V8_0101",
+    "V8_0110",
+    "V8_0111",
+    "V8_1000",
+    "V8_1001",
+    "V8_1010",
+    "V8_1011",
+    "V8_1100",
+    "V8_1101",
+    "V8_1110",
+    "V8_1111"
+   ],
+   "n_arms": 16,
+   "task_budget": 650,
+   "meta_budget": 5200,
+   "generations": 3
+  }
+ },
+ "pool_B_flags": {
+  "V8_0000": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_0001": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_0010": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_0011": {
+   "auto_synergy": false,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": true
+  },
+  "V8_0100": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_0101": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_0110": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_0111": {
+   "auto_synergy": false,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": true
+  },
+  "V8_1000": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_1001": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_1010": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_1011": {
+   "auto_synergy": true,
+   "budget_pacer": false,
+   "modality_diag": true,
+   "backward_pruner": true
+  },
+  "V8_1100": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": false
+  },
+  "V8_1101": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": false,
+   "backward_pruner": true
+  },
+  "V8_1110": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": false
+  },
+  "V8_1111": {
+   "auto_synergy": true,
+   "budget_pacer": true,
+   "modality_diag": true,
+   "backward_pruner": true
+  }
+ },
+ "hypotheses": {
+  "H1_HO8_degeneracy": {
+   "claim": "On A the largest modal final-lever class contains >=70% of the 10 arms and within-class per-task outcomes are identical at 100% of (seed,task) pairs.",
+   "falsifier": "largest modal class <70%, or any within-class per-task disagreement."
+  },
+  "H2_substrate_signal": {
+   "claim": "B dev oracle spread (max-min arm mean) >=0.15, >=2x A spread, and B has strictly more effective modal classes than A.",
+   "falsifier": "spread <0.15, or <2x A, or B classes <= A classes."
+  },
+  "H3_predictability": {
+   "claim": "Spearman(dev board, held board) over the 16 B arms >=0.5 with seed-bootstrap 95% CI low >0.",
+   "falsifier": "point rho <0.5 or CI includes 0."
+  },
+  "H4_causal_flags": {
+   "claim": "Held-out main effect of modality_diag >0 (CI low >0); budget_pacer <0 (CI high <0); |auto_synergy|<=0.03 and |backward_pruner|<=0.03.",
+   "falsifier": "any sign or magnitude condition fails."
+  },
+  "H5_V7E_not_optimal": {
+   "claim": "V8_1111 (all four V7 mechanisms on) is not the held-out top arm and is strictly below the best single-flag arm.",
+   "falsifier": "V8_1111 is top, or >= best single-flag arm."
+  },
+  "H6_selector_generalizes": {
+   "claim": "Argmax over the first k=12 dev seeds (tie: lower mean total ops, then name) has held rank <=4/16, regret <=0.05, and beats >=75% of the 16 random-pick outcomes.",
+   "falsifier": "held rank >4, or regret >0.05, or random-beat fraction <0.75."
+  },
+  "H7_HO8_miss_is_within_class": {
+   "claim": "On the HO8 Thompson pool (substrate A2), the HO8 oracle top S1_TS_RS_C12_A3_S5 and proxy pick S4_TS_S_C12_A3_S5 have identical final lever sets at >=90% of dev seeds, so the reported 'Top-1 miss' is not a measurable behavioural error.",
+   "falsifier": "identical at <90% of seeds."
+  }
+ },
+ "primary_endpoints": [
+  "H2_substrate_signal",
+  "H3_predictability",
+  "H6_selector_generalizes"
+ ],
+ "main_verdict_rule": "SUBSTRATE_IDENTIFIABILITY_SUPPORTED iff H2 and H3 and H6 are all supported; otherwise SUBSTRATE_IDENTIFIABILITY_NOT_SUPPORTED. H1/H4/H5/H7 are reported as secondary regardless of the main verdict.",
+ "selector_rule": {
+  "k_dev_seeds": 12,
+  "primary": "argmax mean dev solve over the first k seeds",
+  "tie_break": [
+   "lower mean total_ops over those k seeds",
+   "lexicographic arm name"
+  ],
+  "compute_accounting": "selection board ops + deployment ops are both reported"
+ },
+ "statistics": {
+  "seed_level_pairing": true,
+  "ci": "two-sided t, df=n-1, no correction needed for the three primary endpoints because each is a distinct estimand; secondaries reported with Holm within family",
+  "spearman_ci": "2000 seed bootstrap resamples",
+  "random_baseline": "uniform over the 16 B arms"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v8/substrate_ho9.py": "1ff3bf14a996e09664d26bf8a4e78c2362b518e0e42728e87c96bcba110c5034",
+  "cain/meta_evo_v8/phase_rsi_ho9.py": "1990425d6f1ebf3a29feff7b60a5c118c5a3108c39a2bd19f56043146cb47bd3",
+  "cain/meta_evo_v7/phase_graded_tiebreak.py": "687c27a09adf85ccbe99cc17833912ad545f6400179e4cc04e631d63edc8fd00",
+  "cain/meta_evo_v7/hard_family.py": "6c85ba582e4df58d2300d887c194596190630fb7ea07d8c5805dbac4a1d5d656",
+  "cain/meta_evo_v7/v7_architectures.py": "3cb73f7e29b430637d787854266dad445b8f3ea8597fc0b928e8195b21e682cd",
+  "cain/meta_evo_v7/multimodal_engine_v7.py": "20dfa29eb91f4d3da61adeca63d895c192dd39029a58344067f88be9dd149d2b",
+  "cain/meta_evo_v7/phase_thompson_proxy.py": "122fc4ddce7c8b2b72c3dde5d26c98b00ce6ff3fed01a3105a7658e44703ed5c"
+ },
+ "analysis_script_sha256": "1990425d6f1ebf3a29feff7b60a5c118c5a3108c39a2bd19f56043146cb47bd3"
+}

@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.external_repro.predictions.v4",
+ "mechanism": "entropy-guided probe selection survives a larger 20-atom space under observation noise",
+ "predictions": [
+  {"id": "P1", "claim": "active@4 >= 0.65", "falsifier": "active@4 < 0.65"},
+  {"id": "P2", "claim": "active@4 - passive@4 >= 0.20", "falsifier": "gain over passive < 0.20"},
+  {"id": "P3", "claim": "active@4 - random@4 >= 0.20", "falsifier": "gain over adaptive random < 0.20"},
+  {"id": "P4", "claim": "active@6 >= 0.75", "falsifier": "active@6 < 0.75"},
+  {"id": "P5", "claim": "reversed@4 <= passive@4", "falsifier": "anti-informative selection beats passive"}
+ ],
+ "global_falsifier": "Any failure means the robustness claim does not hold under noise and a larger hypothesis space.",
+ "external_replication_status": "0 (not attempted by an unaffiliated party)"
+}

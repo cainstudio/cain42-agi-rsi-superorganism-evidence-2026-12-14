@@ -1,0 +1,871 @@
+{
+ "schema": "cain42.rsi_ho13.compositional.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-13-COMPOSITIONAL-SYNTHESIS",
+ "frozen_at": "2026-12-12T07:53:02Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721032,
+  "randomness": "8209c2786358906533581c9e978a4342e70b360d0b5a164a664500c71031051d"
+ },
+ "disclosure": "Pilots on non-main seeds informed the 150-op budget choice and the 32-bundle pool: at >=250 ops the family saturates (solve 1.0, 4-way tie); at 150 ops it is graded (0.00-0.73) with a 2-arm top tier. No main-run seed is a pilot seed.",
+ "seeds": {
+  "dev": [
+   2881284,
+   2887390,
+   2878454,
+   2805138,
+   2887899,
+   2800393,
+   2889429,
+   2867926,
+   2834134,
+   2885555,
+   2835726,
+   2800884,
+   2881362,
+   2822785,
+   2854834,
+   2886115,
+   2852931,
+   2828977,
+   2857935,
+   2823800,
+   2808903,
+   2808582,
+   2837850,
+   2871488
+  ],
+  "held": {
+   "h0": [
+    2981284,
+    2987390,
+    2978454,
+    2905138,
+    2987899,
+    2900393,
+    2989429,
+    2967926,
+    2934134,
+    2985555,
+    2935726,
+    2900884
+   ],
+   "h1": [
+    2981362,
+    2922785,
+    2954834,
+    2986115,
+    2952931,
+    2928977,
+    2957935,
+    2923800,
+    2908903,
+    2908582,
+    2937850,
+    2971488
+   ],
+   "h2": [
+    2921324,
+    2989815,
+    2945837,
+    2976704,
+    2951015,
+    2903283,
+    2942088,
+    2969911,
+    2985933,
+    2975758,
+    2942332,
+    2947688
+   ],
+   "h3": [
+    2906950,
+    2969548,
+    2916345,
+    2909952,
+    2942303,
+    2942780,
+    2949678,
+    2912136,
+    2958159,
+    2913175,
+    2977409,
+    2931739
+   ]
+  },
+  "disjoint": true
+ },
+ "substrate": {
+  "dev_pairs": [
+   [
+    "diff1",
+    "drawdown"
+   ],
+   [
+    "prefix_sum",
+    "longest_pos_run"
+   ],
+   [
+    "win3_span",
+    "max"
+   ],
+   [
+    "horner_97_b3",
+    "drawdown"
+   ],
+   [
+    "abs_diff1",
+    "sign_changes"
+   ],
+   [
+    "pos_mask",
+    "longest_const_run"
+   ],
+   [
+    "odd_mask",
+    "distinct"
+   ],
+   [
+    "sign_pm1",
+    "max_prefix_zero"
+   ],
+   [
+    "nz_filter",
+    "val_changes"
+   ],
+   [
+    "win3_sum",
+    "max_prefix_zero"
+   ],
+   [
+    "sq_diff1",
+    "abs_max"
+   ],
+   [
+    "adj_spike3",
+    "sum"
+   ],
+   [
+    "adj_inc",
+    "longest_pos_run"
+   ],
+   [
+    "adj_eq",
+    "distinct"
+   ],
+   [
+    "adj_impl_viol",
+    "sign_changes"
+   ],
+   [
+    "adj_or_pos",
+    "longest_const_run"
+   ],
+   [
+    "horner_97_b3",
+    "max"
+   ],
+   [
+    "prefix_sum",
+    "drawdown"
+   ],
+   [
+    "win3_span",
+    "sign_changes"
+   ],
+   [
+    "diff1",
+    "abs_max"
+   ],
+   [
+    "pos_mask",
+    "val_changes"
+   ],
+   [
+    "odd_mask",
+    "longest_pos_run"
+   ],
+   [
+    "sq_diff1",
+    "max_prefix_zero"
+   ],
+   [
+    "adj_inc",
+    "sum"
+   ]
+  ],
+  "held_families": [
+   [
+    [
+     "win3_sum",
+     "abs_max"
+    ],
+    [
+     "sq_diff1",
+     "distinct"
+    ],
+    [
+     "sign_pm1",
+     "drawdown"
+    ],
+    [
+     "adj_inc",
+     "longest_const_run"
+    ],
+    [
+     "win3_span",
+     "max_prefix_zero"
+    ],
+    [
+     "win3_span",
+     "abs_max"
+    ],
+    [
+     "prefix_sum",
+     "distinct"
+    ],
+    [
+     "diff1",
+     "sign_changes"
+    ],
+    [
+     "adj_spike3",
+     "max"
+    ],
+    [
+     "nz_filter",
+     "last"
+    ],
+    [
+     "adj_eq",
+     "drawdown"
+    ],
+    [
+     "sign_pm1",
+     "sum"
+    ]
+   ],
+   [
+    [
+     "abs_diff1",
+     "max"
+    ],
+    [
+     "adj_or_pos",
+     "drawdown"
+    ],
+    [
+     "win3_maj_pos",
+     "longest_pos_run"
+    ],
+    [
+     "adj_or_pos",
+     "last"
+    ],
+    [
+     "adj_impl_viol",
+     "max_prefix_zero"
+    ],
+    [
+     "win3_maj_pos",
+     "sum"
+    ],
+    [
+     "sign_pm1",
+     "sign_changes"
+    ],
+    [
+     "abs_diff1",
+     "abs_max"
+    ],
+    [
+     "adj_or_pos",
+     "abs_max"
+    ],
+    [
+     "adj_impl_viol",
+     "val_changes"
+    ],
+    [
+     "sq_diff1",
+     "val_changes"
+    ],
+    [
+     "win3_sum",
+     "longest_const_run"
+    ]
+   ],
+   [
+    [
+     "adj_or_pos",
+     "distinct"
+    ],
+    [
+     "odd_mask",
+     "sum"
+    ],
+    [
+     "abs_diff1",
+     "longest_pos_run"
+    ],
+    [
+     "prefix_sum",
+     "last"
+    ],
+    [
+     "win3_maj_pos",
+     "val_changes"
+    ],
+    [
+     "prefix_sum",
+     "max_prefix_zero"
+    ],
+    [
+     "adj_or_pos",
+     "max_prefix_zero"
+    ],
+    [
+     "win3_span",
+     "longest_const_run"
+    ],
+    [
+     "adj_impl_viol",
+     "max"
+    ],
+    [
+     "win3_span",
+     "last"
+    ],
+    [
+     "adj_spike3",
+     "val_changes"
+    ],
+    [
+     "diff1",
+     "val_changes"
+    ]
+   ],
+   [
+    [
+     "horner_97_b3",
+     "sign_changes"
+    ],
+    [
+     "pos_mask",
+     "abs_max"
+    ],
+    [
+     "win3_maj_pos",
+     "drawdown"
+    ],
+    [
+     "win3_maj_pos",
+     "abs_max"
+    ],
+    [
+     "win3_maj_pos",
+     "max_prefix_zero"
+    ],
+    [
+     "adj_spike3",
+     "longest_const_run"
+    ],
+    [
+     "adj_inc",
+     "last"
+    ],
+    [
+     "adj_impl_viol",
+     "distinct"
+    ],
+    [
+     "diff1",
+     "max_prefix_zero"
+    ],
+    [
+     "sq_diff1",
+     "sign_changes"
+    ],
+    [
+     "adj_spike3",
+     "abs_max"
+    ],
+    [
+     "adj_eq",
+     "sign_changes"
+    ]
+   ]
+  ],
+  "n_dev_tasks": 24,
+  "n_held_tasks_per_family": 12,
+  "per_task_budget_ops": 150,
+  "efficiency_configs": {
+   "E1": {
+    "el_fail_fast": true,
+    "el_semantic_dedup": true
+   },
+   "E3": {
+    "el_fail_fast": true,
+    "el_semantic_dedup": true,
+    "el_io_signature_prior": true,
+    "el_adaptive_budget_allocator": true
+   }
+  }
+ },
+ "pool": {
+  "B_0000_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0001_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0010_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0011_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0100_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0101_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0110_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0111_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1000_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1001_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1010_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1011_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1100_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1101_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1110_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_1111_E1": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": false,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": false
+  },
+  "B_0000_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0001_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0010_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0011_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0100_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0101_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0110_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_0111_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": false,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1000_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1001_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1010_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1011_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": false,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1100_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1101_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": false,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1110_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": false,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  },
+  "B_1111_E3": {
+   "el_fail_fast": true,
+   "el_semantic_dedup": true,
+   "el_io_signature_prior": true,
+   "el_stage1_beam_abstraction": true,
+   "el_two_stage_compositional_synth": true,
+   "el_cegis_residual_repair": true,
+   "el_dual_register_grammar": false,
+   "el_fixpoint_graph_grammar": false,
+   "el_three_stage_pipeline_synth": true,
+   "el_adaptive_budget_allocator": true
+  }
+ },
+ "phase_A_arms": [
+  "B_0000_E1",
+  "B_0001_E1",
+  "B_0010_E1",
+  "B_0011_E1",
+  "B_0100_E1",
+  "B_0101_E1",
+  "B_0110_E1",
+  "B_0111_E1",
+  "B_1000_E1",
+  "B_1001_E1",
+  "B_1010_E1",
+  "B_1011_E1",
+  "B_1100_E1",
+  "B_1101_E1",
+  "B_1110_E1",
+  "B_1111_E1"
+ ],
+ "hypotheses": {
+  "H1_floor": {
+   "claim": "mean solve of B_0000_E1 and B_1000_E1 <= 0.05 on dev.",
+   "falsifier": "either > 0.05."
+  },
+  "H2_two_stage": {
+   "claim": "dev main effect of two_stage >= +0.40, 95% CI low > +0.25.",
+   "falsifier": "point < 0.40 or CI low <= 0.25."
+  },
+  "H3_three_stage": {
+   "claim": "dev main effect of three_stage >= +0.03, CI low > 0.",
+   "falsifier": "point < 0.03 or CI low <= 0."
+  },
+  "H4_cegis_null": {
+   "claim": "|dev main effect of cegis| <= 0.03.",
+   "falsifier": "|effect| > 0.03."
+  },
+  "H5_predictability": {
+   "claim": "Spearman(dev, mean held) over 32 bundles >= 0.7.",
+   "falsifier": "rho < 0.7."
+  },
+  "H6_selection": {
+   "claim": "dev argmax is <=0.05 from the best in >=3 of 4 held families and mean held regret <=0.05.",
+   "falsifier": "hits < 3 or regret > 0.05."
+  },
+  "H7_random_null": {
+   "claim": "permutation p of the H6 hit count < 0.05.",
+   "falsifier": "p >= 0.05."
+  }
+ },
+ "primary_endpoints": [
+  "H1_floor",
+  "H2_two_stage",
+  "H3_three_stage",
+  "H5_predictability",
+  "H6_selection"
+ ],
+ "main_verdict_rule": "COMPOSITIONAL_SYNTHESIS_SUPPORTED iff H1 and H2 and H3 and H5 and H6; otherwise COMPOSITIONAL_SYNTHESIS_NOT_SUPPORTED. H4 and H7 are secondary.",
+ "selection_rule": "argmax mean dev solve; tie -> lower mean dev ops, then name",
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=23",
+  "permutations": 10000
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/compositional_family.py": "1c49fa89e6a2d70307dccaac9d026225ce5473e6e5eff5018d6e47b8541356f5",
+  "cain/meta_evo_v9/phase_rsi_ho13.py": "dea73c05ec6f2814cfdf8b442d8370ae3fe354e79ddb102c2dcefeed2543ca64",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

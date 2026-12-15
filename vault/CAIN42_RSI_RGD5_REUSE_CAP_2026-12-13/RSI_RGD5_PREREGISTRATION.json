@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.rsi_rgd5.reuse_cap.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-RGD-5-REUSE-CAP",
+ "frozen_at": "2026-12-13T17:53:04Z",
+ "question": "Is RGD-4's MIDBAND loss of residual-fit reuse caused by the 16-fit cap?",
+ "motivation": "RGD-4 (9c2efaafb) MIDBAND: REUSE_C16 132 vs full 102; cap-16 placed ~5.8 mid probes vs 6.6.",
+ "design": {
+  "arms": [
+   "S8_RAND8",
+   "S8_RAND24",
+   "RESID_B3200_C48",
+   "REUSE_C16",
+   "REUSE_C48"
+  ],
+  "regimes": [
+   "MIXED",
+   "MIDBAND",
+   "LONGBAND"
+  ],
+  "n_test": 200,
+  "orders": 4,
+  "reuse_rule": "order o judged by a battery built from search run (o+1) mod 4, never its own",
+  "selection_ops": "REUSE charged marginal ops only (filter + scoring)",
+  "contrasts": {
+   "F1": [
+    "REUSE_C48",
+    "REUSE_C16"
+   ],
+   "F3": [
+    "REUSE_C48",
+    "S8_RAND8"
+   ],
+   "D_C48_vs_FULL": [
+    "REUSE_C48",
+    "RESID_B3200_C48"
+   ],
+   "D_C48_vs_RAND24": [
+    "REUSE_C48",
+    "S8_RAND24"
+   ],
+   "D_C16_vs_FULL": [
+    "REUSE_C16",
+    "RESID_B3200_C48"
+   ]
+  },
+  "confirmatory": [
+   "F1",
+   "F3"
+  ]
+ },
+ "seed_bases": {
+  "MIXED": {
+   "test": 414385361
+  },
+  "MIDBAND": {
+   "test": 406300050
+  },
+  "LONGBAND": {
+   "test": 404473291
+  }
+ },
+ "primary_endpoint": "MIDBAND per-task wrong accepts summed over 4 orders; exact one-sided sign test; Holm over F1 (MIDBAND) and F3 (MIXED)",
+ "hypotheses": {
+  "F1": "MIDBAND REUSE_C48 < REUSE_C16 (Holm p < 0.05)",
+  "F2": "MIDBAND wrong(REUSE_C48) <= 1.10 x full AND marginal ops <= 0.60 x full",
+  "F3": "MIXED REUSE_C48 < S8_RAND8 (Holm p < 0.05)",
+  "F4": "MIXED wrong(REUSE_C48) <= 1.10 x full AND marginal ops <= 0.60 x full"
+ },
+ "decision": "CAP_DIAGNOSIS_SUPPORTED iff F1..F4; PARTIAL iff F1; NOT_SUPPORTED otherwise.",
+ "pilot_disclosure": "No pilot. Prediction registered in the sealed RGD-4 report before this design existed.",
+ "prediction": "All four pass; MIDBAND REUSE_C48 near the full selector (~100) at ~2-3k marginal ops; RAND24 still best in MIDBAND.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725112,
+  "randomness": "7c78b09942a94c1ae973ed822b8468a2069237400793029c35c0d38a34659448"
+ },
+ "code_hashes": {
+  "cain/rgd5/run.py": "20146d3bc682d1b74ddef3ff6c0b75c2e966b626976eb5ea331d681aa6aed611",
+  "cain/rgd4/run.py": "fb71b7dbc34fea5d210fde271f55878247f97d9a6d04e2a60af4b4a3d5b58eb9",
+  "cain/rgd2/run.py": "031e8c45200cb6197d00fe4ff13604e603bf4fe11b53bdd2d95837f3f9a545f0",
+  "cain/rgd1/run.py": "5f0e0a817962823611cb9b1d4cd56e2a7c0de85571a5758049e9f912846c73d1",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3"
+ }
+}

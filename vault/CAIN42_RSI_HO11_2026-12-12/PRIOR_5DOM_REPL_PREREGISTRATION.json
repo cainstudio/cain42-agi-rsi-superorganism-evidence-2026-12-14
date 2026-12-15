@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.rsi_ho11.prior_5dom.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-11-PRIOR-5DOM-REPL",
+ "frozen_at": "2026-12-12T08:00:13Z",
+ "disclosure": "Prior built from sequential+graph+dynamic+automata; constraint family and one schema added for this test.",
+ "prior_full": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth",
+  "el_graph_bfs",
+  "el_dynamic_schema",
+  "el_automata_schema",
+  "el_constraint_schema"
+ ],
+ "prior_no_schema": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth"
+ ],
+ "n_seeds": 24,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721046,
+  "randomness": "9de3b7bdf22b07d53d1a31c619877de34e5a146805f06458a6249fcf5bd55dfc"
+ },
+ "seeds": [
+  1782104,
+  1794489,
+  1781093,
+  1802873,
+  1789375,
+  1773170,
+  1818664,
+  1803343,
+  1759596,
+  1767624,
+  1803505,
+  1837006,
+  1771441,
+  1777494,
+  1785956,
+  1800984,
+  1778581,
+  1780409,
+  1824887,
+  1822532,
+  1763595,
+  1770719,
+  1753488,
+  1808485
+ ],
+ "arms": [
+  "PRIOR_FULL",
+  "PRIOR_NO_SCHEMA",
+  "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+ ],
+ "primary": {
+  "contrast": "PRIOR_FULL - COMPUTE_MATCHED_UNIVERSAL_NONREC",
+  "sesoi": 0.03,
+  "max_ops_ratio": 1.1,
+  "require_zero_fp": true,
+  "require_all_domains_nonzero": true
+ },
+ "decision_rule": "PRIOR_5DOM_REPL_SUPPORTED iff primary mean >= +0.03, CI low > 0, ops ratio <= 1.10, 0 FP, all five domains non-zero.",
+ "code_hashes": {
+  "cain/meta_evo_v7/prior_5dom_replication.py": "d63a7c51ceb87c789c41285981a693f81524e7804caab5e900b844e8460061d8",
+  "cain/meta_evo_v7/expanded_engine.py": "49a28d30ee822200a1125356618f72c128ed498a8cba6b5f34d36d68f348670c",
+  "cain/meta_evo_v7/constraint_family.py": "7d98026628b4af43bdb008b31dede1a2e213f8c775caac00fc3366d650a814f8",
+  "cain/meta_evo_v7/ext_constraint.py": "633b44bea66b9dd33d1df40738b9d81cc190e3a7d4fc73c33c051f8cd7008e10"
+ }
+}

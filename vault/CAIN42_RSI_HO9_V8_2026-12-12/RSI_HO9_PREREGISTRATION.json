@@ -1,0 +1,85 @@
+{
+  "schema": "cain42.rsi_ho9_v8_compositional_preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "created_utc": "2026-12-12T08:23:13Z",
+  "drand_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721092,
+    "randomness": "926c6f90a8c444879a399e4a231f39ce8f9c1e62ab936417f98fe661c564f9f7"
+  },
+  "n_seeds": 24,
+  "seeds": [
+    444419491,
+    444420504,
+    444421517,
+    444422530,
+    444423543,
+    444424556,
+    444425569,
+    444426582,
+    444427595,
+    444428608,
+    444429621,
+    444430634,
+    444431647,
+    444432660,
+    444433673,
+    444434686,
+    444435699,
+    444436712,
+    444437725,
+    444438738,
+    444439751,
+    444440764,
+    444441777,
+    444442790
+  ],
+  "n_gens": 6,
+  "task_budget": 750,
+  "meta_budget_per_gen": 6200,
+  "library_empty_invariant": true,
+  "arms": [
+    "V8_CONSOLIDATED_COMPOSER",
+    "V8_A_CROSS_MODAL_SYNERGY",
+    "V8_B_EFFICIENCY_HUNTER",
+    "ABL_NO_MODALITY_DIAG",
+    "V7_E_EXPANDED_15L",
+    "V7_NATIVE_13L_BASELINE",
+    "V6_L5_EXPANDED_15L",
+    "V5_L4_EXPANDED_15L",
+    "V4_L3_EXPANDED_15L",
+    "RANDOM_META",
+    "UNIVERSAL_CM_15L"
+  ],
+  "primary_endpoints": {
+    "E1_V8_vs_V7_EXPANDED_15L": {
+      "sesoi": 0.15,
+      "max_fp": 0,
+      "alpha_holm": 0.05
+    },
+    "E2_V8_vs_V6_EXPANDED_15L": {
+      "sesoi": 0.2,
+      "max_ops_ratio": 0.85,
+      "max_fp": 0,
+      "alpha_holm": 0.05
+    },
+    "E3_V8_vs_V5_EXPANDED_15L": {
+      "sesoi": 0.35,
+      "max_ops_ratio": 0.8,
+      "max_fp": 0,
+      "alpha_holm": 0.05
+    },
+    "E4_V8_vs_UNIVERSAL_CM_15L": {
+      "sesoi": 0.25,
+      "max_ops_ratio": 0.9,
+      "max_fp": 0,
+      "alpha_holm": 0.05
+    }
+  },
+  "source_sha256": {
+    "cain/meta_evo_v8/compositional_multimodal_v8.py": "54912bbe1590061110a1f8861c5c9bbfd8769d465cc3828708464449841a47c8",
+    "cain/meta_evo_v8/v8_architectures.py": "8ce8021de27c520ed7c113f7dcf5dddc5f09fe2f7d4ba1856837863c5a895f30",
+    "cain/meta_evo_v8/phase_rsi_ho9_all_confirmatory.py": "67b02cd625d247cac30b8dd0c1065019770adfeb7682d7d5469355a7bfbbf73e"
+  }
+}

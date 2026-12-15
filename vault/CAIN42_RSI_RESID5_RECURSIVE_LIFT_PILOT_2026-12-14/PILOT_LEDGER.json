@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.resid5.pilot_ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot": "RSI-RESID-5-MULTI-ANCHOR-LIFTING",
+ "parent_commit": "14594ec0f",
+ "registration": "REFUSED",
+ "reason": "Isolated multi-anchor P2 solves all 9 static misses (BN7 3/3, BN10 6/6), but the deployed controller gains only +1 task because the second failure is an exact visible-consistent false positive that blocks the lift.",
+ "stats": {
+  "isolated_solved": 9,
+  "isolated_total": 9,
+  "bn7": "3/3",
+  "bn10": "6/6",
+  "full_gain_tasks": 1,
+  "static_solve": 0.8529,
+  "lift_solve": 0.8824
+ },
+ "next": "RSI-RESID-6 active-witness-guided lifting: query a witness when two visible-consistent terms disagree, then lift.",
+ "external_replications": 0,
+ "model_calls": 0
+}

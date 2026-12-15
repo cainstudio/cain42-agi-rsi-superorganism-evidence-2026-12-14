@@ -1,0 +1,269 @@
+{
+ "schema": "cain42.rsi_ho10p.addendum.local_tier.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "class": "POST-HOC exploratory discriminator (hypothesis formed after HO-10P power curve)",
+ "question": "Is the top-tier degeneracy a small-sample artifact (H_UNDERPOWER) or a true equivalence (H_TRUE_EQUIVALENCE)?",
+ "method": "local tier size on the board's own means vs board size M, deterministic seeds",
+ "delta": 0.03,
+ "replicates": 2000,
+ "m_grid": [
+  4,
+  8,
+  12,
+  16,
+  24,
+  32,
+  48,
+  64,
+  96
+ ],
+ "source_matrices": {
+  "HO10P": "RSI_HO10P_RESULTS.json#board",
+  "HO11": "RSI_HO11_RESULTS.json#board"
+ },
+ "pools": {
+  "P_A_HO8": {
+   "4": {
+    "local_tier_mean": 1.878,
+    "local_tier_median": 2.0,
+    "spread_mean": 0.3724,
+    "board_max_mean": 0.3998
+   },
+   "8": {
+    "local_tier_mean": 2.562,
+    "local_tier_median": 2.0,
+    "spread_mean": 0.3527,
+    "board_max_mean": 0.3797
+   },
+   "12": {
+    "local_tier_mean": 3.1115,
+    "local_tier_median": 3.0,
+    "spread_mean": 0.3427,
+    "board_max_mean": 0.37
+   },
+   "16": {
+    "local_tier_mean": 3.5545,
+    "local_tier_median": 3.0,
+    "spread_mean": 0.3372,
+    "board_max_mean": 0.3647
+   },
+   "24": {
+    "local_tier_mean": 4.477,
+    "local_tier_median": 5.0,
+    "spread_mean": 0.3302,
+    "board_max_mean": 0.3573
+   },
+   "32": {
+    "local_tier_mean": 5.2225,
+    "local_tier_median": 5.0,
+    "spread_mean": 0.3264,
+    "board_max_mean": 0.3527
+   },
+   "48": {
+    "local_tier_mean": 6.49,
+    "local_tier_median": 7.0,
+    "spread_mean": 0.3195,
+    "board_max_mean": 0.3471
+   },
+   "64": {
+    "local_tier_mean": 7.181,
+    "local_tier_median": 7.0,
+    "spread_mean": 0.3158,
+    "board_max_mean": 0.3433
+   },
+   "96": {
+    "local_tier_mean": 8.0,
+    "local_tier_median": 8.0,
+    "spread_mean": 0.3099,
+    "board_max_mean": 0.3372
+   },
+   "full_sample": {
+    "tier_size": 8,
+    "tier": [
+     "R10_RS_C10_A2_S6",
+     "R1_RS_C8_A2_S3",
+     "R2_RS_C10_A2_S4",
+     "R3_RS_C8_A3_S3",
+     "R4_RS_C12_A3_S5",
+     "R5_RS_C6_A1_S2",
+     "R6_S_C14_A3_S2",
+     "R9_RS_TS_C12_A3_S5"
+    ],
+    "spread": 0.3099
+   }
+  },
+  "P_B_FRESH": {
+   "4": {
+    "local_tier_mean": 1.7385,
+    "local_tier_median": 1.0,
+    "spread_mean": 0.3987,
+    "board_max_mean": 0.3987
+   },
+   "8": {
+    "local_tier_mean": 2.3475,
+    "local_tier_median": 2.0,
+    "spread_mean": 0.3769,
+    "board_max_mean": 0.3769
+   },
+   "12": {
+    "local_tier_mean": 2.901,
+    "local_tier_median": 3.0,
+    "spread_mean": 0.3671,
+    "board_max_mean": 0.3671
+   },
+   "16": {
+    "local_tier_mean": 3.276,
+    "local_tier_median": 3.0,
+    "spread_mean": 0.3614,
+    "board_max_mean": 0.3614
+   },
+   "24": {
+    "local_tier_mean": 4.2025,
+    "local_tier_median": 4.0,
+    "spread_mean": 0.3541,
+    "board_max_mean": 0.3541
+   },
+   "32": {
+    "local_tier_mean": 4.8805,
+    "local_tier_median": 5.0,
+    "spread_mean": 0.3498,
+    "board_max_mean": 0.3498
+   },
+   "48": {
+    "local_tier_mean": 5.99,
+    "local_tier_median": 6.0,
+    "spread_mean": 0.3443,
+    "board_max_mean": 0.3443
+   },
+   "64": {
+    "local_tier_mean": 6.588,
+    "local_tier_median": 7.0,
+    "spread_mean": 0.3405,
+    "board_max_mean": 0.3405
+   },
+   "96": {
+    "local_tier_mean": 7.0,
+    "local_tier_median": 7.0,
+    "spread_mean": 0.334,
+    "board_max_mean": 0.334
+   },
+   "full_sample": {
+    "tier_size": 7,
+    "tier": [
+     "F1_RS_C9_A2_S3",
+     "F2_RS_C11_A2_S4",
+     "F4_RS_C12_A3_S5N",
+     "F5_RS_C5_A1_S2",
+     "F6_S_C10_A2_S6",
+     "F7_RS_TS_C13_A3_S3",
+     "F9_RS_C8_A2_S5"
+    ],
+    "spread": 0.334
+   }
+  },
+  "P_C_HOLDOUT": {
+   "4": {
+    "local_tier_mean": 1.9605,
+    "local_tier_median": 2.0,
+    "spread_mean": 0.3686,
+    "board_max_mean": 0.4063
+   },
+   "8": {
+    "local_tier_mean": 2.8775,
+    "local_tier_median": 3.0,
+    "spread_mean": 0.3511,
+    "board_max_mean": 0.3867
+   },
+   "12": {
+    "local_tier_mean": 3.48,
+    "local_tier_median": 3.0,
+    "spread_mean": 0.3428,
+    "board_max_mean": 0.3788
+   },
+   "16": {
+    "local_tier_mean": 3.976,
+    "local_tier_median": 4.0,
+    "spread_mean": 0.3383,
+    "board_max_mean": 0.3745
+   },
+   "24": {
+    "local_tier_mean": 4.826,
+    "local_tier_median": 5.0,
+    "spread_mean": 0.3332,
+    "board_max_mean": 0.3687
+   },
+   "32": {
+    "local_tier_mean": 5.36,
+    "local_tier_median": 6.0,
+    "spread_mean": 0.3295,
+    "board_max_mean": 0.3659
+   },
+   "48": {
+    "local_tier_mean": 6.165,
+    "local_tier_median": 6.0,
+    "spread_mean": 0.3256,
+    "board_max_mean": 0.3621
+   },
+   "64": {
+    "local_tier_mean": 6.5,
+    "local_tier_median": 7.0,
+    "spread_mean": 0.3234,
+    "board_max_mean": 0.3599
+   },
+   "96": {
+    "local_tier_mean": 6.9505,
+    "local_tier_median": 7.0,
+    "spread_mean": 0.3211,
+    "board_max_mean": 0.3574
+   },
+   "full_sample": {
+    "tier_size": 8,
+    "tier": [
+     "G10_RS_C13_A3_S5N",
+     "G1_RS_C9_A3_S4",
+     "G2_RS_TS_C12_A3_S6",
+     "G3_S_C6_A1_S2",
+     "G5_S_C11_A2_S5",
+     "G6_RS_C4_A1_S1",
+     "G7_RS_C14_A3_S7",
+     "G8_RS_TS_C7_A2_S4"
+    ],
+    "spread": 0.3151
+   }
+  }
+ },
+ "verdicts": {
+  "P_A_HO8": {
+   "tier_at_Mmin": 1.878,
+   "tier_at_Mmax": 8.0,
+   "full_sample_tier": 8,
+   "monotone_increasing": true,
+   "shrinks_toward_one": false,
+   "grows_toward_fullsample": true,
+   "classification_rule": "TRUE_EQUIVALENCE iff tier grows monotonically with M, reaches >=4 of 10 at the largest M, and does not shrink toward 1; else UNDERPOWERED_OR_MIXED. (Post-hoc rule; raw curve is reported.)",
+   "verdict": "TRUE_EQUIVALENCE"
+  },
+  "P_B_FRESH": {
+   "tier_at_Mmin": 1.7385,
+   "tier_at_Mmax": 7.0,
+   "full_sample_tier": 7,
+   "monotone_increasing": true,
+   "shrinks_toward_one": false,
+   "grows_toward_fullsample": true,
+   "classification_rule": "TRUE_EQUIVALENCE iff tier grows monotonically with M, reaches >=4 of 10 at the largest M, and does not shrink toward 1; else UNDERPOWERED_OR_MIXED. (Post-hoc rule; raw curve is reported.)",
+   "verdict": "TRUE_EQUIVALENCE"
+  },
+  "P_C_HOLDOUT": {
+   "tier_at_Mmin": 1.9605,
+   "tier_at_Mmax": 6.9505,
+   "full_sample_tier": 8,
+   "monotone_increasing": true,
+   "shrinks_toward_one": false,
+   "grows_toward_fullsample": true,
+   "classification_rule": "TRUE_EQUIVALENCE iff tier grows monotonically with M, reaches >=4 of 10 at the largest M, and does not shrink toward 1; else UNDERPOWERED_OR_MIXED. (Post-hoc rule; raw curve is reported.)",
+   "verdict": "TRUE_EQUIVALENCE"
+  }
+ },
+ "code_sha256": "d932d97cb52c022caa1490333d1238bfba7270ae1be8d0bf5b7ff79e155b8891"
+}

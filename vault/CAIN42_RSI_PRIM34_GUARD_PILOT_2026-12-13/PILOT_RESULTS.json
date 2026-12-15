@@ -1,0 +1,1502 @@
+{
+ "schema": "cain42.rsi_prim34.pilot.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "note": "Development pilot only. No preregistration, no confirmatory claim. Guard designs failed development.",
+ "seeds": [
+  773001,
+  773002,
+  773003,
+  773004,
+  773005,
+  773006,
+  773007,
+  773008,
+  773009,
+  773010,
+  773011,
+  773012
+ ],
+ "params": {
+  "w_short": 4,
+  "w_long": 64,
+  "drift": 0.05,
+  "threshold": 3.0,
+  "recovery_len": 12
+ },
+ "wall_precompute": 108.76945662498474,
+ "arms": {
+  "AW": {
+   "per_stream": [
+    {
+     "n": 58,
+     "solve_rate": 0.8793103448275862,
+     "ops_per_task": 15052.396551724138,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.16326530612244897,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.75,
+      "NOISE": 1.0,
+      "UNSEEN": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773001
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.8703703703703703,
+     "ops_per_task": 15719.407407407407,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.17777777777777778,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8,
+      "MIX": 0.6,
+      "NOISE": 1.0,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773002
+    },
+    {
+     "n": 56,
+     "solve_rate": 0.8928571428571429,
+     "ops_per_task": 17180.64285714286,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.14893617021276595,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 1.0,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773003
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8545454545454545,
+     "ops_per_task": 17173.0,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.30434782608695654,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.42857142857142855,
+      "NOISE": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773004
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8771929824561403,
+     "ops_per_task": 18306.964912280702,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3125,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8571428571428571,
+      "MIX": 0.7142857142857143,
+      "NOISE": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773005
+    },
+    {
+     "n": 56,
+     "solve_rate": 0.875,
+     "ops_per_task": 16380.05357142857,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.10638297872340426,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8571428571428571,
+      "MIX": 0.6666666666666666,
+      "NOISE": 1.0,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773006
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8545454545454545,
+     "ops_per_task": 16529.50909090909,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.17391304347826086,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.5714285714285714,
+      "NOISE": 1.0,
+      "UNSEEN": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773007
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8421052631578947,
+     "ops_per_task": 21464.877192982458,
+     "false_positives": 2,
+     "fp_per_stream": 0.03508771929824561,
+     "false_alarm_rate": 0.2916666666666667,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.75,
+      "MIX": 0.4,
+      "NOISE": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773008
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8545454545454545,
+     "ops_per_task": 17145.127272727274,
+     "false_positives": 2,
+     "fp_per_stream": 0.03636363636363636,
+     "false_alarm_rate": 0.21739130434782608,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 0.75,
+      "UNSEEN": 0.3333333333333333,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773009
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8947368421052632,
+     "ops_per_task": 18745.701754385966,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.22916666666666666,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773010
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.8703703703703703,
+     "ops_per_task": 16921.666666666668,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.17777777777777778,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.5714285714285714,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773011
+    },
+    {
+     "n": 51,
+     "solve_rate": 0.8627450980392157,
+     "ops_per_task": 15080.666666666666,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.09523809523809523,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 1.0,
+      "UNSEEN": 0.16666666666666666,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773012
+    },
+    {
+     "n": 58,
+     "solve_rate": 0.8620689655172413,
+     "ops_per_task": 12862.034482758621,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.16326530612244897,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773001
+    },
+    {
+     "n": 50,
+     "solve_rate": 0.88,
+     "ops_per_task": 21522.48,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3170731707317073,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.6,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773002
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8421052631578947,
+     "ops_per_task": 17281.63157894737,
+     "false_positives": 2,
+     "fp_per_stream": 0.03508771929824561,
+     "false_alarm_rate": 0.2708333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2,
+      "ADD": 1.0,
+      "NOISE": 0.75,
+      "MIX": 0.625,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773003
+    },
+    {
+     "n": 60,
+     "solve_rate": 0.85,
+     "ops_per_task": 16900.783333333333,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.27450980392156865,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773004
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.8703703703703703,
+     "ops_per_task": 20115.35185185185,
+     "false_positives": 1,
+     "fp_per_stream": 0.018518518518518517,
+     "false_alarm_rate": 0.2222222222222222,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.5,
+      "ADD": 1.0,
+      "NOISE": 0.8333333333333334,
+      "MIX": 0.6,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773005
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8771929824561403,
+     "ops_per_task": 12105.122807017544,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.16666666666666666,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.6,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773006
+    },
+    {
+     "n": 51,
+     "solve_rate": 0.8627450980392157,
+     "ops_per_task": 19565.56862745098,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2619047619047619,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2857142857142857,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.6666666666666666,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773007
+    },
+    {
+     "n": 53,
+     "solve_rate": 0.8301886792452831,
+     "ops_per_task": 22459.735849056604,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.29545454545454547,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.16666666666666666,
+      "ADD": 0.8333333333333334,
+      "NOISE": 1.0,
+      "MIX": 0.625,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773008
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8727272727272727,
+     "ops_per_task": 19246.745454545453,
+     "false_positives": 1,
+     "fp_per_stream": 0.01818181818181818,
+     "false_alarm_rate": 0.30434782608695654,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADD": 1.0,
+      "NOISE": 0.8,
+      "MIX": 0.75,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773009
+    },
+    {
+     "n": 62,
+     "solve_rate": 0.8870967741935484,
+     "ops_per_task": 19499.822580645163,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.33962264150943394,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.625,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773010
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8245614035087719,
+     "ops_per_task": 17468.456140350878,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773011
+    },
+    {
+     "n": 63,
+     "solve_rate": 0.8412698412698413,
+     "ops_per_task": 18447.904761904763,
+     "false_positives": 1,
+     "fp_per_stream": 0.015873015873015872,
+     "false_alarm_rate": 0.2777777777777778,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 0.875,
+      "MIX": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773012
+    }
+   ],
+   "aggregate": {
+    "n": 1342,
+    "solve_rate": 0.8636363636363636,
+    "false_positives": 9,
+    "false_alarm_rate": 0.23439062509014177,
+    "ops_per_task": 17632.318808841013
+   }
+  },
+  "BLANKET_GUARD": {
+   "per_stream": [
+    {
+     "n": 58,
+     "solve_rate": 0.7413793103448276,
+     "ops_per_task": 19400.862068965518,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2857142857142857,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.0,
+      "NOISE": 0.6666666666666666,
+      "UNSEEN": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773001
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.7592592592592593,
+     "ops_per_task": 19665.833333333332,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3111111111111111,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8,
+      "MIX": 0.0,
+      "NOISE": 0.4,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773002
+    },
+    {
+     "n": 56,
+     "solve_rate": 0.7678571428571429,
+     "ops_per_task": 19695.553571428572,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2765957446808511,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8,
+      "MIX": 0.0,
+      "NOISE": 0.5,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773003
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.7454545454545455,
+     "ops_per_task": 19049.454545454544,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3695652173913043,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.0,
+      "NOISE": 0.5,
+      "UNSEEN": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773004
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.6842105263157895,
+     "ops_per_task": 22527.0,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3541666666666667,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.7142857142857143,
+      "MIX": 0.0,
+      "NOISE": 0.375,
+      "UNSEEN": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773005
+    },
+    {
+     "n": 56,
+     "solve_rate": 0.7321428571428571,
+     "ops_per_task": 20801.428571428572,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3191489361702128,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.7142857142857143,
+      "MIX": 0.0,
+      "NOISE": 0.5,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773006
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.7454545454545455,
+     "ops_per_task": 20108.327272727274,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2826086956521739,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.0,
+      "NOISE": 0.6666666666666666,
+      "UNSEEN": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773007
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.7543859649122807,
+     "ops_per_task": 20908.859649122805,
+     "false_positives": 1,
+     "fp_per_stream": 0.017543859649122806,
+     "false_alarm_rate": 0.2708333333333333,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.75,
+      "MIX": 0.0,
+      "NOISE": 0.5,
+      "UNSEEN": 0.3333333333333333,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773008
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.7636363636363637,
+     "ops_per_task": 19080.4,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.30434782608695654,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.875,
+      "MIX": 0.0,
+      "NOISE": 0.625,
+      "UNSEEN": 0.3333333333333333,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773009
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.7192982456140351,
+     "ops_per_task": 28315.263157894737,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3125,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8571428571428571,
+      "MIX": 0.0,
+      "NOISE": 0.25,
+      "UNSEEN": 0.2,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773010
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.7037037037037037,
+     "ops_per_task": 26427.462962962964,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8333333333333334,
+      "MIX": 0.0,
+      "NOISE": 0.5,
+      "UNSEEN": 0.2,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773011
+    },
+    {
+     "n": 51,
+     "solve_rate": 0.7450980392156863,
+     "ops_per_task": 21049.78431372549,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.38095238095238093,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8,
+      "MIX": 0.0,
+      "NOISE": 0.6666666666666666,
+      "UNSEEN": 0.16666666666666666,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773012
+    },
+    {
+     "n": 58,
+     "solve_rate": 0.7586206896551724,
+     "ops_per_task": 20096.689655172413,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3469387755102041,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2,
+      "ADD": 1.0,
+      "NOISE": 0.625,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773001
+    },
+    {
+     "n": 50,
+     "solve_rate": 0.76,
+     "ops_per_task": 20415.52,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2926829268292683,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADD": 1.0,
+      "NOISE": 0.5,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773002
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.7017543859649122,
+     "ops_per_task": 19641.385964912282,
+     "false_positives": 2,
+     "fp_per_stream": 0.03508771929824561,
+     "false_alarm_rate": 0.2708333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2,
+      "ADD": 1.0,
+      "NOISE": 0.375,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773003
+    },
+    {
+     "n": 60,
+     "solve_rate": 0.7,
+     "ops_per_task": 18752.3,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.35294117647058826,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 0.2857142857142857,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773004
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.7777777777777778,
+     "ops_per_task": 19562.14814814815,
+     "false_positives": 1,
+     "fp_per_stream": 0.018518518518518517,
+     "false_alarm_rate": 0.28888888888888886,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.5,
+      "ADD": 1.0,
+      "NOISE": 0.5,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773005
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.7719298245614035,
+     "ops_per_task": 20175.385964912282,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "ADD": 1.0,
+      "NOISE": 0.4,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773006
+    },
+    {
+     "n": 51,
+     "solve_rate": 0.7254901960784313,
+     "ops_per_task": 20384.78431372549,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2857142857142857,
+      "ADD": 1.0,
+      "NOISE": 0.5,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773007
+    },
+    {
+     "n": 53,
+     "solve_rate": 0.6981132075471698,
+     "ops_per_task": 26762.037735849055,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3181818181818182,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.16666666666666666,
+      "ADD": 0.8333333333333334,
+      "NOISE": 0.6,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773008
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.7454545454545455,
+     "ops_per_task": 20100.854545454546,
+     "false_positives": 1,
+     "fp_per_stream": 0.01818181818181818,
+     "false_alarm_rate": 0.3695652173913043,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADD": 1.0,
+      "NOISE": 0.6,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773009
+    },
+    {
+     "n": 62,
+     "solve_rate": 0.7096774193548387,
+     "ops_per_task": 23386.274193548386,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.32075471698113206,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADD": 1.0,
+      "NOISE": 0.25,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773010
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.7192982456140351,
+     "ops_per_task": 24697.175438596492,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2916666666666667,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 0.5714285714285714,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773011
+    },
+    {
+     "n": 63,
+     "solve_rate": 0.6825396825396826,
+     "ops_per_task": 26568.825396825396,
+     "false_positives": 1,
+     "fp_per_stream": 0.015873015873015872,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 0.0,
+      "MIX": 0.0,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773012
+    }
+   ],
+   "aggregate": {
+    "n": 1342,
+    "solve_rate": 0.7332339791356185,
+    "false_positives": 6,
+    "false_alarm_rate": 0.31888879380607554,
+    "ops_per_task": 21565.56711684118
+   }
+  },
+  "TARGETED_OVERRIDE": {
+   "per_stream": [
+    {
+     "n": 58,
+     "solve_rate": 0.8793103448275862,
+     "ops_per_task": 17469.01724137931,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.4489795918367347,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.75,
+      "NOISE": 1.0,
+      "UNSEEN": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773001
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.8703703703703703,
+     "ops_per_task": 15948.314814814816,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.37777777777777777,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8,
+      "MIX": 0.6,
+      "NOISE": 1.0,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773002
+    },
+    {
+     "n": 56,
+     "solve_rate": 0.875,
+     "ops_per_task": 16772.696428571428,
+     "false_positives": 1,
+     "fp_per_stream": 0.017857142857142856,
+     "false_alarm_rate": 0.3404255319148936,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 0.8333333333333334,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773003
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8545454545454545,
+     "ops_per_task": 16160.745454545455,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.34782608695652173,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.42857142857142855,
+      "NOISE": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773004
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8771929824561403,
+     "ops_per_task": 19173.263157894737,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.4583333333333333,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8571428571428571,
+      "MIX": 0.7142857142857143,
+      "NOISE": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773005
+    },
+    {
+     "n": 56,
+     "solve_rate": 0.8571428571428571,
+     "ops_per_task": 16349.0,
+     "false_positives": 1,
+     "fp_per_stream": 0.017857142857142856,
+     "false_alarm_rate": 0.2978723404255319,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 0.8571428571428571,
+      "MIX": 0.6666666666666666,
+      "NOISE": 0.8333333333333334,
+      "UNSEEN": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773006
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8545454545454545,
+     "ops_per_task": 16518.054545454546,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2826086956521739,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.5714285714285714,
+      "NOISE": 1.0,
+      "UNSEEN": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773007
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8771929824561403,
+     "ops_per_task": 18660.140350877195,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3125,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.4,
+      "NOISE": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773008
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8545454545454545,
+     "ops_per_task": 15987.6,
+     "false_positives": 2,
+     "fp_per_stream": 0.03636363636363636,
+     "false_alarm_rate": 0.3695652173913043,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 0.75,
+      "UNSEEN": 0.3333333333333333,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773009
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8947368421052632,
+     "ops_per_task": 19015.0,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.2708333333333333,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773010
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.8703703703703703,
+     "ops_per_task": 17463.314814814814,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.26666666666666666,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.5714285714285714,
+      "NOISE": 1.0,
+      "UNSEEN": 0.2,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773011
+    },
+    {
+     "n": 51,
+     "solve_rate": 0.8431372549019608,
+     "ops_per_task": 15686.313725490196,
+     "false_positives": 1,
+     "fp_per_stream": 0.0196078431372549,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "EXACT": 1.0,
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "ADD": 1.0,
+      "MIX": 0.6,
+      "NOISE": 0.8333333333333334,
+      "UNSEEN": 0.16666666666666666,
+      "ADV": 1.0
+     },
+     "template": "S1",
+     "seed": 773012
+    },
+    {
+     "n": 58,
+     "solve_rate": 0.8620689655172413,
+     "ops_per_task": 20185.672413793105,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.30612244897959184,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773001
+    },
+    {
+     "n": 50,
+     "solve_rate": 0.88,
+     "ops_per_task": 21165.62,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3902439024390244,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.6,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773002
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8771929824561403,
+     "ops_per_task": 18396.473684210527,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.375,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.625,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773003
+    },
+    {
+     "n": 60,
+     "solve_rate": 0.85,
+     "ops_per_task": 17967.85,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3137254901960784,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.5,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773004
+    },
+    {
+     "n": 54,
+     "solve_rate": 0.8888888888888888,
+     "ops_per_task": 18505.12962962963,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.5,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.6,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773005
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8596491228070176,
+     "ops_per_task": 16586.80701754386,
+     "false_positives": 1,
+     "fp_per_stream": 0.017543859649122806,
+     "false_alarm_rate": 0.375,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.0,
+      "ADD": 1.0,
+      "NOISE": 0.8,
+      "MIX": 0.6,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773006
+    },
+    {
+     "n": 51,
+     "solve_rate": 0.8627450980392157,
+     "ops_per_task": 19595.764705882353,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.38095238095238093,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.2857142857142857,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.6666666666666666,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773007
+    },
+    {
+     "n": 53,
+     "solve_rate": 0.8301886792452831,
+     "ops_per_task": 21854.849056603773,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.45454545454545453,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.16666666666666666,
+      "ADD": 0.8333333333333334,
+      "NOISE": 1.0,
+      "MIX": 0.625,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773008
+    },
+    {
+     "n": 55,
+     "solve_rate": 0.8909090909090909,
+     "ops_per_task": 18935.8,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.45652173913043476,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.42857142857142855,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.75,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773009
+    },
+    {
+     "n": 62,
+     "solve_rate": 0.8870967741935484,
+     "ops_per_task": 22259.612903225807,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.49056603773584906,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.3333333333333333,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.625,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773010
+    },
+    {
+     "n": 57,
+     "solve_rate": 0.8245614035087719,
+     "ops_per_task": 24015.140350877195,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.3333333333333333,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.375,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773011
+    },
+    {
+     "n": 63,
+     "solve_rate": 0.8571428571428571,
+     "ops_per_task": 20950.904761904763,
+     "false_positives": 0,
+     "fp_per_stream": 0.0,
+     "false_alarm_rate": 0.37037037037037035,
+     "per_regime": {
+      "SCHEMA": 1.0,
+      "BREAK": 1.0,
+      "EXACT": 1.0,
+      "UNSEEN": 0.375,
+      "ADD": 1.0,
+      "NOISE": 1.0,
+      "MIX": 0.42857142857142855,
+      "ADV": 1.0
+     },
+     "template": "S2",
+     "seed": 773012
+    }
+   ],
+   "aggregate": {
+    "n": 1342,
+    "solve_rate": 0.8658718330849479,
+    "false_positives": 6,
+    "false_alarm_rate": 0.361934849984894,
+    "ops_per_task": 18567.628544063064
+   }
+  }
+ }
+}

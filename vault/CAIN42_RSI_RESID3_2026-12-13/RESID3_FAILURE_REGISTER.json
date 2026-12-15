@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.resid3.failure_register.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "entries": [
+  {
+   "id": "RESID3-F1",
+   "hypothesis": "H1 in-step fallback beats static",
+   "status": "FALSIFIED",
+   "counterexample": "V3 solve 0.8529 = static 0.8529; V3 ops 12846 > static 11262; 0/16 paired efficiency wins",
+   "diagnosis": "static NOISE_ROBUST is already cheap on clean phases (P1 489 ops, P6 121, P8 728); fallback adds cost on noisy/trap steps",
+   "next": "attack Lineage-B/trap solve-rate with a specialist library, not routing"
+  },
+  {
+   "id": "RESID3-F2",
+   "hypothesis": "structural audit detects all balanced-parity traps",
+   "status": "PARTIAL",
+   "counterexample": "4/20 balanced-parity traps undetected at 10.2% FRR",
+   "diagnosis": "residual parity signal is confounded with polynomial features on small visible samples",
+   "next": "active paired probes that hold polynomial features fixed while flipping parity"
+  },
+  {
+   "id": "RESID3-F3",
+   "hypothesis": "H3 multi-regime",
+   "status": "NOT_TESTED",
+   "reason": "bounded cycle prioritization"
+  },
+  {
+   "id": "RESID3-F4",
+   "hypothesis": "H4 residual efficiency",
+   "status": "NOT_TESTED",
+   "reason": "bounded cycle prioritization"
+  },
+  {
+   "id": "RESID3-F5",
+   "hypothesis": "H5 inverse-free typed recursion",
+   "status": "NOT_TESTED",
+   "reason": "bounded cycle prioritization"
+  },
+  {
+   "id": "RESID3-F6",
+   "hypothesis": "H6 third-order",
+   "status": "INCONCLUSIVE",
+   "reason": "H1 failed; predecessor H7 partial"
+  },
+  {
+   "id": "RESID3-F7",
+   "hypothesis": "H10 external replication",
+   "status": "FAIL_0",
+   "reason": "no unaffiliated operator"
+  }
+ ]
+}

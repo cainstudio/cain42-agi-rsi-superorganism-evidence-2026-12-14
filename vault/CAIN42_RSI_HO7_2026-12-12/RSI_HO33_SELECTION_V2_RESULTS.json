@@ -1,0 +1,324 @@
+{
+  "schema": "cain42.rsi_ho33.selection.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "1e9c49c6436f0fda157243b86db6b033ed92734d4c0fba6d5d2f6337229510e9",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 16,
+  "arch": {
+    "solve": 0.796875,
+    "ops": 11489.8,
+    "fp": 0
+  },
+  "per_task": {
+    "sum_sq_over_len_sq": 1.0,
+    "sum_times_range": 1.0,
+    "range_sq_minus_sum": 0.188,
+    "max_sq_over_len": 1.0
+  },
+  "programs": {
+    "sum_sq_over_len_sq": [
+      "sel:1*sum_sq//(len*len)"
+    ],
+    "sum_times_range": [
+      "sel:1*range*sum"
+    ],
+    "range_sq_minus_sum": [
+      "sel:-1*sum+1*range*range"
+    ],
+    "max_sq_over_len": [
+      "sel:1*(max*max)//len"
+    ]
+  },
+  "verdict": "SELECTION_V2_COVERS",
+  "raw_rows": [
+    {
+      "seed": 6583282,
+      "solve": 0.75,
+      "ops": 11532,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6558520,
+      "solve": 0.75,
+      "ops": 11549,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6500229,
+      "solve": 1.0,
+      "ops": 11325,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 1,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": "sel:-1*sum+1*range*range",
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6546600,
+      "solve": 1.0,
+      "ops": 11344,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 1,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": "sel:-1*sum+1*range*range",
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6550775,
+      "solve": 0.75,
+      "ops": 11547,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6572315,
+      "solve": 0.75,
+      "ops": 11521,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6588862,
+      "solve": 0.75,
+      "ops": 11531,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6545552,
+      "solve": 0.75,
+      "ops": 11503,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6569566,
+      "solve": 0.75,
+      "ops": 11529,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6546919,
+      "solve": 0.75,
+      "ops": 11482,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6569575,
+      "solve": 1.0,
+      "ops": 11335,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 1,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": "sel:-1*sum+1*range*range",
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6549290,
+      "solve": 0.75,
+      "ops": 11559,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6579964,
+      "solve": 0.75,
+      "ops": 11506,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6532054,
+      "solve": 0.75,
+      "ops": 11512,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6504233,
+      "solve": 0.75,
+      "ops": 11553,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    },
+    {
+      "seed": 6561748,
+      "solve": 0.75,
+      "ops": 11508,
+      "fp": 0,
+      "per": {
+        "sum_sq_over_len_sq": 1,
+        "sum_times_range": 1,
+        "range_sq_minus_sum": 0,
+        "max_sq_over_len": 1
+      },
+      "programs": {
+        "sum_sq_over_len_sq": "sel:1*sum_sq//(len*len)",
+        "sum_times_range": "sel:1*range*sum",
+        "range_sq_minus_sum": null,
+        "max_sq_over_len": "sel:1*(max*max)//len"
+      }
+    }
+  ]
+}

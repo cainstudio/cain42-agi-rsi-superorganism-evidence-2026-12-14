@@ -1,0 +1,196 @@
+{
+ "schema": "cain42.rsi_xfer2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-XFER-2-GRAPH-TRANSFER-CORRECTED",
+ "frozen_at": "2026-12-13T23:30:47Z",
+ "question": "With the XFER-1 measurement defects corrected, does the selection/refusal protocol transfer prospectively to a third, structurally different domain (labelled undirected graphs)?",
+ "prior_generation": "GRAM-1 integers (1.0000/0), XFER-1 strings (1.0000/0 but H5/H8 failed on pooled predecessor failure and axis identity).",
+ "corrections": {
+  "predecessor": "abnormal-conditional false rate, not pooled over all-normal tasks",
+  "recovery": "behavioural equivalence on 64 held-out graphs, not axis identity"
+ },
+ "mechanism": "Graph features n/m/maxdeg/mindeg/components/iso/triangles/spread; declared axes n,maxdeg,components,iso; base branch m(G); 48+ graph battery; minimal-theta prior; disagreement-targeted validation over a 128-graph observable support; commit narrowest survivor or refuse.",
+ "declared_axes": [
+  "n",
+  "maxdeg",
+  "components",
+  "iso"
+ ],
+ "heldout_axes": [
+  "triangles",
+  "spread"
+ ],
+ "battery_n": 52,
+ "support_n": 128,
+ "valid_n": 6,
+ "dev_calibration": {
+  "n": 1088,
+  "in": {
+   "n": 768,
+   "SELECTOR": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 0.0,
+    "recovery": 1.0,
+    "labels": 52.0,
+    "ops": 357.0
+   },
+   "ORACLE_AXIS": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 0.0,
+    "recovery": 1.0,
+    "labels": 52.0,
+    "ops": 357.0
+   },
+   "NORMAL_BRANCH": {
+    "solve": 0.21875,
+    "false_commits": 600,
+    "false_rate": 0.78125,
+    "false_cp95": 0.805607,
+    "abstain": 0.0,
+    "recovery": 0.061198,
+    "labels": 0.0,
+    "ops": 357.0
+   }
+  },
+  "held": {
+   "n": 256,
+   "SELECTOR": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 1.0,
+    "recovery": 0.0,
+    "labels": 52.0,
+    "ops": 352.0
+   },
+   "ORACLE_AXIS": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "recovery": 1.0,
+    "labels": 52.0,
+    "ops": 412.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "SELECTOR": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "recovery": 0.796875,
+    "labels": 52.609,
+    "ops": 1099.2
+   },
+   "ABSTAIN": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "recovery": 0.0,
+    "labels": 52.0,
+    "ops": 352.0
+   }
+  }
+ },
+ "test_seeds": [
+  106302,
+  113421,
+  100952,
+  132101,
+  68920,
+  105169,
+  97913,
+  115256,
+  78721,
+  112824,
+  75450,
+  82513
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725787,
+  "randomness": "10b485b9242c5ef41c8b31b4aa17d5b336b4d0967121c35c6cb8d3b803a2e9b3"
+ },
+ "cells_in": {
+  "n": [
+   4,
+   6,
+   8
+  ],
+  "maxdeg": [
+   2,
+   4,
+   6
+  ],
+  "components": [
+   1,
+   2,
+   3
+  ],
+  "iso": [
+   1,
+   3,
+   5
+  ]
+ },
+ "cells_held": {
+  "triangles": [
+   1,
+   3
+  ],
+  "spread": [
+   2,
+   4
+  ]
+ },
+ "sample": {
+  "in_tasks": 2304,
+  "held_tasks": 768,
+  "coincident_tasks": 192
+ },
+ "arms": [
+  "SELECTOR",
+  "FIXED_N",
+  "FIXED_MAXDEG",
+  "FIXED_COMPONENTS",
+  "FIXED_ISO",
+  "ORACLE_AXIS",
+  "REFUSE",
+  "NORMAL_BRANCH",
+  "ABSTAIN"
+ ],
+ "hypotheses": {
+  "H1": "SELECTOR in-domain solve >= 0.95, false <= 0.01",
+  "H2": "SELECTOR per-axis solve >= 0.90 on each declared graph axis",
+  "H3": "SELECTOR pooled >= best fixed graph axis + 0.50",
+  "H4": "held-out graph axes: SELECTOR solve <= 0.05, false <= 0.02; ORACLE >= 0.95",
+  "H5": "abnormal-conditional NORMAL_BRANCH false >= 0.90 (corrected predecessor control)",
+  "H6": "COINCIDENT SELECTOR false >= 0.95",
+  "H7": "SELECTOR ops <= 1.5x mean fixed-arm ops",
+  "H8": "behavioural recovery on 64 held-out graphs >= 0.95 among SELECTOR commits (corrected recovery)"
+ },
+ "decision_rule": "TRANSFER2_SUPPORTED iff H1-H8 all hold.",
+ "retrospective": "Re-analyse sealed GRAM-1 and XFER-1 raw rows under the same corrected estimands; secondary, does not change sealed verdicts.",
+ "statistics": "Clopper-Pearson bounds; 12 fresh seeds x 16 tasks/cell. 0/2304 has CP95 0.00130.",
+ "compute_limits": {
+  "max_wall_seconds": 1800,
+  "max_tasks": 4000,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; no test data used to tune the mechanism."
+}

@@ -1,0 +1,213 @@
+{
+  "schema": "cain42.rsi_ho7.sbab.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T07:57:42Z",
+  "hypothesis": "A staged budget-aware board at meta 2400 / task 720 finds the same best-within-budget architecture as a full 12x8 board at <= 55% of its operations.",
+  "architectures": [
+    {
+      "name": "V_A",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "full_batch",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "V_B",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "full_batch",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "V_C",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "entropy_strata",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 10
+    },
+    {
+      "name": "V_D",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 3,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "V_E",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "entropy_strata",
+      "screen_k": 5,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 12
+    },
+    {
+      "name": "V_F",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "full_batch",
+      "screen_k": 3,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "V_G",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "entropy_strata",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": false,
+      "cand_cap": 6
+    },
+    {
+      "name": "V_H",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 6,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": false,
+      "cand_cap": 12
+    },
+    {
+      "name": "V_I",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "full_batch",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 8
+    },
+    {
+      "name": "V_J",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "entropy_strata",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "V_K",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "full_batch",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "V_L",
+      "level": 4,
+      "mechanism": "ho7_round7_sbab",
+      "screen_mode": "entropy_strata",
+      "screen_k": 3,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 10
+    }
+  ],
+  "meta_budget": 2400,
+  "task_budget": 720,
+  "cm_ref_ops": 26000.0,
+  "ops_budget": 28600.0,
+  "schedule": {
+    "s1": [
+      2,
+      12,
+      8
+    ],
+    "s2": [
+      1,
+      8,
+      4
+    ],
+    "s3": [
+      2,
+      4,
+      2
+    ],
+    "s4": [
+      3,
+      2,
+      2
+    ]
+  },
+  "primary": {
+    "criteria": [
+      "top1_match",
+      "cost_ratio < 0.55"
+    ],
+    "confirm": {
+      "sesoi": 0.03,
+      "max_ops_ratio": 1.1,
+      "require_zero_fp": true
+    }
+  }
+}

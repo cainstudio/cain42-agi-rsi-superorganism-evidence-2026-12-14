@@ -1,0 +1,507 @@
+{
+ "schema": "cain42.rsi_ho18.candgen.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-18-CANDIDATE-GENERATION",
+ "prereg_sha256": "633779e422e7b193dc86abc28e9e65285c1b9ef658671b1225bc4624562c8bca",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 2.89,
+ "means": {
+  "GEN1": 0.0,
+  "G2": 0.0,
+  "PROPOSED": 0.59375,
+  "RANDOM": 0.078125
+ },
+ "ops": {
+  "GEN1": 4800.0,
+  "G2": 3383.6,
+  "PROPOSED": 2492.0,
+  "RANDOM": 3330.2
+ },
+ "contrasts": {
+  "PROPOSED_minus_RANDOM": {
+   "mean": 0.515625,
+   "ci95": [
+    0.439211,
+    0.592039
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  },
+  "PROPOSED_minus_G2": {
+   "mean": 0.59375,
+   "ci95": [
+    0.531755,
+    0.655745
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0
+  }
+ },
+ "hypotheses": {
+  "H1_predecessors": true,
+  "H2_generation": true,
+  "H3_capability": true,
+  "H4_control": true
+ },
+ "primary_supported": true,
+ "verdict": "CANDIDATE_GENERATION_SUPPORTED",
+ "compute": {
+  "seeds": 16,
+  "total_ops": 224093,
+  "false_positives": 5
+ },
+ "raw": [
+  {
+   "seed": 3909698,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3438,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2521,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 2797,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3920158,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3079,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.5,
+    "ops": 2746,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3078,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3934917,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3308,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.375,
+    "ops": 3016,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3336,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3943019,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3296,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2273,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3299,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3979300,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3518,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2696,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3516,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3983344,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3298,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2591,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 3350,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3978205,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3365,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2269,
+    "fp": 1
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3526,
+    "fp": 1
+   }
+  },
+  {
+   "seed": 3976622,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3395,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.5,
+    "ops": 2947,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 3247,
+    "fp": 1
+   }
+  },
+  {
+   "seed": 3961164,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3537,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.75,
+    "ops": 2129,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 3121,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3978154,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3374,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.375,
+    "ops": 3130,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3449,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3949429,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3559,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2439,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3712,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3936099,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3513,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2161,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.25,
+    "ops": 3111,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3986218,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3191,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.75,
+    "ops": 2114,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3293,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3953551,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3422,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.75,
+    "ops": 1622,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3559,
+    "fp": 2
+   }
+  },
+  {
+   "seed": 3966156,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3362,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.625,
+    "ops": 2694,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.125,
+    "ops": 3295,
+    "fp": 0
+   }
+  },
+  {
+   "seed": 3927870,
+   "n_tasks": 8,
+   "pool_sizes": {
+    "PROPOSED": 32,
+    "RANDOM": 32
+   },
+   "GEN1": {
+    "held": 0.0,
+    "ops": 4800,
+    "fp": 0
+   },
+   "G2": {
+    "held": 0.0,
+    "ops": 3482,
+    "fp": 0
+   },
+   "PROPOSED": {
+    "held": 0.5,
+    "ops": 2524,
+    "fp": 0
+   },
+   "RANDOM": {
+    "held": 0.0,
+    "ops": 3595,
+    "fp": 0
+   }
+  }
+ ]
+}

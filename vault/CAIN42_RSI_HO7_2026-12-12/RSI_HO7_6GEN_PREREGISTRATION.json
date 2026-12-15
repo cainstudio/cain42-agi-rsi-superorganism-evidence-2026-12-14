@@ -1,0 +1,72 @@
+{
+  "schema": "cain42.v6_successor_6gen.preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-HO7-6GEN",
+  "frozen_at": "2026-12-12T06:35:41Z",
+  "n_seeds": 24,
+  "n_generations": 6,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720877,
+    "randomness": "2cbd69dd771ab8a97529c4ccedd9922e41d7ff9716e0105749b61b52f5553a4b"
+  },
+  "seeds": [
+    910803,
+    937938,
+    926036,
+    914117,
+    912400,
+    923955,
+    901270,
+    936110,
+    889319,
+    885487,
+    890008,
+    925570,
+    889563,
+    863412,
+    906025,
+    916027,
+    910282,
+    879498,
+    911439,
+    861648,
+    881354,
+    937488,
+    927143,
+    918018
+  ],
+  "arms": [
+    "V6_SUCCESSOR_L5_PREDICTIVE",
+    "V5_SUCCESSOR_L4_CURRICULUM",
+    "V4_BASELINE_L3_Q1",
+    "FIRST_ORDER_STATIC_P0",
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+  ],
+  "primary_endpoints": {
+    "E1_V6_GEN6_MINUS_GEN1": {
+      "sesoi": 0.3,
+      "require_slope_ci_gt_0": true,
+      "require_zero_fp": true
+    },
+    "E2_V6_BEATS_V5_L4": {
+      "sesoi": 0.05,
+      "max_ops_ratio": 1.0
+    },
+    "E3_V6_BEATS_V4_L3": {
+      "sesoi": 0.15,
+      "max_ops_ratio": 1.0
+    },
+    "E4_V6_BEATS_UNIVERSAL_CM": {
+      "sesoi": 0.2,
+      "max_ops_ratio": 1.0
+    }
+  },
+  "multiplicity_correction": "Holm-Bonferroni FWER control at alpha=0.05 across all 5 hypotheses",
+  "code_hashes": {
+    "cain/meta_evo_v6/domains_3partition_v6.py": "f3025571466cd0492490c5591c87907ddd164a7c73f4bfca397542d8888a2434",
+    "cain/meta_evo_v6/predictive_selectors_v6.py": "731dce7b55ed19bb791ee575dd9effdba712a44931e86072308a2978004e4b4e",
+    "cain/meta_evo_v6/phase_v6_successor_6gen_confirmatory.py": "fbd3ed7208577c9b7503156037adbcf23460da1805cbfc03cfd0abca15993912"
+  }
+}

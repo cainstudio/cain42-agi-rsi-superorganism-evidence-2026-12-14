@@ -1,0 +1,64 @@
+{
+ "schema": "cain42.rsi_ho65.error_population.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-65-ERROR-POPULATION",
+ "frozen_at": "2026-12-13T17:06:27Z",
+ "question": "Is length-blind disagreement selection limited by its candidate source? Do catalog-wide check-consistent candidates recover the band hint's advantage?",
+ "design": {
+  "family": "C (HO-62 construction via HO-64 c_task/c_scan)",
+  "tasks": 480,
+  "budgets": [
+   8,
+   16
+  ],
+  "arms": [
+   "MID_8",
+   "RAND_8",
+   "PREFIX_8",
+   "CAT_8",
+   "CATCTRL_8",
+   "SEQCAT_8",
+   "SEQCTRL_8",
+   "MID_16",
+   "RAND_16",
+   "PREFIX_16",
+   "CAT_16",
+   "CATCTRL_16",
+   "SEQCAT_16",
+   "SEQCTRL_16"
+  ],
+  "fit_sample": 48,
+  "catalog_set": "all programs agreeing with f on the 8 visible checks (exhaustive)",
+  "endpoint": "rejection rate of N; exact paired sign tests over tasks"
+ },
+ "smoke": {
+  "file": "HO65_SMOKE_NOT_SEALED.json",
+  "sha256": "551396684102efc98f59fc2c11cbcf0f57c30871a572781144ac394f21f0223c"
+ },
+ "hypotheses": {
+  "H1": "CAT_16 > PREFIX_16 p<0.05",
+  "H2": "mean CAT_16 >= mean MID_16 - 0.01",
+  "H3": "CAT_16 > CATCTRL_16 p<0.05 (ranking causal at equal candidate cost and composition)",
+  "H4": "SEQCAT_8 > CAT_8 p<0.05 (sequential pruning revived on the error population)",
+  "H5": "mean SEQCAT_8 >= mean MID_16 - 0.01 (8 sequential labels match 16 hinted labels)",
+  "H6": "SEQCAT_8 > MID_8 p<0.05 (beats the length hint at equal labels)",
+  "H7": "SEQCAT_8 > SEQCTRL_8 p<0.05 (same candidate work and composition, ranking discarded)",
+  "DISJOINT": "battery-truth overlap 0"
+ },
+ "decision": "Primary A (one-shot, frozen before the smoke): ERROR_POPULATION_SUPPORTED iff H1,H2,H3; PARTIAL iff H1,H3; else NOT_SUPPORTED. Primary B (sequential, added after the NON-SEALED smoke and disclosed): SEQUENTIAL_ERROR_POPULATION_SUPPORTED iff H4,H5,H6,H7 on fresh sealed seeds.",
+ "smoke_informed": "H5-H7 and the SEQCTRL arm were added after the non-sealed smoke showed SEQCAT_8 0.905 vs MID_8 0.817; the sealed run uses fresh drand seeds.",
+ "compute_accounting": "select_ops = candidate-set ops (prefix or catalog filter) + ranking ops; CATCTRL charged CAT's ops.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725018,
+  "randomness": "92a3a7ce9d6977fb6eb778bed21993295e0477e32ac6b08767ae712521eac4e3"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho65_error_population.py": "0cf9b30efaf0b3324b81728cc034cc4e5b2cd21c87a068ff69d43cface7bd7db",
+  "cain/ho10_power/phase_ho64_label_curve.py": "a04c436a21415c83806b0e09aa6a02337757d2092b45d15bceb853abc0d3c315",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

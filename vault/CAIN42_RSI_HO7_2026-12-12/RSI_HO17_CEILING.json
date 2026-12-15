@@ -1,0 +1,254 @@
+{
+  "seeds": [
+    8301,
+    8302,
+    8303,
+    8304
+  ],
+  "budgets": [
+    1000,
+    3000,
+    6000
+  ],
+  "conditions": {
+    "1000": {
+      "solve": 0.8452,
+      "ops": 9847,
+      "fp": 0,
+      "mean_unsolved": 6.5,
+      "ever_unsolved": 9,
+      "examples": [
+        "automata_pattern:aut_plateau_longest",
+        "automata_pattern:aut_val_changes",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_max_cusum_shock",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "information_theory_coding:inf_hamming_inc_transitions",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    "3000": {
+      "solve": 0.8512,
+      "ops": 11738,
+      "fp": 0,
+      "mean_unsolved": 6.2,
+      "ever_unsolved": 8,
+      "examples": [
+        "automata_pattern:aut_plateau_longest",
+        "automata_pattern:aut_val_changes",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "information_theory_coding:inf_hamming_inc_transitions",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    "6000": {
+      "solve": 0.8512,
+      "ops": 11738,
+      "fp": 0,
+      "mean_unsolved": 6.2,
+      "ever_unsolved": 8,
+      "examples": [
+        "automata_pattern:aut_plateau_longest",
+        "automata_pattern:aut_val_changes",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "information_theory_coding:inf_hamming_inc_transitions",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    }
+  },
+  "wall": 2.0,
+  "raw": [
+    {
+      "budget": 1000,
+      "seed": 8301,
+      "solve": 0.785714,
+      "ops": 10370,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_max_cusum_shock",
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "automata_pattern:aut_val_changes",
+        "information_theory_coding:inf_rle_segments",
+        "information_theory_coding:inf_hamming_inc_transitions"
+      ]
+    },
+    {
+      "budget": 1000,
+      "seed": 8302,
+      "solve": 0.857143,
+      "ops": 9536,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 1000,
+      "seed": 8303,
+      "solve": 0.857143,
+      "ops": 9337,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 1000,
+      "seed": 8304,
+      "solve": 0.880952,
+      "ops": 10146,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 3000,
+      "seed": 8301,
+      "solve": 0.809524,
+      "ops": 12402,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "automata_pattern:aut_val_changes",
+        "information_theory_coding:inf_rle_segments",
+        "information_theory_coding:inf_hamming_inc_transitions"
+      ]
+    },
+    {
+      "budget": 3000,
+      "seed": 8302,
+      "solve": 0.857143,
+      "ops": 11562,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 3000,
+      "seed": 8303,
+      "solve": 0.857143,
+      "ops": 11032,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 3000,
+      "seed": 8304,
+      "solve": 0.880952,
+      "ops": 11956,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 6000,
+      "seed": 8301,
+      "solve": 0.809524,
+      "ops": 12402,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "automata_pattern:aut_val_changes",
+        "information_theory_coding:inf_rle_segments",
+        "information_theory_coding:inf_hamming_inc_transitions"
+      ]
+    },
+    {
+      "budget": 6000,
+      "seed": 8302,
+      "solve": 0.857143,
+      "ops": 11562,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 6000,
+      "seed": 8303,
+      "solve": 0.857143,
+      "ops": 11032,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "automata_pattern:aut_plateau_longest",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    },
+    {
+      "budget": 6000,
+      "seed": 8304,
+      "solve": 0.880952,
+      "ops": 11956,
+      "fp": 0,
+      "unsolved": [
+        "dynamic:dyn_ewma_residual_abs",
+        "dynamic:dyn_adaptive_cusum",
+        "dynamic:dyn_regime_switch_count",
+        "dynamic:dyn_shock_persistence_max",
+        "information_theory_coding:inf_rle_segments"
+      ]
+    }
+  ]
+}

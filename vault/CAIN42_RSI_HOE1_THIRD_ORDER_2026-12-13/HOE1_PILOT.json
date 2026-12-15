@@ -1,0 +1,111 @@
+{
+ "schema": "cain42.rsi_hoe1.pilot.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot_seeds": {
+  "seq_dev": 9501,
+  "seq_cln": 9502,
+  "gra_dev": 9503,
+  "gra_cln": 9504,
+  "grd_dev": 9505,
+  "grd_hld": 9506,
+  "int_dev": 9507,
+  "int_hld": 9508,
+  "cln_dev": 9509,
+  "cln_hld": 9510,
+  "meta_rng": 9511
+ },
+ "preflight_variance_grid": 0.5,
+ "preflight_variance_interval": 0.7273,
+ "required_n_for_fp_002": 149,
+ "planned_protected_solvable_n": 224,
+ "power_ok": true,
+ "pilot_arm_summary": {
+  "GEN0_BASE": {
+   "GRID_solve": 0.2857,
+   "GRID_fp": 4,
+   "INTV_solve": 0.2143,
+   "INTV_fp": 4
+  },
+  "FROZEN_G1_2ND": {
+   "GRID_solve": 0.2143,
+   "GRID_fp": 2,
+   "INTV_solve": 0.4286,
+   "INTV_fp": 1
+  },
+  "HUMAN_STATIC": {
+   "GRID_solve": 0.3571,
+   "GRID_fp": 3,
+   "INTV_solve": 0.5714,
+   "INTV_fp": 1
+  },
+  "NONREC_CM_5X": {
+   "GRID_solve": 0.6429,
+   "GRID_fp": 2,
+   "INTV_solve": 0.6429,
+   "INTV_fp": 1
+  },
+  "FROZEN_META_GEN0": {
+   "GRID_solve": 0.2857,
+   "GRID_fp": 5,
+   "INTV_solve": 0.2143,
+   "INTV_fp": 4
+  },
+  "FROZEN_META_CAL": {
+   "GRID_solve": 0.3571,
+   "GRID_fp": 0,
+   "INTV_solve": 0.4286,
+   "INTV_fp": 0
+  },
+  "RANDOM_META_CM": {
+   "GRID_solve": 0.3571,
+   "GRID_fp": 0,
+   "INTV_solve": 0.7143,
+   "INTV_fp": 0
+  },
+  "SHUFFLED_META_CTRL": {
+   "GRID_solve": 0.2857,
+   "GRID_fp": 4,
+   "INTV_solve": 0.2143,
+   "INTV_fp": 4
+  },
+  "THIRD_ORDER_POLICY": {
+   "GRID_solve": 0.6429,
+   "GRID_fp": 0,
+   "INTV_solve": 0.7857,
+   "INTV_fp": 0
+  },
+  "THIRD_ORDER_FULL": {
+   "GRID_solve": 0.5714,
+   "GRID_fp": 0,
+   "INTV_solve": 0.7857,
+   "INTV_fp": 0
+  }
+ },
+ "pilot_part_b_hard": {
+  "NO_ABSTRACTION": {
+   "GRID_hard": 0.5,
+   "INTV_hard": 0.3333,
+   "INTV_ops": 3203.6
+  },
+  "CONCRETE_ONLY": {
+   "GRID_hard": 0.3333,
+   "INTV_hard": 0.3333,
+   "INTV_ops": 3211.6
+  },
+  "LGG_LOCAL": {
+   "GRID_hard": 0.3333,
+   "INTV_hard": 0.1667,
+   "INTV_ops": 3258.7
+  },
+  "LGG_CROSS": {
+   "GRID_hard": 0.3333,
+   "INTV_hard": 0.8333,
+   "INTV_ops": 2804.4
+  },
+  "NONREC_5X_FACT": {
+   "GRID_hard": 0.8333,
+   "INTV_hard": 0.8333,
+   "INTV_ops": 6383.2
+  }
+ }
+}

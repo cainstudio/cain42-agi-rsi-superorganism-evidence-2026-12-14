@@ -1,0 +1,1136 @@
+{
+  "schema": "cain42.rsi_ho7.transfer.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "a3de359c14d3f31ec37d914685fcfb0e679509ce51b01ec42c19c6983c0a808b",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 32,
+  "arms": {
+    "M2_AB600": {
+      "n": 32,
+      "transfer_solve": 0.601562,
+      "full_ops": 29750.0,
+      "levers": 5.41,
+      "per_domain": {
+        "algebraic": 0.6125,
+        "graph": 0.4594,
+        "sequential": 0.7969,
+        "dynamic": 0.5375
+      },
+      "fp": 0
+    },
+    "COMPUTE_MATCHED": {
+      "n": 32,
+      "transfer_solve": 0.279688,
+      "full_ops": 26156.3,
+      "levers": 0.0,
+      "per_domain": {
+        "algebraic": 0.2094,
+        "graph": 0.4062,
+        "sequential": 0.2938,
+        "dynamic": 0.2094
+      },
+      "fp": 0
+    }
+  },
+  "mean_diff": 0.321875,
+  "ci95": [
+    0.272459,
+    0.371291
+  ],
+  "wins": 31,
+  "losses": 1,
+  "ops_ratio": 1.1374,
+  "fp": 0,
+  "verdict": "TRANSFER_FAIL",
+  "raw_rows": [
+    {
+      "arm": "M2_AB600",
+      "seed": 3908570,
+      "transfer_solve": 0.35,
+      "meta_ops": 16288,
+      "eval_ops": 18258,
+      "full_ops": 34546,
+      "levers_discovered": 2,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.2,
+        "sequential": 0.7,
+        "dynamic": 0.4
+      },
+      "wall_seconds": 1.669
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3929951,
+      "transfer_solve": 0.625,
+      "meta_ops": 18411,
+      "eval_ops": 11331,
+      "full_ops": 29742,
+      "levers_discovered": 4,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.6,
+        "sequential": 0.7,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.036
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3989322,
+      "transfer_solve": 0.6,
+      "meta_ops": 16714,
+      "eval_ops": 12211,
+      "full_ops": 28925,
+      "levers_discovered": 4,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.9,
+        "graph": 0.4,
+        "sequential": 0.6,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 3.168
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3989447,
+      "transfer_solve": 0.45,
+      "meta_ops": 17145,
+      "eval_ops": 19395,
+      "full_ops": 36540,
+      "levers_discovered": 4,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.4,
+        "graph": 0.3,
+        "sequential": 0.6,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.534
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3959200,
+      "transfer_solve": 0.6,
+      "meta_ops": 17642,
+      "eval_ops": 13144,
+      "full_ops": 30786,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.5,
+        "graph": 0.5,
+        "sequential": 0.9,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.626
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3978525,
+      "transfer_solve": 0.35,
+      "meta_ops": 17323,
+      "eval_ops": 19742,
+      "full_ops": 37065,
+      "levers_discovered": 4,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.2,
+        "sequential": 0.8,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 3.315
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3930916,
+      "transfer_solve": 0.675,
+      "meta_ops": 17107,
+      "eval_ops": 12394,
+      "full_ops": 29501,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.6,
+        "sequential": 0.8,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.293
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3922586,
+      "transfer_solve": 0.375,
+      "meta_ops": 17250,
+      "eval_ops": 20172,
+      "full_ops": 37422,
+      "levers_discovered": 4,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.1,
+        "sequential": 0.8,
+        "dynamic": 0.4
+      },
+      "wall_seconds": 2.346
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3962044,
+      "transfer_solve": 0.725,
+      "meta_ops": 17746,
+      "eval_ops": 11477,
+      "full_ops": 29223,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.6,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 2.362
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3930286,
+      "transfer_solve": 0.65,
+      "meta_ops": 16560,
+      "eval_ops": 12253,
+      "full_ops": 28813,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.4,
+        "sequential": 0.9,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.544
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3968527,
+      "transfer_solve": 0.65,
+      "meta_ops": 17804,
+      "eval_ops": 11790,
+      "full_ops": 29594,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.4,
+        "sequential": 0.9,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 3.019
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3987304,
+      "transfer_solve": 0.75,
+      "meta_ops": 17307,
+      "eval_ops": 11679,
+      "full_ops": 28986,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.9,
+        "graph": 0.6,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 1.933
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3962636,
+      "transfer_solve": 0.65,
+      "meta_ops": 17793,
+      "eval_ops": 11840,
+      "full_ops": 29633,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.4,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 3.041
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3906547,
+      "transfer_solve": 0.625,
+      "meta_ops": 13106,
+      "eval_ops": 11015,
+      "full_ops": 24121,
+      "levers_discovered": 8,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.5,
+        "sequential": 0.8,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.953
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3975482,
+      "transfer_solve": 0.6,
+      "meta_ops": 18667,
+      "eval_ops": 13175,
+      "full_ops": 31842,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.5,
+        "graph": 0.6,
+        "sequential": 0.8,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 3.159
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3942968,
+      "transfer_solve": 0.425,
+      "meta_ops": 16145,
+      "eval_ops": 16604,
+      "full_ops": 32749,
+      "levers_discovered": 2,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.3,
+        "sequential": 0.7,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.021
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3902307,
+      "transfer_solve": 0.675,
+      "meta_ops": 16156,
+      "eval_ops": 12279,
+      "full_ops": 28435,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.5,
+        "sequential": 0.8,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 2.316
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3987783,
+      "transfer_solve": 0.625,
+      "meta_ops": 14304,
+      "eval_ops": 11052,
+      "full_ops": 25356,
+      "levers_discovered": 8,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.6,
+        "graph": 0.5,
+        "sequential": 0.8,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 4.145
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3972785,
+      "transfer_solve": 0.675,
+      "meta_ops": 16279,
+      "eval_ops": 12563,
+      "full_ops": 28842,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.6,
+        "sequential": 0.8,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 3.079
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3936451,
+      "transfer_solve": 0.675,
+      "meta_ops": 15875,
+      "eval_ops": 11194,
+      "full_ops": 27069,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.5,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 3.071
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3945293,
+      "transfer_solve": 0.675,
+      "meta_ops": 17290,
+      "eval_ops": 11498,
+      "full_ops": 28788,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.6,
+        "sequential": 0.8,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 1.969
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3903366,
+      "transfer_solve": 0.6,
+      "meta_ops": 18533,
+      "eval_ops": 12248,
+      "full_ops": 30781,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.4,
+        "sequential": 0.6,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 3.732
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3940095,
+      "transfer_solve": 0.275,
+      "meta_ops": 16741,
+      "eval_ops": 17857,
+      "full_ops": 34598,
+      "levers_discovered": 2,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.0,
+        "graph": 0.0,
+        "sequential": 0.6,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 2.27
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3937430,
+      "transfer_solve": 0.5,
+      "meta_ops": 17017,
+      "eval_ops": 17523,
+      "full_ops": 34540,
+      "levers_discovered": 5,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.5,
+        "sequential": 0.8,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 3.011
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3943726,
+      "transfer_solve": 0.75,
+      "meta_ops": 12985,
+      "eval_ops": 11445,
+      "full_ops": 24430,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.7,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 2.175
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3932903,
+      "transfer_solve": 0.65,
+      "meta_ops": 17088,
+      "eval_ops": 12084,
+      "full_ops": 29172,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.5,
+        "sequential": 0.8,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 2.122
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3937147,
+      "transfer_solve": 0.65,
+      "meta_ops": 18997,
+      "eval_ops": 13035,
+      "full_ops": 32032,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.5,
+        "sequential": 0.8,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 3.204
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3909762,
+      "transfer_solve": 0.675,
+      "meta_ops": 10369,
+      "eval_ops": 11629,
+      "full_ops": 21998,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.6,
+        "sequential": 0.9,
+        "dynamic": 0.5
+      },
+      "wall_seconds": 1.862
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3970709,
+      "transfer_solve": 0.7,
+      "meta_ops": 17347,
+      "eval_ops": 11668,
+      "full_ops": 29015,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.8,
+        "graph": 0.5,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 2.126
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3961731,
+      "transfer_solve": 0.675,
+      "meta_ops": 9122,
+      "eval_ops": 12644,
+      "full_ops": 21766,
+      "levers_discovered": 6,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.5,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 1.551
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3980439,
+      "transfer_solve": 0.675,
+      "meta_ops": 15773,
+      "eval_ops": 10859,
+      "full_ops": 26632,
+      "levers_discovered": 8,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.7,
+        "graph": 0.5,
+        "sequential": 0.9,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 2.753
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3963566,
+      "transfer_solve": 0.675,
+      "meta_ops": 17855,
+      "eval_ops": 11202,
+      "full_ops": 29057,
+      "levers_discovered": 4,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.9,
+        "graph": 0.6,
+        "sequential": 0.6,
+        "dynamic": 0.6
+      },
+      "wall_seconds": 3.255
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3908570,
+      "transfer_solve": 0.325,
+      "meta_ops": 0,
+      "eval_ops": 27357,
+      "full_ops": 27357,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.5,
+        "sequential": 0.4,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.805
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3929951,
+      "transfer_solve": 0.225,
+      "meta_ops": 0,
+      "eval_ops": 26638,
+      "full_ops": 26638,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.4,
+        "sequential": 0.2,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.752
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3989322,
+      "transfer_solve": 0.175,
+      "meta_ops": 0,
+      "eval_ops": 27547,
+      "full_ops": 27547,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.4,
+        "sequential": 0.0,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.367
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3989447,
+      "transfer_solve": 0.25,
+      "meta_ops": 0,
+      "eval_ops": 26027,
+      "full_ops": 26027,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.3,
+        "sequential": 0.3,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 0.754
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3959200,
+      "transfer_solve": 0.325,
+      "meta_ops": 0,
+      "eval_ops": 26642,
+      "full_ops": 26642,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.5,
+        "sequential": 0.3,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 1.526
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3978525,
+      "transfer_solve": 0.375,
+      "meta_ops": 0,
+      "eval_ops": 24642,
+      "full_ops": 24642,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.4,
+        "graph": 0.4,
+        "sequential": 0.4,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 2.243
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3930916,
+      "transfer_solve": 0.375,
+      "meta_ops": 0,
+      "eval_ops": 25337,
+      "full_ops": 25337,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.5,
+        "graph": 0.3,
+        "sequential": 0.4,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 2.022
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3922586,
+      "transfer_solve": 0.2,
+      "meta_ops": 0,
+      "eval_ops": 27247,
+      "full_ops": 27247,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.2,
+        "sequential": 0.1,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.327
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3962044,
+      "transfer_solve": 0.25,
+      "meta_ops": 0,
+      "eval_ops": 25766,
+      "full_ops": 25766,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.3,
+        "sequential": 0.3,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.968
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3930286,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 26744,
+      "full_ops": 26744,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.3,
+        "sequential": 0.3,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 2.465
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3968527,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 25964,
+      "full_ops": 25964,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.4,
+        "sequential": 0.3,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 1.063
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3987304,
+      "transfer_solve": 0.375,
+      "meta_ops": 0,
+      "eval_ops": 24569,
+      "full_ops": 24569,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.4,
+        "graph": 0.4,
+        "sequential": 0.5,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.644
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3962636,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 26606,
+      "full_ops": 26606,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.0,
+        "graph": 0.6,
+        "sequential": 0.2,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 1.111
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3906547,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 26312,
+      "full_ops": 26312,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.5,
+        "sequential": 0.4,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.466
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3975482,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 24652,
+      "full_ops": 24652,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.0,
+        "graph": 0.4,
+        "sequential": 0.4,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 1.548
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3942968,
+      "transfer_solve": 0.25,
+      "meta_ops": 0,
+      "eval_ops": 26555,
+      "full_ops": 26555,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.3,
+        "sequential": 0.3,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.93
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3902307,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 25586,
+      "full_ops": 25586,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.3,
+        "sequential": 0.4,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.546
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3987783,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 25979,
+      "full_ops": 25979,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.4,
+        "sequential": 0.4,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 2.128
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3972785,
+      "transfer_solve": 0.175,
+      "meta_ops": 0,
+      "eval_ops": 27349,
+      "full_ops": 27349,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.2,
+        "sequential": 0.2,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.178
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3936451,
+      "transfer_solve": 0.35,
+      "meta_ops": 0,
+      "eval_ops": 24799,
+      "full_ops": 24799,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.5,
+        "sequential": 0.3,
+        "dynamic": 0.4
+      },
+      "wall_seconds": 1.948
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3945293,
+      "transfer_solve": 0.25,
+      "meta_ops": 0,
+      "eval_ops": 26854,
+      "full_ops": 26854,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.0,
+        "graph": 0.5,
+        "sequential": 0.2,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 2.399
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3903366,
+      "transfer_solve": 0.375,
+      "meta_ops": 0,
+      "eval_ops": 24919,
+      "full_ops": 24919,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.6,
+        "sequential": 0.3,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 2.076
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3940095,
+      "transfer_solve": 0.2,
+      "meta_ops": 0,
+      "eval_ops": 26896,
+      "full_ops": 26896,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.0,
+        "graph": 0.4,
+        "sequential": 0.2,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.256
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3937430,
+      "transfer_solve": 0.375,
+      "meta_ops": 0,
+      "eval_ops": 24544,
+      "full_ops": 24544,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.5,
+        "sequential": 0.5,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 1.014
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3943726,
+      "transfer_solve": 0.25,
+      "meta_ops": 0,
+      "eval_ops": 25957,
+      "full_ops": 25957,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.5,
+        "sequential": 0.1,
+        "dynamic": 0.2
+      },
+      "wall_seconds": 2.019
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3932903,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 26809,
+      "full_ops": 26809,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.3,
+        "sequential": 0.2,
+        "dynamic": 0.3
+      },
+      "wall_seconds": 2.146
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3937147,
+      "transfer_solve": 0.175,
+      "meta_ops": 0,
+      "eval_ops": 27245,
+      "full_ops": 27245,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.4,
+        "sequential": 0.1,
+        "dynamic": 0.0
+      },
+      "wall_seconds": 1.608
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3909762,
+      "transfer_solve": 0.25,
+      "meta_ops": 0,
+      "eval_ops": 25925,
+      "full_ops": 25925,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.2,
+        "graph": 0.5,
+        "sequential": 0.2,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.716
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3970709,
+      "transfer_solve": 0.425,
+      "meta_ops": 0,
+      "eval_ops": 25675,
+      "full_ops": 25675,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.3,
+        "graph": 0.6,
+        "sequential": 0.4,
+        "dynamic": 0.4
+      },
+      "wall_seconds": 1.401
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3961731,
+      "transfer_solve": 0.2,
+      "meta_ops": 0,
+      "eval_ops": 27744,
+      "full_ops": 27744,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.2,
+        "sequential": 0.4,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.294
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3980439,
+      "transfer_solve": 0.275,
+      "meta_ops": 0,
+      "eval_ops": 26687,
+      "full_ops": 26687,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.1,
+        "graph": 0.6,
+        "sequential": 0.3,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.481
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3963566,
+      "transfer_solve": 0.325,
+      "meta_ops": 0,
+      "eval_ops": 25428,
+      "full_ops": 25428,
+      "levers_discovered": 0,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": 0.5,
+        "graph": 0.3,
+        "sequential": 0.4,
+        "dynamic": 0.1
+      },
+      "wall_seconds": 1.105
+    }
+  ]
+}

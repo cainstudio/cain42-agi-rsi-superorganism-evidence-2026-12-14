@@ -1,0 +1,2477 @@
+{
+ "schema": "cain42.rsi_ho20.param_invention.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-20-PARAMETER-INVENTION",
+ "prereg_sha256": "33706aa79284be0ab25fa32a27ac34b437f2761552baedf869978f7e6471682e",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 2.67,
+ "seeds": [
+  15050012,
+  15026617,
+  15012613,
+  15037984,
+  15076533,
+  15004239,
+  15023709,
+  15040731,
+  15020930,
+  15074584,
+  15028866,
+  15004526
+ ],
+ "summary": {
+  "BASE": {
+   "solve": 0.0,
+   "n": 48,
+   "mean_ops": 115.1,
+   "fp": 0,
+   "solved_atoms": []
+  },
+  "DEPTH3": {
+   "solve": 0.0,
+   "n": 48,
+   "mean_ops": 3200.0,
+   "fp": 0,
+   "solved_atoms": []
+  },
+  "PARAM": {
+   "solve": 1.0,
+   "n": 48,
+   "mean_ops": 505.6,
+   "fp": 0,
+   "solved_atoms": [
+    "mod11",
+    "mod13",
+    "mod5",
+    "mod7"
+   ]
+  },
+  "ORACLE": {
+   "solve": 1.0,
+   "n": 48,
+   "mean_ops": 443.7,
+   "fp": 0,
+   "solved_atoms": [
+    "mod11",
+    "mod13",
+    "mod5",
+    "mod7"
+   ]
+  },
+  "RANDOM_M": {
+   "solve": 0.0,
+   "n": 48,
+   "mean_ops": 828.9,
+   "fp": 0,
+   "solved_atoms": []
+  }
+ },
+ "Q1": true,
+ "Q2": true,
+ "Q3": true,
+ "verdict": "PARAM_INVENTION_SUPPORTED",
+ "raw_rows": [
+  {
+   "seed": 15050012,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 302,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15050012,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 146,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15050012,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 814,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 110,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 783,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15050012,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 436,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15050012,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 799,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 123,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 318,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15050012,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 139,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15050012,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 838,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 112,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15050012,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 95,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15050012,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 761,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15050012,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 811,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 919,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15026617,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 676,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15026617,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 813,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 115,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 590,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15026617,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 615,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15026617,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 818,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 113,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 191,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15026617,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 110,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15026617,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 818,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 113,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15026617,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 82,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15026617,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 769,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15026617,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 819,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 121,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 377,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15012613,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 176,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15012613,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 861,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 116,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 657,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15012613,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 381,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15012613,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 821,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 121,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 603,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15012613,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 392,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15012613,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 868,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 117,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15012613,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 364,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15012613,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 450,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15012613,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 845,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 807,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15037984,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 272,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15037984,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 807,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 110,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 869,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15037984,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 504,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15037984,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 802,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 116,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 19,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15037984,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 666,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15037984,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 881,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15037984,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 398,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15037984,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 651,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15037984,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 809,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 112,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 643,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15076533,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 629,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15076533,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 817,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 110,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 749,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15076533,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 724,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15076533,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 805,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 120,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 730,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15076533,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 316,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15076533,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 908,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15076533,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 114,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15076533,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 652,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15076533,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 807,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 131,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 139,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15004239,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 864,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15004239,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 857,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 549,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15004239,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 690,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15004239,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 814,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 110,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 572,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15004239,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 66,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15004239,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 798,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 114,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004239,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 605,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15004239,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 743,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15004239,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 830,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 122,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 151,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15023709,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 619,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15023709,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 865,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 117,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 917,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15023709,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 830,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15023709,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 834,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 121,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 948,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15023709,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 315,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15023709,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 886,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15023709,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 955,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15023709,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 256,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15023709,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 806,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 117,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 668,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15040731,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 60,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15040731,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 830,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 115,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 989,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15040731,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 694,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15040731,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 836,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 124,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 529,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15040731,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 643,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15040731,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 870,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 115,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15040731,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 133,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15040731,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 284,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15040731,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 821,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 130,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15020930,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 533,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15020930,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 808,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 511,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15020930,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 49,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15020930,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 805,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 950,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15020930,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 667,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15020930,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 802,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 114,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15020930,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 406,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15020930,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 18,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15020930,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 816,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 859,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15074584,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 719,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15074584,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 817,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 119,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 152,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15074584,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 441,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15074584,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 849,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 115,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 437,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15074584,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 519,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15074584,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 841,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 125,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15074584,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 930,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15074584,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 365,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15074584,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 880,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 147,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15028866,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 689,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15028866,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 809,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 111,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 222,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15028866,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 28,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15028866,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 816,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 113,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 941,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15028866,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 380,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15028866,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 813,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 117,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15028866,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 141,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15028866,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 64,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15028866,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 843,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 5,
+   "reducer": "max",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 121,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 5,
+   "reducer": "max",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 5,
+   "reducer": "max",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 784,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15004526,
+   "m": 5,
+   "reducer": "max",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 37,
+   "fp": 0,
+   "atom": "mod5"
+  },
+  {
+   "seed": 15004526,
+   "m": 5,
+   "reducer": "max",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 830,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 110,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 728,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15004526,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 575,
+   "fp": 0,
+   "atom": "mod7"
+  },
+  {
+   "seed": 15004526,
+   "m": 7,
+   "reducer": "drawdown",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 798,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 116,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 95,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15004526,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 654,
+   "fp": 0,
+   "atom": "mod11"
+  },
+  {
+   "seed": 15004526,
+   "m": 11,
+   "reducer": "sign_changes",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 815,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "BASE",
+   "solved": false,
+   "ops": 117,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "DEPTH3",
+   "solved": false,
+   "ops": 3200,
+   "fp": 0,
+   "atom": null
+  },
+  {
+   "seed": 15004526,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "PARAM",
+   "solved": true,
+   "ops": 73,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15004526,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "ORACLE",
+   "solved": true,
+   "ops": 30,
+   "fp": 0,
+   "atom": "mod13"
+  },
+  {
+   "seed": 15004526,
+   "m": 13,
+   "reducer": "distinct",
+   "arm": "RANDOM_M",
+   "solved": false,
+   "ops": 839,
+   "fp": 0,
+   "atom": null
+  }
+ ]
+}

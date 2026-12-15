@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rsi_ho32.truth_repair.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-32-TRUTH-REPAIR",
+ "frozen_at": "2026-12-12T20:58:49Z",
+ "question": "With ground truth defined as a strict superset of every evaluator input, what is the clean reported-vs-true gap at four budgets, and is the non-monotone shape real?",
+ "seeds": [
+  27018790,
+  27001059,
+  27078581,
+  27086097,
+  27068223,
+  27017477,
+  27025405,
+  27009097
+ ],
+ "tasks": 48,
+ "budgets": [
+  800,
+  3200,
+  12800,
+  51200
+ ],
+ "arms": [
+  "OLD",
+  "UNION_BATTERY"
+ ],
+ "truth_set": "ground \u222a battery \u222a fresh (deduplicated), superset of all evaluator inputs",
+ "hypotheses": {
+  "T1": "battery subset of truth and |truth| > |battery| for every task",
+  "T2": "no UNION-accepted program is scored wrong (gap_UNION == 0 at every budget)",
+  "T3": "OLD gaps reported with cluster-bootstrap 95% CIs; shape classified from the CI of gap(800)-gap(51200)"
+ },
+ "decision": "TRUTH_REPAIR_SUPPORTED iff T1 and T2.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6722603,
+  "randomness": "153b0018f53f617889d2e60f368456ee3d2583a14a236efa70e489f4fd0be9e6"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho32_truth_repair.py": "b8a6c50f49d65f447a8713ac51be517c98a3361b213718fef5f5501828a49cb6",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

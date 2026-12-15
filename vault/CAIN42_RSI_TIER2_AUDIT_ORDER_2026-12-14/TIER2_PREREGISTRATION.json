@@ -1,0 +1,312 @@
+{
+ "schema": "cain42.rsi_tier2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-TIER-2-AUDIT-ORDER",
+ "frozen_at": "2026-12-14T00:20:35Z",
+ "question": "Can a reordered audit ladder cut the tier's no-error cost without losing held-out band solve? Is the <=6-label target attainable for a four-cell band set?",
+ "prior_generation": "TIER-1: scaled tier 28.5 AXIS labels, 25 no-error labels; POL-1: label-free gating impossible.",
+ "mechanism": "Cover first; on cover silence, probe the first k of a declared order; on a witness, cross-probe diagnosis + scaled boundary search; else commit base. Orders: REORDER (four cell witnesses first), axis-priority controls.",
+ "orders": {
+  "reorder": [
+   [
+    "mag",
+    33
+   ],
+   [
+    "len",
+    24
+   ],
+   [
+    "mag",
+    65
+   ],
+   [
+    "len",
+    64
+   ],
+   [
+    "mag",
+    257
+   ],
+   [
+    "len",
+    128
+   ]
+  ],
+  "len_first": [
+   [
+    "len",
+    8
+   ],
+   [
+    "len",
+    16
+   ],
+   [
+    "len",
+    24
+   ],
+   [
+    "len",
+    32
+   ],
+   [
+    "len",
+    48
+   ],
+   [
+    "len",
+    64
+   ]
+  ],
+  "mag_first": [
+   [
+    "mag",
+    1
+   ],
+   [
+    "mag",
+    2
+   ],
+   [
+    "mag",
+    3
+   ],
+   [
+    "mag",
+    5
+   ],
+   [
+    "mag",
+    9
+   ],
+   [
+    "mag",
+    17
+   ]
+  ]
+ },
+ "dev_calibration": {
+  "n": 512,
+  "axis": {
+   "n": 256,
+   "FULL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 1.0,
+    "labels": 28.5
+   },
+   "R2": {
+    "solve": 0.5,
+    "false_commits": 128,
+    "false_rate": 0.5,
+    "false_cp95": 0.553153,
+    "abstain": 0.0,
+    "detect": 0.5,
+    "labels": 12.0
+   },
+   "R4": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 1.0,
+    "labels": 19.5
+   },
+   "R6": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 1.0,
+    "labels": 19.5
+   },
+   "LF4": {
+    "solve": 0.25,
+    "false_commits": 192,
+    "false_rate": 0.75,
+    "false_cp95": 0.79413,
+    "abstain": 0.0,
+    "detect": 0.25,
+    "labels": 11.25
+   },
+   "MF4": {
+    "solve": 0.0,
+    "false_commits": 256,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "FULL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0
+   },
+   "R2": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 6.0
+   },
+   "R4": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   },
+   "R6": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 10.0
+   },
+   "LF4": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   },
+   "MF4": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   }
+  },
+  "head": {
+   "n": 64,
+   "FULL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0
+   },
+   "R2": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 6.0
+   },
+   "R4": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   },
+   "R6": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 10.0
+   },
+   "LF4": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   },
+   "MF4": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 8.0
+   }
+  }
+ },
+ "test_seeds": [
+  113644,
+  63652,
+  119544,
+  123827,
+  107328,
+  115897,
+  131470,
+  90493,
+  77697,
+  110260,
+  68571,
+  86126
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725887,
+  "randomness": "19f322c60a91aa093fd0cdd693db23ce2fe3e6f85ff18802f582bbaab289d205"
+ },
+ "sample": {
+  "tasks_per_seed": 128
+ },
+ "arms": [
+  "FULL",
+  "R2",
+  "R4",
+  "R6",
+  "LF4",
+  "MF4"
+ ],
+ "hypotheses": {
+  "H1": "R4 AXIS solve >= 0.95, false <= 0.05",
+  "H2": "R4 HEAD_ONLY solve >= 0.95, false <= 0.01; COINCIDENT false >= 0.95; no-error labels <= 10",
+  "H3": "R2 AXIS solve <= 0.60 (the <=6-label target fails for four cells)",
+  "H4": "R4 AXIS paired labels below FULL: mean reduction >= 5 and strict on >= 90% of tasks",
+  "H5": "axis-priority controls fail the other axis: LF4 on MAG solve <= 0.10; MF4 on LEN solve <= 0.10",
+  "H6": "UNION R4 false <= 0.05, solve <= 0.10",
+  "H7": "declared spot check: R4 detect 1.0 and labels == FULL (cover path)"
+ },
+ "decision_rule": "AUDIT_ORDER_SUPPORTED iff H1,H2,H4,H5,H6,H7.",
+ "statistics": "Clopper-Pearson bounds; paired per-task label differences; 12 fresh seeds x 16 tasks/family.",
+ "compute_limits": {
+  "max_wall_seconds": 1200,
+  "max_tasks": 1400,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; only the audit order/stop changes."
+}

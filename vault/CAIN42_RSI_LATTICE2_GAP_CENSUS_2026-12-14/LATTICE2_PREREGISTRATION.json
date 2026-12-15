@@ -1,0 +1,866 @@
+{
+ "schema": "cain42.rsi_lattice2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-LATTICE-2-GAP-CENSUS",
+ "frozen_at": "2026-12-14T01:05:13Z",
+ "question": "Which interior gaps of the audit lattice are cover-silent (silent false commits) vs cover-detectable (detection only), and does a blanket gap declaration repair the silent ones?",
+ "prior_generation": "LATTICE-1 tested two bands; BOUND-6/7 close specific gaps; a census is missing.",
+ "mechanism": "One band per interior gap (center\u00b14); DECL (standard order) vs DENSE_ALL (one probe per gap center, fixed before test); paired COINCIDENT_EXT over the extended observable set.",
+ "mag_centers": [
+  13,
+  25,
+  49,
+  97,
+  193,
+  385,
+  769
+ ],
+ "len_centers": [
+  12,
+  20,
+  28,
+  40,
+  56,
+  72,
+  88,
+  104,
+  120
+ ],
+ "dev_calibration": {
+  "n": 672,
+  "bands": {
+   "MAG_GAP_13": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 13.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG_GAP_25": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 17.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG_GAP_49": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 20.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG_GAP_97": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 1.0,
+     "detect": 1.0,
+     "labels": 2.0
+    },
+    "DENSE_ALL": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 1.0,
+     "detect": 1.0,
+     "labels": 2.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG_GAP_193": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 26.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG_GAP_385": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 28.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG_GAP_769": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 32.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_12": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 21.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 20.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_20": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 27.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_28": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 28.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_40": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 1.0,
+     "detect": 1.0,
+     "labels": 1.0
+    },
+    "DENSE_ALL": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 1.0,
+     "detect": 1.0,
+     "labels": 1.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_56": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 30.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_72": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 31.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_88": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 33.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_104": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 34.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN_GAP_120": {
+    "n": 32,
+    "DECL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 25.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 35.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG20_38": {
+    "n": 32,
+    "DECL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 16.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 17.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "MAG60_72": {
+    "n": 32,
+    "DECL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 20.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 36.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   },
+   "LEN20_38": {
+    "n": 32,
+    "DECL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 20.0
+    },
+    "DENSE_ALL": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 26.0
+    },
+    "ORACLE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_cp95": 0.089368,
+     "abstain": 0.0,
+     "detect": 1.0,
+     "labels": 0.0
+    },
+    "NORMAL": {
+     "solve": 0.0,
+     "false_commits": 32,
+     "false_rate": 1.0,
+     "false_cp95": 1.0,
+     "abstain": 0.0,
+     "detect": 0.0,
+     "labels": 0.0
+    }
+   }
+  },
+  "coin": {
+   "n": 32,
+   "DECL": {
+    "solve": 0.0,
+    "false_commits": 32,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0
+   },
+   "DENSE_ALL": {
+    "solve": 0.0,
+    "false_commits": 32,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 41.0
+   }
+  },
+  "head": {
+   "n": 32,
+   "DECL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.089368,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0
+   },
+   "DENSE_ALL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.089368,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 41.0
+   }
+  }
+ },
+ "test_seeds": [
+  137510,
+  71300,
+  127341,
+  90463,
+  87102,
+  60188,
+  131880,
+  63584,
+  117725,
+  119730,
+  134615,
+  111421
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725976,
+  "randomness": "3124810810923293b14fc7d4730b015bcbfa3d91306a792f193f89497d7ca440"
+ },
+ "sample": {
+  "band_tasks": 1824,
+  "coin_tasks": 96,
+  "head_tasks": 96
+ },
+ "arms": [
+  "DECL",
+  "DENSE_ALL",
+  "ORACLE",
+  "NORMAL"
+ ],
+ "hypotheses": {
+  "H1": "At least 3 gap bands are cover-silent and DECL false-commits them (false >= 0.90)",
+  "H2": "DENSE_ALL solves every cover-silent gap band >= 0.90, false <= 0.05",
+  "H3": "cover-detectable gap bands: detect >= 0.95, solve <= 0.05, false <= 0.05",
+  "H4": "aligned controls solve >= 0.90 for DECL and DENSE_ALL",
+  "H5": "COIN_DECL false >= 0.95 and COINCIDENT_EXT DENSE_ALL false >= 0.95 (boundary moves with the declaration)",
+  "H6": "HEAD_ONLY DECL/DENSE_ALL solve >= 0.95, false <= 0.01",
+  "H7": "ORACLE >= 0.95 on every gap/aligned band"
+ },
+ "decision_rule": "GAP_CENSUS_SUPPORTED iff H1-H7.",
+ "statistics": "Clopper-Pearson bounds; 12 fresh seeds x 8 tasks/band.",
+ "compute_limits": {
+  "max_wall_seconds": 1200,
+  "max_tasks": 2000,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; only the declared probe set changes."
+}

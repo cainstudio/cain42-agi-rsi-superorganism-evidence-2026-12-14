@@ -1,0 +1,157 @@
+{
+ "schema": "cain42.rsi_comp1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-1-COMPLEMENTARITY",
+ "frozen_at": "2026-12-13T14:42:28Z",
+ "question": "Does forward marginal selection recover the complementary lever that HO-21's LODO bundle dropped, matching the static all-lever ceiling without enabling all levers?",
+ "motivation": "HO-21 (BUNDLE_DOES_NOT_RECOVER): LODO dropped el_three_stage_pipeline_synth (dev delta 0) but the 5-lever bundle scored 0.8594 vs ALL10 0.9486 on 8 protected domains. LODO tests removal from ALL, not marginal gain to the reduced bundle.",
+ "dev": {
+  "domains": [
+   "algebraic",
+   "graph",
+   "sequential",
+   "dynamic"
+  ],
+  "seeds": [
+   9101,
+   9102,
+   9103,
+   9104,
+   9105,
+   9106,
+   9107,
+   9108,
+   9109,
+   9110,
+   9111,
+   9112
+  ],
+  "lodo_bundle": [
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ],
+  "fwd_bundle": [
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ],
+  "forward_steps": [],
+  "single_removal_deltas": {
+   "el_adaptive_budget_allocator": 0.05,
+   "el_cegis_residual_repair": 0.0,
+   "el_dual_register_grammar": -0.0333,
+   "el_fail_fast": -0.1354,
+   "el_fixpoint_graph_grammar": -0.025,
+   "el_io_signature_prior": 0.0,
+   "el_semantic_dedup": 0.0021,
+   "el_stage1_beam_abstraction": -0.0417,
+   "el_three_stage_pipeline_synth": 0.0,
+   "el_two_stage_compositional_synth": -0.0479
+  },
+  "dev_source": "COMP1_DEV.json (non-sealed exploratory)"
+ },
+ "confirm": {
+  "domains": [
+   "automata_pattern",
+   "symbolic_logic_boolean",
+   "physics_conservation_ode",
+   "information_theory_coding",
+   "optimization_scheduling",
+   "causal_counterfactual",
+   "program_transformation",
+   "adversarial_nonstationary"
+  ],
+  "n_seeds": 24,
+  "seeds": [
+   8141588,
+   8169419,
+   8159294,
+   8153758,
+   8123487,
+   8144558,
+   8125332,
+   8132387,
+   8143514,
+   8142194,
+   8125228,
+   8130809,
+   8171360,
+   8110335,
+   8160662,
+   8111691,
+   8181070,
+   8141233,
+   8147528,
+   8130774,
+   8174454,
+   8100270,
+   8172314,
+   8163301
+  ],
+  "batteries": {
+   "ALL10": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "LODO": [
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "FWD": [
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "RAND": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_three_stage_pipeline_synth"
+   ]
+  },
+  "cm": "universal nonrecursive, budget 760",
+  "endpoint": "solve on 8 protected unseen domains"
+ },
+ "hypotheses": {
+  "H1": "FWD > LODO (paired one-sided sign test p<0.05)",
+  "H2": "ALL10 - FWD <= 0.03",
+  "H3": "FWD > RAND (same size)",
+  "H4": "FWD - LODO >= 0.03",
+  "H5": "ops(FWD)/ops(ALL10) <= 1.05"
+ },
+ "decision": "COMPLEMENTARITY_SELECTION_SUPPORTED iff H1,H2,H3,H4,H5; PARTIAL iff H1 and H3; NOT_SUPPORTED otherwise.",
+ "prediction": "Disclosed dev result: no dropped lever reached the +0.02 forward threshold, so FWD = LODO. The marginal gain of el_three_stage_pipeline_synth on the 4-domain dev set was exactly 0.0 (and el_adaptive_budget_allocator was -0.029). Predict H1 fails and ALL10 > LODO on fresh protected seeds: the discovery set, not the selector, is the bottleneck. If ALL10 - LODO <= 0.03 the limit does not replicate; if it does, no selection rule using this dev set can recover the complementary lever.",
+ "compute_limit": "dev 12 seeds x (1 ALL + 10 removals + forward steps) on 4 domains; confirm 24 seeds x 5 arms on 8 domains; all evaluations charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724730,
+  "randomness": "486afeb2c33b3aa16f684c4c82bd5bdddde87d7b2cd9472d4149f29d160b1380"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp1_complementarity.py": "3f2fdbc4c394b567e9b8c3984521d3d59b3d606db176976cd4b44b1e0366b0ec",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v5/domains_12_v5.py": "0f6c2c327ed4a5c1cd3768700875ea25823d6e41543dd534df065e2a18fa179c",
+  "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5",
+  "cain/meta_evo_v5/universal_nonrec_control_v5.py": "076462df0e8060968de3e0fa2cdb3155a88c01035c4c534a9d179717be0d9c86"
+ }
+}

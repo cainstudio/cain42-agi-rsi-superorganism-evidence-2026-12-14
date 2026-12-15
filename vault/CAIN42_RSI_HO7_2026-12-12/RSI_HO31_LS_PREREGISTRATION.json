@@ -1,0 +1,55 @@
+{
+  "schema": "cain42.rsi_ho31.ls.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:03:25Z",
+  "hypothesis": "Least-squares coefficient synthesis over a nonlinear basis recovers held-out statistics exactly.",
+  "tasks": [
+    "var_num",
+    "mean",
+    "range_per_len",
+    "mean_sq"
+  ],
+  "basis": [
+    "1",
+    "sum",
+    "len",
+    "sum_sq",
+    "max",
+    "min",
+    "max-min",
+    "sum//len",
+    "sum_sq//len",
+    "(max-min)//len",
+    "len*sum_sq",
+    "sum*sum"
+  ],
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722612,
+    "randomness": "8e3c367b22c01a4aee5c47578450d3fb52be7702eaf03685ebee6040b3ab4436"
+  },
+  "seeds": [
+    6264470,
+    6206856,
+    6236399,
+    6244393,
+    6226212,
+    6206551,
+    6239731,
+    6280744,
+    6216977,
+    6258436,
+    6252695,
+    6234286,
+    6281444,
+    6224025,
+    6255513,
+    6269312
+  ],
+  "primary": {
+    "sesoi": 0.1,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

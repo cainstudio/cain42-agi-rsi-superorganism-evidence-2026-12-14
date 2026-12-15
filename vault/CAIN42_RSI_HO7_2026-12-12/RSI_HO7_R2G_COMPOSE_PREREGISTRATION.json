@@ -1,0 +1,107 @@
+{
+  "schema": "cain42.rsi_ho7.r2g_compose.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T07:53:05Z",
+  "hypothesis": "Composing meta-budget 2400 with task-budget 720 preserves a >= 0.03 advantage over the compute-matched nonrecursive control at <= 1.10x ops with zero false positives, improving the selection break-even.",
+  "architecture": {
+    "name": "R2_G",
+    "level": 4,
+    "mechanism": "ho7_round2",
+    "screen_mode": "full_batch",
+    "screen_k": 2,
+    "sequential_racing": false,
+    "max_arity": 3,
+    "agnostic_synergy": false,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": true,
+    "cand_cap": 6
+  },
+  "meta_budget": 2400,
+  "task_budget": 720,
+  "dev_grid": {
+    "550": [
+      0.4167,
+      0.5971
+    ],
+    "600": [
+      0.6042,
+      0.7085
+    ],
+    "650": [
+      0.503,
+      0.6561
+    ],
+    "720": [
+      0.7173,
+      0.6789
+    ],
+    "850": [
+      0.5298,
+      0.6959
+    ]
+  },
+  "selection_rule": "largest dev solve among configs at <=0.75x dev ops",
+  "n_seeds": 48,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721032,
+    "randomness": "8209c2786358906533581c9e978a4342e70b360d0b5a164a664500c71031051d"
+  },
+  "seeds": [
+    3572844,
+    3572881,
+    3581192,
+    3561636,
+    3578738,
+    3574904,
+    3558470,
+    3527111,
+    3526427,
+    3516518,
+    3504273,
+    3527377,
+    3504423,
+    3569041,
+    3576957,
+    3523878,
+    3584501,
+    3560339,
+    3544079,
+    3540960,
+    3506172,
+    3562432,
+    3536372,
+    3534209,
+    3571970,
+    3547451,
+    3513423,
+    3514662,
+    3544654,
+    3510796,
+    3584148,
+    3578385,
+    3538374,
+    3516988,
+    3530462,
+    3536047,
+    3536157,
+    3543597,
+    3567270,
+    3522659,
+    3519643,
+    3566356,
+    3561861,
+    3587904,
+    3553247,
+    3579895,
+    3585585,
+    3571515
+  ],
+  "primary": {
+    "contrast": "R2G_COMP - COMPUTE_MATCHED",
+    "sesoi": 0.03,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

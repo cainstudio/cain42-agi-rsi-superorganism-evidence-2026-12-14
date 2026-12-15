@@ -1,0 +1,53 @@
+{
+  "schema": "cain42.rsi_ho29.dp.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T20:39:28Z",
+  "hypothesis": "Parameterized stateful DP families cover a held-out pairwise/DP micro-suite.",
+  "tasks": [
+    "eq_pairs",
+    "positive_sum_pairs",
+    "inc_pairs",
+    "lds_len"
+  ],
+  "preds": [
+    "gt",
+    "lt",
+    "eq",
+    "sum_gt_0",
+    "sum_lt_0",
+    "diff_gt_2"
+  ],
+  "subseq_modes": [
+    "inc",
+    "dec"
+  ],
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722564,
+    "randomness": "e833ded6bc23a40400ab34779806910d17493e968876a86553c82792aea452f0"
+  },
+  "seeds": [
+    5966797,
+    5936304,
+    5968587,
+    5915104,
+    5929985,
+    5975832,
+    5917549,
+    5933478,
+    5919680,
+    5979930,
+    5953018,
+    5923777,
+    5968394,
+    5949242,
+    5954999,
+    5968898
+  ],
+  "primary": {
+    "sesoi": 0.1,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

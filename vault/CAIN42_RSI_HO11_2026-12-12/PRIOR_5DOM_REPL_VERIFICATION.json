@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.rsi_ho11.prior_5dom_repl.verification.v1",
+ "prereg_sha256": "68083e259fe75175db2fb40811875594a8e482d73aefbd5a9265e9d68ca9e512",
+ "h1_full_vs_cm": {
+  "n": 24,
+  "mean": 0.828125,
+  "ci95": [
+   0.806937,
+   0.849313
+  ],
+  "p": 0.0
+ },
+ "h2_full_vs_no_schema": {
+  "n": 24,
+  "mean": 0.723958,
+  "ci95": [
+   0.710217,
+   0.7377
+  ],
+  "p": 0.0
+ },
+ "ops_ratio": 0.2188,
+ "false_positives": 0,
+ "domains": {
+  "sequential": 0.8333,
+  "graph": 1.0,
+  "dynamic": 1.0,
+  "automata": 1.0,
+  "constraint": 1.0
+ },
+ "verdict": "PRIOR_5DOM_REPL_SUPPORTED",
+ "fails": []
+}

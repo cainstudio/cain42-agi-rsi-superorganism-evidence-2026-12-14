@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.rsi_ho9_ho10.tamper_tests.v1",
+ "statement": "Each mutation must be detected by the standalone verifier.",
+ "all_detected": true,
+ "records": [
+  {
+   "study": "HO9",
+   "scenario": "results_value_mutation",
+   "exit_code": 1,
+   "detected": true,
+   "first_fails": [
+    "FAIL A mean R10_RS_C10_A2_S6"
+   ]
+  },
+  {
+   "study": "HO9",
+   "scenario": "prereg_seed_mutation",
+   "exit_code": 1,
+   "detected": true,
+   "first_fails": [
+    "FAIL enriched prereg = canonical + TSA metadata only",
+    "FAIL prereg sha matches results"
+   ]
+  },
+  {
+   "study": "HO10",
+   "scenario": "results_value_mutation",
+   "exit_code": 1,
+   "detected": true,
+   "first_fails": [
+    "FAIL H2 std ratio",
+    "FAIL H2 IQR ratio"
+   ]
+  },
+  {
+   "study": "HO10",
+   "scenario": "prereg_seed_mutation",
+   "exit_code": 1,
+   "detected": true,
+   "first_fails": [
+    "FAIL enriched = canonical + TSA metadata",
+    "FAIL prereg sha matches results"
+   ]
+  }
+ ]
+}

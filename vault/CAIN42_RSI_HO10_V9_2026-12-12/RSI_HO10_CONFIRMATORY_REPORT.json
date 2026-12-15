@@ -1,0 +1,154 @@
+{
+  "schema": "cain42.rsi_ho10_v9_confirmatory_report.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "completed_utc": "2026-12-12T15:15:54Z",
+  "elapsed_sec": 135.61,
+  "verdict": "RSI_HO10_PARTIAL_3_OF_4",
+  "endpoints_passed": "3/4",
+  "total_runs": 112,
+  "preregistration_sha256": "cdc8db2a29acc99e7ce79970ae5ea191c352f80fa618e7dc9ed255e73709c3a0",
+  "sectigo_tsr": {
+    "verified": true,
+    "tsa": "https://timestamp.sectigo.com",
+    "tsr_file": "RSI_HO10_PREREGISTRATION.tsr"
+  },
+  "arm_summary": {
+    "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.356771,
+      "mean_ood_fp_rate": 0.177083,
+      "mean_net_utility": 0.241667,
+      "mean_total_ops": 1996791.1,
+      "mean_active_levers": 4.44
+    },
+    "V9_A_NO_SYNERGY_GREEDY": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.041667,
+      "mean_ood_fp_rate": 0.161458,
+      "mean_net_utility": -0.063281,
+      "mean_total_ops": 699375.7,
+      "mean_active_levers": 0.75
+    },
+    "V9_B_NO_FP_PENALTY": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.179688,
+      "mean_ood_fp_rate": 0.278646,
+      "mean_net_utility": -0.001432,
+      "mean_total_ops": 1755031.1,
+      "mean_active_levers": 1.88
+    },
+    "V9_C_HARD_FP_VETO": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.046875,
+      "mean_ood_fp_rate": 0.098958,
+      "mean_net_utility": -0.017448,
+      "mean_total_ops": 1469945.8,
+      "mean_active_levers": 1.19
+    },
+    "HUMAN_POLY_OLS_BASELINE": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.013021,
+      "mean_ood_fp_rate": 0.125,
+      "mean_net_utility": -0.068229,
+      "mean_total_ops": 58762.8,
+      "mean_active_levers": 1.0
+    },
+    "RANDOM_META_V9": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.010417,
+      "mean_ood_fp_rate": 0.247396,
+      "mean_net_utility": -0.150391,
+      "mean_total_ops": 202476.1,
+      "mean_active_levers": 0.38
+    },
+    "COMPUTE_MATCHED_NONREC_AST": {
+      "n_seeds": 16,
+      "mean_ood_solve": 0.411458,
+      "mean_ood_fp_rate": 3.244792,
+      "mean_net_utility": -1.697656,
+      "mean_total_ops": 2496582.9,
+      "mean_active_levers": 0.0
+    }
+  },
+  "primary_endpoints": {
+    "E1_V9_vs_CM_NET_UTILITY_AND_OPS": {
+      "a": "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER",
+      "b": "COMPUTE_MATCHED_NONREC_AST",
+      "metric": "net_utility",
+      "mean_a": 0.241667,
+      "mean_b": -1.697656,
+      "diff": 1.939323,
+      "ci95": [
+        1.722007,
+        2.156638
+      ],
+      "p_raw": 6.162870593294115e-81,
+      "ops_ratio": 0.7998,
+      "p_holm": 0.0,
+      "passed": true
+    },
+    "E2_V9_vs_HUMAN_POLY_OOD_SOLVE": {
+      "a": "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER",
+      "b": "HUMAN_POLY_OLS_BASELINE",
+      "metric": "ood_solve",
+      "mean_a": 0.356771,
+      "mean_b": 0.013021,
+      "diff": 0.34375,
+      "ci95": [
+        0.205599,
+        0.481901
+      ],
+      "p_raw": 5.715018826424943e-08,
+      "ops_ratio": 33.9806,
+      "p_holm": 1.7e-07,
+      "passed": true
+    },
+    "E3_V9_vs_NO_SYNERGY_NET_UTILITY": {
+      "a": "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER",
+      "b": "V9_A_NO_SYNERGY_GREEDY",
+      "metric": "net_utility",
+      "mean_a": 0.241667,
+      "mean_b": -0.063281,
+      "diff": 0.304948,
+      "ci95": [
+        0.158471,
+        0.451425
+      ],
+      "p_raw": 4.571886796880667e-06,
+      "ops_ratio": 2.8551,
+      "p_holm": 9.14e-06,
+      "passed": true
+    },
+    "E4_V9_vs_NO_FP_PENALTY_FP_REDUCTION": {
+      "a": "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER",
+      "b": "V9_B_NO_FP_PENALTY",
+      "metric": "ood_fp_rate",
+      "mean_a": 0.177083,
+      "mean_b": 0.278646,
+      "diff": 0.101562,
+      "ci95": [
+        -0.045004,
+        0.248129
+      ],
+      "p_raw": 0.0698827723604632,
+      "ops_ratio": 1.1378,
+      "p_holm": 0.06988277,
+      "passed": false
+    }
+  },
+  "secondary_V9_vs_HARD_VETO": {
+    "a": "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER",
+    "b": "V9_C_HARD_FP_VETO",
+    "metric": "ood_solve",
+    "mean_a": 0.356771,
+    "mean_b": 0.046875,
+    "diff": 0.309896,
+    "ci95": [
+      0.123474,
+      0.496317
+    ],
+    "p_raw": 0.00019822201434498244,
+    "ops_ratio": 1.3584
+  }
+}

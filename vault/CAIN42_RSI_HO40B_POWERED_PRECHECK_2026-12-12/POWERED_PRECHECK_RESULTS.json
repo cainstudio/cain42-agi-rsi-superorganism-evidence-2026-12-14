@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.rsi_ho40b.powered_precheck.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "n_tasks": 432,
+ "n_defective": 72,
+ "defect_rate": 0.166667,
+ "catalog_size_P4": 2411,
+ "pool": 128,
+ "fixed_order": {
+  "n": 72,
+  "median": 6,
+  "p95": 67,
+  "max": 119
+ },
+ "greedy_order": {
+  "n": 72,
+  "median": 2,
+  "p95": 3,
+  "max": 4
+ },
+ "fn_greedy": {
+  "1": 0.694444,
+  "2": 0.152778,
+  "3": 0.055556,
+  "4": 0.0,
+  "6": 0.0,
+  "8": 0.0,
+  "12": 0.0,
+  "16": 0.0,
+  "32": 0.0,
+  "64": 0.0
+ },
+ "fn_fixed": {
+  "1": 0.986111,
+  "2": 0.833333,
+  "3": 0.694444,
+  "4": 0.625,
+  "6": 0.444444,
+  "8": 0.388889,
+  "12": 0.347222,
+  "16": 0.305556,
+  "32": 0.125,
+  "64": 0.069444
+ },
+ "min_V_greedy_zero_miss": 4,
+ "min_V_fixed_le5pct": null,
+ "rule_of_three_upper_bound": 0.041667,
+ "cost": {
+  "selector_evals_total": 133318656,
+  "selector_evals_per_task": 308608,
+  "labelled_probes_per_task": 4,
+  "P32_catalog_size": 2708
+ },
+ "gates": {
+  "H1_power": false,
+  "H2_tail": true,
+  "H3_bound": true
+ },
+ "verdict": "ACTIVE_PRECHECK_NOT_POWERED"
+}

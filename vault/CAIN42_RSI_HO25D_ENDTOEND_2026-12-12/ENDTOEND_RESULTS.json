@@ -1,0 +1,88 @@
+{
+ "schema": "cain42.rsi_ho25d.endtoend.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "catalog_sizes": {
+  "4": 2411,
+  "32": 2708,
+  "70": 2739
+ },
+ "size_ratio": {
+  "4": 1.0,
+  "32": 1.1232,
+  "70": 1.136
+ },
+ "discovery": {
+  "label": "HO-25 discovery",
+  "n_tasks": 48,
+  "per_budget": {
+   "4": {
+    "k8_mean": 0.020833,
+    "k4_mean": 0.020991,
+    "regressions_vs_std": 0,
+    "improvements_vs_std": 0,
+    "nonzero_k8_tasks": [
+     26
+    ]
+   },
+   "32": {
+    "k8_mean": 0.0,
+    "k4_mean": 0.0108,
+    "regressions_vs_std": 0,
+    "improvements_vs_std": 1,
+    "nonzero_k8_tasks": []
+   },
+   "70": {
+    "k8_mean": 0.0,
+    "k4_mean": 0.000417,
+    "regressions_vs_std": 0,
+    "improvements_vs_std": 1,
+    "nonzero_k8_tasks": []
+   }
+  }
+ },
+ "fresh": {
+  "label": "HO-26 fresh",
+  "n_tasks": 48,
+  "per_budget": {
+   "4": {
+    "k8_mean": 0.008681,
+    "k4_mean": 0.009687,
+    "regressions_vs_std": 0,
+    "improvements_vs_std": 0,
+    "nonzero_k8_tasks": [
+     12,
+     26
+    ]
+   },
+   "32": {
+    "k8_mean": 0.007639,
+    "k4_mean": 0.008794,
+    "regressions_vs_std": 0,
+    "improvements_vs_std": 1,
+    "nonzero_k8_tasks": [
+     12,
+     26
+    ]
+   },
+   "70": {
+    "k8_mean": 0.007687,
+    "k4_mean": 0.008731,
+    "regressions_vs_std": 1,
+    "improvements_vs_std": 1,
+    "nonzero_k8_tasks": [
+     12,
+     26,
+     40
+    ]
+   }
+  }
+ },
+ "decision": {
+  "p32_removes_discovery_defect": true,
+  "p32_fresh_regressions": 0,
+  "p70_fresh_regressions": 1,
+  "p32_size_ratio": 1.1232,
+  "rule": "P32_PREFERRED iff discovery k8 improves, fresh regressions==0, size<=1.13x"
+ },
+ "verdict": "P32_PREFERRED"
+}

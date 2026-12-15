@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.rsi_ho36.depth_scaling.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seeds": [
+  60619141,
+  60640967,
+  60131183,
+  60082343,
+  60478831,
+  60056402,
+  60360998,
+  60180397
+ ],
+ "n_tasks_per_depth": 40,
+ "catalog_sizes": {
+  "4": {
+   "P4": 2411,
+   "P32": 2708
+  },
+  "5": {
+   "P4": 11620,
+   "P32": 14878
+  },
+  "6": {
+   "P4": 49944,
+   "P32": 77171
+  }
+ },
+ "per_depth": {
+  "4": {
+   "n_tasks": 40,
+   "defects_P4": 3,
+   "rate_P4": 0.075,
+   "defects_P32": 0,
+   "rate_P32": 0.0,
+   "precheck_retained_fraction": 0.925
+  },
+  "5": {
+   "n_tasks": 40,
+   "defects_P4": 2,
+   "rate_P4": 0.05,
+   "defects_P32": 1,
+   "rate_P32": 0.025,
+   "precheck_retained_fraction": 0.95
+  },
+  "6": {
+   "n_tasks": 40,
+   "defects_P4": 2,
+   "rate_P4": 0.05,
+   "defects_P32": 0,
+   "rate_P32": 0.0,
+   "precheck_retained_fraction": 0.95
+  }
+ },
+ "prediction": {
+  "P4_rate_monotone_increasing_with_depth": false,
+  "P32_residual_by_depth": {
+   "4": 0.0,
+   "5": 0.025,
+   "6": 0.0
+  },
+  "precheck_guarantees_zero_defects": true
+ },
+ "verdict": "DEPTH_SCALING_NOT_MONOTONE"
+}

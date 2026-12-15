@@ -1,0 +1,373 @@
+{
+ "schema": "cain42.rsi_prim6.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-6-ORDER-HEADROOM",
+ "frozen_at": "2026-12-13T16:11:12Z",
+ "question": "Does meta-level selection of the selector's grammar order and threshold improve on the frozen policy when the deployment mix is G3-heavy, a deliberately constructed headroom?",
+ "mix": {
+  "G3": 6,
+  "G2": 2,
+  "G1": 2,
+  "dev_seeds": [
+   10001,
+   10002,
+   10003,
+   10004,
+   10005,
+   10006,
+   10007,
+   10008
+  ],
+  "test_seeds": [
+   10011,
+   10012,
+   10013,
+   10014,
+   10015,
+   10016,
+   10017,
+   10018
+  ]
+ },
+ "policies": 24,
+ "dev_selection": {
+  "learned": [
+   [
+    "G3",
+    "G2",
+    "G1"
+   ],
+   0.7
+  ],
+  "dev_solve": 0.9875,
+  "dev_ops": 17629,
+  "dev_top": [
+   {
+    "policy": [
+     [
+      "G1",
+      "G2",
+      "G3"
+     ],
+     1.0
+    ],
+    "solve": 0.9875,
+    "ops": 25082
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G2",
+      "G3"
+     ],
+     0.9
+    ],
+    "solve": 0.9875,
+    "ops": 25082
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G2",
+      "G3"
+     ],
+     0.8
+    ],
+    "solve": 0.9875,
+    "ops": 25082
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G2",
+      "G3"
+     ],
+     0.7
+    ],
+    "solve": 0.9875,
+    "ops": 25082
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G3",
+      "G2"
+     ],
+     1.0
+    ],
+    "solve": 0.9875,
+    "ops": 23969
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G3",
+      "G2"
+     ],
+     0.9
+    ],
+    "solve": 0.9875,
+    "ops": 23969
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G3",
+      "G2"
+     ],
+     0.8
+    ],
+    "solve": 0.9875,
+    "ops": 23969
+   },
+   {
+    "policy": [
+     [
+      "G1",
+      "G3",
+      "G2"
+     ],
+     0.7
+    ],
+    "solve": 0.9875,
+    "ops": 23969
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G1",
+      "G3"
+     ],
+     1.0
+    ],
+    "solve": 0.9875,
+    "ops": 23349
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G1",
+      "G3"
+     ],
+     0.9
+    ],
+    "solve": 0.9875,
+    "ops": 23349
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G1",
+      "G3"
+     ],
+     0.8
+    ],
+    "solve": 0.9875,
+    "ops": 23349
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G1",
+      "G3"
+     ],
+     0.7
+    ],
+    "solve": 0.9875,
+    "ops": 23349
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G3",
+      "G1"
+     ],
+     1.0
+    ],
+    "solve": 0.9875,
+    "ops": 18742
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G3",
+      "G1"
+     ],
+     0.9
+    ],
+    "solve": 0.9875,
+    "ops": 18742
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G3",
+      "G1"
+     ],
+     0.8
+    ],
+    "solve": 0.9875,
+    "ops": 18742
+   },
+   {
+    "policy": [
+     [
+      "G2",
+      "G3",
+      "G1"
+     ],
+     0.7
+    ],
+    "solve": 0.9875,
+    "ops": 18742
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G1",
+      "G2"
+     ],
+     1.0
+    ],
+    "solve": 0.9875,
+    "ops": 19362
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G1",
+      "G2"
+     ],
+     0.9
+    ],
+    "solve": 0.9875,
+    "ops": 19362
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G1",
+      "G2"
+     ],
+     0.8
+    ],
+    "solve": 0.9875,
+    "ops": 19362
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G1",
+      "G2"
+     ],
+     0.7
+    ],
+    "solve": 0.9875,
+    "ops": 19362
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G2",
+      "G1"
+     ],
+     1.0
+    ],
+    "solve": 0.9875,
+    "ops": 17629
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G2",
+      "G1"
+     ],
+     0.9
+    ],
+    "solve": 0.9875,
+    "ops": 17629
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G2",
+      "G1"
+     ],
+     0.8
+    ],
+    "solve": 0.9875,
+    "ops": 17629
+   },
+   {
+    "policy": [
+     [
+      "G3",
+      "G2",
+      "G1"
+     ],
+     0.7
+    ],
+    "solve": 0.9875,
+    "ops": 17629
+   }
+  ]
+ },
+ "arms": {
+  "FROZEN": [
+   [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   1.0
+  ],
+  "HUMAN": [
+   [
+    "G3",
+    "G2",
+    "G1"
+   ],
+   0.9
+  ]
+ },
+ "hypotheses": {
+  "H1": "oracle test ops <= 0.90 * frozen test ops",
+  "H2": "learned test solve >= frozen test solve",
+  "H3": "learned test ops <= 0.80 * frozen test ops",
+  "H4": "learned ops <= human ops and learned solve >= random mean solve",
+  "H5": "zero base false positives"
+ },
+ "decision": "THIRD_ORDER_POLICY_HEADROOM_SUPPORTED iff H1-H5; NO_HEADROOM iff not H1; PARTIAL iff H1,H2,H3; NOT_SUPPORTED otherwise.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724908,
+  "randomness": "c20d40bd0e6ed4f712ecd95f60d6c120493b192198c79026cc3f7983957bafbb"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/prim6_order_headroom.py": "cbda517dd6b428d16944a6ead80e0cc881b2c9c9bd789584bb285927e2100601",
+  "cain/meta_evo_v10/prim5_policy_select.py": "3ede768dfa8a23dca3b7e11b09d4b777d178f82741e416faa50ef2933025d19e",
+  "cain/meta_evo_v10/prim3_grammar_select.py": "93babb88a60abd761ba616a8b70feb9cf25d8e29bf8edae6754b0faaaa5bcf1d",
+  "cain/meta_evo_v10/inv4_range.py": "c32f96210eb2eaf0c1efb8f80e30d0c8af7f390983f191623aa47a3a3fbcc63d"
+ }
+}

@@ -1,0 +1,14 @@
+Replayed accepted programs: 827 (false positives: 0, CP95 upper=0.003616)
+Lineage A schema=SELF_DIAG terms=['len*len*range*range', 'len*len*sum*sum', 'range*range*sum_sq*sum_sq'] (distinct=3)
+Lineage B schema=FIXED_FACTOR:sum_sq terms=['len*range*sum_sq', 'max*sum*sum_sq', 'min*range*sum_sq'] (distinct=3)
+Discovery ops: quotient=1568 vs precomp_brute=2115 (0.7414x) vs prim28_honest=21801 (0.0719x)
+Flags: {'H1': True, 'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True}
+Verdict: ALGEBRAIC_INVENTION_TRANSFER_AND_RECURSION_SUPPORTED
+PRIM29 VERIFIED
+Tamper tests: 6/6 caught (all_caught=True)
+  T1: CAUGHT — Mutate PRIM29_PREREGISTRATION.json by 1 byte (prereg sha256 mismatch in RESULTS)
+  T2: CAUGHT — Flip a BASELINE solved flag in PRIM29_ROWS.json (unaccepted row marked solved/fp in T1_same_family/BASELINE/A_len_range_sq|968069)
+  T3: CAUGHT — Under-report ops in PRIM29_ROWS.json (aggregate mismatch T3_schema_transfer/G1_TERMS_ONLY/mean_ops: stored=60.38 got=59.75)
+  T4: CAUGHT — Corrupt hidden_eval output to simulate hidden-wrong accept (REPLAY mismatch on hidden for T1_same_family/QUOTIENT_G1/A_len_range_sq|968069)
+  T5: CAUGHT — Forge external_replications=1 in PRIM29_RESULTS.json (external_replications must be 0)
+  T6: CAUGHT — Forge Ed25519 signature bytes in MERKLE_MANIFEST.json.sig (prereg sha256 mismatch in RESULTS)

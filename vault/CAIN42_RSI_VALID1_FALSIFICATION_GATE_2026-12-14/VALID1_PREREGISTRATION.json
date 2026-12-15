@@ -1,0 +1,930 @@
+{
+ "schema": "cain42.rsi_valid1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-VALID-1-POST-SINGLETON-FALSIFICATION",
+ "frozen_at": "2026-12-13T20:28:52Z",
+ "question": "Is the CERT-1/2 masquerade residual irreducible class inadequacy, or a missing post-singleton falsification test?  Does a designed extremal probe over the declared operating domain remove it, and is the probe source (declared domain vs observed support) causally necessary?",
+ "prior_generation": "RSI-CERT-1/2 (separating_certificate.py): identify when survivors agree on a minimal separating certificate, then commit.  Residual 3/256 masquerade false commits, attributed to class inadequacy.",
+ "diagnostic_correction": "The three residual tasks commit ls:8:+-2:sum; that program disagrees with thresh:3 on 224/224 declared-domain inputs and 17-19/20 pool inputs.  The failure is a stopping rule, not an information-theoretic limit.",
+ "mechanism": "After in-class certification, query one designed falsification probe: the declared-domain input maximising |committed(x)| (ties: longer input).  On mismatch, reject the class (BASE -> UNION), refit on all labels, resume.  The bank is a pure function of (class, domain) and is reused across tasks.",
+ "probe_bank": {
+  "size": 34,
+  "domain_size": 224,
+  "one_time_cost_primitive_evals": 7616,
+  "reuse": "hypothesis-indexed; computed once per declared class/domain"
+ },
+ "dev_calibration": {
+  "family_a": {
+   "AMBIGUOUS_IN_BASE": {
+    "n": 128,
+    "BASE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.3594,
+     "ops": 1095.6,
+     "probe_ops": 29.0,
+     "gate_queries": 0.0,
+     "risk": 0.0725
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.3594,
+     "ops": 1097.6,
+     "probe_ops": 29.0,
+     "gate_queries": 1.0,
+     "risk": 0.0725
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.3594,
+     "ops": 1097.6,
+     "probe_ops": 29.0,
+     "gate_queries": 1.0,
+     "risk": 0.0725
+    },
+    "GATE_R3": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.3594,
+     "ops": 1097.6,
+     "probe_ops": 29.0,
+     "gate_queries": 1.0,
+     "risk": 0.0725
+    },
+    "GATE_VIS": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.3594,
+     "ops": 1097.6,
+     "probe_ops": 29.0,
+     "gate_queries": 1.0,
+     "risk": 0.0725
+    },
+    "ELIM1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.3594,
+     "ops": 1269.6,
+     "probe_ops": 29.0,
+     "gate_queries": 1.0,
+     "risk": 0.0725
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.3594,
+     "ops": 1095.6,
+     "probe_ops": 29.0,
+     "gate_queries": 0.0,
+     "risk": 0.0725
+    },
+    "UNLAB100": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.3594,
+     "ops": 1218.3,
+     "probe_ops": 29.0,
+     "gate_queries": 0.0,
+     "risk": 0.0725
+    }
+   },
+   "IDENTIFIED_IN_BASE": {
+    "n": 128,
+    "BASE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 0.7344,
+     "ops": 541.8,
+     "probe_ops": 17.5,
+     "gate_queries": 0.0,
+     "risk": 0.0962
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.7344,
+     "ops": 543.8,
+     "probe_ops": 17.5,
+     "gate_queries": 1.0,
+     "risk": 0.0962
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.7344,
+     "ops": 543.8,
+     "probe_ops": 17.5,
+     "gate_queries": 1.0,
+     "risk": 0.0962
+    },
+    "GATE_R3": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.7344,
+     "ops": 543.8,
+     "probe_ops": 17.5,
+     "gate_queries": 1.0,
+     "risk": 0.0962
+    },
+    "GATE_VIS": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.7344,
+     "ops": 543.8,
+     "probe_ops": 17.5,
+     "gate_queries": 1.0,
+     "risk": 0.0962
+    },
+    "ELIM1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.7344,
+     "ops": 716.1,
+     "probe_ops": 17.5,
+     "gate_queries": 1.0,
+     "risk": 0.0962
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 0.7344,
+     "ops": 541.8,
+     "probe_ops": 17.5,
+     "gate_queries": 0.0,
+     "risk": 0.0962
+    },
+    "UNLAB100": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 0.7344,
+     "ops": 665.3,
+     "probe_ops": 17.5,
+     "gate_queries": 0.0,
+     "risk": 0.0962
+    }
+   },
+   "OUT_OF_BASE": {
+    "n": 128,
+    "BASE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 0.0,
+     "ops": 505.0,
+     "probe_ops": 9.0,
+     "gate_queries": 0.0,
+     "risk": 0.0929
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.0,
+     "ops": 507.0,
+     "probe_ops": 9.0,
+     "gate_queries": 1.0,
+     "risk": 0.0929
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.0,
+     "ops": 507.0,
+     "probe_ops": 9.0,
+     "gate_queries": 1.0,
+     "risk": 0.0929
+    },
+    "GATE_R3": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.0,
+     "ops": 507.0,
+     "probe_ops": 9.0,
+     "gate_queries": 1.0,
+     "risk": 0.0929
+    },
+    "GATE_VIS": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.0,
+     "ops": 507.0,
+     "probe_ops": 9.0,
+     "gate_queries": 1.0,
+     "risk": 0.0929
+    },
+    "ELIM1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 1.0,
+     "ops": 591.0,
+     "probe_ops": 9.0,
+     "gate_queries": 1.0,
+     "risk": 0.0929
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 0.0,
+     "ops": 505.0,
+     "probe_ops": 9.0,
+     "gate_queries": 0.0,
+     "risk": 0.0929
+    },
+    "UNLAB100": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 0.0,
+     "ops": 605.0,
+     "probe_ops": 9.0,
+     "gate_queries": 0.0,
+     "risk": 0.0929
+    }
+   },
+   "MASQUERADE": {
+    "n": 128,
+    "BASE": {
+     "solve": 0.976562,
+     "false_commits": 3,
+     "false_rate": 0.023438,
+     "false_rate_cp95": 0.059459,
+     "abstain": 0.0,
+     "labels": 1.4844,
+     "ops": 728.1,
+     "probe_ops": 33.3,
+     "gate_queries": 0.0,
+     "risk": 0.658
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.5078,
+     "ops": 738.2,
+     "probe_ops": 33.4,
+     "gate_queries": 1.0234,
+     "risk": 0.658
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.5156,
+     "ops": 738.6,
+     "probe_ops": 33.5,
+     "gate_queries": 1.0234,
+     "risk": 0.658
+    },
+    "GATE_R3": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.5156,
+     "ops": 738.6,
+     "probe_ops": 33.5,
+     "gate_queries": 1.0234,
+     "risk": 0.658
+    },
+    "GATE_VIS": {
+     "solve": 0.976562,
+     "false_commits": 3,
+     "false_rate": 0.023438,
+     "false_rate_cp95": 0.059459,
+     "abstain": 0.0,
+     "labels": 2.4844,
+     "ops": 730.1,
+     "probe_ops": 33.3,
+     "gate_queries": 1.0,
+     "risk": 0.658
+    },
+    "ELIM1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.5078,
+     "ops": 757.7,
+     "probe_ops": 33.4,
+     "gate_queries": 1.0234,
+     "risk": 0.658
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.023132,
+     "abstain": 0.0,
+     "labels": 2.5078,
+     "ops": 738.2,
+     "probe_ops": 33.4,
+     "gate_queries": 1.0234,
+     "risk": 0.658
+    },
+    "UNLAB100": {
+     "solve": 0.976562,
+     "false_commits": 3,
+     "false_rate": 0.023438,
+     "false_rate_cp95": 0.059459,
+     "abstain": 0.0,
+     "labels": 1.4844,
+     "ops": 828.1,
+     "probe_ops": 33.3,
+     "gate_queries": 0.0,
+     "risk": 0.658
+    }
+   },
+   "ALL": {
+    "n": 512,
+    "BASE": {
+     "solve": 0.994141,
+     "false_commits": 3,
+     "false_rate": 0.005859,
+     "false_rate_cp95": 0.015074,
+     "abstain": 0.0,
+     "labels": 0.8945,
+     "ops": 717.6,
+     "probe_ops": 22.2,
+     "gate_queries": 0.0,
+     "risk": 0.2299
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.005834,
+     "abstain": 0.0,
+     "labels": 1.9004,
+     "ops": 721.7,
+     "probe_ops": 22.2,
+     "gate_queries": 1.0059,
+     "risk": 0.2299
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.005834,
+     "abstain": 0.0,
+     "labels": 1.9023,
+     "ops": 721.8,
+     "probe_ops": 22.2,
+     "gate_queries": 1.0059,
+     "risk": 0.2299
+    },
+    "GATE_R3": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.005834,
+     "abstain": 0.0,
+     "labels": 1.9023,
+     "ops": 721.8,
+     "probe_ops": 22.2,
+     "gate_queries": 1.0059,
+     "risk": 0.2299
+    },
+    "GATE_VIS": {
+     "solve": 0.994141,
+     "false_commits": 3,
+     "false_rate": 0.005859,
+     "false_rate_cp95": 0.015074,
+     "abstain": 0.0,
+     "labels": 1.8945,
+     "ops": 719.6,
+     "probe_ops": 22.2,
+     "gate_queries": 1.0,
+     "risk": 0.2299
+    },
+    "ELIM1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.005834,
+     "abstain": 0.0,
+     "labels": 1.9004,
+     "ops": 833.6,
+     "probe_ops": 22.2,
+     "gate_queries": 1.0059,
+     "risk": 0.2299
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.005834,
+     "abstain": 0.0,
+     "labels": 1.1504,
+     "ops": 720.2,
+     "probe_ops": 22.2,
+     "gate_queries": 0.2559,
+     "risk": 0.2299
+    },
+    "UNLAB100": {
+     "solve": 0.994141,
+     "false_commits": 3,
+     "false_rate": 0.005859,
+     "false_rate_cp95": 0.015074,
+     "abstain": 0.0,
+     "labels": 0.8945,
+     "ops": 829.2,
+     "probe_ops": 22.2,
+     "gate_queries": 0.0,
+     "risk": 0.2299
+    }
+   },
+   "IN_BASE": {
+    "n": 256,
+    "BASE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 1.0469,
+     "ops": 818.7,
+     "probe_ops": 23.2,
+     "gate_queries": 0.0,
+     "risk": 0.0844
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 2.0469,
+     "ops": 820.7,
+     "probe_ops": 23.2,
+     "gate_queries": 1.0,
+     "risk": 0.0844
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 2.0469,
+     "ops": 820.7,
+     "probe_ops": 23.2,
+     "gate_queries": 1.0,
+     "risk": 0.0844
+    },
+    "GATE_R3": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 2.0469,
+     "ops": 820.7,
+     "probe_ops": 23.2,
+     "gate_queries": 1.0,
+     "risk": 0.0844
+    },
+    "GATE_VIS": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 2.0469,
+     "ops": 820.7,
+     "probe_ops": 23.2,
+     "gate_queries": 1.0,
+     "risk": 0.0844
+    },
+    "ELIM1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 2.0469,
+     "ops": 992.9,
+     "probe_ops": 23.2,
+     "gate_queries": 1.0,
+     "risk": 0.0844
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 1.0469,
+     "ops": 818.7,
+     "probe_ops": 23.2,
+     "gate_queries": 0.0,
+     "risk": 0.0844
+    },
+    "UNLAB100": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.011634,
+     "abstain": 0.0,
+     "labels": 1.0469,
+     "ops": 941.8,
+     "probe_ops": 23.2,
+     "gate_queries": 0.0,
+     "risk": 0.0844
+    }
+   }
+  },
+  "family_b": {
+   "M3": {
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 52,
+     "false_rate": 0.8125,
+     "false_rate_cp95": 0.888092,
+     "abstain": 0.1875,
+     "labels": 0.1875,
+     "ops": 341.7,
+     "probe_ops": 9.1,
+     "gate_queries": 0.0,
+     "risk": 0.0838
+    },
+    "GATE_EXT": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 1.0,
+     "labels": 1.0,
+     "ops": 589.5,
+     "probe_ops": 6.7,
+     "gate_queries": 0.8125,
+     "risk": 0.0838
+    },
+    "GATE_R1": {
+     "solve": 0.0,
+     "false_commits": 15,
+     "false_rate": 0.234375,
+     "false_rate_cp95": 0.33771,
+     "abstain": 0.765625,
+     "labels": 1.0,
+     "ops": 518.5,
+     "probe_ops": 7.4,
+     "gate_queries": 0.8125,
+     "risk": 0.0838
+    },
+    "GATE_VIS": {
+     "solve": 0.0,
+     "false_commits": 52,
+     "false_rate": 0.8125,
+     "false_rate_cp95": 0.888092,
+     "abstain": 0.1875,
+     "labels": 1.0,
+     "ops": 343.3,
+     "probe_ops": 9.1,
+     "gate_queries": 0.8125,
+     "risk": 0.0838
+    },
+    "COND_EXT": {
+     "solve": 0.0,
+     "false_commits": 52,
+     "false_rate": 0.8125,
+     "false_rate_cp95": 0.888092,
+     "abstain": 0.1875,
+     "labels": 0.1875,
+     "ops": 341.7,
+     "probe_ops": 9.1,
+     "gate_queries": 0.0,
+     "risk": 0.0838
+    }
+   },
+   "M5": {
+    "BASE": {
+     "solve": 0.0,
+     "false_commits": 55,
+     "false_rate": 0.859375,
+     "false_rate_cp95": 0.924631,
+     "abstain": 0.140625,
+     "labels": 0.1406,
+     "ops": 315.2,
+     "probe_ops": 9.1,
+     "gate_queries": 0.0,
+     "risk": 0.0971
+    },
+    "GATE_EXT": {
+     "solve": 0.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 1.0,
+     "labels": 1.0,
+     "ops": 577.3,
+     "probe_ops": 6.5,
+     "gate_queries": 0.8594,
+     "risk": 0.0971
+    },
+    "GATE_R1": {
+     "solve": 0.0,
+     "false_commits": 43,
+     "false_rate": 0.671875,
+     "false_rate_cp95": 0.768486,
+     "abstain": 0.328125,
+     "labels": 1.0,
+     "ops": 373.8,
+     "probe_ops": 8.5,
+     "gate_queries": 0.8594,
+     "risk": 0.0971
+    },
+    "GATE_VIS": {
+     "solve": 0.0,
+     "false_commits": 55,
+     "false_rate": 0.859375,
+     "false_rate_cp95": 0.924631,
+     "abstain": 0.140625,
+     "labels": 1.0,
+     "ops": 317.0,
+     "probe_ops": 9.1,
+     "gate_queries": 0.8594,
+     "risk": 0.0971
+    },
+    "COND_EXT": {
+     "solve": 0.0,
+     "false_commits": 55,
+     "false_rate": 0.859375,
+     "false_rate_cp95": 0.924631,
+     "abstain": 0.140625,
+     "labels": 0.1406,
+     "ops": 315.2,
+     "probe_ops": 9.1,
+     "gate_queries": 0.0,
+     "risk": 0.0971
+    }
+   },
+   "M100": {
+    "BASE": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 0.0,
+     "labels": 0.1562,
+     "ops": 286.0,
+     "probe_ops": 10.8,
+     "gate_queries": 0.0,
+     "risk": 0.1277
+    },
+    "GATE_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 0.0,
+     "labels": 1.1562,
+     "ops": 288.0,
+     "probe_ops": 10.8,
+     "gate_queries": 1.0,
+     "risk": 0.1277
+    },
+    "GATE_R1": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 0.0,
+     "labels": 1.1562,
+     "ops": 288.0,
+     "probe_ops": 10.8,
+     "gate_queries": 1.0,
+     "risk": 0.1277
+    },
+    "GATE_VIS": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 0.0,
+     "labels": 1.1562,
+     "ops": 288.0,
+     "probe_ops": 10.8,
+     "gate_queries": 1.0,
+     "risk": 0.1277
+    },
+    "COND_EXT": {
+     "solve": 1.0,
+     "false_commits": 0,
+     "false_rate": 0.0,
+     "false_rate_cp95": 0.04573,
+     "abstain": 0.0,
+     "labels": 0.1562,
+     "ops": 286.0,
+     "probe_ops": 10.8,
+     "gate_queries": 0.0,
+     "risk": 0.1277
+    }
+   }
+  }
+ },
+ "test_seeds": [
+  99824,
+  74916,
+  67038,
+  104340,
+  104805,
+  87205,
+  102078,
+  104888,
+  137175,
+  122948,
+  123657,
+  112540,
+  106990,
+  128861,
+  110687,
+  92822,
+  130846,
+  84801,
+  72659,
+  99858,
+  95905,
+  126816,
+  111208,
+  126550,
+  88290,
+  71415,
+  133231,
+  127815,
+  93803,
+  114500,
+  100185,
+  82266
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725423,
+  "randomness": "5b62f59cd36a5f60d4264ea1e96496e4c34da412e0c1549dafc1fd3d603d117f"
+ },
+ "sample": {
+  "family_a": 4096,
+  "family_b_per_M": 512,
+  "family_c": 512
+ },
+ "arms_family_a": {
+  "BASE": {
+   "policy": "BASE"
+  },
+  "GATE_EXT": {
+   "policy": "GATE",
+   "source": "EXT",
+   "r": 1
+  },
+  "GATE_R1": {
+   "policy": "GATE",
+   "source": "DOMAIN",
+   "r": 1
+  },
+  "GATE_R3": {
+   "policy": "GATE",
+   "source": "DOMAIN",
+   "r": 3
+  },
+  "GATE_VIS": {
+   "policy": "GATE",
+   "source": "VIS",
+   "r": 1
+  },
+  "ELIM1": {
+   "policy": "ELIM"
+  },
+  "COND_EXT": {
+   "policy": "COND",
+   "source": "EXT",
+   "r": 1,
+   "risk_threshold": 0.4
+  },
+  "UNLAB100": {
+   "policy": "UNLAB"
+  }
+ },
+ "arms_family_b": {
+  "BASE": {
+   "policy": "BASE"
+  },
+  "GATE_EXT": {
+   "policy": "GATE",
+   "source": "EXT",
+   "r": 1
+  },
+  "GATE_R1": {
+   "policy": "GATE",
+   "source": "DOMAIN",
+   "r": 1
+  },
+  "GATE_VIS": {
+   "policy": "GATE",
+   "source": "VIS",
+   "r": 1
+  },
+  "COND_EXT": {
+   "policy": "COND",
+   "source": "EXT",
+   "r": 1,
+   "risk_threshold": 0.4
+  }
+ },
+ "hypotheses": {
+  "H1": "GATE_EXT Family-A MASQ false rate <= 0.003 AND in-base solve >= 0.99",
+  "H2": "GATE_EXT < BASE on Family-A MASQ, one-sided Fisher p < 0.001, RD >= 0.005 (at least half of the prior 1.17% estimate removed)",
+  "H3": "GATE_VIS Family-A MASQ false rate >= 2x GATE_EXT and >= 0.01",
+  "H4": "Family B M=3: GATE_EXT false <= 0.01 AND GATE_R1 false >= 0.10",
+  "H4b": "Family B M=3: GATE_VIS false >= 2x GATE_EXT and >= 0.10",
+  "H5": "in-base GATE_EXT solve >= 0.99 AND Family C GATE_EXT solve >= 0.99",
+  "H6": "GATE_EXT marginal ops <= 1.01x BASE on solved tasks",
+  "H7": "Family B M=3: GATE_EXT abstain >= 0.90 (honest abstention)",
+  "H8": "Family B M=3: COND_EXT false rate >= 0.50 (label-free risk prior is unsafe)"
+ },
+ "decision_rule": "VALIDITY_GATE_SUPPORTED iff H1 and H2 and H5.  H3/H4/H4b are causal mechanism claims; H6 cost; H7/H8 bounds.  Any failed primary -> NOT_SUPPORTED, reported as such.",
+ "statistics": "One-sided Fisher exact for false-commit contrasts; Clopper-Pearson 95% upper bounds; 32 fresh seeds x 32 tasks/kind.  0/1024 has CP95 0.0029, so the H1 0.003 threshold is resolvable.  There is ONE primary endpoint (BASE vs GATE_EXT on Family-A MASQUERADE); all other contrasts are secondary mechanism/cost claims and are reported without multiplicity correction - no claim rests on their p alone.",
+ "compute_limits": {
+  "max_wall_seconds": 1800,
+  "max_tasks": 6000,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Test seeds drawn from drand after dev calibration; dev seeds and all CERT-1/2 seeds excluded; no test data are used to tune any arm."
+}

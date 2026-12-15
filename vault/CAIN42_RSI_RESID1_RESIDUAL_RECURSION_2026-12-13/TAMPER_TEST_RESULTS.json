@@ -1,0 +1,31 @@
+{
+ "caught": 6,
+ "total": 6,
+ "all_caught": true,
+ "tests": {
+  "T1_PREREG_BYTE_FLIP": {
+   "caught": true,
+   "sample_error": "PREREG_TS sha mismatch: 36e7d64deccf0551bef1fe743990f1147264aac94989d5c1e12020b85141d376 != e95547734d83b9e58f4e49e21766dc100c31cf7df3aa8fe8d72017dd0102f932"
+  },
+  "T2_FLIPPED_SOLVED_FLAG": {
+   "caught": true,
+   "sample_error": "Row claims solved=True with program=None on A_A_N12_0/INV2_ITER2"
+  },
+  "T3_UNDERREPORTED_OPS": {
+   "caught": true,
+   "sample_error": "Suspiciously low PEEL_ITER3 ops=142 on A_A_N16_0"
+  },
+  "T4_CORRUPTED_HIDDEN_EVAL": {
+   "caught": true,
+   "sample_error": "Replay hidden_eval mismatch on A_A_N12_0/PEEL_ITER2: replay=False recorded=True"
+  },
+  "T5_FORGED_EXT_REPLICATION": {
+   "caught": true,
+   "sample_error": "Unexpected external_replications=1 (no external attestation)"
+  },
+  "T6_FORGED_SIGNATURE": {
+   "caught": true,
+   "sample_error": "Ed25519 signature verification FAILED"
+  }
+ }
+}

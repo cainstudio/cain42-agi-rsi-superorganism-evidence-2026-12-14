@@ -1,0 +1,62 @@
+{
+  "schema": "cain42.rsi_ho44.real.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:33:15Z",
+  "hypothesis": "A generic sequence feature layer plus pair selection reaches >=0.75 on the real 8-domain suite.",
+  "domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "features": [
+    "distinct",
+    "first",
+    "last",
+    "len",
+    "longest_dec",
+    "longest_eq",
+    "longest_inc",
+    "max",
+    "max_abs_diff",
+    "max_prefix",
+    "min",
+    "min_prefix",
+    "n_changes",
+    "n_dec",
+    "n_eq",
+    "n_inc",
+    "n_neg",
+    "n_pos",
+    "n_zero",
+    "neg_abs_sum",
+    "pos_sum",
+    "sum",
+    "sum_abs_diff",
+    "sum_sq"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722672,
+    "randomness": "659023916606893a1f8df5818302906abea484e67f16d4c0b579fd9b130e1b51"
+  },
+  "seeds": [
+    8369598,
+    8323246,
+    8365156,
+    8317805,
+    8388517,
+    8351553,
+    8334465,
+    8311990
+  ],
+  "primary": {
+    "sesoi": 0.75,
+    "require_zero_fp": true
+  }
+}

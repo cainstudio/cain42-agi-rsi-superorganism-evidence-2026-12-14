@@ -1,0 +1,121 @@
+{
+ "schema": "cain42.rsi_ho15d.pooled.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-15D-POOLED-REPLICATION",
+ "frozen_at": "2026-12-12T08:27:11Z",
+ "question": "Is the meta-loop's advantage over the fixed composition pair stable across three independent drand beacons?",
+ "beacons": [
+  {
+   "round": 6721097,
+   "randomness": "fb3d9d4f54d272aa3e4ddfdc1fdc1d6e33bb35927d740437e11db0b9213363c2",
+   "seeds": [
+    9356145,
+    9378795,
+    9377265,
+    9357561,
+    9387488,
+    9353877,
+    9319869,
+    9361465,
+    9313942,
+    9352770,
+    9350974,
+    9353006,
+    9326978,
+    9330463,
+    9330798,
+    9375781,
+    9310636,
+    9334031,
+    9303078,
+    9384108,
+    9344940,
+    9308713,
+    9303425,
+    9339136
+   ]
+  },
+  {
+   "round": 6721098,
+   "randomness": "f389937b484ecc71b2330db1daa535efbfbd7a5cb0a42ba49496cb7dc35e106c",
+   "seeds": [
+    9476250,
+    9483649,
+    9400611,
+    9445684,
+    9403029,
+    9477868,
+    9459571,
+    9438769,
+    9450979,
+    9449159,
+    9449839,
+    9421827,
+    9416888,
+    9449675,
+    9468183,
+    9452594,
+    9486699,
+    9481206,
+    9470833,
+    9436990,
+    9402524,
+    9423468,
+    9439858,
+    9448463
+   ]
+  },
+  {
+   "round": 6721099,
+   "randomness": "29a3ed2966e84617ce52e173937bb0c494fcd6f80122bd1935e973ef6138ab52",
+   "seeds": [
+    9505498,
+    9528525,
+    9500985,
+    9576823,
+    9586098,
+    9549205,
+    9569909,
+    9579179,
+    9582638,
+    9589717,
+    9544701,
+    9561932,
+    9581744,
+    9575214,
+    9546269,
+    9575308,
+    9538916,
+    9508206,
+    9509628,
+    9579826,
+    9508770,
+    9527156,
+    9500147,
+    9534926
+   ]
+  }
+ ],
+ "n_seeds": 72,
+ "arms": [
+  "A_DISCOVER",
+  "B_PAIR",
+  "B_BEAM",
+  "B_TWOSTAGE",
+  "C_ABLATED",
+  "CM"
+ ],
+ "primary": {
+  "contrast": "held(A_DISCOVER) - held(B_PAIR)",
+  "sesoi": 0.03,
+  "require_ci_low_gt_zero": true
+ },
+ "heterogeneity": "every beacon effect > 0 AND every leave-one-beacon-out pooled CI low > 0",
+ "fp_parity": "A_FP <= min(B_PAIR_FP, CM_FP) per beacon and pooled",
+ "decision_rule": "POOLED_META_DISCOVERY_SUPPORTED iff pooled mean >= +0.03, pooled CI low > 0, all 3 beacon effects > 0, all 3 leave-one-out CI lows > 0, and FP parity holds.",
+ "code_hashes": {
+  "cain/ho10_power/phase_ho15d_pooled.py": "0265d4948e993a55e97bc592164c798a6345d004c311ffd2fb8d0ce239ef78de",
+  "cain/ho10_power/phase_ho15c_fp_parity.py": "6f8fcc6d94ce0ab6e28249fb1321722025d2de274f60a9eacebf393077c09b64"
+ }
+}

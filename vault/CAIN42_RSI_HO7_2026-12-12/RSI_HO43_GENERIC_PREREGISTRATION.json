@@ -1,0 +1,56 @@
+{
+  "schema": "cain42.rsi_ho43.generic.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:31:38Z",
+  "hypothesis": "A single recursive extractor over mixed/ragged values reaches >=0.75 with unchanged pair selection.",
+  "tasks": [
+    "n_leaves",
+    "sum_int",
+    "max_depth",
+    "distinct_chars",
+    "n_sublists",
+    "max_rowsum"
+  ],
+  "features": [
+    "distinct_chars",
+    "max_depth",
+    "max_int",
+    "max_rowsum",
+    "max_sublen",
+    "min_int",
+    "min_rowsum",
+    "min_sublen",
+    "n_alpha",
+    "n_digit",
+    "n_distinct_int",
+    "n_int",
+    "n_leaves",
+    "n_neg",
+    "n_pos",
+    "n_str",
+    "n_sublists",
+    "n_zero",
+    "sum_int",
+    "sum_sq_int"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722669,
+    "randomness": "e4bb6eb29235dfa836d27d213731513d558b56af7c8025ec0c66b946f8420657"
+  },
+  "seeds": [
+    8269735,
+    8281358,
+    8236462,
+    8275845,
+    8266488,
+    8237548,
+    8237484,
+    8247553
+  ],
+  "primary": {
+    "sesoi": 0.75,
+    "require_zero_fp": true
+  }
+}

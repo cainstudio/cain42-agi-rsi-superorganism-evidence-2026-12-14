@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.external_repro.predictions.v2",
+ "mechanism": "entropy-guided probe selection identifies a hidden list->int atom",
+ "predictions": [
+  {"id": "P1", "claim": "active@1 >= 0.60", "falsifier": "active@1 < 0.60"},
+  {"id": "P2", "claim": "active@1 - random@1 >= 0.20", "falsifier": "gain over adaptive random < 0.20"},
+  {"id": "P3", "claim": "active@1 - fixed@1 >= 0.25", "falsifier": "gain over a fixed order < 0.25"},
+  {"id": "P4", "claim": "reversed@1 <= passive@1", "falsifier": "anti-informative selection beats passive"},
+  {"id": "P5", "claim": "active@2 >= 0.95", "falsifier": "active accuracy at two probes < 0.95"}
+ ],
+ "global_falsifier": "Any false prediction means this kit does not reproduce the mechanism; the original claim must not be cited as reproduced.",
+ "external_replication_status": "0 (not attempted by an unaffiliated party)"
+}

@@ -1,0 +1,323 @@
+{
+ "schema": "cain42.rsi_prim29.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-29-SCHEMA-INVENTION",
+ "prereg_sha256": "f20c532d3548e8269fcc9b4184ef69e5c04f1b46fe1a672404521b7db19eed61",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "inference": {
+  "A1": {
+   "inferred_D": 3,
+   "out_of_class": 0,
+   "inference_ops": 295,
+   "basis_size": 140
+  },
+  "A2": {
+   "inferred_D": 3,
+   "out_of_class": 0,
+   "inference_ops": 231,
+   "basis_size": 140
+  },
+  "A3": {
+   "inferred_D": 3,
+   "out_of_class": 1,
+   "inference_ops": 1098,
+   "basis_size": 140
+  },
+  "A4": {
+   "inferred_D": 2,
+   "out_of_class": 0,
+   "inference_ops": 170,
+   "basis_size": 84
+  },
+  "TERM": {
+   "invented_terms": [
+    "min*sum_sq*sum_sq",
+    "sum_sq*min*sum_sq",
+    "len*len*range",
+    "max*max*max"
+   ],
+   "invention_ops": 5156,
+   "basis_size": 61
+  }
+ },
+ "results": {
+  "A1|T3": {
+   "BASE": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 212,
+    "ci95": [
+     -0.0,
+     0.0178
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 12142,
+    "ops_mean": 57.27358490566038,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 12142,
+    "ops_mean_with_discovery": 57.27358490566038
+   },
+   "TERM": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 212,
+    "ci95": [
+     -0.0,
+     0.0178
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 12993,
+    "ops_mean": 61.2877358490566,
+    "discovery_ops": 5156,
+    "ops_total_with_discovery": 18149,
+    "ops_mean_with_discovery": 85.60849056603773
+   },
+   "SCHEMA": {
+    "solve": 1.0,
+    "k": 212,
+    "n": 212,
+    "ci95": [
+     0.9822,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 23087,
+    "ops_mean": 108.90094339622641,
+    "discovery_ops": 295,
+    "ops_total_with_discovery": 23382,
+    "ops_mean_with_discovery": 110.29245283018868
+   },
+   "RANDOM": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 212,
+    "ci95": [
+     -0.0,
+     0.0178
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 24083,
+    "ops_mean": 113.59905660377359,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 24083,
+    "ops_mean_with_discovery": 113.59905660377359
+   },
+   "STATIC_D3": {
+    "solve": 1.0,
+    "k": 212,
+    "n": 212,
+    "ci95": [
+     0.9822,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 21935,
+    "ops_mean": 103.46698113207547,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 21935,
+    "ops_mean_with_discovery": 103.46698113207547
+   },
+   "PERTASK": {
+    "solve": 1.0,
+    "k": 212,
+    "n": 212,
+    "ci95": [
+     0.9822,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 131530,
+    "ops_mean": 620.4245283018868,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 131530,
+    "ops_mean_with_discovery": 620.4245283018868
+   }
+  },
+  "A1|T4": {
+   "SCHEMA": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 252,
+    "ci95": [
+     -0.0,
+     0.015
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 35686,
+    "ops_mean": 141.61111111111111,
+    "discovery_ops": 295,
+    "ops_total_with_discovery": 35981,
+    "ops_mean_with_discovery": 142.78174603174602
+   },
+   "PERTASK": {
+    "solve": 1.0,
+    "k": 252,
+    "n": 252,
+    "ci95": [
+     0.985,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 158143,
+    "ops_mean": 627.5515873015873,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 158143,
+    "ops_mean_with_discovery": 627.5515873015873
+   }
+  },
+  "A1|CTRL": {
+   "SCHEMA": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 16,
+    "ci95": [
+     0.0,
+     0.1936
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 2253,
+    "ops_mean": 140.8125,
+    "discovery_ops": 295,
+    "ops_total_with_discovery": 2548,
+    "ops_mean_with_discovery": 159.25
+   }
+  },
+  "A2|T3": {
+   "SCHEMA": {
+    "solve": 1.0,
+    "k": 216,
+    "n": 216,
+    "ci95": [
+     0.9825,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 23370,
+    "ops_mean": 108.19444444444444,
+    "discovery_ops": 231,
+    "ops_total_with_discovery": 23601,
+    "ops_mean_with_discovery": 109.26388888888889
+   }
+  },
+  "A2|T2": {
+   "SCHEMA": {
+    "solve": 1.0,
+    "k": 80,
+    "n": 80,
+    "ci95": [
+     0.9542,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 8320,
+    "ops_mean": 104.0,
+    "discovery_ops": 231,
+    "ops_total_with_discovery": 8551,
+    "ops_mean_with_discovery": 106.8875
+   }
+  },
+  "A3|T3": {
+   "SCHEMA": {
+    "solve": 1.0,
+    "k": 216,
+    "n": 216,
+    "ci95": [
+     0.9825,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 23144,
+    "ops_mean": 107.14814814814815,
+    "discovery_ops": 1098,
+    "ops_total_with_discovery": 24242,
+    "ops_mean_with_discovery": 112.23148148148148
+   }
+  },
+  "A4|T3": {
+   "SCHEMA": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 224,
+    "ci95": [
+     0.0,
+     0.0169
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 18994,
+    "ops_mean": 84.79464285714286,
+    "discovery_ops": 170,
+    "ops_total_with_discovery": 19164,
+    "ops_mean_with_discovery": 85.55357142857143
+   },
+   "STATIC_D3": {
+    "solve": 1.0,
+    "k": 224,
+    "n": 224,
+    "ci95": [
+     0.9831,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 25749,
+    "ops_mean": 114.95089285714286,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 25749,
+    "ops_mean_with_discovery": 114.95089285714286
+   },
+   "BASE": {
+    "solve": 0.0,
+    "k": 0,
+    "n": 224,
+    "ci95": [
+     0.0,
+     0.0169
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 12898,
+    "ops_mean": 57.580357142857146,
+    "discovery_ops": 0,
+    "ops_total_with_discovery": 12898,
+    "ops_mean_with_discovery": 57.580357142857146
+   }
+  },
+  "A4|T2": {
+   "SCHEMA": {
+    "solve": 1.0,
+    "k": 72,
+    "n": 72,
+    "ci95": [
+     0.9493,
+     1.0
+    ],
+    "hidden_wrong": 0,
+    "ops_total": 5630,
+    "ops_mean": 78.19444444444444,
+    "discovery_ops": 170,
+    "ops_total_with_discovery": 5800,
+    "ops_mean_with_discovery": 80.55555555555556
+   }
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "hidden_wrong_schema": 0.0,
+ "hidden_wrong_all_arms": 0.0,
+ "verdict": "SCHEMA_GENERALIZATION_SUPPORTED",
+ "secondary_exploratory": {
+  "A2_T3": true,
+  "A2_T2": true,
+  "A3_T3": true,
+  "A3_contaminant": true,
+  "A4_T2": true
+ },
+ "ops_total": 546907,
+ "cost_cap": 50000000,
+ "external_replications": 0,
+ "model_calls": 0
+}

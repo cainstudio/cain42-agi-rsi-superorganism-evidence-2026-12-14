@@ -1,0 +1,117 @@
+{
+ "schema": "cain42.rsi_ho11.hybrid_acq.v1",
+ "seeds": [
+  4701,
+  4702,
+  4703
+ ],
+ "board": {
+  "hybrid": {
+   "solve": 0.9861,
+   "acq_ops": 48931.3,
+   "eval_ops": 3010.3,
+   "ops": 51941.7,
+   "fp": 0,
+   "per_domain": {
+    "sequential": 0.9583,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth",
+    "el_three_stage_pipeline_synth",
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ]
+  },
+  "cm": {
+   "solve": 0.2361,
+   "ops": 16518.0,
+   "fp": 0
+  },
+  "diff": 0.75,
+  "ops_ratio": 3.1446
+ },
+ "rows": [
+  {
+   "seed": 4701,
+   "solve": 0.958333,
+   "per_domain": {
+    "sequential": 0.875,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "eval_ops": 5011,
+   "acq_ops": 48938,
+   "ops": 53949,
+   "fp": 0,
+   "levers": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth",
+    "el_three_stage_pipeline_synth",
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ]
+  },
+  {
+   "seed": 4702,
+   "solve": 1.0,
+   "per_domain": {
+    "sequential": 1.0,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "eval_ops": 1826,
+   "acq_ops": 48668,
+   "ops": 50494,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth",
+    "el_three_stage_pipeline_synth",
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ]
+  },
+  {
+   "seed": 4703,
+   "solve": 1.0,
+   "per_domain": {
+    "sequential": 1.0,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "eval_ops": 2194,
+   "acq_ops": 49188,
+   "ops": 51382,
+   "fp": 0,
+   "levers": [
+    "el_fail_fast",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth",
+    "el_three_stage_pipeline_synth",
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ]
+  }
+ ],
+ "cm_rows": [
+  {
+   "solve": 0.20833333333333334,
+   "ops": 16096,
+   "fp": 0
+  },
+  {
+   "solve": 0.3333333333333333,
+   "ops": 16718,
+   "fp": 0
+  },
+  {
+   "solve": 0.16666666666666666,
+   "ops": 16740,
+   "fp": 0
+  }
+ ]
+}

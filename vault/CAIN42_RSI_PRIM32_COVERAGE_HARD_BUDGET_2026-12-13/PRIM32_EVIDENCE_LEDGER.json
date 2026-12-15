@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.rsi_prim32.evidence_ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-32-DEFAULT-RELATIVE-COVERAGE-AND-HARD-BUDGET",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "parent_commit": "7d4793009",
+ "prereg_payload_sha256": "3f4d68660416ec6953784ceca24b31f3dd97dc2e822fe7e11d7e0383aeaf7a97",
+ "prereg_file_sha256": "5e24863c004d192e36d0571da5922bb68bfe11b36a2d794db4981459dc913d45",
+ "rfc3161": {"verified": true, "tsa": "https://timestamp.sectigo.com"},
+ "external_replications": 0,
+ "verdict": "COVERAGE_AND_INHERITANCE_NOT_SUPPORTED",
+ "claims": [
+  {"claim_id":"PRIM32-H1-RELIABILITY","claim":"Default-relative coverage cuts false regime alarms on S1/S2 while preserving solve.","raw_evidence":["PRIM32_RESULTS.json#aggregates.hold","PRIM32_RESULTS.json#paired"],"statistics":{"T3DR_solve":0.858,"S2_solve":0.839,"T3DR_fa":0.204,"S2_fa":0.432,"paired_wins":13,"losses":1,"ties":10,"p":0.001831},"classification":"PASS"},
+  {"claim_id":"PRIM32-H2-S3","claim":"The same policy preserves independent S3 solve and cuts false alarms.","raw_evidence":["PRIM32_RESULTS.json#aggregates.indep"],"statistics":{"T3DR_solve":0.857,"S2_solve":0.866,"T3DR_fa":0.277,"S2_fa":0.572},"classification":"PASS"},
+  {"claim_id":"PRIM32-H3-S4-FAIL","claim":"The long-window policy loses the ADD regime on the new S4 order.","raw_evidence":["PRIM32_RESULTS.json#aggregates.s4"],"statistics":{"T3DR_solve":0.782,"S2_solve":0.853,"ADD_T3DR":0.43,"ADD_S2":0.92,"paired_wins":1,"losses":5},"classification":"FAIL"},
+  {"claim_id":"PRIM32-H4-BUDGET","claim":"The hard budget is enforced but at 2x cost it does not beat the best frozen controller.","raw_evidence":["PRIM32_RESULTS.json#aggregates.hold.BUDGET_2X","PRIM32_RESULTS.json#budgets"],"statistics":{"budget_2x":388,"realized_ops":203,"budget_solve":0.389,"best_frozen_solve":0.444},"classification":"FAIL"},
+  {"claim_id":"PRIM32-H5-INHERITANCE","claim":"A triggered new-pair program is inherited and reused at far lower cost.","raw_evidence":["PRIM32_ROWS.json#inheritance","PRIM32_RESULTS.json#inheritance"],"statistics":{"inherit_solve":1.0,"inherit_ops":24.0,"flat_ops":910.0,"ratio":0.026,"direct_library_hits":48},"classification":"PASS"},
+  {"claim_id":"PRIM32-H6-FP-PROBES","claim":"The two PRIM-31 false positives are rejected/solved correctly by the selected policy.","raw_evidence":["PRIM32_RESULTS.json#fp_probe","PRIM32_FAILURE_TASKS.json"],"statistics":{"false_positives":0,"tasks":2,"strategy":"BRQ"},"classification":"PASS"},
+  {"claim_id":"PRIM32-EXTERNAL","claim":"Unaffiliated external replication.","raw_evidence":["PUBLIC_DISCLOSURE.md","verify_prim32_offline.py"],"statistics":{"external_replications":0},"classification":"BLOCKED"}
+ ]
+}

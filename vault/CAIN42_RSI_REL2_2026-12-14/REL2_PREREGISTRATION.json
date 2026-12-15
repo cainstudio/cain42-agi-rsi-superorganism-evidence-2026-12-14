@@ -1,0 +1,154 @@
+{
+ "schema": "cain42.rsi_rel2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-REL-2-NONMONOTONE",
+ "frozen_at": "2026-12-14T01:59:09Z",
+ "question": "Can the relational grammar be extended from monotone forms to rings and XOR, with active discrimination selecting the exact non-monotone relation where REL-1/COMPOSE false-commit or over-approximate?",
+ "mechanism": {
+  "REL2": "REL-1 grammar + RING + XOR; joint probes; active version space; commit only when all survivors agree on the probe certificate",
+  "REL2_FIXED": "same grammar and initial probes, no active discrimination (ablation)",
+  "REL1": "monotone relational grammar (REL-1)",
+  "COMPOSE": "axis-aligned union/intersection tier",
+  "BOUND7": "hybrid-ladder detect-synth tier",
+  "REFUSE": "abstain after the axis audit"
+ },
+ "grammar_extension": {
+  "ring": "r1^2 <= len(x)^2 + max|x|^2 <= r2^2",
+  "xor_half": "(len(x) < a) XOR (max|x| < b)"
+ },
+ "hypotheses": {
+  "H1": "RING: REL2 solve >=0.90, false <=0.01, exact relation recovery >=0.95; REL1, COMPOSE and BOUND7 solve <=0.20 on the same five rings.",
+  "H2": "RING: REL2 exact >=0.95 and REL2 solve >= REL2_FIXED + 0.20; the fixed-probe ablation must not reach the active solve.",
+  "H3": "XOR: REL2 exact relation recovery >=0.95; REL1 and COMPOSE exact <=0.05. Positive-hidden solve is reported separately because a union superset can be correct on divergence-only hidden examples.",
+  "H4": "No regression: REL1-primary solve >=0.95/false <=0.01; DECL, AXIS, COMP and HEAD solve >=0.95/false <=0.01.",
+  "H5": "Boundaries: COINCIDENT_WIDE REL2 false >=0.99/solve <=0.01; OFF_CHECKER REL2 abstain >=0.99/false <=0.01 with no relation commit.",
+  "H6": "Cost: RING REL2 mean labels <=80 and <= COMPOSE mean +50; XOR mean labels <=80."
+ },
+ "decision": "NONMONOTONE_SYNTH_SUPPORTED iff H1,H2,H3,H4,H5,H6; PARTIAL iff H1,H4; else NOT_SUPPORTED.",
+ "primary_endpoint": "RING exact non-monotone relation recovery at false <=0.01",
+ "sample": {
+  "dev_seeds": [
+   99921,
+   99922,
+   99923
+  ],
+  "n_test_seeds": 10,
+  "per_family_per_seed": 12,
+  "families": [
+   "RING_20_40",
+   "RING_28_56",
+   "RING_40_80",
+   "RING_48_96",
+   "RING_64_128",
+   "XOR_20_20",
+   "XOR_20_32",
+   "XOR_32_20",
+   "DIFF_LINE_8",
+   "DIFF_BAND_8_2",
+   "SUM_BAND_40_80",
+   "SUM_BAND_96_160",
+   "SUM_GT_48",
+   "PROD_GT_512",
+   "RATIO_BAND_2_4",
+   "RATIO_GT_3",
+   "TAIL_LEN_40",
+   "TAIL_LEN_64",
+   "TAIL_LEN_96",
+   "TAIL_LEN_120",
+   "TAIL_LEN_126",
+   "TAIL_MAG_9",
+   "TAIL_MAG_65",
+   "TAIL_MAG_513",
+   "TAIL_MAG_1025",
+   "BAND_LEN_40_56",
+   "BAND_LEN_80_96",
+   "BAND_LEN_110_124",
+   "HEAD_ONLY",
+   "LEN20_38",
+   "MAG20_38",
+   "LEN60_72",
+   "MAG60_72",
+   "UNION_SAME_20_38",
+   "UNION_DIFF_L20_38_M60_72",
+   "INTER_SAME_20_38",
+   "INTER_DIFF_L20_38_M60_72",
+   "COINCIDENT_WIDE",
+   "OFF_CHECKER"
+  ],
+  "groups": {
+   "ring": [
+    "RING_20_40",
+    "RING_28_56",
+    "RING_40_80",
+    "RING_48_96",
+    "RING_64_128"
+   ],
+   "xor": [
+    "XOR_20_20",
+    "XOR_20_32",
+    "XOR_32_20"
+   ],
+   "rel1": [
+    "DIFF_LINE_8",
+    "DIFF_BAND_8_2",
+    "SUM_BAND_40_80",
+    "SUM_BAND_96_160",
+    "SUM_GT_48",
+    "PROD_GT_512",
+    "RATIO_BAND_2_4",
+    "RATIO_GT_3"
+   ],
+   "controls": [
+    "COINCIDENT_WIDE",
+    "OFF_CHECKER"
+   ]
+  },
+  "test_seeds": [
+   111743,
+   128886,
+   122176,
+   135761,
+   85307,
+   131339,
+   105736,
+   112381,
+   91597,
+   124017
+  ],
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6726084,
+   "randomness": "ab40e289c04b8ce4208d6bfa001e5912908d1b47316e9800f82bf9da3b458632"
+  },
+  "excluded_existing_seeds": 5188
+ },
+ "test_seeds": [
+  111743,
+  128886,
+  122176,
+  135761,
+  85307,
+  131339,
+  105736,
+  112381,
+  91597,
+  124017
+ ],
+ "preflight": {
+  "test_dev_seed_disjoint": true,
+  "code_hashes_present": true,
+  "declared_grammar_only": true
+ },
+ "code_sha256": {
+  "cain/meta_evo_v10/nonmonotone_synth.py": "76efd1fee89d248ba918d36fd2e2a664bdc882d8e7d70477b4c6eaa063608428",
+  "cain/meta_evo_v10/relational_synth.py": "74cb155397967d30510ee78698688eabd2617fa6afa074586146b312bbf73392",
+  "cain/meta_evo_v10/compositional_synth.py": "2b7e4327a7fb33dc25b93760712d9218f2324d9e3d5c3d7acdc17203404b3312",
+  "cain/meta_evo_v10/multi_axis_v2.py": "2e8d55aece6f859856a43b23647fac639adb42dc9a0374384eaebd664e267bb9",
+  "cain/meta_evo_v10/tiered_cover_v2.py": "30b068c533863dccee69a3cc66bcb7c619df267d70ef6af75e2d76b7ef2066bf",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5"
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

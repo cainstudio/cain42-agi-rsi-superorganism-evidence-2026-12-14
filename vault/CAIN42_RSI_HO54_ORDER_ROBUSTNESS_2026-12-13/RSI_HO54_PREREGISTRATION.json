@@ -1,0 +1,169 @@
+{
+ "schema": "cain42.rsi_ho54.order_robustness.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-54-ORDER-ROBUSTNESS",
+ "frozen_at": "2026-12-13T00:03:52Z",
+ "falsifies": "RSI-HO-53-ONLINE-REPAIR-FIXED",
+ "question": "Is the HO-53 online self-repair gain robust to stream order, and is it caused by counterexample content rather than battery volume?",
+ "tasks": "the 96 HO-53 tasks (16 seeds x 6), budget, per-task search RNG unchanged",
+ "ho53_seeds": [
+  39005631,
+  39051813,
+  39002981,
+  39077379,
+  39026334,
+  39064256,
+  39083565,
+  39052397,
+  39000675,
+  39004417,
+  39025761,
+  39030077,
+  39046712,
+  39051287,
+  39026597,
+  39064424
+ ],
+ "K_permutations": 8,
+ "permutation_first_items": [
+  [
+   [
+    39052397,
+    1
+   ],
+   [
+    39026334,
+    2
+   ],
+   [
+    39000675,
+    3
+   ]
+  ],
+  [
+   [
+    39002981,
+    2
+   ],
+   [
+    39002981,
+    1
+   ],
+   [
+    39052397,
+    1
+   ]
+  ],
+  [
+   [
+    39083565,
+    1
+   ],
+   [
+    39005631,
+    4
+   ],
+   [
+    39064424,
+    1
+   ]
+  ],
+  [
+   [
+    39051287,
+    3
+   ],
+   [
+    39064256,
+    0
+   ],
+   [
+    39030077,
+    4
+   ]
+  ],
+  [
+   [
+    39046712,
+    1
+   ],
+   [
+    39002981,
+    1
+   ],
+   [
+    39064424,
+    4
+   ]
+  ],
+  [
+   [
+    39077379,
+    1
+   ],
+   [
+    39083565,
+    3
+   ],
+   [
+    39064256,
+    4
+   ]
+  ],
+  [
+   [
+    39083565,
+    0
+   ],
+   [
+    39000675,
+    5
+   ],
+   [
+    39002981,
+    5
+   ]
+  ],
+  [
+   [
+    39077379,
+    3
+   ],
+   [
+    39051287,
+    4
+   ],
+   [
+    39077379,
+    2
+   ]
+  ]
+ ],
+ "permutation_sha256": "b12b272f9697bb74f8103edf4242de4f1c9b39bcee2ce700122e28edfbb27c71",
+ "arms": {
+  "BASE": "pool(task); order-independent; computed once; must equal HO-53 BASE rows",
+  "ONLINE": "pool(task) + accumulated counterexamples (starts EMPTY)",
+  "RANDACC": "pool(task) + accumulated random probe-distribution inputs, grown by exactly ONLINE's harvest count at each position"
+ },
+ "hypotheses": {
+  "Q1": "P1_k = second-half mean(ONLINE-BASE) >= 0.05 in >= 6 of 8 permutations",
+  "Q2": "report P1_k distribution and bootstrap CI of mean P1 (not gated)",
+  "Q3": "mean ops(ONLINE) <= 3.0 * mean ops(BASE) in every permutation",
+  "Q4": "second-half mean(ONLINE-RANDACC) > 0 in >= 6 of 8 permutations AND bootstrap CI over permutations excludes 0"
+ },
+ "decision": "ONLINE_SELF_REPAIR_ROBUST iff Q1 and Q3; CONTENT_SPECIFIC iff Q4 else VOLUME_NOT_EXCLUDED; otherwise retract HO-53's mechanism claim as order-dependent.",
+ "prediction": "Uncertain. HO-53 accumulated only 72 inputs from ~13 failures; a permutation that front-loads the informative failures should help, one that back-loads them should not. I predict Q1 passes in 5-7 of 8 (a coin-flip on the 6/8 bar) and Q4 passes (content-specific).",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6722973,
+  "randomness": "7dae55ff574b9858741a0c9025d8f27833fcfe3fa851bd04358e63ce163c2c21"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho54_order_robustness.py": "e871b52b499ba6a57c2f12b93c25178317eca9a513133ec3e9125c5a289f0787",
+  "cain/ho10_power/phase_ho53_online_repair_fixed.py": "d8703eb99354882470fc34dc8eb021b5090338aa1eef3feacfff542b959646d6",
+  "cain/ho10_power/phase_ho47_calibration_transfer.py": "c50dae59b2140ae85e6b4dfb458dca5625a5c7ff8ba4a384d250b655098acbb3",
+  "cain/ho10_power/phase_ho29_calibrated_loop.py": "3e8c9ccdff4ed0ea458d1f95871e73aebbf15683d27a38aa3777bd3ac9f7b076",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

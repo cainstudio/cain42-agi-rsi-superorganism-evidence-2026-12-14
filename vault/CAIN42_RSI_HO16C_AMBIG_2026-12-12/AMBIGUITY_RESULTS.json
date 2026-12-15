@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.rsi_ho16c.ambiguity.v1",
+ "generated_at": "2026-12-12T08:49:26Z",
+ "dev_seeds": [
+  7001,
+  7002,
+  7003,
+  7004,
+  7005,
+  7006,
+  7007,
+  7008,
+  7009,
+  7010,
+  7011,
+  7012
+ ],
+ "held_seeds": [
+  7101,
+  7102,
+  7103,
+  7104,
+  7105,
+  7106,
+  7107,
+  7108,
+  7109,
+  7110,
+  7111,
+  7112,
+  7113,
+  7114,
+  7115,
+  7116,
+  7117,
+  7118,
+  7119,
+  7120,
+  7121,
+  7122,
+  7123,
+  7124
+ ],
+ "true_params": [
+  3,
+  7
+ ],
+ "results": {
+  "sum_distinct": {
+   "weak_tasks": [
+    "at_distinct_states",
+    "at_sum_states"
+   ],
+   "consistent_set": [
+    "3,7"
+   ],
+   "size": 1,
+   "true_in_set": true,
+   "true_rate": 1.0,
+   "first_pick": "3,7",
+   "first_rate": 1.0,
+   "rate_min": 1.0,
+   "rate_median": 1.0,
+   "rate_max": 1.0
+  },
+  "sum_only": {
+   "weak_tasks": [
+    "at_sum_states"
+   ],
+   "consistent_set": [
+    "3,7"
+   ],
+   "size": 1,
+   "true_in_set": true,
+   "true_rate": 1.0,
+   "first_pick": "3,7",
+   "first_rate": 1.0,
+   "rate_min": 1.0,
+   "rate_median": 1.0,
+   "rate_max": 1.0
+  }
+ },
+ "verdict": "AMBIGUITY_NOT_DEMONSTRATED",
+ "interpretation": "Under weak aggregates the parameters are underdetermined; a calibrated synthesizer must return the consistent set (including the true parameters) rather than a single confident pick."
+}

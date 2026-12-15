@@ -1,0 +1,228 @@
+{
+ "schema": "cain42.rsi_prim29.shift_probe.v1",
+ "label": "EXPLORATORY_NOT_PREREGISTERED",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725337,
+  "randomness": "b0ae233b63d0faee18aed9d8a50cc0e4b004b425eb8be5666a820c25db759932"
+ },
+ "families": {
+  "affine_2m_plus_1": {
+   "inferred_D": 0,
+   "in_class_tasks": 0,
+   "out_of_class": 4,
+   "inference_ops": 3692,
+   "inferred": [
+    {
+     "name": "probe|affine_2m_plus_1|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|affine_2m_plus_1|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|affine_2m_plus_1|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|affine_2m_plus_1|disc",
+     "in_class": false,
+     "inferred_degree": null
+    }
+   ],
+   "held_solve": 0.0,
+   "held_hidden_wrong": 0,
+   "examples": [
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    },
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    },
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    }
+   ]
+  },
+  "sum_of_two_monomials": {
+   "inferred_D": 0,
+   "in_class_tasks": 0,
+   "out_of_class": 4,
+   "inference_ops": 3695,
+   "inferred": [
+    {
+     "name": "probe|sum_of_two_monomials|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|sum_of_two_monomials|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|sum_of_two_monomials|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|sum_of_two_monomials|disc",
+     "in_class": false,
+     "inferred_degree": null
+    }
+   ],
+   "held_solve": 0.0,
+   "held_hidden_wrong": 0,
+   "examples": [
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    },
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    },
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    }
+   ]
+  },
+  "product_of_ratios": {
+   "inferred_D": 0,
+   "in_class_tasks": 0,
+   "out_of_class": 4,
+   "inference_ops": 4154,
+   "inferred": [
+    {
+     "name": "probe|product_of_ratios|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|product_of_ratios|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|product_of_ratios|disc",
+     "in_class": false,
+     "inferred_degree": null
+    },
+    {
+     "name": "probe|product_of_ratios|disc",
+     "in_class": false,
+     "inferred_degree": null
+    }
+   ],
+   "held_solve": 0.0,
+   "held_hidden_wrong": 0,
+   "examples": [
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 57,
+     "term": null
+    },
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 71,
+     "term": null
+    },
+    {
+     "solved": false,
+     "visible_fit": false,
+     "hidden_wrong": false,
+     "ops": 58,
+     "term": null
+    }
+   ]
+  },
+  "max_of_two_monomials": {
+   "inferred_D": 2,
+   "in_class_tasks": 4,
+   "out_of_class": 0,
+   "inference_ops": 200,
+   "inferred": [
+    {
+     "name": "probe|max_of_two_monomials|disc",
+     "in_class": true,
+     "inferred_degree": 2,
+     "inferred_mono": "len*sum_sq"
+    },
+    {
+     "name": "probe|max_of_two_monomials|disc",
+     "in_class": true,
+     "inferred_degree": 2,
+     "inferred_mono": "len*sum_sq"
+    },
+    {
+     "name": "probe|max_of_two_monomials|disc",
+     "in_class": true,
+     "inferred_degree": 2,
+     "inferred_mono": "len*sum_sq"
+    },
+    {
+     "name": "probe|max_of_two_monomials|disc",
+     "in_class": true,
+     "inferred_degree": 2,
+     "inferred_mono": "len*sum_sq"
+    }
+   ],
+   "held_solve": 1.0,
+   "held_hidden_wrong": 0,
+   "examples": [
+    {
+     "solved": true,
+     "visible_fit": true,
+     "hidden_wrong": false,
+     "ops": 78,
+     "term": "len*sum_sq"
+    },
+    {
+     "solved": true,
+     "visible_fit": true,
+     "hidden_wrong": false,
+     "ops": 118,
+     "term": "len*sum_sq"
+    },
+    {
+     "solved": true,
+     "visible_fit": true,
+     "hidden_wrong": false,
+     "ops": 80,
+     "term": "len*sum_sq"
+    }
+   ]
+  }
+ }
+}

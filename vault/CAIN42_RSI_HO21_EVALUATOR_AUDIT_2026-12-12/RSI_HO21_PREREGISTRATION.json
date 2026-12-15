@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.rsi_ho21.evaluator_audit.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-21-EVALUATOR-SHIFT-AUDIT",
+ "frozen_at": "2026-12-12T08:51:29Z",
+ "question": "Does the same-distribution hidden split accept look-alike programs, and does a labelled distribution-shift battery repair it without losing true solves?",
+ "seeds": [
+  16051874,
+  16030417,
+  16046005,
+  16057831,
+  16069572,
+  16080814,
+  16070226,
+  16007666,
+  16018723,
+  16052415,
+  16040391,
+  16012805
+ ],
+ "budget_ops": 3200,
+ "part_a": {
+  "tasks": 24,
+  "catalog": "depth-4 (2,411 atoms)"
+ },
+ "part_b": {
+  "tasks": 72,
+  "probes_per_task": 120,
+  "arms": [
+   "STANDARD",
+   "SHIFT"
+  ]
+ },
+ "shift_battery": [
+  "long 40-120",
+  "large +-1e6",
+  "constant",
+  "alternating",
+  "zeros"
+ ],
+ "hypotheses": {
+  "A1": "false_accept_rate = shift_fail/hidden_accept >= 2%",
+  "B1": "STANDARD over-report (reported - true) >= +2pp",
+  "B2": "SHIFT over-report <= 1pp AND SHIFT true_solve >= STANDARD true_solve - 1pp"
+ },
+ "decision": "EVALUATOR_BLIND_SPOT_CONFIRMED iff A1 and B1; REPAIR_CONFIRMED iff B2.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721148,
+  "randomness": "51017dd79214fc83f2a736b3f791fcd851d291f6c0e2b2f867a9c293c55f6ab0"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho21_evaluator_audit.py": "d525ef00dd0056b3613fb5f9a299166d93454097157b7341f9caf769489cacdb",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

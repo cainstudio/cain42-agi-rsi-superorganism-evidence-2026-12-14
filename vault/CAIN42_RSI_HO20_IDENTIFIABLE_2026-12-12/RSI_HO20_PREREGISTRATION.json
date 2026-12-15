@@ -1,0 +1,96 @@
+{
+ "schema": "cain42.rsi_ho20.identifiable.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-20-IDENTIFIABILITY-FIRST",
+ "frozen_at": "2026-12-12T09:06:33Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721179,
+  "randomness": "84d7e6cfa9b404cbb0983fd3812624af2a3983531f90d43725a8b994e69e4f0c"
+ },
+ "seeds": [
+  4114605,
+  4166049,
+  4158443,
+  4150180,
+  4151916,
+  4160752,
+  4182683,
+  4174761,
+  4123553,
+  4171370,
+  4139801,
+  4113349,
+  4168621,
+  4103768,
+  4186244,
+  4178121
+ ],
+ "U": [
+  "diff_o_sign",
+  "diff_o_diff",
+  "cummin_o_diff",
+  "prefix_sum_o_rle",
+  "rle_o_abs",
+  "prefix_sum_o_sign"
+ ],
+ "U_reducers": {
+  "diff_o_sign": [
+   "sum",
+   "last",
+   "distinct"
+  ],
+  "diff_o_diff": [
+   "sum",
+   "max",
+   "last"
+  ],
+  "cummin_o_diff": [
+   "sum",
+   "last",
+   "distinct"
+  ],
+  "prefix_sum_o_rle": [
+   "sum",
+   "distinct",
+   "val_changes"
+  ],
+  "rle_o_abs": [
+   "sum",
+   "longest_pos_run",
+   "max_prefix_zero"
+  ],
+  "prefix_sum_o_sign": [
+   "sum",
+   "distinct",
+   "sign_changes"
+  ]
+ },
+ "K": 6,
+ "design": "every dev task is constructed so exactly one Gen-1 atom fits visible; held targets are compositions of two U atoms with new reducers",
+ "hypotheses": {
+  "H1_separability": "all dev tasks have exactly one capable atom",
+  "H2_recovery": "UNIQUE recovers 6/6",
+  "H3_transfer": "UNIQUE held - RANDOM held >=0.30",
+  "H4_capability": "UNIQUE held >=0.50",
+  "H5_frequency": "FREQ recovery >=5 (secondary)"
+ },
+ "primary_endpoints": [
+  "H1_separability",
+  "H2_recovery",
+  "H3_transfer",
+  "H4_capability"
+ ],
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=15"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho20.py": "5506e7ae868db183ab9e39a6fec074e0b9068de5660d6d54f193f3f027d4338b",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

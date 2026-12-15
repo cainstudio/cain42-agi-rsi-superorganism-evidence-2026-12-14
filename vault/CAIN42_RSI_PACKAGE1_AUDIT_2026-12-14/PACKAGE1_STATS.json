@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.rsi_package1.stats.v1",
+ "study_id": "RSI-PACKAGE-1-PREREG-AUDIT",
+ "historical": {
+  "OBS1_ATT1": {
+   "findings": [
+    "CODE_HASH_MISMATCH:cain/meta_evo_v10/observability_limit.py"
+   ],
+   "expected": "CODE_HASH_MISMATCH",
+   "hit": true
+  },
+  "POL1_ATT1": {
+   "findings": [
+    "IMPOSSIBLE_FLOOR:H2:0.85>0.6"
+   ],
+   "expected": "IMPOSSIBLE_FLOOR",
+   "hit": true
+  },
+  "AUDIT1_ATT1": {
+   "findings": [
+    "CODE_HASH_MISMATCH:cain/meta_evo_v10/ontology_audit.py"
+   ],
+   "expected": "CODE_HASH_MISMATCH",
+   "hit": true
+  }
+ },
+ "valid_task": {
+  "OBS1_ATT2": {
+   "path": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/OBS1_PREREGISTRATION.json",
+   "findings": [],
+   "semantic": [],
+   "provenance": []
+  },
+  "POL1_ATT2": {
+   "path": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/POL1_PREREGISTRATION.json",
+   "findings": [],
+   "semantic": [],
+   "provenance": []
+  },
+  "AUDIT1_ATT2": {
+   "path": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/AUDIT1_PREREGISTRATION.json",
+   "findings": [],
+   "semantic": [],
+   "provenance": []
+  },
+  "AUDIT2": {
+   "path": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14/AUDIT2_PREREGISTRATION.json",
+   "findings": [],
+   "semantic": [],
+   "provenance": []
+  },
+  "BOUND1": {
+   "path": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14/BOUND1_PREREGISTRATION.json",
+   "findings": [
+    "CODE_HASH_MISMATCH:cain/meta_evo_v10/label_bound.py"
+   ],
+   "semantic": [],
+   "provenance": [
+    "CODE_HASH_MISMATCH:cain/meta_evo_v10/label_bound.py"
+   ]
+  },
+  "AUDIT3": {
+   "path": "CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14/AUDIT3_PREREGISTRATION.json",
+   "findings": [],
+   "semantic": [],
+   "provenance": []
+  }
+ },
+ "valid_other": {
+  "PREFLIGHT1": {
+   "path": "CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14/PREFLIGHT1_PREREGISTRATION.json",
+   "findings": [
+    "NO_NEGATIVE_CONTROL"
+   ],
+   "semantic": [
+    "NO_NEGATIVE_CONTROL"
+   ],
+   "provenance": []
+  }
+ },
+ "historical_detection": "3/3",
+ "semantic_false_alarms": 0,
+ "valid_task_n": 6,
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true
+ }
+}

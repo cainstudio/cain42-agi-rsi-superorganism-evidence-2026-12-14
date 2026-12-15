@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.rsi_ho18.screen_frontier.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-18-SCREEN-FRONTIER",
+ "frozen_at": "2026-12-12T08:12:42Z",
+ "question": "Where is the accuracy/cost frontier of the lever-pair synergy screen?",
+ "seeds": [
+  13024892,
+  13035526,
+  13046432,
+  13030549,
+  13063531,
+  13020213,
+  13017621,
+  13025394,
+  13063777,
+  13060721,
+  13032038,
+  13028306,
+  13028158,
+  13002266,
+  13017489,
+  13075029
+ ],
+ "arms": [
+  "A_HAND",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "D_NONE"
+ ],
+ "configs": {
+  "S1": {
+   "probes": 2,
+   "budget": 300
+  },
+  "S2": {
+   "probes": 4,
+   "budget": 850
+  },
+  "S3": {
+   "probes": 6,
+   "budget": 850
+  },
+  "S4": {
+   "probes": 12,
+   "budget": 850
+  }
+ },
+ "hypotheses": {
+  "C1": "some config has top-pair accuracy >= 14/16",
+  "C2": "that same config costs <= 0.50x S4 screen ops",
+  "C3": "that same config yields held-out >= 0.70x A_HAND"
+ },
+ "decision": "CHEAP_SCREEN_SUPPORTED iff one single config satisfies C1 and C2 and C3.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721071,
+  "randomness": "fbee3ad65714fd3921b824bcef248cad73645c168721c012442e9651e66c81d7"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho18_screen_frontier.py": "432e8a5d2b803fe8016a3944842b91645f27effad4d98862b9e83ea370d59df3",
+  "cain/meta_evo_v9/compositional_family.py": "1c49fa89e6a2d70307dccaac9d026225ce5473e6e5eff5018d6e47b8541356f5",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5"
+ }
+}

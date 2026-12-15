@@ -1,0 +1,500 @@
+{
+ "schema": "cain42.rsi_comp3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-3-COST-AWARE-SELECTION",
+ "frozen_at": "2026-12-13T15:19:12Z",
+ "design": {
+  "families": {
+   "A_depth3": "t1",
+   "B_depth2": "s1",
+   "C_residual": "t3"
+  },
+  "regimes": {
+   "r1": {
+    "lo": 8,
+    "hi": 16,
+    "vmax": 9,
+    "p_zero": 0.18,
+    "p_rep": 0.2,
+    "spike": false
+   },
+   "r2": {
+    "lo": 4,
+    "hi": 8,
+    "vmax": 5,
+    "p_zero": 0.1,
+    "p_rep": 0.4,
+    "spike": false
+   },
+   "r3": {
+    "lo": 16,
+    "hi": 24,
+    "vmax": 20,
+    "p_zero": 0.05,
+    "p_rep": 0.1,
+    "spike": true
+   },
+   "r4": {
+    "lo": 6,
+    "hi": 10,
+    "vmax": 9,
+    "p_zero": 0.0,
+    "p_rep": 0.3,
+    "spike": false
+   },
+   "r5": {
+    "lo": 20,
+    "hi": 30,
+    "vmax": 12,
+    "p_zero": 0.02,
+    "p_rep": 0.05,
+    "spike": false
+   },
+   "r6": {
+    "lo": 5,
+    "hi": 7,
+    "vmax": 3,
+    "p_zero": 0.25,
+    "p_rep": 0.25,
+    "spike": false
+   },
+   "r7": {
+    "lo": 10,
+    "hi": 14,
+    "vmax": 30,
+    "p_zero": 0.1,
+    "p_rep": 0.15,
+    "spike": true
+   },
+   "r8": {
+    "lo": 12,
+    "hi": 18,
+    "vmax": 6,
+    "p_zero": 0.3,
+    "p_rep": 0.35,
+    "spike": false
+   }
+  },
+  "budget": 1000,
+  "selector": "cost-aware backward elimination",
+  "dev_seeds": [
+   9401,
+   9402,
+   9403,
+   9404,
+   9405,
+   9406,
+   9407,
+   9408,
+   9409,
+   9410,
+   9411,
+   9412
+  ],
+  "dev_probe_seeds": [
+   9401,
+   9402
+  ],
+  "confirm_seeds": [
+   8508736,
+   8551343,
+   8568049,
+   8518261,
+   8559772,
+   8588002,
+   8505484,
+   8560950,
+   8533216,
+   8570201,
+   8544044,
+   8579002,
+   8559375,
+   8578221,
+   8560173,
+   8587112,
+   8580135,
+   8589804,
+   8516185,
+   8505195,
+   8538444,
+   8503305,
+   8570597,
+   8582580
+  ],
+  "selected": {
+   "A_depth3": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "B_depth2": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "C_residual": [
+    "el_three_stage_pipeline_synth"
+   ]
+  }
+ },
+ "selection_traces": {
+  "A_depth3": {
+   "probe_budget": 250,
+   "probe_seed": 9401,
+   "hard_tasks": [
+    [
+     "t1",
+     "r3"
+    ],
+    [
+     "t1",
+     "r2"
+    ]
+   ],
+   "per_task_ops": [
+    [
+     221,
+     [
+      "t1",
+      "r3"
+     ]
+    ],
+    [
+     221,
+     [
+      "t1",
+      "r2"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r8"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r7"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r6"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r5"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r4"
+     ]
+    ],
+    [
+     219,
+     [
+      "t1",
+      "r1"
+     ]
+    ]
+   ],
+   "base_probe": 1.0,
+   "removal_drops": {
+    "el_adaptive_budget_allocator": 0.0,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": 0.0,
+    "el_fail_fast": 0.0,
+    "el_fixpoint_graph_grammar": 0.0,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0,
+    "el_stage1_beam_abstraction": 0.0,
+    "el_three_stage_pipeline_synth": 1.0,
+    "el_two_stage_compositional_synth": 0.0
+   },
+   "removable": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "candidate": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "candidate_dev_solve": 1.0,
+   "candidate_dev_ops": 303.0,
+   "all10_dev_solve": 1.0,
+   "all10_dev_ops": 2223.0,
+   "accepted": true,
+   "selected": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "selection_ops": 11036
+  },
+  "B_depth2": {
+   "probe_budget": 250,
+   "probe_seed": 9401,
+   "hard_tasks": [
+    [
+     "s1",
+     "r1"
+    ],
+    [
+     "s1",
+     "r6"
+    ]
+   ],
+   "per_task_ops": [
+    [
+     85,
+     [
+      "s1",
+      "r1"
+     ]
+    ],
+    [
+     84,
+     [
+      "s1",
+      "r6"
+     ]
+    ],
+    [
+     75,
+     [
+      "s1",
+      "r4"
+     ]
+    ],
+    [
+     74,
+     [
+      "s1",
+      "r2"
+     ]
+    ],
+    [
+     64,
+     [
+      "s1",
+      "r8"
+     ]
+    ],
+    [
+     59,
+     [
+      "s1",
+      "r5"
+     ]
+    ],
+    [
+     59,
+     [
+      "s1",
+      "r3"
+     ]
+    ],
+    [
+     54,
+     [
+      "s1",
+      "r7"
+     ]
+    ]
+   ],
+   "base_probe": 1.0,
+   "removal_drops": {
+    "el_adaptive_budget_allocator": 0.0,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": 0.0,
+    "el_fail_fast": 0.0,
+    "el_fixpoint_graph_grammar": 0.0,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0,
+    "el_stage1_beam_abstraction": 1.0,
+    "el_three_stage_pipeline_synth": 0.0,
+    "el_two_stage_compositional_synth": 1.0
+   },
+   "removable": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_three_stage_pipeline_synth"
+   ],
+   "candidate": [
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "candidate_dev_solve": 1.0,
+   "candidate_dev_ops": 2945.0,
+   "all10_dev_solve": 1.0,
+   "all10_dev_ops": 581.5,
+   "accepted": false,
+   "selected": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_three_stage_pipeline_synth",
+    "el_two_stage_compositional_synth"
+   ],
+   "selection_ops": 9430
+  },
+  "C_residual": {
+   "probe_budget": 250,
+   "probe_seed": 9401,
+   "hard_tasks": [
+    [
+     "t3",
+     "r8"
+    ],
+    [
+     "t3",
+     "r7"
+    ]
+   ],
+   "per_task_ops": [
+    [
+     225,
+     [
+      "t3",
+      "r8"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r7"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r6"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r5"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r4"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r3"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r2"
+     ]
+    ],
+    [
+     225,
+     [
+      "t3",
+      "r1"
+     ]
+    ]
+   ],
+   "base_probe": 1.0,
+   "removal_drops": {
+    "el_adaptive_budget_allocator": 0.0,
+    "el_cegis_residual_repair": 0.0,
+    "el_dual_register_grammar": 0.0,
+    "el_fail_fast": 0.0,
+    "el_fixpoint_graph_grammar": 0.0,
+    "el_io_signature_prior": 0.0,
+    "el_semantic_dedup": 0.0,
+    "el_stage1_beam_abstraction": 0.0,
+    "el_three_stage_pipeline_synth": 1.0,
+    "el_two_stage_compositional_synth": 0.0
+   },
+   "removable": [
+    "el_adaptive_budget_allocator",
+    "el_cegis_residual_repair",
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_io_signature_prior",
+    "el_semantic_dedup",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "candidate": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "candidate_dev_solve": 1.0,
+   "candidate_dev_ops": 315.0,
+   "all10_dev_solve": 1.0,
+   "all10_dev_ops": 2021.5,
+   "accepted": true,
+   "selected": [
+    "el_three_stage_pipeline_synth"
+   ],
+   "selection_ops": 10724
+  }
+ },
+ "hypotheses": {
+  "H1": "A: selected <=2 levers, held-out solve >=0.97, total cost <=0.5x ALL10",
+  "H2": "B: selected == ALL10 (pruning declined)",
+  "H3": "C: selected <=2 levers, held-out solve >=0.97, total cost <=0.5x ALL10",
+  "H4": "A/C: FWD cost > selected cost",
+  "H5": "decisions differ across families (some prune, some keep)"
+ },
+ "decision": "COST_AWARE_SELECTION_SUPPORTED iff H1,H2,H3,H5.",
+ "prediction": "A and C prune to the 3-stage lever (6.5x cheaper); B declines because the pruned bundle is more expensive and loses 0.04 solve.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724804,
+  "randomness": "829f9478d9be64a747eb28bcaf6c788bf2cd2294f459b8970360ea5e0021c060"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp3_cost_aware_selection.py": "c669894fac3cba89dd2432277a36bd857fae0b0807344599b4fab41c89c8dc76",
+  "cain/meta_evo_v10/comp2_composition_exposing.py": "f384705925fdb397dafe328ae5337752833e99841bed7ef0dc1a6eec4fa320d0",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

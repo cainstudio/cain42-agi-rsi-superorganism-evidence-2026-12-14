@@ -1,0 +1,1918 @@
+{
+  "schema": "cain42.rsi_ho7.m2_adaptbudget.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "04363663b3aef6883b5ed36573f7282512b78dc956755064357d79b8c11a29b0",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 48,
+  "meta_budget": 5200,
+  "task_budget": 600,
+  "arms": {
+    "M2_AB600": {
+      "n": 48,
+      "unseen_mean": 0.808036,
+      "meta_ops": 16129.7,
+      "eval_ops": 9036.7,
+      "full_ops": 25166.4,
+      "levers": 5.77,
+      "fp": 0
+    },
+    "COMPUTE_MATCHED": {
+      "n": 48,
+      "unseen_mean": 0.385913,
+      "meta_ops": 0.0,
+      "eval_ops": 25747.1,
+      "full_ops": 25747.1,
+      "levers": 0.0,
+      "fp": 0
+    }
+  },
+  "P1_vs_CM": {
+    "n": 48,
+    "mean": 0.422123,
+    "sd": 0.136885,
+    "ci95": [
+      0.38241,
+      0.461836
+    ],
+    "wins": 46,
+    "losses": 1
+  },
+  "ops_ratio_vs_CM": 0.9774,
+  "fp": 0,
+  "verdict": "HO7_M2_AB600_REPLICATED",
+  "raw_rows": [
+    {
+      "arm": "M2_AB600",
+      "seed": 3532558,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 25705,
+      "meta_ops": 16393,
+      "eval_ops": 9312,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.527
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3536951,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.761905,
+      "full_ops": 27025,
+      "meta_ops": 17452,
+      "eval_ops": 9573,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 8,
+      "wall_seconds": 1.209
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3515897,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 24576,
+      "meta_ops": 15871,
+      "eval_ops": 8705,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.382
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3506764,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 19176,
+      "meta_ops": 9933,
+      "eval_ops": 9243,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.222
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3589396,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 21595,
+      "meta_ops": 13156,
+      "eval_ops": 8439,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.737
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3513739,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.761905,
+      "full_ops": 25478,
+      "meta_ops": 17715,
+      "eval_ops": 7763,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.75,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 4,
+      "wall_seconds": 1.716
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3588962,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 18470,
+      "meta_ops": 9063,
+      "eval_ops": 9407,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.266
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3562031,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 22530,
+      "meta_ops": 13853,
+      "eval_ops": 8677,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.388
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3538252,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.880952,
+      "full_ops": 24181,
+      "meta_ops": 16480,
+      "eval_ops": 7701,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.325
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3572261,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.738095,
+      "full_ops": 27867,
+      "meta_ops": 18026,
+      "eval_ops": 9841,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 4,
+      "wall_seconds": 1.083
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3570141,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.714286,
+      "full_ops": 27126,
+      "meta_ops": 17658,
+      "eval_ops": 9468,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 4,
+      "wall_seconds": 0.85
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3545491,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 26278,
+      "meta_ops": 17140,
+      "eval_ops": 9138,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.96
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3571795,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25697,
+      "meta_ops": 17363,
+      "eval_ops": 8334,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.235
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3588708,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.785714,
+      "full_ops": 26687,
+      "meta_ops": 17547,
+      "eval_ops": 9140,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.875,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.021
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3566687,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.904762,
+      "full_ops": 20695,
+      "meta_ops": 12824,
+      "eval_ops": 7871,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.7,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.009
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3536094,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.333333,
+      "full_ops": 23798,
+      "meta_ops": 16981,
+      "eval_ops": 6817,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.25,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.25
+      },
+      "levers_discovered": 2,
+      "wall_seconds": 1.295
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3572431,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 21456,
+      "meta_ops": 12500,
+      "eval_ops": 8956,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.779
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3569218,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 28119,
+      "meta_ops": 19120,
+      "eval_ops": 8999,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 8,
+      "wall_seconds": 1.263
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3580008,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.880952,
+      "full_ops": 20125,
+      "meta_ops": 12169,
+      "eval_ops": 7956,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.628
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3522286,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 27530,
+      "meta_ops": 17603,
+      "eval_ops": 9927,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.151
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3505156,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 25192,
+      "meta_ops": 17135,
+      "eval_ops": 8057,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.875,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.111
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3550590,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 26537,
+      "meta_ops": 16952,
+      "eval_ops": 9585,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.051
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3574190,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 25222,
+      "meta_ops": 16113,
+      "eval_ops": 9109,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.875,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.823
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3519789,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 22878,
+      "meta_ops": 13791,
+      "eval_ops": 9087,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.855
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3502261,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 25631,
+      "meta_ops": 17379,
+      "eval_ops": 8252,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.409
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3521494,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.809524,
+      "full_ops": 23723,
+      "meta_ops": 14237,
+      "eval_ops": 9486,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 8,
+      "wall_seconds": 1.166
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3586806,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.738095,
+      "full_ops": 27773,
+      "meta_ops": 18236,
+      "eval_ops": 9537,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 4,
+      "wall_seconds": 0.935
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3513892,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.880952,
+      "full_ops": 27177,
+      "meta_ops": 17831,
+      "eval_ops": 9346,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.86
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3545164,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25401,
+      "meta_ops": 16398,
+      "eval_ops": 9003,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.776
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3528961,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25801,
+      "meta_ops": 17470,
+      "eval_ops": 8331,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.413
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3562193,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.738095,
+      "full_ops": 26085,
+      "meta_ops": 17193,
+      "eval_ops": 8892,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 4,
+      "wall_seconds": 0.963
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3531368,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25167,
+      "meta_ops": 15744,
+      "eval_ops": 9423,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 7,
+      "wall_seconds": 1.549
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3533229,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.714286,
+      "full_ops": 26121,
+      "meta_ops": 16955,
+      "eval_ops": 9166,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.75,
+        "information_theory_coding": 0.625
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.134
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3544576,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25945,
+      "meta_ops": 16536,
+      "eval_ops": 9409,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.875,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.112
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3541826,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25364,
+      "meta_ops": 16650,
+      "eval_ops": 8714,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.488
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3525521,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.880952,
+      "full_ops": 25298,
+      "meta_ops": 16835,
+      "eval_ops": 8463,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.005
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3530250,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 26033,
+      "meta_ops": 16610,
+      "eval_ops": 9423,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 0.919
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3576864,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 24735,
+      "meta_ops": 16181,
+      "eval_ops": 8554,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.011
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3578215,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25844,
+      "meta_ops": 16662,
+      "eval_ops": 9182,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 8,
+      "wall_seconds": 1.636
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3560249,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 26154,
+      "meta_ops": 16827,
+      "eval_ops": 9327,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.75
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.659
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3520553,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25043,
+      "meta_ops": 16563,
+      "eval_ops": 8480,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.001
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3580833,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.547619,
+      "full_ops": 36090,
+      "meta_ops": 17039,
+      "eval_ops": 19051,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.375
+      },
+      "levers_discovered": 4,
+      "wall_seconds": 1.204
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3553565,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.880952,
+      "full_ops": 26148,
+      "meta_ops": 16911,
+      "eval_ops": 9237,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.878
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3564524,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 25799,
+      "meta_ops": 16854,
+      "eval_ops": 8945,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.875,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 2.042
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3505096,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.857143,
+      "full_ops": 25703,
+      "meta_ops": 17037,
+      "eval_ops": 8666,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.985
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3516543,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.880952,
+      "full_ops": 27668,
+      "meta_ops": 19522,
+      "eval_ops": 8146,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.7,
+        "automata_pattern": 1.0,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.875,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 2.36
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3506134,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.309524,
+      "full_ops": 22995,
+      "meta_ops": 16091,
+      "eval_ops": 6904,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.25,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.25
+      },
+      "levers_discovered": 2,
+      "wall_seconds": 2.328
+    },
+    {
+      "arm": "M2_AB600",
+      "seed": 3559922,
+      "meta_budget": 5200,
+      "task_budget": 600,
+      "unseen_5dom_solve": 0.833333,
+      "full_ops": 22346,
+      "meta_ops": 13626,
+      "eval_ops": 8720,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 1.0,
+        "information_theory_coding": 0.875
+      },
+      "levers_discovered": 6,
+      "wall_seconds": 1.199
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3532558,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 26468,
+      "meta_ops": 0,
+      "eval_ops": 26468,
+      "cap_per_10k_ops": 0.170916,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 1.0,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.759
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3536951,
+      "unseen_5dom_solve": 0.47619,
+      "levers_discovered": 0,
+      "full_ops": 24701,
+      "meta_ops": 0,
+      "eval_ops": 24701,
+      "cap_per_10k_ops": 0.192782,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.682
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3515897,
+      "unseen_5dom_solve": 0.261905,
+      "levers_discovered": 0,
+      "full_ops": 27974,
+      "meta_ops": 0,
+      "eval_ops": 27974,
+      "cap_per_10k_ops": 0.093624,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.125,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.0,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.264
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3506764,
+      "unseen_5dom_solve": 0.428571,
+      "levers_discovered": 0,
+      "full_ops": 23065,
+      "meta_ops": 0,
+      "eval_ops": 23065,
+      "cap_per_10k_ops": 0.18581,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.507
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3589396,
+      "unseen_5dom_solve": 0.404762,
+      "levers_discovered": 0,
+      "full_ops": 25456,
+      "meta_ops": 0,
+      "eval_ops": 25456,
+      "cap_per_10k_ops": 0.159005,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.868
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3513739,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 23899,
+      "meta_ops": 0,
+      "eval_ops": 23899,
+      "cap_per_10k_ops": 0.189289,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.667
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3588962,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 25865,
+      "meta_ops": 0,
+      "eval_ops": 25865,
+      "cap_per_10k_ops": 0.128874,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.0
+      },
+      "wall_seconds": 0.649
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3562031,
+      "unseen_5dom_solve": 0.357143,
+      "levers_discovered": 0,
+      "full_ops": 26465,
+      "meta_ops": 0,
+      "eval_ops": 26465,
+      "cap_per_10k_ops": 0.134949,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.5
+      },
+      "wall_seconds": 0.492
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3538252,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 26493,
+      "meta_ops": 0,
+      "eval_ops": 26493,
+      "cap_per_10k_ops": 0.143794,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.372
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3572261,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 26092,
+      "meta_ops": 0,
+      "eval_ops": 26092,
+      "cap_per_10k_ops": 0.127753,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.0
+      },
+      "wall_seconds": 0.649
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3570141,
+      "unseen_5dom_solve": 0.428571,
+      "levers_discovered": 0,
+      "full_ops": 24537,
+      "meta_ops": 0,
+      "eval_ops": 24537,
+      "cap_per_10k_ops": 0.174663,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.6,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.625
+      },
+      "wall_seconds": 0.688
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3545491,
+      "unseen_5dom_solve": 0.357143,
+      "levers_discovered": 0,
+      "full_ops": 26333,
+      "meta_ops": 0,
+      "eval_ops": 26333,
+      "cap_per_10k_ops": 0.135626,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.649
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3571795,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 26939,
+      "meta_ops": 0,
+      "eval_ops": 26939,
+      "cap_per_10k_ops": 0.123736,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.0
+      },
+      "wall_seconds": 0.401
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3588708,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 25412,
+      "meta_ops": 0,
+      "eval_ops": 25412,
+      "cap_per_10k_ops": 0.178019,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.517
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3566687,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 27122,
+      "meta_ops": 0,
+      "eval_ops": 27122,
+      "cap_per_10k_ops": 0.122901,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.51
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3536094,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 25392,
+      "meta_ops": 0,
+      "eval_ops": 25392,
+      "cap_per_10k_ops": 0.131275,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.274
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3572431,
+      "unseen_5dom_solve": 0.309524,
+      "levers_discovered": 0,
+      "full_ops": 26590,
+      "meta_ops": 0,
+      "eval_ops": 26590,
+      "cap_per_10k_ops": 0.116406,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.574
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3569218,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 26057,
+      "meta_ops": 0,
+      "eval_ops": 26057,
+      "cap_per_10k_ops": 0.1462,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.608
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3580008,
+      "unseen_5dom_solve": 0.357143,
+      "levers_discovered": 0,
+      "full_ops": 26932,
+      "meta_ops": 0,
+      "eval_ops": 26932,
+      "cap_per_10k_ops": 0.132609,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.465
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3522286,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 25169,
+      "meta_ops": 0,
+      "eval_ops": 25169,
+      "cap_per_10k_ops": 0.179737,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.427
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3505156,
+      "unseen_5dom_solve": 0.52381,
+      "levers_discovered": 0,
+      "full_ops": 24026,
+      "meta_ops": 0,
+      "eval_ops": 24026,
+      "cap_per_10k_ops": 0.218018,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.5
+      },
+      "wall_seconds": 0.62
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3550590,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 26899,
+      "meta_ops": 0,
+      "eval_ops": 26899,
+      "cap_per_10k_ops": 0.12392,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.72
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3574190,
+      "unseen_5dom_solve": 0.357143,
+      "levers_discovered": 0,
+      "full_ops": 25810,
+      "meta_ops": 0,
+      "eval_ops": 25810,
+      "cap_per_10k_ops": 0.138374,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.486
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3519789,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 25769,
+      "meta_ops": 0,
+      "eval_ops": 25769,
+      "cap_per_10k_ops": 0.147834,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.25,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.368
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3502261,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 24473,
+      "meta_ops": 0,
+      "eval_ops": 24473,
+      "cap_per_10k_ops": 0.184849,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.364
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3521494,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 27672,
+      "meta_ops": 0,
+      "eval_ops": 27672,
+      "cap_per_10k_ops": 0.137667,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.0,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.756
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3586806,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 24825,
+      "meta_ops": 0,
+      "eval_ops": 24825,
+      "cap_per_10k_ops": 0.153455,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.625
+      },
+      "wall_seconds": 0.384
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3513892,
+      "unseen_5dom_solve": 0.261905,
+      "levers_discovered": 0,
+      "full_ops": 28300,
+      "meta_ops": 0,
+      "eval_ops": 28300,
+      "cap_per_10k_ops": 0.092546,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.341
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3545164,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 23986,
+      "meta_ops": 0,
+      "eval_ops": 23986,
+      "cap_per_10k_ops": 0.188602,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.318
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3528961,
+      "unseen_5dom_solve": 0.404762,
+      "levers_discovered": 0,
+      "full_ops": 25925,
+      "meta_ops": 0,
+      "eval_ops": 25925,
+      "cap_per_10k_ops": 0.156128,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.772
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3562193,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 24932,
+      "meta_ops": 0,
+      "eval_ops": 24932,
+      "cap_per_10k_ops": 0.152797,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.459
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3531368,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 26092,
+      "meta_ops": 0,
+      "eval_ops": 26092,
+      "cap_per_10k_ops": 0.146004,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.717
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3533229,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 23412,
+      "meta_ops": 0,
+      "eval_ops": 23412,
+      "cap_per_10k_ops": 0.193226,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.625,
+        "information_theory_coding": 0.5
+      },
+      "wall_seconds": 0.336
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3544576,
+      "unseen_5dom_solve": 0.428571,
+      "levers_discovered": 0,
+      "full_ops": 23442,
+      "meta_ops": 0,
+      "eval_ops": 23442,
+      "cap_per_10k_ops": 0.182822,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.5,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.5,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.345
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3541826,
+      "unseen_5dom_solve": 0.47619,
+      "levers_discovered": 0,
+      "full_ops": 24965,
+      "meta_ops": 0,
+      "eval_ops": 24965,
+      "cap_per_10k_ops": 0.190743,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.5,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.337
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3525521,
+      "unseen_5dom_solve": 0.404762,
+      "levers_discovered": 0,
+      "full_ops": 26549,
+      "meta_ops": 0,
+      "eval_ops": 26549,
+      "cap_per_10k_ops": 0.152458,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.415
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3530250,
+      "unseen_5dom_solve": 0.285714,
+      "levers_discovered": 0,
+      "full_ops": 27361,
+      "meta_ops": 0,
+      "eval_ops": 27361,
+      "cap_per_10k_ops": 0.104424,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.634
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3576864,
+      "unseen_5dom_solve": 0.428571,
+      "levers_discovered": 0,
+      "full_ops": 26302,
+      "meta_ops": 0,
+      "eval_ops": 26302,
+      "cap_per_10k_ops": 0.162943,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.625
+      },
+      "wall_seconds": 0.541
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3578215,
+      "unseen_5dom_solve": 0.285714,
+      "levers_discovered": 0,
+      "full_ops": 29340,
+      "meta_ops": 0,
+      "eval_ops": 29340,
+      "cap_per_10k_ops": 0.09738,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.1,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.823
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3560249,
+      "unseen_5dom_solve": 0.380952,
+      "levers_discovered": 0,
+      "full_ops": 24710,
+      "meta_ops": 0,
+      "eval_ops": 24710,
+      "cap_per_10k_ops": 0.154169,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.125,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.324
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3520553,
+      "unseen_5dom_solve": 0.261905,
+      "levers_discovered": 0,
+      "full_ops": 28319,
+      "meta_ops": 0,
+      "eval_ops": 28319,
+      "cap_per_10k_ops": 0.092484,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.0,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.711
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3580833,
+      "unseen_5dom_solve": 0.404762,
+      "levers_discovered": 0,
+      "full_ops": 26217,
+      "meta_ops": 0,
+      "eval_ops": 26217,
+      "cap_per_10k_ops": 0.154389,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.3,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.5,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.5
+      },
+      "wall_seconds": 0.358
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3553565,
+      "unseen_5dom_solve": 0.333333,
+      "levers_discovered": 0,
+      "full_ops": 27420,
+      "meta_ops": 0,
+      "eval_ops": 27420,
+      "cap_per_10k_ops": 0.121566,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.125,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.637
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3564524,
+      "unseen_5dom_solve": 0.47619,
+      "levers_discovered": 0,
+      "full_ops": 24065,
+      "meta_ops": 0,
+      "eval_ops": 24065,
+      "cap_per_10k_ops": 0.197877,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.875,
+        "symbolic_logic_boolean": 0.625,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.549
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3505096,
+      "unseen_5dom_solve": 0.309524,
+      "levers_discovered": 0,
+      "full_ops": 25314,
+      "meta_ops": 0,
+      "eval_ops": 25314,
+      "cap_per_10k_ops": 0.122274,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.4,
+        "automata_pattern": 0.375,
+        "symbolic_logic_boolean": 0.375,
+        "physics_conservation_ode": 0.25,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.385
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3516543,
+      "unseen_5dom_solve": 0.47619,
+      "levers_discovered": 0,
+      "full_ops": 22862,
+      "meta_ops": 0,
+      "eval_ops": 22862,
+      "cap_per_10k_ops": 0.208289,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.625,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.375
+      },
+      "wall_seconds": 0.462
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3506134,
+      "unseen_5dom_solve": 0.357143,
+      "levers_discovered": 0,
+      "full_ops": 26361,
+      "meta_ops": 0,
+      "eval_ops": 26361,
+      "cap_per_10k_ops": 0.135482,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.25,
+        "symbolic_logic_boolean": 0.875,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.125
+      },
+      "wall_seconds": 0.518
+    },
+    {
+      "arm": "COMPUTE_MATCHED",
+      "seed": 3559922,
+      "unseen_5dom_solve": 0.452381,
+      "levers_discovered": 0,
+      "full_ops": 23551,
+      "meta_ops": 0,
+      "eval_ops": 23551,
+      "cap_per_10k_ops": 0.192086,
+      "false_positives": 0,
+      "per_domain": {
+        "dynamic": 0.2,
+        "automata_pattern": 0.75,
+        "symbolic_logic_boolean": 0.75,
+        "physics_conservation_ode": 0.375,
+        "information_theory_coding": 0.25
+      },
+      "wall_seconds": 0.476
+    }
+  ]
+}

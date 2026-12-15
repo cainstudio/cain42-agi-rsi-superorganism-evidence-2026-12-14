@@ -1,0 +1,45 @@
+{
+  "schema": "cain42.rsi_ho34.mdl.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:12:19Z",
+  "hypothesis": "A 28-example holdout with MDL tie-breaking eliminates spurious selection and reaches >=0.95 per task.",
+  "tasks": [
+    "sum_sq_over_len_sq",
+    "sum_times_range",
+    "range_sq_minus_sum",
+    "max_sq_over_len"
+  ],
+  "holdout": {
+    "adv": 16,
+    "test": 12
+  },
+  "selection": "train-only fit; exact on adv+test; <=2 terms; MDL tie-break",
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722630,
+    "randomness": "2081d3c016e39b643d27df7882391becb4bf3c783f53f5563b6680e27c61d51e"
+  },
+  "seeds": [
+    6672389,
+    6627864,
+    6625484,
+    6618216,
+    6600336,
+    6632919,
+    6615137,
+    6604036,
+    6688467,
+    6662888,
+    6602703,
+    6629014,
+    6680704,
+    6689708,
+    6609548,
+    6671172
+  ],
+  "primary": {
+    "sesoi": 0.95,
+    "require_zero_fp": true
+  }
+}

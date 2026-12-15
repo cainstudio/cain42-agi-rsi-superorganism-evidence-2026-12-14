@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.resid3.statistics.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "H1": {
+  "STATIC_NOISE": {
+   "n": 16,
+   "solve": 0.8529411764705882,
+   "ops": 11262.47794117647,
+   "eff": 0.7628413529411765
+  },
+  "STATIC_EXACT": {
+   "n": 16,
+   "solve": 0.6470588235294118,
+   "ops": 3377.612132352941,
+   "eff": 0.6200379264705883
+  },
+  "V3_INSTEP": {
+   "n": 16,
+   "solve": 0.8529411764705882,
+   "ops": 12845.797794117647,
+   "eff": 0.750174794117647
+  }
+ },
+ "H1_paired_efficiency_V3_vs_static": {
+  "wins": 0,
+  "losses": 16,
+  "ties": 0
+ },
+ "H2": {
+  "traps": 40,
+  "detected": 36,
+  "detection_rate": 0.9,
+  "detection_wilson": [
+   0.769482247724777,
+   0.9604204713173937
+  ],
+  "parity_detected": 16,
+  "parity_n": 20,
+  "feature_detected": 20,
+  "feature_n": 20,
+  "cert_detected": 20,
+  "clean": 499,
+  "false_rejections": 51,
+  "false_rejection_rate": 0.10220440881763528,
+  "fr_wilson": [
+   0.07859330570629273,
+   0.13189343313366367
+  ]
+ },
+ "gates": {
+  "H1_adaptive_beats_static": false,
+  "H2_structural_soundness": true,
+  "H3_multi_regime": "NOT_TESTED",
+  "H4_residual_efficiency": "NOT_TESTED",
+  "H5_inverse_free_typed": "NOT_TESTED",
+  "H6_third_order": "PARTIAL_INCONCLUSIVE",
+  "H7_cross_lineage": "PARTIAL_PREDECESSOR_ONLY",
+  "H8_compute": "PASS",
+  "H9_verification": "PASS",
+  "H10_external": "FAIL_0"
+ },
+ "compute": {
+  "h1_ops": 14952323,
+  "h2_audit_estimate_ops": 107800,
+  "total_estimate_ops": 15060123,
+  "cap_ops": 200000000
+ }
+}

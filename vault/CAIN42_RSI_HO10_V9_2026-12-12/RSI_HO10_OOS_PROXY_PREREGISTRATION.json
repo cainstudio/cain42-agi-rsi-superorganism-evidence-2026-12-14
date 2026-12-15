@@ -1,0 +1,96 @@
+{
+  "schema": "cain42.rsi_ho10_oos_proxy_preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "created_utc": "2026-12-12T15:18:08Z",
+  "drand_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721922,
+    "randomness": "5bf91839734fd763fff2376a9056db552fc952b47074ab0f2c084d69caf8870c"
+  },
+  "oos_pool": [
+    {
+      "id": "OOS9_01_HARD_VETO_2G",
+      "syn": false,
+      "fp_pen": true,
+      "hard_veto": true,
+      "memo": false,
+      "back": false,
+      "max_g": 2
+    },
+    {
+      "id": "OOS9_02_GREEDY_3G_NOFP",
+      "syn": false,
+      "fp_pen": false,
+      "hard_veto": false,
+      "memo": false,
+      "back": false,
+      "max_g": 3
+    },
+    {
+      "id": "OOS9_03_SYN_3G_NOFP",
+      "syn": true,
+      "fp_pen": false,
+      "hard_veto": false,
+      "memo": true,
+      "back": false,
+      "max_g": 3
+    },
+    {
+      "id": "OOS9_04_GREEDY_6G_NOFP",
+      "syn": false,
+      "fp_pen": false,
+      "hard_veto": false,
+      "memo": true,
+      "back": false,
+      "max_g": 6
+    },
+    {
+      "id": "OOS9_05_GREEDY_6G_ANNEAL",
+      "syn": false,
+      "fp_pen": true,
+      "hard_veto": false,
+      "memo": true,
+      "back": false,
+      "max_g": 6
+    },
+    {
+      "id": "OOS9_06_SYN_6G_NOFP",
+      "syn": true,
+      "fp_pen": false,
+      "hard_veto": false,
+      "memo": true,
+      "back": true,
+      "max_g": 6
+    },
+    {
+      "id": "OOS9_07_SYN_4G_ANNEAL",
+      "syn": true,
+      "fp_pen": true,
+      "hard_veto": false,
+      "memo": true,
+      "back": false,
+      "max_g": 4
+    },
+    {
+      "id": "OOS9_08_SYN_6G_ANNEAL_PRUNE",
+      "syn": true,
+      "fp_pen": true,
+      "hard_veto": false,
+      "memo": true,
+      "back": true,
+      "max_g": 6
+    }
+  ],
+  "pass_criteria": {
+    "top1_match_or_regret_le": 0.03,
+    "min_spearman_rho": 0.7,
+    "min_net_diff_vs_cm": 0.4,
+    "max_ops_ratio": 1.0
+  },
+  "source_sha256": {
+    "cain/meta_evo_v9/continuous_ode_ast_v9.py": "6c510150f60868a16d9014715184c6410da4d9ad66bac57f73a02715771a8e09",
+    "cain/meta_evo_v9/v9_meta_evolver.py": "ccbae9ecbf783db41b334bde5175bb482baac22a81a2411eae2bbdeabae425a1",
+    "cain/meta_evo_v9/phase_rsi_ho10_all_confirmatory.py": "815cffaee9f741b7df5e79c708ef4ee816c99f707d62e22f122a13d3a39fa4a6"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "cain42.rsi_ho10_oos_proxy_report.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "completed_utc": "2026-12-12T15:21:12Z",
+  "elapsed_sec": 183.86,
+  "verdict": "OOS9_CONTINUOUS_PROXY_VALIDATED_PASS",
+  "preregistration_sha256": "1d4d533e20e6ff9bad6555e106337c03fadd34a26119cde2e2b5118aa20c7331",
+  "sectigo_tsr": {
+    "verified": true,
+    "tsa": "https://timestamp.sectigo.com",
+    "tsr_file": "RSI_HO10_OOS_PROXY_PREREGISTRATION.tsr"
+  },
+  "proxy_top1_id": "OOS9_08_SYN_6G_ANNEAL_PRUNE",
+  "oracle_top1_net_id": "OOS9_08_SYN_6G_ANNEAL_PRUNE",
+  "top1_exact_match": true,
+  "top1_regret_net": 0.0,
+  "spearman_rho_net": 0.857143,
+  "proxy_vs_oracle_table": [
+    {
+      "arch_id": "OOS9_08_SYN_6G_ANNEAL_PRUNE",
+      "proxy_score": 0.96,
+      "oracle_net": 0.054948,
+      "oracle_solve": 0.166667,
+      "oracle_fp": 0.171875
+    },
+    {
+      "arch_id": "OOS9_07_SYN_4G_ANNEAL",
+      "proxy_score": 0.82,
+      "oracle_net": 0.039323,
+      "oracle_solve": 0.151042,
+      "oracle_fp": 0.171875
+    },
+    {
+      "arch_id": "OOS9_06_SYN_6G_NOFP",
+      "proxy_score": 0.68,
+      "oracle_net": 0.011979,
+      "oracle_solve": 0.208333,
+      "oracle_fp": 0.302083
+    },
+    {
+      "arch_id": "OOS9_05_GREEDY_6G_ANNEAL",
+      "proxy_score": 0.6,
+      "oracle_net": -0.028125,
+      "oracle_solve": 0.026042,
+      "oracle_fp": 0.083334
+    },
+    {
+      "arch_id": "OOS9_03_SYN_3G_NOFP",
+      "proxy_score": 0.5,
+      "oracle_net": -0.068229,
+      "oracle_solve": 0.046875,
+      "oracle_fp": 0.177084
+    },
+    {
+      "arch_id": "OOS9_04_GREEDY_6G_NOFP",
+      "proxy_score": 0.32,
+      "oracle_net": -0.105469,
+      "oracle_solve": 0.046875,
+      "oracle_fp": 0.234375
+    },
+    {
+      "arch_id": "OOS9_02_GREEDY_3G_NOFP",
+      "proxy_score": 0.12,
+      "oracle_net": -0.136979,
+      "oracle_solve": 0.005208,
+      "oracle_fp": 0.21875
+    },
+    {
+      "arch_id": "OOS9_01_HARD_VETO_2G",
+      "proxy_score": -0.37,
+      "oracle_net": -0.052344,
+      "oracle_solve": 0.005208,
+      "oracle_fp": 0.088542
+    }
+  ],
+  "confirmatory_16drand_vs_cm": {
+    "win_mean_net": 0.139193,
+    "cm_mean_net": -1.615755,
+    "diff": 1.754948,
+    "ci95": [
+      1.517868,
+      1.992027
+    ],
+    "p_raw": 2.3328382370223817e-56,
+    "ops_ratio": 0.7998,
+    "passed": true
+  },
+  "gates": {
+    "pass_top1": true,
+    "pass_rho": true,
+    "pass_cm": true,
+    "overall_pass": true
+  }
+}

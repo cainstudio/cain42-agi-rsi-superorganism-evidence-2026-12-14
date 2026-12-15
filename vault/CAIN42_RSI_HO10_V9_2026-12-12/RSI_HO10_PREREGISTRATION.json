@@ -1,0 +1,66 @@
+{
+  "schema": "cain42.rsi_ho10_v9_continuous_preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "created_utc": "2026-12-12T15:13:39Z",
+  "drand_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721913,
+    "randomness": "2eef84ba98c16e270067078ebcf668d715250ced882592af317509cfc702b9e6"
+  },
+  "n_seeds": 16,
+  "seeds": [
+    1047932655,
+    1047933758,
+    1047934861,
+    1047935964,
+    1047937067,
+    1047938170,
+    1047939273,
+    1047940376,
+    1047941479,
+    1047942582,
+    1047943685,
+    1047944788,
+    1047945891,
+    1047946994,
+    1047948097,
+    1047949200
+  ],
+  "n_gens": 6,
+  "task_budget": 20000,
+  "meta_budget": 460000,
+  "arms": [
+    "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER",
+    "V9_A_NO_SYNERGY_GREEDY",
+    "V9_B_NO_FP_PENALTY",
+    "V9_C_HARD_FP_VETO",
+    "HUMAN_POLY_OLS_BASELINE",
+    "RANDOM_META_V9",
+    "COMPUTE_MATCHED_NONREC_AST"
+  ],
+  "primary_endpoints": {
+    "E1_V9_vs_CM_NET_UTILITY_AND_OPS": {
+      "min_net_diff": 0.4,
+      "max_ops_ratio": 0.9,
+      "alpha_holm": 0.05
+    },
+    "E2_V9_vs_HUMAN_POLY_OOD_SOLVE": {
+      "min_solve_diff": 0.25,
+      "alpha_holm": 0.05
+    },
+    "E3_V9_vs_NO_SYNERGY_NET_UTILITY": {
+      "min_net_diff": 0.1,
+      "alpha_holm": 0.05
+    },
+    "E4_V9_vs_NO_FP_PENALTY_FP_REDUCTION": {
+      "min_fp_drop": 0.1,
+      "alpha_holm": 0.05
+    }
+  },
+  "source_sha256": {
+    "cain/meta_evo_v9/continuous_ode_ast_v9.py": "6c510150f60868a16d9014715184c6410da4d9ad66bac57f73a02715771a8e09",
+    "cain/meta_evo_v9/v9_meta_evolver.py": "ccbae9ecbf783db41b334bde5175bb482baac22a81a2411eae2bbdeabae425a1",
+    "cain/meta_evo_v9/phase_rsi_ho10_all_confirmatory.py": "815cffaee9f741b7df5e79c708ef4ee816c99f707d62e22f122a13d3a39fa4a6"
+  }
+}

@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.rsi_ho25c.prevalence.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "n_tasks": 320,
+ "n_seeds": 160,
+ "probe_budgets": [
+  4,
+  8,
+  16,
+  32,
+  70
+ ],
+ "catalog_sizes": {
+  "4": 2411,
+  "8": 2563,
+  "16": 2653,
+  "32": 2708,
+  "70": 2739
+ },
+ "prevalence": {
+  "4": {
+   "n_defects": 8,
+   "n_tasks": 320,
+   "rate": 0.025,
+   "wilson95": [
+    0.012721,
+    0.048548
+   ],
+   "catalog_size": 2411,
+   "size_ratio_vs_std": 1.0
+  },
+  "8": {
+   "n_defects": 5,
+   "n_tasks": 320,
+   "rate": 0.015625,
+   "wilson95": [
+    0.006692,
+    0.03605
+   ],
+   "catalog_size": 2563,
+   "size_ratio_vs_std": 1.063
+  },
+  "16": {
+   "n_defects": 3,
+   "n_tasks": 320,
+   "rate": 0.009375,
+   "wilson95": [
+    0.003193,
+    0.027197
+   ],
+   "catalog_size": 2653,
+   "size_ratio_vs_std": 1.1004
+  },
+  "32": {
+   "n_defects": 1,
+   "n_tasks": 320,
+   "rate": 0.003125,
+   "wilson95": [
+    0.000552,
+    0.017487
+   ],
+   "catalog_size": 2708,
+   "size_ratio_vs_std": 1.1232
+  },
+  "70": {
+   "n_defects": 0,
+   "n_tasks": 320,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.011863
+   ],
+   "catalog_size": 2739,
+   "size_ratio_vs_std": 1.136
+  }
+ },
+ "defect_examples": {
+  "4": [
+   53,
+   79,
+   92,
+   111,
+   115,
+   189,
+   201,
+   260
+  ],
+  "8": [
+   79,
+   92,
+   111,
+   115,
+   201
+  ],
+  "16": [
+   79,
+   115,
+   201
+  ],
+  "32": [
+   115
+  ],
+  "70": []
+ },
+ "decision": {
+  "std_prevalence_lower_ci": 0.012721,
+  "fix_warranted_lower_ci_gt_0.5pct": true,
+  "minimal_budget_le_0.5pct_and_le_1.25x_size": 32,
+  "precheck": "generator-side truth-fit check; ~0 marginal cost (one membership test per task); no catalog growth, no ambiguity regression"
+ },
+ "verdict": "PREVALENCE_CHARACTERISED_WARRANTED"
+}

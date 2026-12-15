@@ -1,0 +1,198 @@
+{
+ "schema": "cain42.rsi_ho13.posthoc.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_verdict": "COMPOSITIONAL_SYNTHESIS_NOT_SUPPORTED",
+ "frozen_hypotheses": {
+  "H1_floor": true,
+  "H2_two_stage": false,
+  "H3_three_stage": true,
+  "H4_cegis_null": true,
+  "H5_predictability": true,
+  "H6_selection": false,
+  "H7_random_null": true
+ },
+ "note": "Post-hoc conditional factorial decomposition. The frozen main-effect gate is unchanged.",
+ "conditional_effects": {
+  "beam_given_two_stage": {
+   "effect": 0.572917,
+   "ci95": [
+    0.524169,
+    0.621664
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "two_stage_given_beam": {
+   "effect": 0.614583,
+   "ci95": [
+    0.565836,
+    0.663331
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "two_stage_given_no_beam": {
+   "effect": 0.041667,
+   "ci95": [
+    0.041667,
+    0.041667
+   ],
+   "wins": 24,
+   "ties": 0,
+   "losses": 0
+  },
+  "three_stage_given_beam_two_stage": {
+   "effect": -0.001736,
+   "ci95": [
+    -0.065813,
+    0.062341
+   ],
+   "wins": 10,
+   "ties": 4,
+   "losses": 10
+  },
+  "cegis_given_beam_two_three": {
+   "effect": 0.006944,
+   "ci95": [
+    -0.041084,
+    0.054973
+   ],
+   "wins": 8,
+   "ties": 5,
+   "losses": 11
+  }
+ },
+ "interaction_beam_x_two_stage": {
+  "effect": 0.572917,
+  "ci95": [
+   0.524169,
+   0.621664
+  ],
+  "wins": 24,
+  "ties": 0,
+  "losses": 0
+ },
+ "cell_means_E1": {
+  "0000": 0.0,
+  "1000": 0.0,
+  "0100": 0.041667,
+  "0010": 0.166667,
+  "1100": 0.614583,
+  "1110": 0.612847,
+  "1111": 0.619792
+ },
+ "efficiency_config_by_family": {
+  "h0": {
+   "best_E1": [
+    "B_1111_E1",
+    0.576389
+   ],
+   "best_E3": [
+    "B_1111_E3",
+    0.597222
+   ],
+   "E1_minus_E3": -0.020833
+  },
+  "h1": {
+   "best_E1": [
+    "B_1111_E1",
+    0.652778
+   ],
+   "best_E3": [
+    "B_1111_E3",
+    0.5625
+   ],
+   "E1_minus_E3": 0.090278
+  },
+  "h2": {
+   "best_E1": [
+    "B_1101_E1",
+    0.625
+   ],
+   "best_E3": [
+    "B_1111_E3",
+    0.555556
+   ],
+   "E1_minus_E3": 0.069444
+  },
+  "h3": {
+   "best_E1": [
+    "B_1110_E1",
+    0.736111
+   ],
+   "best_E3": [
+    "B_1111_E3",
+    0.583333
+   ],
+   "E1_minus_E3": 0.152778
+  }
+ },
+ "selection": {
+  "pick": "B_1110_E3",
+  "dev": 0.717014,
+  "hits": 1,
+  "mean_regret": 0.078125,
+  "per_family_regret": {
+   "h0": 0.0,
+   "h1": 0.090278,
+   "h2": 0.069444,
+   "h3": 0.152778
+  },
+  "reading": "The dev board favors the E3 efficiency config; three of four held families favor E1. Single-family dev selection overfits the efficiency configuration."
+ },
+ "leave_one_family_out": {
+  "hits": 1,
+  "n": 4,
+  "mean_regret": 0.064236,
+  "per_family": {
+   "h0": {
+    "train_on": [
+     "h1",
+     "h2",
+     "h3"
+    ],
+    "pick": "B_1110_E1",
+    "hit": false,
+    "regret": 0.076389
+   },
+   "h1": {
+    "train_on": [
+     "h0",
+     "h2",
+     "h3"
+    ],
+    "pick": "B_1110_E1",
+    "hit": true,
+    "regret": 0.034722
+   },
+   "h2": {
+    "train_on": [
+     "h0",
+     "h1",
+     "h3"
+    ],
+    "pick": "B_1111_E1",
+    "hit": false,
+    "regret": 0.069444
+   },
+   "h3": {
+    "train_on": [
+     "h0",
+     "h1",
+     "h2"
+    ],
+    "pick": "B_1100_E1",
+    "hit": false,
+    "regret": 0.076389
+   }
+  },
+  "reading": "Selecting on three held families and testing on the fourth tests whether a multi-family dev board removes the single-family efficiency overfit."
+ },
+ "false_positives": {
+  "flagged_rejected_candidates": 191,
+  "accepted_false_solutions": 0,
+  "note": "The engine sets solved=True only after the independent evaluator accepts on hidden_eval. The flagged count is rejected attempts."
+ }
+}

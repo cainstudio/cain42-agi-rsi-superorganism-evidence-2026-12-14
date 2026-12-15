@@ -1,0 +1,361 @@
+{
+ "schema": "cain42.rsi_query1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-QUERY-1-ACTIVE-DISAMBIGUATION",
+ "frozen_at": "2026-12-13T16:56:15Z",
+ "question": "When the version space is underdetermined, can the system choose the input whose label most reduces ambiguity, and resolve it in few queries?",
+ "mechanism": "Greedy information strategies over the consistent-program set: pick the admissible input that maximises behaviour separation; query its label; restrict the version space; repeat.",
+ "arms": [
+  "NONE",
+  "random",
+  "max_distinct",
+  "split_entropy",
+  "pairwise"
+ ],
+ "budgets": [
+  1,
+  2,
+  3,
+  5
+ ],
+ "identification_criterion": "one behaviour class on a held-out check set of disjoint random inputs (4 per length); query pool never used for the criterion; hidden_eval never read",
+ "hypotheses": {
+  "Q1": "pairwise ident_rate at budget 3 >= 0.90 on ambiguous tasks",
+  "Q2": "pairwise mean_queries at budget 5 <= 0.5 x random mean_queries",
+  "Q3": "post_ident_error <= 0.02 for every active strategy at budget 5",
+  "Q4": "at budget 1, pairwise ident_rate >= 1.5 x random ident_rate",
+  "Q5": "pairwise mean_ops at budget 5 <= 3.0 x the fit-only cost (NONE)"
+ },
+ "decision": "ACTIVE_DISAMBIGUATION_SUPPORTED iff Q1,Q2,Q3; PARTIAL iff Q1; else NOT_SUPPORTED. Q4,Q5 corroborating.",
+ "sample": {
+  "dev_seeds": [
+   99101,
+   99102,
+   99103
+  ],
+  "n_test_seeds": 8,
+  "tasks_per_seed": 48,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6724998,
+   "randomness": "99d5c16e0b126ed4977cff89d70d80e56ea0c34d6148a1259a0cb40d84a39a3a"
+  }
+ },
+ "dev_base_rates": {
+  "b1": {
+   "all": {
+    "n": 144,
+    "NONE": {
+     "ident_rate": 0.368056,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.368056,
+     "mean_ops": 296.3
+    },
+    "random": {
+     "ident_rate": 0.409722,
+     "mean_queries": 0.632,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.409722,
+     "mean_ops": 318.3
+    },
+    "max_distinct": {
+     "ident_rate": 0.479167,
+     "mean_queries": 0.632,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.479167,
+     "mean_ops": 309.5
+    },
+    "split_entropy": {
+     "ident_rate": 0.479167,
+     "mean_queries": 0.632,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.479167,
+     "mean_ops": 309.5
+    },
+    "pairwise": {
+     "ident_rate": 0.479167,
+     "mean_queries": 0.632,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.479167,
+     "mean_ops": 309.0
+    }
+   },
+   "ambiguous": {
+    "n": 72,
+    "NONE": {
+     "ident_rate": 0.0,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 338.6
+    },
+    "random": {
+     "ident_rate": 0.055556,
+     "mean_queries": 1.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.055556,
+     "mean_ops": 378.6
+    },
+    "max_distinct": {
+     "ident_rate": 0.0,
+     "mean_queries": 1.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 363.8
+    },
+    "split_entropy": {
+     "ident_rate": 0.0,
+     "mean_queries": 1.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 363.8
+    },
+    "pairwise": {
+     "ident_rate": 0.0,
+     "mean_queries": 1.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 362.9
+    }
+   }
+  },
+  "b2": {
+   "all": {
+    "n": 144,
+    "NONE": {
+     "ident_rate": 0.368056,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.368056,
+     "mean_ops": 296.3
+    },
+    "random": {
+     "ident_rate": 0.465278,
+     "mean_queries": 1.222,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.465278,
+     "mean_ops": 318.3
+    },
+    "max_distinct": {
+     "ident_rate": 0.756944,
+     "mean_queries": 1.153,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.756944,
+     "mean_ops": 309.5
+    },
+    "split_entropy": {
+     "ident_rate": 0.756944,
+     "mean_queries": 1.153,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.756944,
+     "mean_ops": 309.5
+    },
+    "pairwise": {
+     "ident_rate": 0.861111,
+     "mean_queries": 1.153,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.861111,
+     "mean_ops": 309.0
+    }
+   },
+   "ambiguous": {
+    "n": 72,
+    "NONE": {
+     "ident_rate": 0.0,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 338.6
+    },
+    "random": {
+     "ident_rate": 0.138889,
+     "mean_queries": 1.944,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.138889,
+     "mean_ops": 378.6
+    },
+    "max_distinct": {
+     "ident_rate": 0.513889,
+     "mean_queries": 2.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.513889,
+     "mean_ops": 363.8
+    },
+    "split_entropy": {
+     "ident_rate": 0.513889,
+     "mean_queries": 2.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.513889,
+     "mean_ops": 363.8
+    },
+    "pairwise": {
+     "ident_rate": 0.722222,
+     "mean_queries": 2.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.722222,
+     "mean_ops": 362.9
+    }
+   }
+  },
+  "b3": {
+   "all": {
+    "n": 144,
+    "NONE": {
+     "ident_rate": 0.368056,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.368056,
+     "mean_ops": 296.3
+    },
+    "random": {
+     "ident_rate": 0.506944,
+     "mean_queries": 1.757,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.506944,
+     "mean_ops": 318.3
+    },
+    "max_distinct": {
+     "ident_rate": 1.0,
+     "mean_queries": 1.396,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 309.5
+    },
+    "split_entropy": {
+     "ident_rate": 1.0,
+     "mean_queries": 1.396,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 309.5
+    },
+    "pairwise": {
+     "ident_rate": 1.0,
+     "mean_queries": 1.292,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 309.0
+    }
+   },
+   "ambiguous": {
+    "n": 72,
+    "NONE": {
+     "ident_rate": 0.0,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 338.6
+    },
+    "random": {
+     "ident_rate": 0.222222,
+     "mean_queries": 2.806,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.222222,
+     "mean_ops": 378.6
+    },
+    "max_distinct": {
+     "ident_rate": 1.0,
+     "mean_queries": 2.486,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 363.8
+    },
+    "split_entropy": {
+     "ident_rate": 1.0,
+     "mean_queries": 2.486,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 363.8
+    },
+    "pairwise": {
+     "ident_rate": 1.0,
+     "mean_queries": 2.278,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 362.9
+    }
+   }
+  },
+  "b5": {
+   "all": {
+    "n": 144,
+    "NONE": {
+     "ident_rate": 0.368056,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.368056,
+     "mean_ops": 296.3
+    },
+    "random": {
+     "ident_rate": 0.597222,
+     "mean_queries": 2.701,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.597222,
+     "mean_ops": 318.3
+    },
+    "max_distinct": {
+     "ident_rate": 1.0,
+     "mean_queries": 1.396,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 309.5
+    },
+    "split_entropy": {
+     "ident_rate": 1.0,
+     "mean_queries": 1.396,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 309.5
+    },
+    "pairwise": {
+     "ident_rate": 1.0,
+     "mean_queries": 1.292,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 309.0
+    }
+   },
+   "ambiguous": {
+    "n": 72,
+    "NONE": {
+     "ident_rate": 0.0,
+     "mean_queries": 0.0,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.0,
+     "mean_ops": 338.6
+    },
+    "random": {
+     "ident_rate": 0.388889,
+     "mean_queries": 4.292,
+     "post_ident_error": 0.0,
+     "solved_rate": 0.388889,
+     "mean_ops": 378.6
+    },
+    "max_distinct": {
+     "ident_rate": 1.0,
+     "mean_queries": 2.486,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 363.8
+    },
+    "split_entropy": {
+     "ident_rate": 1.0,
+     "mean_queries": 2.486,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 363.8
+    },
+    "pairwise": {
+     "ident_rate": 1.0,
+     "mean_queries": 2.278,
+     "post_ident_error": 0.0,
+     "solved_rate": 1.0,
+     "mean_ops": 362.9
+    }
+   }
+  }
+ },
+ "compute_policy": "every program evaluation and every oracle label charged",
+ "external_replications": 0
+}

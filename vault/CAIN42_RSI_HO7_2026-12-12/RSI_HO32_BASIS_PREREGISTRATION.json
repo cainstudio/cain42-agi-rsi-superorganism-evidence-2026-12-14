@@ -1,0 +1,50 @@
+{
+  "schema": "cain42.rsi_ho32.basis.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:04:54Z",
+  "hypothesis": "Candidate-term proposal plus greedy fit invents terms covering held-out statistics.",
+  "tasks": [
+    "len_times_range",
+    "max_times_sum",
+    "range_sq",
+    "sum_sq_over_len_sq"
+  ],
+  "base": [
+    "sum",
+    "len",
+    "sum_sq",
+    "max",
+    "min",
+    "range"
+  ],
+  "proposal": "originals, squares, products, guarded ratios",
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722615,
+    "randomness": "32cdf313d4c6b2210b775ce7560c66268e25480a2667c935cd9eb9f51652a90f"
+  },
+  "seeds": [
+    6306727,
+    6305395,
+    6363469,
+    6352057,
+    6314381,
+    6340058,
+    6382055,
+    6315675,
+    6317526,
+    6359507,
+    6359312,
+    6311053,
+    6386834,
+    6302689,
+    6352727,
+    6353997
+  ],
+  "primary": {
+    "sesoi": 0.1,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  }
+}

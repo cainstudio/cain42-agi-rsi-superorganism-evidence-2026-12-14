@@ -1,0 +1,101 @@
+{
+ "schema": "cain42.rsi_compose1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMPOSE-1-UNION-INTERSECTION",
+ "frozen_at": "2026-12-14T01:05:03Z",
+ "question": "Can a two-axis audit diagnose union vs intersection and synthesize the composed predicate, where BOUND-7 refuses unions and false-commits intersections?",
+ "mechanism": {
+  "BOUND7": "hybrid-ladder detect-synth tier (refuses unions; misses intersections)",
+  "COMPOSE": "two-axis ladder + joint grid + composition-type diagnosis + union/intersection inference"
+ },
+ "hypotheses": {
+  "H1": "UNION COMPOSE solve >=0.90 and false <=0.01; BOUND7 solve <=0.10.",
+  "H2": "INTER COMPOSE solve >=0.50 and false <=0.01; BOUND7 solve <=0.05.",
+  "H3": "DECL COMPOSE solve >=0.95 and false <=0.01 (no regression).",
+  "H4": "AXIS COMPOSE solve >=0.90; HEAD solve >=0.99/false <=0.01; COIN false >=0.99.",
+  "H5": "Composition diagnosis accuracy >=0.95 on UNION/INTER.",
+  "H6": "COMPOSE labels: UNION <=60, INTER <=80."
+ },
+ "decision": "COMPOSITION_SYNTH_SUPPORTED iff H1-H5; PARTIAL if H1,H3,H4; else NOT_SUPPORTED.",
+ "primary_endpoint": "UNION and INTER COMPOSE solve",
+ "sample": {
+  "dev_seeds": [
+   99891,
+   99892,
+   99893
+  ],
+  "n_test_seeds": 12,
+  "per_family_per_seed": 16,
+  "families": [
+   "TAIL_LEN_40",
+   "TAIL_LEN_64",
+   "TAIL_LEN_96",
+   "TAIL_LEN_120",
+   "TAIL_LEN_126",
+   "TAIL_MAG_9",
+   "TAIL_MAG_65",
+   "TAIL_MAG_513",
+   "TAIL_MAG_1025",
+   "BAND_LEN_40_56",
+   "BAND_LEN_80_96",
+   "BAND_LEN_110_124",
+   "COINCIDENT",
+   "HEAD_ONLY",
+   "LEN20_38",
+   "MAG20_38",
+   "LEN60_72",
+   "MAG60_72",
+   "UNION_SAME_20_38",
+   "UNION_DIFF_L20_38_M60_72",
+   "INTER_SAME_20_38",
+   "INTER_DIFF_L20_38_M60_72"
+  ],
+  "test_seeds": [
+   100957,
+   76934,
+   102743,
+   92001,
+   74105,
+   81087,
+   67417,
+   106253,
+   133614,
+   63234,
+   87774,
+   81068
+  ],
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725976,
+   "randomness": "3124810810923293b14fc7d4730b015bcbfa3d91306a792f193f89497d7ca440"
+  },
+  "excluded_existing_seeds": 5083
+ },
+ "test_seeds": [
+  100957,
+  76934,
+  102743,
+  92001,
+  74105,
+  81087,
+  67417,
+  106253,
+  133614,
+  63234,
+  87774,
+  81068
+ ],
+ "preflight": {
+  "test_dev_seed_disjoint": true,
+  "code_hashes_present": true
+ },
+ "code_sha256": {
+  "cain/meta_evo_v10/compositional_synth.py": "2b7e4327a7fb33dc25b93760712d9218f2324d9e3d5c3d7acdc17203404b3312",
+  "cain/meta_evo_v10/multi_axis_v2.py": "2e8d55aece6f859856a43b23647fac639adb42dc9a0374384eaebd664e267bb9",
+  "cain/meta_evo_v10/tiered_cover_v2.py": "30b068c533863dccee69a3cc66bcb7c619df267d70ef6af75e2d76b7ef2066bf",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a"
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

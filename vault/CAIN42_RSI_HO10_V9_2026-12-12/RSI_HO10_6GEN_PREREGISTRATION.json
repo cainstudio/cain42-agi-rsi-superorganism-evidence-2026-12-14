@@ -1,0 +1,50 @@
+{
+  "schema": "cain42.rsi_ho10_6gen_preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "created_utc": "2026-12-12T15:15:55Z",
+  "drand_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721917,
+    "randomness": "78ce0db27fbd8fa916c9fc5c0ffc1706c3cd6bc14f4252899553b1f1939c6751"
+  },
+  "n_seeds": 16,
+  "seeds": [
+    761535632,
+    761536951,
+    761538270,
+    761539589,
+    761540908,
+    761542227,
+    761543546,
+    761544865,
+    761546184,
+    761547503,
+    761548822,
+    761550141,
+    761551460,
+    761552779,
+    761554098,
+    761555417
+  ],
+  "arms": [
+    "V9_AUTONOMOUS_6GEN",
+    "V9_A_NO_SYNERGY_6GEN",
+    "HUMAN_POLY_OLS_6GEN",
+    "CM_NONREC_6GEN"
+  ],
+  "primary_endpoints": {
+    "G1_V9_GEN6_MINUS_GEN1_SOLVE": {
+      "min_gain": 0.25
+    },
+    "G2_V9_vs_CM_6GEN_NET_AND_OPS": {
+      "min_net_diff": 0.45,
+      "max_ops_ratio": 0.85
+    }
+  },
+  "source_sha256": {
+    "cain/meta_evo_v9/continuous_ode_ast_v9.py": "6c510150f60868a16d9014715184c6410da4d9ad66bac57f73a02715771a8e09",
+    "cain/meta_evo_v9/v9_meta_evolver.py": "ccbae9ecbf783db41b334bde5175bb482baac22a81a2411eae2bbdeabae425a1",
+    "cain/meta_evo_v9/phase_rsi_ho10_all_confirmatory.py": "815cffaee9f741b7df5e79c708ef4ee816c99f707d62e22f122a13d3a39fa4a6"
+  }
+}

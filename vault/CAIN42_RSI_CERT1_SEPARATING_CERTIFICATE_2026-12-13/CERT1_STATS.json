@@ -1,0 +1,181 @@
+{
+ "schema": "cain42.rsi_cert1.stats.v1",
+ "note": "derived descriptive statistics from CERT1_RESULTS.json; not an independent endpoint",
+ "masquerade": {
+  "PRIOR": {
+   "solve": 0.921875,
+   "false_commits": 18,
+   "false_rate": 0.070312,
+   "ops": 1221.7,
+   "probe_ops": 389.4,
+   "search_ops": 336.4,
+   "false_rate_wilson95": [
+    0.044935,
+    0.108395
+   ]
+  },
+  "RANDOM3": {
+   "solve": 0.988281,
+   "false_commits": 3,
+   "false_rate": 0.011719,
+   "ops": 915.2,
+   "probe_ops": 57.8,
+   "search_ops": 345.2,
+   "false_rate_wilson95": [
+    0.003993,
+    0.033882
+   ]
+  },
+  "RANDOM3_L8": {
+   "solve": 0.988281,
+   "false_commits": 3,
+   "false_rate": 0.011719,
+   "ops": 915.2,
+   "probe_ops": 57.8,
+   "search_ops": 345.2,
+   "false_rate_wilson95": [
+    0.003993,
+    0.033882
+   ]
+  },
+  "RANDOM6": {
+   "solve": 0.988281,
+   "false_commits": 3,
+   "false_rate": 0.011719,
+   "ops": 973.0,
+   "probe_ops": 115.6,
+   "search_ops": 345.2,
+   "false_rate_wilson95": [
+    0.003993,
+    0.033882
+   ]
+  },
+  "RANDOM10": {
+   "solve": 0.988281,
+   "false_commits": 3,
+   "false_rate": 0.011719,
+   "ops": 1050.1,
+   "probe_ops": 192.6,
+   "search_ops": 345.2,
+   "false_rate_wilson95": [
+    0.003993,
+    0.033882
+   ]
+  },
+  "RANDOM100": {
+   "solve": 0.988281,
+   "false_commits": 3,
+   "false_rate": 0.011719,
+   "ops": 2783.6,
+   "probe_ops": 1926.2,
+   "search_ops": 345.2,
+   "false_rate_wilson95": [
+    0.003993,
+    0.033882
+   ]
+  },
+  "CERT": {
+   "solve": 0.988281,
+   "false_commits": 3,
+   "false_rate": 0.011719,
+   "ops": 915.2,
+   "probe_ops": 57.8,
+   "search_ops": 345.2,
+   "false_rate_wilson95": [
+    0.003993,
+    0.033882
+   ]
+  }
+ },
+ "ambiguous_in_base_posthoc": {
+  "PRIOR": {
+   "solve": 1.0,
+   "false_commits": 0,
+   "false_rate": 0.0,
+   "false_rate_wilson95": [
+    0.0,
+    0.014784
+   ]
+  },
+  "RANDOM3": {
+   "solve": 0.9375,
+   "false_commits": 16,
+   "false_rate": 0.0625,
+   "false_rate_wilson95": [
+    0.038833,
+    0.099103
+   ]
+  },
+  "RANDOM6": {
+   "solve": 1.0,
+   "false_commits": 0,
+   "false_rate": 0.0,
+   "false_rate_wilson95": [
+    0.0,
+    0.014784
+   ]
+  },
+  "RANDOM100": {
+   "solve": 1.0,
+   "false_commits": 0,
+   "false_rate": 0.0,
+   "false_rate_wilson95": [
+    0.0,
+    0.014784
+   ]
+  },
+  "CERT": {
+   "solve": 1.0,
+   "false_commits": 0,
+   "false_rate": 0.0,
+   "false_rate_wilson95": [
+    0.0,
+    0.014784
+   ]
+  }
+ },
+ "fisher": {
+  "C1_RANDOM3_vs_CERT_masq": 1.0,
+  "PRIOR_vs_CERT_masq": 0.0011976661,
+  "posthoc_ambiguous_RANDOM3_vs_CERT": 2.39645e-05
+ },
+ "efficiency": {
+  "PRIOR": {
+   "total_ratio": 0.7491,
+   "probe_ratio": 0.1484,
+   "solve_delta": 0.066406
+  },
+  "RANDOM3": {
+   "total_ratio": 1.0,
+   "probe_ratio": 1.0,
+   "solve_delta": 0.0
+  },
+  "RANDOM6": {
+   "total_ratio": 0.9406,
+   "probe_ratio": 0.5,
+   "solve_delta": 0.0
+  },
+  "RANDOM10": {
+   "total_ratio": 0.8715,
+   "probe_ratio": 0.3001,
+   "solve_delta": 0.0
+  },
+  "RANDOM100": {
+   "total_ratio": 0.3288,
+   "probe_ratio": 0.03,
+   "solve_delta": 0.0
+  }
+ },
+ "charged_ops_all_arms": 6730326,
+ "charged_ops_CERT": 795492,
+ "flags": {
+  "C1": false,
+  "C2": false,
+  "C3": true,
+  "C4": true,
+  "C5": true,
+  "C7": false,
+  "S2": true
+ },
+ "verdict": "NOT_SUPPORTED"
+}

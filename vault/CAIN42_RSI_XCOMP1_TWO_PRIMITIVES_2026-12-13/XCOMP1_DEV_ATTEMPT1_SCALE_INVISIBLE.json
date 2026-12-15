@@ -1,0 +1,56 @@
+{
+ "schema": "cain42.rsi_xcomp1.dev_attempts.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "label": "NON_SEALED_DEV_ATTEMPTS_PRESERVED",
+ "attempt_1_scale_invisible": {
+  "design": "X1 = count_eq_max(gated_scale(10,2)(x))",
+  "observed": {
+   "composed": 1.0,
+   "global_only": 1.0,
+   "fit_pair": [
+    "id",
+    [
+     "eq01",
+     "max",
+     "sum"
+    ]
+   ]
+  },
+  "reason_rejected": "Positive scaling preserves order and equality, so count_eq_max(scale(x)) == count_eq_max(x). The gate is behaviourally invisible; the task is not a composition."
+ },
+ "attempt_2_identifiability": {
+  "design": "X1 = count_eq_max(x) if len<T else count_eq_min(x) (gated sign flip)",
+  "observed": {
+   "composed": 0.875,
+   "match_true": 0.875,
+   "one_fit": [
+    "id",
+    [
+     "eq01",
+     "min",
+     "sum"
+    ]
+   ]
+  },
+  "reason_rejected": "On 1/8 tasks the visible splits did not contain an input whose max-count differs from its min-count, so count_eq_min fit the visible splits and failed hidden. The task was not identifiable from visible data."
+ },
+ "fix": "Added short and long identifiability discriminators (e.g. [5,1,5], [5,1,5]*4+[5]) to train, adv, test and hidden_eval. This is a task-structure gate applied before any arm is scored, not outcome selection.",
+ "final_families": {
+  "X1_count_flip": [
+   "neg_10",
+   [
+    "eq01",
+    "max",
+    "sum"
+   ]
+  ],
+  "X2_idxsum_flip": [
+   "neg_12",
+   [
+    "idx_eq",
+    "max",
+    "sum"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.rsi_ho15b.zero_fp.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-15-META-DISCOVERS-REPRESENTATION",
+ "frozen_at": "2026-12-12T08:07:55Z",
+ "question": "Can the cold-start meta-loop discover the composition lever pair from task evidence alone?",
+ "family": {
+  "dev": "compositional_2stage build_tasks (24 pairs, first 12 as probes)",
+  "held": "compositional_2stage build_heldout_tasks (12 disjoint pairs)"
+ },
+ "seeds": [
+  9180646,
+  9150581,
+  9112054,
+  9116454,
+  9181188,
+  9104807,
+  9158394,
+  9118488,
+  9115172,
+  9123182,
+  9125724,
+  9115375,
+  9145219,
+  9142651,
+  9180021,
+  9120269,
+  9106695,
+  9104929,
+  9163523,
+  9149183,
+  9182269,
+  9185789,
+  9187821,
+  9100293
+ ],
+ "arms": [
+  "A_DISCOVER",
+  "B_PAIR",
+  "B_BEAM",
+  "B_TWOSTAGE",
+  "C_ABLATED",
+  "CM"
+ ],
+ "generations": 3,
+ "probe_budget_ops": 850,
+ "meta_budget_ops": 5200,
+ "c_ablation": "el_two_stage_compositional_synth removed from EL_LEVER_CATALOG and from AGNOSTIC_SYNERGY_BUNDLES inside the worker process before the run",
+ "hypotheses": {
+  "H1": "held(A) >= 0.70 * held(B_PAIR)",
+  "H2": "held(A) - held(C_ABLATED) >= +0.15",
+  "H3": "both levers active in >= 70% of A seeds",
+  "H4": "held(A) - held(CM) >= +0.05"
+ },
+ "decision": "META_DISCOVERS_REPRESENTATION iff H1 and H2 and H3 and A_DISCOVER fp == 0.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721061,
+  "randomness": "a48eea471a8a3afd64e68a663e1daa0613284cfaf8cbc231eb9393afd9b98d24"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho15b_fp.py": "94eaf41b4486cb69e7a10073aec29d3e8abdd81ffea5da58caeceb7399bb9fef",
+  "cain/meta_evo_v9/compositional_family.py": "1c49fa89e6a2d70307dccaac9d026225ce5473e6e5eff5018d6e47b8541356f5",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5",
+  "cain/meta_evo_v5/universal_nonrec_control_v5.py": "076462df0e8060968de3e0fa2cdb3155a88c01035c4c534a9d179717be0d9c86"
+ }
+}

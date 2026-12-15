@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.external_repro.active_probe.v3",
+ "implementation": "cross-modality transfer: 10 string atoms; stdlib only",
+ "trials": 300,
+ "success": {
+  "passive@1": 0.343333,
+  "fixed@1": 0.326667,
+  "random@1": 0.383333,
+  "active@1": 0.593333,
+  "reversed@1": 0.126667,
+  "passive@2": 0.763333,
+  "fixed@2": 0.75,
+  "random@2": 0.75,
+  "active@2": 1.0,
+  "reversed@2": 0.126667
+ },
+ "predictions": {
+  "P1_active_at_1_ge_0.50": true,
+  "P2_active_minus_passive_at_1_ge_0.15": true,
+  "P3_active_minus_random_at_1_ge_0.15": true,
+  "P4_active_at_2_ge_0.95": true,
+  "P5_reversed_at_1_le_passive_at_1": true
+ },
+ "passed": true,
+ "note": "Local execution is internal validation, not external replication."
+}

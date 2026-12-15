@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.rsi_gate3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-GATE-3-STRUCTURAL",
+ "frozen_at": "2026-12-14T00:21:43Z",
+ "question": "Does the key-agnostic two-layer gate generalize across three different package structures and five injected defect types?",
+ "bases": {
+  "BOUND1": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14",
+  "AUDIT2": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14",
+  "OBS1_ATT2": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14"
+ },
+ "defects": [
+  "floor",
+  "stale_hash",
+  "no_log",
+  "seed_overlap",
+  "duplicate_seeds"
+ ],
+ "packages": {
+  "historical_invalid": {
+   "OBS1_ATT1": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/ATTEMPT1_INVALID/OBS1_PREREGISTRATION.json",
+   "POL1_ATT1": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/ATTEMPT1_INVALID/POL1_PREREGISTRATION.json",
+   "AUDIT1_ATT1": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/ATTEMPT1_INVALID/AUDIT1_PREREGISTRATION.json"
+  },
+  "valid": {
+   "OBS1_ATT2": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/OBS1_PREREGISTRATION.json",
+   "POL1_ATT2": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/POL1_PREREGISTRATION.json",
+   "AUDIT1_ATT2": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/AUDIT1_PREREGISTRATION.json",
+   "AUDIT2": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14/AUDIT2_PREREGISTRATION.json",
+   "BOUND1": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14/BOUND1_PREREGISTRATION.json",
+   "AUDIT3": "CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14/AUDIT3_PREREGISTRATION.json",
+   "PREFLIGHT1": "CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14/PREFLIGHT1_PREREGISTRATION.json"
+  }
+ },
+ "hypotheses": {
+  "H1": "3/3 historical invalid flagged (replication).",
+  "H2": "0/10 valid false alarms (7 sealed valid + 3 clean base copies).",
+  "H3": "15/15 injected defects blocked (3 bases x 5 defects); 3/3 clean copies pass.",
+  "H4": "4/4 design code mutations blocked; clean reference passes.",
+  "H5": "Combined gate blocks 19/19 defects and passes clean package + clean code."
+ },
+ "decision": "GATE_STRUCTURAL_SUPPORTED iff H1-H5.",
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/package_audit_v3.py": "32441532d25f4e6b437f5f6a689e53ab85b3977dce0bb8f379f966f347246d5c",
+  "cain/meta_evo_v10/preflight_audit.py": "06de349a02438ac407b9aea579cceebb5b83ee42965ee44a072cd59533623114",
+  "cain/meta_evo_v10/preflight_mutants.py": "244976dd8f425f7a66d160d13edea462ef00a3fd429d08a06f55771b173ecd66",
+  "cain/meta_evo_v10/preflight_reference.py": "f4d38862e444dad6fb650476b8fd9a3323337292d528bb3a4a70d7c5b147e739"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.rsi_budget2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-BUDGET-2-CALIBRATED",
+ "frozen_at": "2026-12-13T18:31:07Z",
+ "question": "Can a one-query margin make the budget rule universally safe, and can an expected-depth estimator replace the loose log ceiling at scale?",
+ "rules": {
+  "log_margin": "B = ceil(log2 C0) + 1",
+  "expected_depth": "e_myopic = 1 + sum_part (|part|/C0) * log2(C_part) under the greedy elimination query",
+  "hybrid": "B = ceil(log2 C0) + 1 if C0 <= 16 else ceil(e_myopic) + 1"
+ },
+ "spaces": {
+  "S1": {
+   "programs": 28
+  },
+  "S2": {
+   "programs": 444
+  },
+  "S3": {
+   "programs": 1412
+  }
+ },
+ "hypotheses": {
+  "H1": "log-margin coverage == 1.0 in every space",
+  "H2": "mae_myopic <= 0.6 x mae_log in S2 and S3",
+  "H3": "hybrid coverage >= 0.99 in every space",
+  "H4": "planned_hybrid <= 0.75 x planned_log in S2 and S3, and <= 1.05 x in S1",
+  "H5": "hybrid identification >= 0.99 in every space and post_ident_error <= 0.02"
+ },
+ "decision": "CALIBRATED_BUDGET_SUPPORTED iff H1-H5; PARTIAL iff H1,H3,H5; else NOT_SUPPORTED.",
+ "sample": {
+  "dev_seeds": [
+   30011,
+   30012,
+   30013
+  ],
+  "n_test_seeds": 6,
+  "tasks_per_space_per_seed": 192,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725188,
+   "randomness": "6f57c2c26d006bc4fe9d031cf8e3af6ded6df47f22ef356750856f16e56ade92"
+  }
+ },
+ "dev_base_rates": {
+  "n": 1728,
+  "S1": {
+   "programs": 28,
+   "c0_median": 5.0,
+   "needed_mean": 1.134,
+   "mae_myopic": 0.7882,
+   "mae_log": 1.0208,
+   "coverage_log_margin": 0.998264,
+   "coverage_hybrid": 0.998264,
+   "ident_hybrid": 0.998264,
+   "planned_log": 3.497,
+   "planned_hybrid": 3.497,
+   "post_ident_error": 0.0
+  },
+  "S2": {
+   "programs": 444,
+   "c0_median": 73.0,
+   "needed_mean": 3.174,
+   "mae_myopic": 0.532,
+   "mae_log": 2.732,
+   "coverage_log_margin": 1.0,
+   "coverage_hybrid": 0.996528,
+   "ident_hybrid": 0.996528,
+   "planned_log": 7.432,
+   "planned_hybrid": 4.936,
+   "post_ident_error": 0.0
+  },
+  "S3": {
+   "programs": 1412,
+   "c0_median": 241.0,
+   "needed_mean": 3.163,
+   "mae_myopic": 1.3237,
+   "mae_log": 4.4882,
+   "coverage_log_margin": 1.0,
+   "coverage_hybrid": 1.0,
+   "ident_hybrid": 1.0,
+   "planned_log": 8.795,
+   "planned_hybrid": 5.972,
+   "post_ident_error": 0.0
+  }
+ },
+ "compute_policy": "all fits, probes and labels charged",
+ "external_replications": 0
+}

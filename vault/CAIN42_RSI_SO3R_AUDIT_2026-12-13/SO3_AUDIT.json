@@ -1,0 +1,156 @@
+{
+ "schema": "cain42.rsi_so3.audit.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "source": "clawx-site/evidence/meta-evolution-rsi-so2-2026-12-11/RSI_SO3_RESULTS.json",
+ "source_sha256": "eed887404eccb81015380bf1ac570a4e212c380a271125e0e68e888633682c92",
+ "method": "paired Student-t, df=n-1, one-sided; Holm over the five stored hypotheses",
+ "sesoi_primary": 0.03,
+ "primary": {
+  "n": 16,
+  "mean": 0.010416624999999992,
+  "sd": 0.023471736353538043,
+  "se": 0.005867934088384511,
+  "t": 1.775177574100491,
+  "p_one_sided_t": 0.04807867717625745,
+  "p_one_sided_normal_approx": 0.03793428569488005,
+  "ci95_t": [
+   -0.0020905804460618713,
+   0.022923830446061853
+  ],
+  "wins": 5,
+  "ties": 10,
+  "losses": 1,
+  "kind": "primary",
+  "holm_t": {
+   "raw_p": 0.04807867717625745,
+   "holm_adjusted_p": 0.0961573543525149,
+   "significant": false
+  }
+ },
+ "primary_holm": {
+  "raw_p": 0.04807867717625745,
+  "holm_adjusted_p": 0.0961573543525149,
+  "significant": false
+ },
+ "all_contrasts": {
+  "H_L3_Q1_vs_Q0_solve": {
+   "n": 16,
+   "mean": 0.010416624999999992,
+   "sd": 0.023471736353538043,
+   "se": 0.005867934088384511,
+   "t": 1.775177574100491,
+   "p_one_sided_t": 0.04807867717625745,
+   "p_one_sided_normal_approx": 0.03793428569488005,
+   "ci95_t": [
+    -0.0020905804460618713,
+    0.022923830446061853
+   ],
+   "wins": 5,
+   "ties": 10,
+   "losses": 1,
+   "kind": "primary",
+   "holm_t": {
+    "raw_p": 0.04807867717625745,
+    "holm_adjusted_p": 0.0961573543525149,
+    "significant": false
+   }
+  },
+  "H_L3_Q1_vs_Q0_pver": {
+   "n": 16,
+   "mean": 0.875,
+   "sd": 0.5,
+   "se": 0.125,
+   "t": 7.0,
+   "p_one_sided_t": 2.140057790563906e-06,
+   "p_one_sided_normal_approx": 1.279812543885835e-12,
+   "ci95_t": [
+    0.6085688068050285,
+    1.1414311931949714
+   ],
+   "wins": 13,
+   "ties": 3,
+   "losses": 0,
+   "kind": "process",
+   "holm_t": {
+    "raw_p": 2.140057790563906e-06,
+    "holm_adjusted_p": 8.560231162255624e-06,
+    "significant": true
+   }
+  },
+  "H_L3_Q1_vs_Q0_cs": {
+   "n": 16,
+   "mean": 0.013888874999999995,
+   "sd": 0.05555576666722667,
+   "se": 0.013888941666806667,
+   "t": 0.9999952000081596,
+   "p_one_sided_t": 0.16658619175743522,
+   "p_one_sided_normal_approx": 0.15865641539174788,
+   "ci95_t": [
+    -0.015714703404021264,
+    0.043492453404021254
+   ],
+   "wins": 3,
+   "ties": 12,
+   "losses": 1,
+   "kind": "transfer",
+   "holm_t": {
+    "raw_p": 0.16658619175743522,
+    "holm_adjusted_p": 0.16658619175743522,
+    "significant": false
+   }
+  },
+  "H_L3_Q1_vs_L1_P0": {
+   "n": 16,
+   "mean": 0.1020835,
+   "sd": 0.06262015413480444,
+   "se": 0.01565503853370111,
+   "t": 6.520807967367281,
+   "p_one_sided_t": 4.83726023178887e-06,
+   "p_one_sided_normal_approx": 3.4964833841727384e-11,
+   "ci95_t": [
+    0.06871557523162203,
+    0.13545142476837796
+   ],
+   "wins": 15,
+   "ties": 1,
+   "losses": 0,
+   "kind": "baseline",
+   "holm_t": {
+    "raw_p": 4.83726023178887e-06,
+    "holm_adjusted_p": 1.451178069536661e-05,
+    "significant": true
+   }
+  },
+  "H_L3_Q1_vs_NONREC": {
+   "n": 16,
+   "mean": 0.16041687499999996,
+   "sd": 0.03695582698641719,
+   "se": 0.009238956746604297,
+   "t": 17.363094059181506,
+   "p_one_sided_t": 1.210682871534499e-11,
+   "p_one_sided_normal_approx": 7.851411135428525e-68,
+   "ci95_t": [
+    0.14072450484100385,
+    0.18010924515899607
+   ],
+   "wins": 16,
+   "ties": 0,
+   "losses": 0,
+   "kind": "baseline",
+   "holm_t": {
+    "raw_p": 1.210682871534499e-11,
+    "holm_adjusted_p": 6.053414357672494e-11,
+    "significant": true
+   }
+  }
+ },
+ "ops_ratio_q1_vs_q0": 0.8582595800213548,
+ "findings": [
+  "Stored p-values use a normal approximation (0.5*erfc(t/sqrt2)) while the 95% CI is t-based; at n=16 this is anti-conservative.",
+  "The primary t-based p is 0.0481 (Holm 0.0962); the t-based 95% CI is [-0.00209, +0.02292] and includes 0.",
+  "Observed primary effect +0.01042 is below the preregistered SESOI 0.03; more seeds cannot make it cross the SESOI.",
+  "The only robust third-order effect is process-level policy convergence (pver +0.875) and lower compute (0.858x); end-to-end capability is not established."
+ ],
+ "verdict": "THIRD_ORDER_E2E_NOT_ESTABLISHED"
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "cain42.rsi_ho18.alllevers.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T14:58:27Z",
+  "hypothesis": "A static all-lever engine dominates the meta-discovered M2 arm at much lower ops.",
+  "arms": {
+    "ALL": "all 10 levers, engine budget 1000, no meta",
+    "M2": "meta 5200, task budget 600",
+    "CM": "universal nonrecursive"
+  },
+  "n_seeds": 32,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6721882,
+    "randomness": "df81cd47f8bdf699eb988ed0cea5e9e4252160092d0eedf9eb84e113591574cf"
+  },
+  "seeds": [
+    4810402,
+    4859509,
+    4864251,
+    4802980,
+    4815387,
+    4853972,
+    4832385,
+    4885095,
+    4866306,
+    4888376,
+    4800798,
+    4858525,
+    4810107,
+    4838383,
+    4816541,
+    4862376,
+    4830341,
+    4810745,
+    4815420,
+    4805393,
+    4847990,
+    4889748,
+    4864126,
+    4868310,
+    4840576,
+    4840073,
+    4814072,
+    4870473,
+    4835498,
+    4836513,
+    4872512,
+    4833898
+  ],
+  "primary": {
+    "P1": "ALL - M2 >= 0.03 and ops ratio <= 0.60",
+    "P2": "ALL - CM >= 0.15 and ops ratio <= 1.10 and FP=0"
+  }
+}

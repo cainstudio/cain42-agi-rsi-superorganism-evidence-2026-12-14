@@ -1,0 +1,762 @@
+{
+  "schema": "cain42.rsi_ho7.proxy_validation.v1",
+  "generated_at": "2026-12-12T06:59:24Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "proxy_definition": "sqrt(screen_k)*(1+.5*racing)*(1+.25*(arity-1))*(1+.3*agnostic)*(1+.2*thompson)*(1+.1*plateau)/(1+.05*cand_cap)",
+  "architectures": [
+    {
+      "name": "HO7_NEW_A",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "entropy_strata",
+      "screen_k": 3,
+      "sequential_racing": true,
+      "max_arity": 2,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 10
+    },
+    {
+      "name": "HO7_NEW_B",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 3,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 12
+    },
+    {
+      "name": "HO7_NEW_C",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "entropy_strata",
+      "screen_k": 4,
+      "sequential_racing": true,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "HO7_NEW_D",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 2,
+      "sequential_racing": true,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 6
+    },
+    {
+      "name": "HO7_NEW_E",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "entropy_strata",
+      "screen_k": 5,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 16
+    },
+    {
+      "name": "HO7_NEW_F",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 6,
+      "sequential_racing": true,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 10
+    },
+    {
+      "name": "HO7_NEW_G",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "full_batch",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "HO7_NEW_H",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "entropy_strata",
+      "screen_k": 6,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "HO7_NEW_I",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 3,
+      "sequential_racing": true,
+      "max_arity": 1,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": false,
+      "cand_cap": 16
+    },
+    {
+      "name": "HO7_NEW_J",
+      "level": 4,
+      "mechanism": "ho7_new_structural_variant",
+      "screen_mode": "entropy_strata",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 12
+    }
+  ],
+  "proxy_scores": {
+    "HO7_NEW_A": 2.38157,
+    "HO7_NEW_B": 2.533124,
+    "HO7_NEW_C": 3.535714,
+    "HO7_NEW_D": 3.181981,
+    "HO7_NEW_E": 2.22054,
+    "HO7_NEW_F": 5.731806,
+    "HO7_NEW_G": 1.196642,
+    "HO7_NEW_H": 3.002375,
+    "HO7_NEW_I": 1.443376,
+    "HO7_NEW_J": 3.2175
+  },
+  "board_scores": {
+    "HO7_NEW_A": 0.386905,
+    "HO7_NEW_B": 0.78869,
+    "HO7_NEW_C": 0.342262,
+    "HO7_NEW_D": 0.541667,
+    "HO7_NEW_E": 0.744048,
+    "HO7_NEW_F": 0.541667,
+    "HO7_NEW_G": 0.559524,
+    "HO7_NEW_H": 0.806548,
+    "HO7_NEW_I": 0.175595,
+    "HO7_NEW_J": 0.744048
+  },
+  "board_ops": {
+    "HO7_NEW_A": 23720.2,
+    "HO7_NEW_B": 30000.1,
+    "HO7_NEW_C": 23766.0,
+    "HO7_NEW_D": 28514.5,
+    "HO7_NEW_E": 32074.0,
+    "HO7_NEW_F": 29091.5,
+    "HO7_NEW_G": 30469.4,
+    "HO7_NEW_H": 27969.8,
+    "HO7_NEW_I": 21984.4,
+    "HO7_NEW_J": 31923.9
+  },
+  "proxy_top1": "HO7_NEW_F",
+  "board_top1": "HO7_NEW_H",
+  "top1_match": false,
+  "spearman_rho": -0.0061,
+  "board_seeds": [
+    995001,
+    995002,
+    995003,
+    995004,
+    995005,
+    995006,
+    995007,
+    995008
+  ],
+  "wall_seconds": 14.6,
+  "raw_board_rows": [
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995001,
+      "solve": 0.190476,
+      "ops": 24141,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995002,
+      "solve": 0.333333,
+      "ops": 23074,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995003,
+      "solve": 0.809524,
+      "ops": 26844,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995004,
+      "solve": 0.357143,
+      "ops": 24239,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995005,
+      "solve": 0.309524,
+      "ops": 23049,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995006,
+      "solve": 0.880952,
+      "ops": 24832,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995007,
+      "solve": 0.095238,
+      "ops": 21687,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_A",
+      "seed": 995008,
+      "solve": 0.119048,
+      "ops": 21896,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995001,
+      "solve": 0.880952,
+      "ops": 29965,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995002,
+      "solve": 0.857143,
+      "ops": 27447,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995003,
+      "solve": 0.452381,
+      "ops": 41632,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995004,
+      "solve": 0.857143,
+      "ops": 29700,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995005,
+      "solve": 0.857143,
+      "ops": 25744,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995006,
+      "solve": 0.880952,
+      "ops": 27626,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995007,
+      "solve": 0.785714,
+      "ops": 27893,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_B",
+      "seed": 995008,
+      "solve": 0.738095,
+      "ops": 29994,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995001,
+      "solve": 0.333333,
+      "ops": 22587,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995002,
+      "solve": 0.833333,
+      "ops": 25272,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995003,
+      "solve": 0.119048,
+      "ops": 22010,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995004,
+      "solve": 0.404762,
+      "ops": 16783,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995005,
+      "solve": 0.666667,
+      "ops": 41591,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995006,
+      "solve": 0.119048,
+      "ops": 20463,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995007,
+      "solve": 0.142857,
+      "ops": 20111,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_C",
+      "seed": 995008,
+      "solve": 0.119048,
+      "ops": 21311,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995001,
+      "solve": 0.119048,
+      "ops": 20542,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995002,
+      "solve": 0.761905,
+      "ops": 27503,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995003,
+      "solve": 0.452381,
+      "ops": 41632,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995004,
+      "solve": 0.357143,
+      "ops": 25370,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995005,
+      "solve": 0.761905,
+      "ops": 26040,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995006,
+      "solve": 0.880952,
+      "ops": 26972,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995007,
+      "solve": 0.380952,
+      "ops": 18234,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_D",
+      "seed": 995008,
+      "solve": 0.619048,
+      "ops": 41823,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995001,
+      "solve": 0.880952,
+      "ops": 29737,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995002,
+      "solve": 0.857143,
+      "ops": 27447,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995003,
+      "solve": 0.452381,
+      "ops": 41632,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995004,
+      "solve": 0.857143,
+      "ops": 29700,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995005,
+      "solve": 0.857143,
+      "ops": 27011,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995006,
+      "solve": 0.52381,
+      "ops": 43222,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995007,
+      "solve": 0.785714,
+      "ops": 27893,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_E",
+      "seed": 995008,
+      "solve": 0.738095,
+      "ops": 29950,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995001,
+      "solve": 0.119048,
+      "ops": 21942,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995002,
+      "solve": 0.761905,
+      "ops": 27503,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995003,
+      "solve": 0.452381,
+      "ops": 41632,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995004,
+      "solve": 0.357143,
+      "ops": 25370,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995005,
+      "solve": 0.761905,
+      "ops": 26059,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995006,
+      "solve": 0.880952,
+      "ops": 28097,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995007,
+      "solve": 0.380952,
+      "ops": 20090,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_F",
+      "seed": 995008,
+      "solve": 0.619048,
+      "ops": 42039,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995001,
+      "solve": 0.761905,
+      "ops": 35143,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995002,
+      "solve": 0.761905,
+      "ops": 41771,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995003,
+      "solve": 0.142857,
+      "ops": 21519,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995004,
+      "solve": 0.571429,
+      "ops": 19909,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995005,
+      "solve": 0.666667,
+      "ops": 44994,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995006,
+      "solve": 0.5,
+      "ops": 25185,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995007,
+      "solve": 0.52381,
+      "ops": 29317,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_G",
+      "seed": 995008,
+      "solve": 0.547619,
+      "ops": 25917,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995001,
+      "solve": 0.880952,
+      "ops": 29879,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995002,
+      "solve": 0.857143,
+      "ops": 27234,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995003,
+      "solve": 0.857143,
+      "ops": 22873,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995004,
+      "solve": 0.857143,
+      "ops": 20279,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995005,
+      "solve": 0.857143,
+      "ops": 28080,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995006,
+      "solve": 0.52381,
+      "ops": 43222,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995007,
+      "solve": 0.880952,
+      "ops": 21872,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_H",
+      "seed": 995008,
+      "solve": 0.738095,
+      "ops": 30319,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995001,
+      "solve": 0.119048,
+      "ops": 22414,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995002,
+      "solve": 0.119048,
+      "ops": 21734,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995003,
+      "solve": 0.333333,
+      "ops": 25118,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995004,
+      "solve": 0.190476,
+      "ops": 23677,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995005,
+      "solve": 0.214286,
+      "ops": 17655,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995006,
+      "solve": 0.142857,
+      "ops": 19435,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995007,
+      "solve": 0.166667,
+      "ops": 23398,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_I",
+      "seed": 995008,
+      "solve": 0.119048,
+      "ops": 22444,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995001,
+      "solve": 0.880952,
+      "ops": 29737,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995002,
+      "solve": 0.857143,
+      "ops": 27447,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995003,
+      "solve": 0.452381,
+      "ops": 41632,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995004,
+      "solve": 0.857143,
+      "ops": 29700,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995005,
+      "solve": 0.857143,
+      "ops": 26134,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995006,
+      "solve": 0.52381,
+      "ops": 43222,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995007,
+      "solve": 0.785714,
+      "ops": 27893,
+      "fp": 0
+    },
+    {
+      "name": "HO7_NEW_J",
+      "seed": 995008,
+      "solve": 0.738095,
+      "ops": 29626,
+      "fp": 0
+    }
+  ],
+  "confirm_status": "NOT_RUN_PROXY_TOP1_MISMATCH"
+}

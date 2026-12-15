@@ -1,0 +1,88 @@
+{
+ "schema": "cain42.rsi_audit1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-AUDIT-1-ONTOLOGY-COMPLEMENT",
+ "attempt": 2,
+ "invalidated_attempt": "ATTEMPT1_INVALID: belief-state width was taken from the horizon list, collapsing the mask to 2 bits; fixed to the state-table width.  Fresh seeds exclude attempt 1.",
+ "frozen_at": "2026-12-13T23:20:09Z",
+ "question": "Can a post-cover audit of the declared ontology's blind spot convert an undeclared-type silent false commit into safe refusal at acceptable label cost?",
+ "blind_spot": {
+  "size": 127,
+  "held_out_size": 107,
+  "held_out_in_blind": 42,
+  "per_probe_hit_blind": 0.330709,
+  "per_probe_hit_domain": 0.145777
+ },
+ "held_out": {
+  "name": "BAND_LEN_20_38",
+  "axis": "band",
+  "f": 0.145777
+ },
+ "dp_curves": {
+  "A": [
+   0.0,
+   0.3,
+   0.4,
+   0.5,
+   0.6
+  ],
+  "B": [
+   0.0,
+   0.6,
+   0.666667,
+   0.733333,
+   0.8
+  ]
+ },
+ "policies": {
+  "DP4A/B": "BOUND-1 4-label cover under prior A/B",
+  "AU2A/B": "cover + 2 blind-spot audit probes",
+  "AU4A/B": "cover + 4 blind-spot audit probes",
+  "AD2A/B": "cover + 2 random-domain audit probes (control)",
+  "AD4A/B": "cover + 4 random-domain audit probes (control)",
+  "EXT16": "fixed hedge",
+  "ORACLE1": "in-band diagnostic"
+ },
+ "hypotheses": {
+  "H1": "Blind-spot efficiency: held-out per-probe hit rate >= 0.30 and at least 1.5x the random-domain rate.",
+  "H2": "Held-out safety: AU4B false-commit rate <= 0.30, vs DP4B 1.00.",
+  "H3": "Declared cost on B: AU4B divergent detection >= 0.98 and labels <= DP4B + 1.0.  The A cost is reported separately (no-error prevalence 0.4 makes the audit more expensive).",
+  "H4": "Causal pool: AU4B held-out detection >= AD4B detection + 0.20.",
+  "H5": "Boundaries: coincident false 1.0 for every arm (the audit cannot detect f=0); head-only false 0.0 and solve 1.0.",
+  "H6": "Frontier: report AU1..AU4 cost/safety; the selected budget is the largest that satisfies H2/H3 on B."
+ },
+ "decision": "ONTOLOGY_AUDIT_SUPPORTED iff H1, H2, H3, H4, H5; PARTIAL otherwise.",
+ "sample": {
+  "n_test_seeds": 12,
+  "tasks_per_family_per_seed": 16,
+  "n_families": 15,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725766,
+   "randomness": "317f3afaa09eeb8f8cbf8c68e65cfca0720ebc5b72ffdc0f97cde1d083778672"
+  }
+ },
+ "test_seeds": [
+  55812,
+  23704,
+  42808,
+  47421,
+  57536,
+  51553,
+  82349,
+  75047,
+  30026,
+  44572,
+  65761,
+  23158
+ ],
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/ontology_audit.py": "6cebeed9d157d9bc9c6f8f8f09f6df56b3ab9e681197348d7d5fcf3dfe6859c8",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5",
+  "cain/meta_evo_v10/probe_policy.py": "c2c8f7dc2aba74cf8c7c93b0df6e90e22ecf02d98321fdb699df923ca08a8cce"
+ }
+}

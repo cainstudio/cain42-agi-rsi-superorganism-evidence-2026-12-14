@@ -1,0 +1,17 @@
+PASS  T1 good bundle + matching raw data     expected=REPLICATED got=REPLICATED digest_verified=True
+PASS  T2 good bundle, no raw data            expected=PARTIAL    got=PARTIAL    digest_verified=False
+PASS  T3 reuses original seeds               expected=INVALID    got=INVALID    digest_verified=False
+PASS  T4 missing engine hash                 expected=INVALID    got=INVALID    digest_verified=False
+PASS  T5 one verifier fails                  expected=FAILED     got=FAILED     digest_verified=True
+PASS  T6 one endpoint fails                  expected=PARTIAL    got=PARTIAL    digest_verified=True
+PASS  T7 no fresh-machine record             expected=INVALID    got=INVALID    digest_verified=False
+PASS  T8 wrong schema                        expected=INVALID    got=INVALID    digest_verified=False
+PASS  T9 eleven verifiers                    expected=INVALID    got=INVALID    digest_verified=False
+PASS  T10 data does not match digest         expected=INVALID    got=INVALID    digest_verified=False
+PASS  T11 raw_data_required, no file         expected=INVALID    got=INVALID    digest_verified=False
+PASS  T12 prose claim vs fields              expected=PARTIAL    got=PARTIAL    digest_verified=True
+PASS  T13 adjacent seeds (+1)                expected=REPLICATED got=REPLICATED digest_verified=True
+PASS  T14 duplicate seeds                    expected=INVALID    got=INVALID    digest_verified=False
+
+14/14 protocol tests passed
+PROTOCOL PASS

@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.rsi_obs1.stats.v1",
+ "study_id": "RSI-OBS-1-OBSERVABILITY-LAW",
+ "small_f_tails": [
+  "TAIL_LEN_126",
+  "TAIL_MAG_513",
+  "TAIL_MAG_1025"
+ ],
+ "EXT1_small": {
+  "detect": 1.0,
+  "false": 0.0,
+  "n": 576,
+  "wilson": [
+   0.9933749842094647,
+   0.9999999999999999
+  ]
+ },
+ "R8_small": {
+  "detect": 0.1597222222222222,
+  "wilson": [
+   0.13207285082159004,
+   0.19188028492474646
+  ]
+ },
+ "BASE_small_false": 1.0,
+ "paired_EXT1_vs_R8_small": {
+  "n": 576,
+  "a_only": 484,
+  "b_only": 0,
+  "mcnemar_p": 4.004166190366202e-146
+ },
+ "band_EXT1": 0.0,
+ "band_ORACLE1": 1.0,
+ "paired_ORACLE1_vs_EXT1_band": {
+  "n": 576,
+  "a_only": 576,
+  "b_only": 0,
+  "mcnemar_p": 8.08634922390439e-174
+ },
+ "calibration": {
+  "TAIL_LEN_40": {
+   "f": 0.632153,
+   "K": 464,
+   "pred_r1": 0.6322,
+   "obs_r1": 0.65625,
+   "pred_r8": 0.9997,
+   "obs_r8": 1.0,
+   "err_r1": 0.0241,
+   "err_r8": 0.0003
+  },
+  "TAIL_LEN_64": {
+   "f": 0.452316,
+   "K": 332,
+   "pred_r1": 0.4523,
+   "obs_r1": 0.479167,
+   "pred_r8": 0.9922,
+   "obs_r8": 0.994792,
+   "err_r1": 0.0269,
+   "err_r8": 0.0026
+  },
+  "TAIL_LEN_96": {
+   "f": 0.234332,
+   "K": 172,
+   "pred_r1": 0.2343,
+   "obs_r1": 0.244792,
+   "pred_r8": 0.8833,
+   "obs_r8": 0.895833,
+   "err_r1": 0.0105,
+   "err_r8": 0.0126
+  },
+  "TAIL_LEN_120": {
+   "f": 0.070845,
+   "K": 52,
+   "pred_r1": 0.0708,
+   "obs_r1": 0.083333,
+   "pred_r8": 0.4461,
+   "obs_r8": 0.427083,
+   "err_r1": 0.0125,
+   "err_r8": -0.019
+  },
+  "TAIL_LEN_126": {
+   "f": 0.029973,
+   "K": 22,
+   "pred_r1": 0.03,
+   "obs_r1": 0.041667,
+   "pred_r8": 0.217,
+   "obs_r8": 0.161458,
+   "err_r1": 0.0117,
+   "err_r8": -0.0556
+  },
+  "TAIL_MAG_9": {
+   "f": 0.573569,
+   "K": 421,
+   "pred_r1": 0.5736,
+   "obs_r1": 0.661458,
+   "pred_r8": 0.999,
+   "obs_r8": 1.0,
+   "err_r1": 0.0879,
+   "err_r8": 0.001
+  },
+  "TAIL_MAG_65": {
+   "f": 0.311989,
+   "K": 229,
+   "pred_r1": 0.312,
+   "obs_r1": 0.348958,
+   "pred_r8": 0.9507,
+   "obs_r8": 0.953125,
+   "err_r1": 0.037,
+   "err_r8": 0.0025
+  },
+  "TAIL_MAG_513": {
+   "f": 0.021798,
+   "K": 16,
+   "pred_r1": 0.0218,
+   "obs_r1": 0.020833,
+   "pred_r8": 0.1624,
+   "obs_r8": 0.21875,
+   "err_r1": -0.001,
+   "err_r8": 0.0564
+  },
+  "TAIL_MAG_1025": {
+   "f": 0.010899,
+   "K": 8,
+   "pred_r1": 0.0109,
+   "obs_r1": 0.020833,
+   "pred_r8": 0.0843,
+   "obs_r8": 0.098958,
+   "err_r1": 0.0099,
+   "err_r8": 0.0146
+  }
+ },
+ "axis_EXT1_detect": {
+  "len": 1.0,
+  "mag": 1.0
+ },
+ "axis_R8_small_detect": {
+  "len": 0.16145833333333334,
+  "mag": 0.15885416666666666
+ },
+ "coincident": {
+  "BASE": {
+   "detect": 0.0,
+   "false": 1.0
+  },
+  "R1": {
+   "detect": 0.0,
+   "false": 1.0
+  },
+  "R8": {
+   "detect": 0.0,
+   "false": 1.0
+  },
+  "EXT1": {
+   "detect": 0.0,
+   "false": 1.0
+  },
+  "EXT8": {
+   "detect": 0.0,
+   "false": 1.0
+  },
+  "HEAD8": {
+   "detect": 0.0,
+   "false": 1.0
+  },
+  "ORACLE1": {
+   "detect": 0.0,
+   "false": 1.0
+  }
+ },
+ "head_only": {
+  "BASE": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  },
+  "R1": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  },
+  "R8": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  },
+  "EXT1": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  },
+  "EXT8": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  },
+  "HEAD8": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  },
+  "ORACLE1": {
+   "detect": 0.0,
+   "false": 0.0,
+   "solve": 1.0
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true,
+  "H6": true,
+  "H7": true,
+  "H8": true
+ }
+}

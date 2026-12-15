@@ -1,0 +1,143 @@
+{
+ "schema": "cain42.rsi_rel1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-REL-1-RELATIONAL-SYNTHESIS",
+ "frozen_at": "2026-12-14T01:36:47Z",
+ "question": "Can an active version space over a declared relational grammar recover non-axis-aligned divergences that the COMPOSE/BOUND-7 tiers refuse or silently false-commit?",
+ "mechanism": {
+  "REL": "joint probes [v]*l; declared relational grammar; active split; commit only when all surviving candidates agree on the probe certificate",
+  "REL_FIXED": "same grammar and initial probes, no active discrimination (ablation)",
+  "COMPOSE": "axis-aligned union/intersection tier (COMPOSE-1)",
+  "BOUND7": "hybrid-ladder detect-synth tier (BOUND-7)",
+  "REFUSE": "abstain after the axis audit"
+ },
+ "grammar": {
+  "diff_line": "max|x| == len(x)+k",
+  "diff_band": "|max|x|-len(x)-k| <= d",
+  "sum_band": "a <= len(x)+max|x| <= b",
+  "sum_gt": "len(x)+max|x| > t",
+  "prod_gt": "len(x)*max|x| > t",
+  "ratio_band": "lo <= max|x|/len(x) <= hi",
+  "ratio_gt": "max|x|/len(x) > r"
+ },
+ "hypotheses": {
+  "H1": "PRIMARY: REL pooled solve >=0.90 and false <=0.01; COMPOSE and BOUND7 pooled solve <=0.10 on the same 7 families.",
+  "H2": "PRIMARY: exact relation kind+parameter recovery >=0.95; REL_FIXED solve <=0.20; REL solve >= REL_FIXED + 0.30 (active discrimination is causal).",
+  "H3": "No regression: DECL solve >=0.95/false <=0.01; AXIS solve >=0.95/false <=0.01; COMP solve >=0.95/false <=0.01; HEAD solve >=0.99/false <=0.01.",
+  "H4": "Boundaries: COINCIDENT_WIDE REL false >=0.99 and solve <=0.01 (f=0 is not claimed fixed); OFF_CIRCLE REL false <=0.05 (out-of-grammar abstention).",
+  "H5": "Cost: PRIMARY REL mean labels <=70 and <= COMPOSE mean labels + 40.",
+  "H6": "SECONDARY RATIO_GT_3 (COMPOSE already solves by a spurious magnitude band): REL solve >=0.90 and exact relation recovery >=0.95."
+ },
+ "decision": "RELATIONAL_SYNTH_SUPPORTED iff H1,H2,H3,H4,H5; PARTIAL iff H1,H3; else NOT_SUPPORTED.",
+ "primary_endpoint": "REL pooled solve on the 7 relational families at false <=0.01, with exact relation recovery",
+ "sample": {
+  "dev_seeds": [
+   99901,
+   99902,
+   99903
+  ],
+  "n_test_seeds": 12,
+  "per_family_per_seed": 16,
+  "families": [
+   "DIFF_LINE_8",
+   "DIFF_BAND_8_2",
+   "SUM_BAND_40_80",
+   "SUM_BAND_96_160",
+   "SUM_GT_48",
+   "PROD_GT_512",
+   "RATIO_BAND_2_4",
+   "RATIO_GT_3",
+   "COINCIDENT_WIDE",
+   "OFF_CIRCLE",
+   "TAIL_LEN_40",
+   "TAIL_LEN_64",
+   "TAIL_LEN_96",
+   "TAIL_LEN_120",
+   "TAIL_LEN_126",
+   "TAIL_MAG_9",
+   "TAIL_MAG_65",
+   "TAIL_MAG_513",
+   "TAIL_MAG_1025",
+   "BAND_LEN_40_56",
+   "BAND_LEN_80_96",
+   "BAND_LEN_110_124",
+   "HEAD_ONLY",
+   "LEN20_38",
+   "MAG20_38",
+   "LEN60_72",
+   "MAG60_72",
+   "UNION_SAME_20_38",
+   "UNION_DIFF_L20_38_M60_72",
+   "INTER_SAME_20_38",
+   "INTER_DIFF_L20_38_M60_72"
+  ],
+  "groups": {
+   "primary": [
+    "DIFF_LINE_8",
+    "DIFF_BAND_8_2",
+    "SUM_BAND_40_80",
+    "SUM_BAND_96_160",
+    "SUM_GT_48",
+    "PROD_GT_512",
+    "RATIO_BAND_2_4"
+   ],
+   "secondary": [
+    "RATIO_GT_3"
+   ],
+   "controls": [
+    "COINCIDENT_WIDE",
+    "OFF_CIRCLE"
+   ]
+  },
+  "test_seeds": [
+   109250,
+   103841,
+   77192,
+   139569,
+   103573,
+   136597,
+   86051,
+   69137,
+   79349,
+   100361,
+   74133,
+   123138
+  ],
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6726039,
+   "randomness": "8158544dde34cd2faafd2fb1d4579cfe38581041e3b75c53329805ff69e7ab66"
+  },
+  "excluded_existing_seeds": 5146
+ },
+ "test_seeds": [
+  109250,
+  103841,
+  77192,
+  139569,
+  103573,
+  136597,
+  86051,
+  69137,
+  79349,
+  100361,
+  74133,
+  123138
+ ],
+ "preflight": {
+  "test_dev_seed_disjoint": true,
+  "code_hashes_present": true,
+  "declared_grammar_only": true
+ },
+ "code_sha256": {
+  "cain/meta_evo_v10/relational_synth.py": "74cb155397967d30510ee78698688eabd2617fa6afa074586146b312bbf73392",
+  "cain/meta_evo_v10/compositional_synth.py": "2b7e4327a7fb33dc25b93760712d9218f2324d9e3d5c3d7acdc17203404b3312",
+  "cain/meta_evo_v10/multi_axis_v2.py": "2e8d55aece6f859856a43b23647fac639adb42dc9a0374384eaebd664e267bb9",
+  "cain/meta_evo_v10/tiered_cover_v2.py": "30b068c533863dccee69a3cc66bcb7c619df267d70ef6af75e2d76b7ef2066bf",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5"
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

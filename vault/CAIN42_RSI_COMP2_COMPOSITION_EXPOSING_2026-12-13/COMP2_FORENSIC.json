@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.rsi_comp2.forensic.v1",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-13T15:00:00Z",
+ "boundary_commits": {
+  "comp1": "5bc66075f",
+  "gate_k_and_baseline": "94ce6b3c2"
+ },
+ "comp1_reconstruction": {
+  "dev_domains": ["algebraic", "graph", "sequential", "dynamic"],
+  "dev_seeds": 12,
+  "lodo_bundle": ["el_dual_register_grammar", "el_fail_fast", "el_fixpoint_graph_grammar", "el_stage1_beam_abstraction", "el_two_stage_compositional_synth"],
+  "dropped_marginal_gains": {
+   "el_three_stage_pipeline_synth": 0.0,
+   "el_cegis_residual_repair": 0.0,
+   "el_io_signature_prior": 0.0,
+   "el_semantic_dedup": 0.0,
+   "el_adaptive_budget_allocator": -0.0292
+  },
+  "confirm": {"ALL10": 0.9479, "LODO": 0.8594, "FWD": 0.8594, "RAND": 0.2656, "CM": 0.3874,
+              "FWD_vs_ALL": [0, 24], "FWD_vs_RAND": [24, 0], "ops_ratio": 0.9656},
+  "verdict": "NOT_SUPPORTED",
+  "discrepancy": "COMP-1 forward selection is a solve-margin rule; it cannot recover a lever whose marginal value is compute."
+ },
+ "engine": {
+  "module": "cain/meta_evo_v4/empty_lib_engine_v4.py",
+  "lever_count": 10,
+  "levers": {
+   "el_fail_fast": "search",
+   "el_semantic_dedup": "search",
+   "el_io_signature_prior": "search",
+   "el_stage1_beam_abstraction": "abstraction",
+   "el_two_stage_compositional_synth": "composition",
+   "el_cegis_residual_repair": "cegis",
+   "el_dual_register_grammar": "grammar",
+   "el_fixpoint_graph_grammar": "grammar",
+   "el_three_stage_pipeline_synth": "composition",
+   "el_adaptive_budget_allocator": "efficiency"
+  }
+ },
+ "three_stage_implementation": {
+  "kind": "hardcoded_recipe_list",
+  "recipes": [
+   "drawdown(horner_97_b3)",
+   "abs_max(diff1(diff1(x)))",
+   "sign_changes(nz_filter(diff1(x)))",
+   "longest_pos_run(prefix_sum)",
+   "max_prefix_zero(sign_pm1)",
+   "max(win3_span)",
+   "sum(win3_maj_pos)",
+   "abs(x0)+sum(abs_diff1)"
+  ],
+  "true_depth3": ["abs_max(diff1(diff1(x)))", "sign_changes(nz_filter(diff1(x)))"],
+  "note": "The other six recipes are two-stage. The lever name overstates the implementation; it is not a general depth-3 synthesizer."
+ },
+ "shallow_spaces_checked": {
+  "atom_reducer_pairs": "STAGE1_ATOMS x STAGE2_REDUCERS",
+  "dual_register_candidates": 6,
+  "ir_single_stage_programs": 628,
+  "dev_tasks_with_shallow_fit": 0,
+  "confirm_tasks_with_shallow_fit": 0
+ },
+ "baseline_reproduction": {
+  "pilot_8_tasks": {"ALL10": "8/8", "NO_3STAGE": "0/8", "3STAGE_ONLY": "8/8", "2STAGE_ONLY": "0/8"},
+  "confirm_48_tasks": {"ALL10": "48/48", "NO_3STAGE": "0/48", "3STAGE_ONLY": "48/48", "2STAGE_ONLY": "0/48"}
+ },
+ "recorded_discrepancies": [
+  "COMP-1 LODO/FWD are solve-margin rules; no compute-margin selection was implemented.",
+  "The 'all 10 levers' criterion mixes capability levers with efficiency levers.",
+  "el_three_stage_pipeline_synth is a hardcoded recipe list, not an invented primitive.",
+  "No historical result was modified."
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "schema": "cain42.rsi_budget1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-BUDGET-1-ADAPTIVE",
+ "frozen_at": "2026-12-13T17:57:36Z",
+ "question": "Can the query budget be set from observable version-space complexity so that large spaces are not under-budgeted and small spaces are not over-provisioned?",
+ "rule": "B = ceil(log2 C0), C0 = number of behaviour classes on the unlabelled check set before any query",
+ "spaces": {
+  "S1": {
+   "programs": 28,
+   "T": [
+    8,
+    10,
+    12
+   ],
+   "k": [
+    2,
+    -2
+   ]
+  },
+  "S2": {
+   "programs": 444,
+   "T": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "k": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "S3": {
+   "programs": 1412,
+   "T": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "k": [
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "hypotheses": {
+  "A1": "adaptive identification >= 0.95 in every space",
+  "A2": "fixed budget 2 identification < 0.95 in S2 and S3 (under-budget)",
+  "A3": "planned budget covers the needed queries in >= 0.99 of tasks (no truncation)",
+  "A4": "post-identification error <= 0.02 in every space",
+  "A5": "adaptive identification >= fixed budget 3 identification in every space"
+ },
+ "decision": "ADAPTIVE_BUDGET_SUPPORTED iff A1-A5; PARTIAL iff A1,A3,A4; else NOT_SUPPORTED.",
+ "sample": {
+  "dev_seeds": [
+   20011,
+   20012,
+   20013
+  ],
+  "n_test_seeds": 8,
+  "tasks_per_space_per_seed": 288,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725121,
+   "randomness": "87cfc6ff855707791443b5b2ca20923d919c4eeba76b29cc5d6e29d325595ddd"
+  }
+ },
+ "dev_base_rates": {
+  "n": 2592,
+  "S1": {
+   "programs": 28,
+   "c0_median": 5.0,
+   "c0_max": 7,
+   "adaptive_ident": 1.0,
+   "fixed1_ident": 0.850694,
+   "fixed2_ident": 0.997685,
+   "fixed3_ident": 1.0,
+   "mean_needed": 1.152,
+   "max_needed": 3,
+   "mean_planned": 2.505,
+   "planned_covers": 1.0,
+   "post_ident_error": 0.0,
+   "mean_ops": 70.7
+  },
+  "S2": {
+   "programs": 444,
+   "c0_median": 73.0,
+   "c0_max": 100,
+   "adaptive_ident": 0.998843,
+   "fixed1_ident": 0.0,
+   "fixed2_ident": 0.0,
+   "fixed3_ident": 0.820602,
+   "mean_needed": 3.198,
+   "max_needed": 6,
+   "mean_planned": 6.439,
+   "planned_covers": 0.998843,
+   "post_ident_error": 0.0,
+   "mean_ops": 1149.8
+  },
+  "S3": {
+   "programs": 1412,
+   "c0_median": 241.0,
+   "c0_max": 271,
+   "adaptive_ident": 0.998843,
+   "fixed1_ident": 0.0,
+   "fixed2_ident": 0.015046,
+   "fixed3_ident": 0.821759,
+   "mean_needed": 3.183,
+   "max_needed": 6,
+   "mean_planned": 7.807,
+   "planned_covers": 1.0,
+   "post_ident_error": 0.0,
+   "mean_ops": 3720.4
+  }
+ },
+ "compute_policy": "all fits, probes and labels charged",
+ "external_replications": 0
+}

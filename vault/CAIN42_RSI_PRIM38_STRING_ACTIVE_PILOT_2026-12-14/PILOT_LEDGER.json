@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.rsi_prim38.pilot_ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot": "RSI-PRIM-38-STRING-ACTIVE-IDENTIFIABILITY",
+ "parent_commit": "357e541fe",
+ "registration": "REFUSED",
+ "reason": "Null transfer test: 0 hidden-wrong accepts across EXACT/BRQ/BRUTE and 0 witnesses among 12 ambiguous string pairs; the string task set lacks the failure mode.",
+ "stats": {
+  "tasks": 24,
+  "exact_accepted": 12,
+  "brq_accepted": 24,
+  "brute_accepted": 12,
+  "hidden_fp": 0,
+  "ambiguous": 12,
+  "witnessed": 0
+ },
+ "next": "RSI-PRIM-39 adversarial string tasks with small samples/corruption/ratios to induce ambiguity, then active witness + equivalence certification.",
+ "external_replications": 0,
+ "model_calls": 0
+}

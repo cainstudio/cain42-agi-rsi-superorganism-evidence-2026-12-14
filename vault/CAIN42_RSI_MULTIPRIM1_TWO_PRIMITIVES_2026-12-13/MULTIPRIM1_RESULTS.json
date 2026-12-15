@@ -1,0 +1,4415 @@
+{
+ "schema": "cain42.rsi_multiprim1.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-MULTIPRIM-1-TWO-PRIMITIVES",
+ "prereg_sha256": "2a5edbc747195a2ec9038eb986ceaee3293189d26a0e04466306f8b583327c6c",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "held_seeds": [
+  79002,
+  19878,
+  38627,
+  84112,
+  54565,
+  60207,
+  24548,
+  28289,
+  28255,
+  65408,
+  61303,
+  74949
+ ],
+ "stats": {
+  "ALL12": {
+   "P1": 1.0,
+   "P2": 1.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 885.9166666666666,
+   "fp": 0,
+   "used": {
+    "P1": 24,
+    "P2": 24
+   }
+  },
+  "NO_P2": {
+   "P1": 1.0,
+   "P2": 0.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 871.4895833333334,
+   "fp": 0,
+   "used": {
+    "P1": 24,
+    "P2": 0
+   }
+  },
+  "NO_P1": {
+   "P1": 0.0,
+   "P2": 1.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 802.6041666666666,
+   "fp": 0,
+   "used": {
+    "P1": 0,
+    "P2": 24
+   }
+  },
+  "ALL10": {
+   "P1": 0.0,
+   "P2": 0.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 788.1770833333334,
+   "fp": 0,
+   "used": {
+    "P1": 0,
+    "P2": 0
+   }
+  },
+  "ALWAYS": {
+   "P1": 1.0,
+   "P2": 1.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 994.7916666666666,
+   "fp": 0,
+   "used": {
+    "P1": 24,
+    "P2": 24
+   }
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": false,
+  "H4": true,
+  "H5": true
+ },
+ "verdict": "PARTIAL",
+ "external_replications": 0,
+ "raw_rows": [
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1035,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1081,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 963,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 956,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 828,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1014,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1014,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 952,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 949,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1032,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1110,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 942,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 939,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1018,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1139,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 942,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 947,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 726,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1007,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1142,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 956,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 945,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1002,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1107,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 959,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 941,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1100,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1147,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 917,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 956,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1028,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1119,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 920,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 963,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1070,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1117,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 924,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 972,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1012,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1094,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 954,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 958,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 715,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1050,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1104,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 939,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 938,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1008,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1154,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 941,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 945,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1011,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1057,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 941,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 916,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 828,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 990,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 990,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 930,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 909,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1008,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1082,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 920,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 899,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 994,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1115,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 920,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 907,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 726,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 983,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1118,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 934,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 905,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 978,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1079,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 937,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 901,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1073,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1123,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 895,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 902,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1004,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1095,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 898,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 909,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1046,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1085,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 902,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 918,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 988,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1070,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 932,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 918,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 715,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1022,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 917,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 898,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 984,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1130,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 919,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 905,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P2",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 839,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 833,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 846,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 856,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 828,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 844,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 848,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 836,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 837,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 848,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 849,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 861,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 726,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 846,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 837,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 862,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 836,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 843,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 848,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 849,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 836,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 837,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 862,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 845,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 830,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 862,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 839,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 847,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 837,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 868,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 834,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 862,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 715,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 837,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 833,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 840,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 848,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 832,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 843,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 862,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_P1",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 809,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 824,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 816,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 828,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 827,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 726,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 812,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 814,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 812,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 715,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 809,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 809,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 818,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 0.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1035,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1081,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 963,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 956,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1064,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1042,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 913,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 925,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1014,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1014,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 952,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 949,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1018,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1024,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 908,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 925,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1032,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1110,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 942,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 939,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1030,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1054,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 905,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 925,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1018,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1139,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 942,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 947,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1029,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1042,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 902,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 949,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1007,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1142,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 956,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 945,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1031,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1043,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 916,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 934,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1002,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1107,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 959,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 941,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1033,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1055,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 913,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 938,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1100,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1147,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 917,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 956,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1036,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1059,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 872,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 925,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1028,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1119,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 920,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 963,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1033,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1034,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 907,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 934,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1070,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1117,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 924,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 972,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1038,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1054,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 918,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 923,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1012,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1094,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 954,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 958,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1019,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1052,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 948,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 946,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1050,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1104,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 939,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 938,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1030,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1037,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 903,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 925,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1008,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1154,
+   "fp": 0,
+   "used": "P1"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:A_count_max:0",
+   "solve": 1.0,
+   "ops": 941,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "P2",
+   "task": "prim2:C_idx_sum_max:0",
+   "solve": 1.0,
+   "ops": 945,
+   "fp": 0,
+   "used": "P2"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1051,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1077,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 905,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 934,
+   "fp": 0,
+   "used": null
+  }
+ ]
+}

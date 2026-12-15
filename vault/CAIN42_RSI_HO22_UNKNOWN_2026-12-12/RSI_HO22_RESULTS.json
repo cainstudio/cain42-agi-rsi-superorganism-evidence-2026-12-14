@@ -1,0 +1,3801 @@
+{
+ "schema": "cain42.rsi_ho22.unknown.results.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-22-UNKNOWN-READOUT",
+ "prereg_sha256": "2f816aa9968cd1f96d1cf8da285c846549441f6ca654b9fbb1bde01057674d67",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "wall_seconds": 28.13,
+ "success": {
+  "PASSIVE": {
+   "ok10": 0.7083333333333334,
+   "ok20": 0.7604166666666666
+  },
+  "RANDOM": {
+   "ok10": 0.7604166666666666,
+   "ok20": 0.7916666666666666
+  },
+  "ACTIVE": {
+   "ok10": 1.0,
+   "ok20": 1.0
+  }
+ },
+ "mean_queries": {
+  "PASSIVE": 8.0,
+  "RANDOM": 7.375,
+  "ACTIVE": 3.0
+ },
+ "paired": {
+  "gain10": 0.291667,
+  "gain10_ci": [
+   0.252562,
+   0.330771
+  ],
+  "query_diff": -5.0,
+  "query_diff_ci": [
+   -5.589494,
+   -4.410506
+  ]
+ },
+ "hypotheses": {
+  "H1_accuracy10": true,
+  "H2_gain10": true,
+  "H3_efficiency": true,
+  "H4_capability20": true
+ },
+ "primary_supported": true,
+ "verdict": "UNKNOWN_READOUT_ACTIVE_SUPPORTED",
+ "compute": {
+  "runs": 288,
+  "hypotheses": 1133,
+  "seeds": 12,
+  "queries": 1764
+ },
+ "raw": [
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 11,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4326192,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 16,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4300176,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 4,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 4,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 21,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 9,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 14,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 9,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4333929,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 12,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 12,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 8,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4315746,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 19,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 15,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 15,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4330744,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 6,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 9,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 9,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4354151,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4313362,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 8,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4361243,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 8,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 8,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 12,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 7,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4336212,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 13,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 13,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4377077,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 11,
+   "remaining": 1,
+   "ok10": false,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 9,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4317637,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 2,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(abs_o_sort)o(rle_o_sign)",
+    "longest_pos_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(cummax_o_diff)o(reverse_o_prefix_sum)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "PASSIVE",
+   "ok": false,
+   "used": 20,
+   "remaining": 7,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "RANDOM",
+   "ok": false,
+   "used": 20,
+   "remaining": 13,
+   "ok10": false,
+   "ok20": false
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(sort_o_abs)o(sign_o_reverse)",
+    "longest_const_run"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 1,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_prefix_sum)o(diff_o_reverse)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 5,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_diff)o(sort_o_abs)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_reverse)o(abs_o_diff)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 6,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(diff_o_diff)o(prefix_sum_o_cummax)",
+    "distinct"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "PASSIVE",
+   "ok": true,
+   "used": 4,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "RANDOM",
+   "ok": true,
+   "used": 3,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  },
+  {
+   "seed": 4353990,
+   "hidden": [
+    "(rle_o_cummax)o(diff_o_cummin)",
+    "sum"
+   ],
+   "mode": "ACTIVE",
+   "ok": true,
+   "used": 2,
+   "remaining": 1,
+   "ok10": true,
+   "ok20": true
+  }
+ ]
+}

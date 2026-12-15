@@ -1,0 +1,217 @@
+{
+ "schema": "cain42.rsi_comp5.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-COMP-5-ORDER-COMPOSITION",
+ "frozen_at": "2026-12-13T20:00:37Z",
+ "question": "Is a promoted primitive a composable unit in both orders, or is the OOS-10 gate restricted to A(u(E(x))) and blind to A(E(u(x)))?",
+ "libraries": {
+  "A": [
+   "diff1+win3_sum",
+   "prefix_sum+square"
+  ],
+  "B": [
+   "prefix_sum+mod3",
+   "square+diff1"
+  ],
+  "C": [
+   [
+    "C11",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ],
+   [
+    "C12",
+    "diff1+win3_sum+square+diff1"
+   ],
+   [
+    "C21",
+    "prefix_sum+square+prefix_sum+mod3"
+   ],
+   [
+    "C22",
+    "prefix_sum+square+square+diff1"
+   ]
+  ],
+  "E": "prefix_sum+square+square+diff1+diff1+win3_sum+prefix_sum+mod3",
+  "E_promotion_counts": {
+   "prefix_sum+square+square+diff1+diff1+win3_sum+prefix_sum+mod3": 6
+  }
+ },
+ "roles": [
+  "EO",
+  "EI",
+  "CC8",
+  "D1",
+  "A1"
+ ],
+ "e_roles": [
+  "EI",
+  "EO"
+ ],
+ "controls": [
+  "A1",
+  "CC8",
+  "D1"
+ ],
+ "held_seeds": [
+  251172,
+  206580,
+  193875,
+  247639,
+  227469,
+  239585,
+  198989,
+  234814,
+  225857,
+  241961
+ ],
+ "per_seed": 5,
+ "arms": [
+  "BASE",
+  "LIB_C",
+  "LIB_CE",
+  "GATE_CE",
+  "GATE_FIX"
+ ],
+ "gate_fix": "OOS-10 gate plus one final fallback branch a(L(u(x))); no other change",
+ "hypotheses": {
+  "S1": "EI: LIB_CE>=0.90, LIB_C<=0.10, BASE<=0.05",
+  "S2": "EO: GATE_CE>=0.90 and EI: GATE_CE<=0.10",
+  "S3": "EI: GATE_FIX>=0.90, EO: GATE_FIX>=0.90, GATE_FIX overall ops<=0.75*BASE",
+  "S4": "GATE_FIX controls>=0.95, accepted-hidden-wrong<=0.02"
+ },
+ "predictions": {
+  "S1": "supported",
+  "S2": "supported",
+  "S3": "supported",
+  "S4": "supported"
+ },
+ "decision": "ORDER_ASYMMETRY_CONFIRMED_AND_REPAIRED iff S1..S4; ASYMMETRY_NOT_CONFIRMED if not S2; REPAIR_FAILED if S2 and not S3",
+ "cost_cap": 30000000,
+ "external_replications": 0,
+ "model_calls": 0,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725367,
+  "randomness": "9f7eed8034402a7429e37779029f504746ef7156a98698573858c3d38e22d390"
+ },
+ "pilot": {
+  "BASE": {
+   "EO": {
+    "solve": 0.0,
+    "ops": 93254.0
+   },
+   "EI": {
+    "solve": 0.0,
+    "ops": 93254.0
+   },
+   "CC8": {
+    "solve": 0.0,
+    "ops": 93254.0
+   },
+   "D1": {
+    "solve": 1.0,
+    "ops": 4692.0
+   },
+   "A1": {
+    "solve": 1.0,
+    "ops": 7422.0
+   }
+  },
+  "LIB_C": {
+   "EO": {
+    "solve": 0.0,
+    "ops": 188902.0
+   },
+   "EI": {
+    "solve": 0.0,
+    "ops": 188902.0
+   },
+   "CC8": {
+    "solve": 1.0,
+    "ops": 59390.0
+   },
+   "D1": {
+    "solve": 1.0,
+    "ops": 7730.0
+   },
+   "A1": {
+    "solve": 1.0,
+    "ops": 618.0
+   }
+  },
+  "LIB_CE": {
+   "EO": {
+    "solve": 1.0,
+    "ops": 67986.0
+   },
+   "EI": {
+    "solve": 1.0,
+    "ops": 58011.0
+   },
+   "CC8": {
+    "solve": 1.0,
+    "ops": 2970.0
+   },
+   "D1": {
+    "solve": 1.0,
+    "ops": 8136.0
+   },
+   "A1": {
+    "solve": 1.0,
+    "ops": 618.0
+   }
+  },
+  "GATE_CE": {
+   "EO": {
+    "solve": 1.0,
+    "ops": 27373.0
+   },
+   "EI": {
+    "solve": 0.0,
+    "ops": 100976.0
+   },
+   "CC8": {
+    "solve": 1.0,
+    "ops": 5657.0
+   },
+   "D1": {
+    "solve": 1.0,
+    "ops": 12414.0
+   },
+   "A1": {
+    "solve": 1.0,
+    "ops": 621.0
+   }
+  },
+  "GATE_FIX": {
+   "EO": {
+    "solve": 1.0,
+    "ops": 27373.0
+   },
+   "EI": {
+    "solve": 1.0,
+    "ops": 33686.5
+   },
+   "CC8": {
+    "solve": 1.0,
+    "ops": 5657.0
+   },
+   "D1": {
+    "solve": 1.0,
+    "ops": 16626.0
+   },
+   "A1": {
+    "solve": 1.0,
+    "ops": 621.0
+   }
+  }
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp5_order_composition.py": "e9a2ecf8eccb834830abf848cef398bd397d7edd88154bb17c8918e2d7e442cc",
+  "cain/meta_evo_v10/oos10_iterated_promotion.py": "8d2f3ac029be614755b779c93c73ba2cdc0a440b28fbfe7c8f6ea5f01323d425",
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e",
+  "cain/meta_evo_v10/oos3_compositional_library.py": "8083a8110cf329b8c6fab93a634699c90e9bf71a6e21b544a085179f78572a12",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ }
+}

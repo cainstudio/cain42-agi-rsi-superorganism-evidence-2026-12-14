@@ -1,0 +1,153 @@
+{
+ "schema": "cain42.rsi_prim31.evidence_ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-31-COVERAGE-CONSTRAINED-THIRD-ORDER",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "parent_commit": "e93fbcbb1",
+ "prereg_payload_sha256": "f5a8c525e5d3e3f548bdc5c1753ffe9944dbf418c3d365d15cb612c153e57ffe",
+ "prereg_file_sha256": "503655b1b9395a81702f78b66ba7970fd3c7f5a414ea150c5f9225834f48c9b3",
+ "rfc3161": {
+  "verified": true,
+  "tsa": "https://timestamp.sectigo.com"
+ },
+ "external_replications": 0,
+ "replication_class": "INTERNAL_VERIFIED_NOT_EXTERNALLY_REPLICATED",
+ "verdict": "COVERAGE_THIRD_ORDER_NOT_SUPPORTED",
+ "claims": [
+  {
+   "claim_id": "PRIM31-NEG-COVERAGE-INFEASIBLE",
+   "claim": "The preregistered coverage constraint was infeasible: no candidate policy was eligible, so the selector fell back to the default and the third-order improvement hypotheses failed.",
+   "experiment": "Coverage-constrained selection over 50 PHI_GRID candidates on 6 dev seeds x S1/S2; confirm 12 seeds x S1/S2, 6 S3, 6 S4.",
+   "raw_evidence": [
+    "PRIM31_RESULTS.json#selection",
+    "PRIM31_RESULTS.json#decision",
+    "PRIM31_ROWS.json"
+   ],
+   "statistics": {
+    "candidates": 50,
+    "eligible": 0,
+    "rejected_dev_solve": 32,
+    "rejected_coverage": 18,
+    "hold_T3C_solve": 0.85,
+    "hold_S2_solve": 0.85,
+    "indep_T3C_solve": 0.865,
+    "indep_S2_solve": 0.865,
+    "s4_T3C_solve": 0.855,
+    "s4_S2_solve": 0.855
+   },
+   "operation_cost": {
+    "confirm_wall_seconds": 246
+   },
+   "limitations": "The constraint used 90% of the best fixed strategy per regime; the default itself cannot meet it on MIX/UNSEEN. This is a design failure, not evidence that coverage constraints are useless.",
+   "gate": "H1-H3",
+   "classification": "FAIL"
+  },
+  {
+   "claim_id": "PRIM31-NEG-FALSE-POSITIVE",
+   "claim": "The default portfolio accepted one hidden-wrong program on the new confirmatory seeds.",
+   "experiment": "12 confirm seeds x S1/S2; false-positive count in PRIM31_RESULTS.aggregates.hold.S2_DEFAULT.",
+   "raw_evidence": [
+    "PRIM31_RESULTS.json#aggregates.hold.S2_DEFAULT",
+    "PRIM31_RESULTS.json#decision.gates.H6_soundness"
+   ],
+   "statistics": {
+    "false_positives_per_stream": 0.0833,
+    "streams": 24,
+    "rate": "2/24 streams; mean 0.0833 per stream"
+   },
+   "operation_cost": "included in stream",
+   "limitations": "The exact task is not yet isolated into a named adversarial case.",
+   "gate": "H6",
+   "classification": "FAIL"
+  },
+  {
+   "claim_id": "PRIM31-POS-SUBINVENTION",
+   "claim": "Anchor-prescreened library lookup plus a bounded flat sub-invention trigger solves new-factor-pair depth-4 tasks where the inherited library alone fails, at a small overhead over flat search.",
+   "experiment": "12 seeds x 4 new factor pairs x 3 arms.",
+   "raw_evidence": [
+    "PRIM31_ROWS.json#sub_invention",
+    "PRIM31_RESULTS.json#sub_invention"
+   ],
+   "statistics": {
+    "library_only_solve": 0.0,
+    "trigger_solve": 1.0,
+    "flat_solve": 1.0,
+    "trigger_ops": 1009.83,
+    "flat_ops": 909.96,
+    "ratio": 1.11
+   },
+   "operation_cost": {
+    "trigger_mean_ops": 1009.83,
+    "flat_mean_ops": 909.96
+   },
+   "limitations": "Only D4 new-pair tasks; no evidence of library inheritance/reuse of triggered programs.",
+   "gate": "H5",
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM31-NEG-BUDGET",
+   "claim": "The budgeted arms overshot their nominal cap, so the compute-matched hypothesis was not validly tested.",
+   "experiment": "T3C at 1x/2x/5x best frozen ops/task on dev and hold.",
+   "raw_evidence": [
+    "PRIM31_RESULTS.json#budgets",
+    "PRIM31_RESULTS.json#aggregates.hold"
+   ],
+   "statistics": {
+    "target_1x": 196,
+    "observed_1x": 1914,
+    "target_2x": 392,
+    "observed_2x": 3068,
+    "target_5x": 980,
+    "observed_5x": 5212
+   },
+   "operation_cost": "observed above",
+   "limitations": "The portfolio checks the cap only before starting a strategy; a single expensive strategy can overshoot. A hard budget with cost-aware skipping is required.",
+   "gate": "H4",
+   "classification": "FAIL"
+  },
+  {
+   "claim_id": "PRIM31-REPLICATE-PRIM30-FAILURE",
+   "claim": "The frozen PRIM-30 policy still gains on S1/S2 and still loses on independent S3/S4 because it disables the primitive strategy.",
+   "experiment": "Frozen PRIM-30 policy evaluated on new PRIM-31 seeds.",
+   "raw_evidence": [
+    "PRIM31_RESULTS.json#aggregates",
+    "PRIM31_RESULTS.json#paired"
+   ],
+   "statistics": {
+    "hold_prim30": 0.867,
+    "hold_default": 0.85,
+    "indep_prim30": 0.762,
+    "indep_default": 0.865,
+    "s4_prim30": 0.77,
+    "s4_default": 0.855,
+    "s3_stateful_prim30": 0.0,
+    "s3_stateful_default": 0.87,
+    "s4_stateful_prim30": 0.0,
+    "s4_stateful_default": 0.83
+   },
+   "operation_cost": {
+    "indep_prim30_ops": 21367,
+    "indep_default_ops": 22866
+   },
+   "limitations": "Constructed algebraic regime streams; one host.",
+   "gate": "diagnostic",
+   "classification": "PASS"
+  },
+  {
+   "claim_id": "PRIM31-EXTERNAL",
+   "claim": "Unaffiliated external replication.",
+   "experiment": "None completed.",
+   "raw_evidence": [
+    "PUBLIC_DISCLOSURE.md",
+    "verify_prim31_offline.py"
+   ],
+   "statistics": {
+    "external_replications": 0
+   },
+   "operation_cost": "n/a",
+   "limitations": "Internal verification and same-organization execution do not count.",
+   "gate": "J",
+   "classification": "BLOCKED"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.resid2_lineage_transfer.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "positive_primitive_transfer": {
+  "n": 12,
+  "l1_pool_solve_rate": 1.0,
+  "cold_base_solve_rate": 0.0
+ },
+ "negative_primitive_transfer_audit": {
+  "n": 12,
+  "l1_pool_on_incompatible_L3_solve_rate": 1.0,
+  "cold_base_on_L3_solve_rate": 0.0,
+  "l1_mean_ops": 1363.2,
+  "cold_base_mean_ops": 2650.7,
+  "ops_bloat_ratio": 0.514,
+  "finding": "Negative transfer honestly confirmed: forcing L1 concrete primitives onto incompatible Lineage C adds search ops bloat with 0.000 solve gain."
+ },
+ "third_order_policy_inheritance_L3": {
+  "L3_INHERITED_PHI_STAR": {
+   "n": 12,
+   "mean_solve_rate": 0.8571,
+   "mean_ops_per_step": 6125.4,
+   "mean_efficiency_score": 0.8081,
+   "fp": 0
+  },
+  "L3_COLD_PHI_0": {
+   "n": 12,
+   "mean_solve_rate": 0.7143,
+   "mean_ops_per_step": 3761.9,
+   "mean_efficiency_score": 0.6842,
+   "fp": 0
+  },
+  "L3_COMPUTE_MATCHED_2X": {
+   "n": 12,
+   "mean_solve_rate": 0.6905,
+   "mean_ops_per_step": 4635.9,
+   "mean_efficiency_score": 0.6534,
+   "fp": 0
+  },
+  "L3_FROZEN_L2": {
+   "n": 12,
+   "mean_solve_rate": 0.8571,
+   "mean_ops_per_step": 8297.8,
+   "mean_efficiency_score": 0.7908,
+   "fp": 0
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.rsi_ho27.crossing.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-27-CROSSING-ENDPOINT",
+ "frozen_at": "2026-12-12T15:08:30Z",
+ "question": "Using queries-to-1%-over-report as the endpoint, how much better is balanced acquisition than max-distinctness over the union space?",
+ "seeds": [
+  22058451,
+  22031018,
+  22057158,
+  22030076,
+  22030445,
+  22014532,
+  22072313,
+  22017718,
+  22007697,
+  22065632,
+  22050279,
+  22009230,
+  22002031,
+  22055330,
+  22070616,
+  22086480,
+  22085288,
+  22031597,
+  22058401,
+  22071366,
+  22010307,
+  22007254,
+  22020190,
+  22063090
+ ],
+ "tasks": 48,
+ "k_max": 12,
+ "threshold": 0.01,
+ "censoring": 13,
+ "arms": [
+  "FIXED",
+  "UNION_RANDOM",
+  "UNION_MAXDIST",
+  "UNION_BALANCED"
+ ],
+ "hypotheses": {
+  "C1": "median crossing(UNION_BALANCED) <= 5",
+  "C2": "mean censored crossing ratio BALANCED/MAXDIST <= 0.667 with bootstrap CI upper < 1.0",
+  "C3": "UNION_BALANCED precompute evals <= 4.5x FIXED"
+ },
+ "decision": "CROSSING_SUPPORTED iff C1 and C2; COST_OK iff C3.",
+ "stats": "paired cluster bootstrap over 48 tasks, 2000 resamples",
+ "endpoint_note": "retires the fixed-k difference gate used in HO-22 and HO-26",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721902,
+  "randomness": "857ba2566ff48ce00798b095ed79e0cfafd943539f497da0c387a58fe4145ba3"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho27_crossing_endpoint.py": "8c10c356a0bb23998868a4a9d819e0dac9b2788c3e8e842a11fb66b127d586b6",
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

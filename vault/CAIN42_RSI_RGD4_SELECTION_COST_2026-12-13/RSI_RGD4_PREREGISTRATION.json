@@ -1,0 +1,146 @@
+{
+ "schema": "cain42.rsi_rgd4.selection_cost.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-RGD-4-SELECTION-COST",
+ "frozen_at": "2026-12-13T17:45:49Z",
+ "question": "RGD-3 residual selection costs ~250-500x a fixed battery. Can the same reduction in wrong accepts be had for much less selection compute, either by stopping the fit search at 16 residual fits (ES) or by reusing residual fits from a search run the deploying synthesizer already paid for (REUSE, charged marginal ops only)?",
+ "motivation": "RGD-3 (83b02eeb7): RESID8 251 vs RAND8 389 (MIXED) at 4-8k ops/task.",
+ "design": {
+  "arms": [
+   "S8_RAND8",
+   "S8_RAND24",
+   "RESID_B3200_C48",
+   "RESID_B800_C8",
+   "ES_C16",
+   "SEQ_B3200_C48",
+   "REUSE_C16",
+   "REUSE_SAME_C16"
+  ],
+  "regimes": [
+   "MIXED",
+   "MIDBAND",
+   "LONGBAND"
+  ],
+  "n_test": 200,
+  "orders": 4,
+  "selectors": [
+   [
+    "RESID_B3200_C48",
+    3200,
+    48,
+    false,
+    false,
+    null
+   ],
+   [
+    "RESID_B800_C8",
+    800,
+    8,
+    false,
+    false,
+    null
+   ],
+   [
+    "ES_C16",
+    3200,
+    16,
+    false,
+    true,
+    null
+   ],
+   [
+    "SEQ_B3200_C48",
+    3200,
+    48,
+    true,
+    false,
+    null
+   ]
+  ],
+  "reuse_cap": 16,
+  "reuse_rule": "order o is evaluated with a battery built from search run (o+1) mod 4 (never its own); REUSE_SAME_C16 (own run) is a descriptive leak control",
+  "selection_ops": "charged per row; REUSE charges only the S8 filter and scoring (the search run is assumed already executed by the deployer)",
+  "contrasts": {
+   "E1": [
+    "ES_C16",
+    "S8_RAND8"
+   ],
+   "E3": [
+    "REUSE_C16",
+    "S8_RAND8"
+   ],
+   "D_ES_vs_RAND24": [
+    "ES_C16",
+    "S8_RAND24"
+   ],
+   "D_REUSE_vs_RAND24": [
+    "REUSE_C16",
+    "S8_RAND24"
+   ],
+   "D_FULL_vs_RAND8": [
+    "RESID_B3200_C48",
+    "S8_RAND8"
+   ],
+   "D_CHEAP_vs_RAND8": [
+    "RESID_B800_C8",
+    "S8_RAND8"
+   ],
+   "D_SEQ_vs_FULL": [
+    "SEQ_B3200_C48",
+    "RESID_B3200_C48"
+   ],
+   "D_ES_vs_FULL": [
+    "ES_C16",
+    "RESID_B3200_C48"
+   ],
+   "D_REUSE_vs_FULL": [
+    "REUSE_C16",
+    "RESID_B3200_C48"
+   ],
+   "D_SAME_vs_REUSE": [
+    "REUSE_SAME_C16",
+    "REUSE_C16"
+   ]
+  },
+  "confirmatory": [
+   "E1",
+   "E3"
+  ]
+ },
+ "seed_bases": {
+  "MIXED": {
+   "test": 362615338
+  },
+  "MIDBAND": {
+   "test": 369309346
+  },
+  "LONGBAND": {
+   "test": 383871034
+  }
+ },
+ "primary_endpoint": "MIXED per-task wrong accepts summed over 4 search orders; exact one-sided sign test; Holm over the confirmatory contrasts E1, E3",
+ "hypotheses": {
+  "E1": "MIXED ES_C16 < S8_RAND8 (Holm p < 0.05)",
+  "E2": "MIXED wrong(ES_C16) <= 1.10 x wrong(RESID_B3200_C48) AND mean ops(ES_C16) <= 0.75 x full",
+  "E3": "MIXED REUSE_C16 < S8_RAND8 (Holm p < 0.05)",
+  "E4": "MIXED wrong(REUSE_C16) <= 1.15 x wrong(RESID_B3200_C48) AND marginal ops(REUSE_C16) <= 0.40 x full",
+  "descriptive": "all D_* contrasts, all regimes, MIDBAND/LONGBAND transfer, leak control"
+ },
+ "decision": "AMORTIZED_SELECTION_SUPPORTED iff E1..E4; PARTIAL iff (E1 and E2) or (E3 and E4); NOT_SUPPORTED otherwise.",
+ "pilot_disclosure": "Three pilots on non-sealed seed bases 9.9-10.3M (n=40/regime). Pilot 1: fixed-budget cheap grid degrades smoothly; sequential conditioning ties at full cap and hurts at small caps (residual set collapses) -> kept only as descriptive SEQ_B3200_C48. Pilot 2: the fit search, not scoring, dominates cost; early stop at C16 matches full at ~60% ops; scoring a 32-input sample hurts -> dropped. REUSE added after pilot 2. Pilot 3 (MIXED): RAND8 96, RAND24 77, FULL 57, ES_C16 62, REUSE_C16 58 at 1286 vs 5938 ops; leak control 59 (MIDBAND 15 vs 23: same-run reuse helps there).",
+ "prediction": "E1-E4 pass -> AMORTIZED_SELECTION_SUPPORTED. REUSE matches full within 15% at ~20-25% of its compute. Neither cheap selector beats RAND24 (32 labels) significantly in MIDBAND. SEQ is not better than batch.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725097,
+  "randomness": "13c06853945c7d863bc2dd99a058551195c0cda0aeb74ba92e807c2ce8a639b3"
+ },
+ "code_hashes": {
+  "cain/rgd4/run.py": "fb71b7dbc34fea5d210fde271f55878247f97d9a6d04e2a60af4b4a3d5b58eb9",
+  "cain/rgd3/run.py": "a4757a62e2421245ce8bf6f52940b1de23567ab8d0749a2b169aba91b9fd8723",
+  "cain/rgd2/run.py": "031e8c45200cb6197d00fe4ff13604e603bf4fe11b53bdd2d95837f3f9a545f0",
+  "cain/rgd1/run.py": "5f0e0a817962823611cb9b1d4cd56e2a7c0de85571a5758049e9f912846c73d1",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3"
+ }
+}

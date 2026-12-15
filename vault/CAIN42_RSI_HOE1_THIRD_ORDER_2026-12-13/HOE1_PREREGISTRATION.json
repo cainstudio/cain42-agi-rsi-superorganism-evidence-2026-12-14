@@ -1,0 +1,183 @@
+{
+ "schema": "cain42.rsi_hoe1.preregistration.v1",
+ "study_id": "RSI-HOE-1-CROSS-TYPE-THIRD-ORDER-EVOLUTION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "created_utc": "2026-12-13T22:53:27Z",
+ "drand_round": 6725712,
+ "drand_randomness": "45a37dc76cf9b52e52f2f1630f16fc874863df578f2c44c922c34d5d1ec39e31",
+ "n_lineages": 8,
+ "cap_main": 4800,
+ "cap_factorial": 4200,
+ "counts_mixed": {
+  "D2": 4,
+  "DEEP": 4,
+  "MASQ": 4,
+  "SHIFT": 2,
+  "UNSOLVABLE": 2
+ },
+ "counts_clean": {
+  "D2": 4,
+  "DEEP": 4,
+  "MASQ": 0,
+  "SHIFT": 4,
+  "UNSOLVABLE": 2
+ },
+ "protected_domains": [
+  "GRID",
+  "INTERVAL",
+  "INTERVAL_CLEAN"
+ ],
+ "training_domains": [
+  "SEQ",
+  "GRAPH"
+ ],
+ "arms_part_a": [
+  "GEN0_BASE",
+  "FROZEN_G1_2ND",
+  "HUMAN_STATIC",
+  "NONREC_CM_5X",
+  "FROZEN_META_GEN0",
+  "FROZEN_META_CAL",
+  "RANDOM_META_CM",
+  "SHUFFLED_META_CTRL",
+  "THIRD_ORDER_POLICY",
+  "THIRD_ORDER_FULL"
+ ],
+ "arms_part_b_factorial": [
+  "NO_ABSTRACTION",
+  "CONCRETE_ONLY",
+  "LGG_LOCAL",
+  "LGG_CROSS",
+  "NONREC_5X_FACT"
+ ],
+ "primary_hypotheses": {
+  "H1": "THIRD_ORDER_FULL > FROZEN_META_GEN0 on protected GRID+INTERVAL solvable rate by >= +0.15, paired McNemar Holm p < 0.01",
+  "H2": "THIRD_ORDER_FULL > FROZEN_META_CAL (same calibrated selector, frozen proposal) on GRID+INTERVAL by >= +0.08, Holm p < 0.01",
+  "H3": "THIRD_ORDER_FULL > RANDOM_META_CM on GRID+INTERVAL by >= +0.08, Holm p < 0.01",
+  "H4": "THIRD_ORDER_FULL > SHUFFLED_META_CTRL by >= +0.15 AND THIRD_ORDER_POLICY > SHUFFLED_META_CTRL by >= +0.10, both Holm p < 0.01",
+  "H5": "THIRD_ORDER_FULL > HUMAN_STATIC and > FROZEN_G1_2ND by >= +0.10 (Holm p < 0.01), and lower FP rate + lower per-task ops than NONREC_CM_5X",
+  "H6": "THIRD_ORDER_FULL global FP rate <= 0.02 (Clopper-Pearson 95% UB <= 0.03) across 256 protected GRID+INTERVAL tasks and 0/32 UNSOLVABLE accepts",
+  "H7": "THIRD_ORDER_FULL pre-run predicted delta_utility on cold-start GRID+INTERVAL trials has Pearson r >= 0.30 (perm p < 0.01) and exceeds SHUFFLED_META_CTRL"
+ },
+ "secondary_endpoints": {
+  "S1": "Cross-Type LGG Transfer Factorial (CAP=4200): LGG_CROSS vs NO_ABSTRACTION and CONCRETE_ONLY on hard DEEP+SHIFT tasks (n=96) and ops vs NONREC_5X_FACT",
+  "S2": "Regime-Shift Clean Boundary (INTERVAL_CLEAN): THIRD_ORDER_FULL vs COPY_G2_SPEC solve rate and ops (reported honestly even if conditional dropping of oos_support fails)",
+  "S3": "Falsification: label-shuffle yields 0 accepts and 0 solves; 100% CAIN governance receipt chain valid"
+ },
+ "lineage_seeds": [
+  {
+   "seq_dev": 453888799,
+   "seq_cln": 1648925041,
+   "gra_dev": 184938409,
+   "gra_cln": 2050699049,
+   "grd_dev": 263895818,
+   "grd_hld": 382616804,
+   "int_dev": 895443956,
+   "int_hld": 478569501,
+   "cln_dev": 1786698307,
+   "cln_hld": 623899123,
+   "meta_rng": 232552973
+  },
+  {
+   "seq_dev": 96236523,
+   "seq_cln": 95666742,
+   "gra_dev": 640657059,
+   "gra_cln": 2017206228,
+   "grd_dev": 1822237133,
+   "grd_hld": 2126802296,
+   "int_dev": 1168390394,
+   "int_hld": 2113698004,
+   "cln_dev": 1614096630,
+   "cln_hld": 2094878650,
+   "meta_rng": 1573055344
+  },
+  {
+   "seq_dev": 572705821,
+   "seq_cln": 1643924617,
+   "gra_dev": 423028505,
+   "gra_cln": 943796974,
+   "grd_dev": 261604297,
+   "grd_hld": 1313890632,
+   "int_dev": 1482659662,
+   "int_hld": 1564217242,
+   "cln_dev": 1943448121,
+   "cln_hld": 1289522466,
+   "meta_rng": 628647095
+  },
+  {
+   "seq_dev": 1411774757,
+   "seq_cln": 1495226030,
+   "gra_dev": 275037250,
+   "gra_cln": 1565450860,
+   "grd_dev": 817106487,
+   "grd_hld": 1432649098,
+   "int_dev": 703695234,
+   "int_hld": 1946900545,
+   "cln_dev": 258626828,
+   "cln_hld": 320934794,
+   "meta_rng": 600246829
+  },
+  {
+   "seq_dev": 1653086618,
+   "seq_cln": 748560866,
+   "gra_dev": 960711897,
+   "gra_cln": 61314912,
+   "grd_dev": 1931024620,
+   "grd_hld": 1540674235,
+   "int_dev": 369647408,
+   "int_hld": 1829706572,
+   "cln_dev": 1027382185,
+   "cln_hld": 240104692,
+   "meta_rng": 1665182904
+  },
+  {
+   "seq_dev": 2131490479,
+   "seq_cln": 340047598,
+   "gra_dev": 1934174443,
+   "gra_cln": 1826468891,
+   "grd_dev": 1947112599,
+   "grd_hld": 82748096,
+   "int_dev": 1507591642,
+   "int_hld": 1008964243,
+   "cln_dev": 761123930,
+   "cln_hld": 631864165,
+   "meta_rng": 70232966
+  },
+  {
+   "seq_dev": 472748392,
+   "seq_cln": 1268637312,
+   "gra_dev": 200249692,
+   "gra_cln": 2119736416,
+   "grd_dev": 379466526,
+   "grd_hld": 978081547,
+   "int_dev": 1753331129,
+   "int_hld": 1321772374,
+   "cln_dev": 1732767156,
+   "cln_hld": 514259109,
+   "meta_rng": 1097445380
+  },
+  {
+   "seq_dev": 1039653063,
+   "seq_cln": 1966666359,
+   "gra_dev": 711629270,
+   "gra_cln": 780374307,
+   "grd_dev": 351381279,
+   "grd_hld": 1431276824,
+   "int_dev": 88791210,
+   "int_hld": 1459410914,
+   "cln_dev": 1230931243,
+   "cln_hld": 899091239,
+   "meta_rng": 1863656998
+  }
+ ],
+ "label_shuffle_seed": 1975302610,
+ "pilot_sha256": "90297673bc1c47135c49c740330db3b9dc8dc10a576c6d8e42d2ff76cf8a7c86",
+ "code_hashes": {
+  "cain/meta_evo_v10/hoe1_typed_domains.py": "2d8575d902ba21e226f1338ba6f66bf13d944f77637e264a51e0d06d5a54ec7e",
+  "cain/meta_evo_v10/hoe1_meta_scientist.py": "23a2211f1ed5f96e7416278a3134c3d557cc90211aae7c1bc1ce53bdb54b1288",
+  "cain/meta_evo_v10/hoe1_experiment.py": "67ff14027157d69630fb1d91b921a59f4917bd5932b9df7a87e4ec7c784e8a74",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ },
+ "external_replications": 0,
+ "status_claim": "No AGI/RSI/Level-E promotion is claimed by this study."
+}

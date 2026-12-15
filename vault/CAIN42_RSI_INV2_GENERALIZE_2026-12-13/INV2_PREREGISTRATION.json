@@ -1,0 +1,220 @@
+{
+ "schema": "cain42.rsi_inv2.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-INV-2-GENERALIZE",
+ "frozen_at": "2026-12-13T15:30:08Z",
+ "question": "Does the INV-1 length-gated scaling primitive generalize to unfamiliar T/k ranges and different reducers, or is it template-parameter overfit?",
+ "primitive": "LEN_SCALE(T,k,reducer): reducer(x) if len(x)<T else reducer([k*v])",
+ "combos_admitted": [
+  [
+   7,
+   4,
+   "max_prefix_zero"
+  ],
+  [
+   7,
+   4,
+   "drawdown"
+  ],
+  [
+   7,
+   -4,
+   "max_prefix_zero"
+  ],
+  [
+   7,
+   -4,
+   "drawdown"
+  ],
+  [
+   7,
+   5,
+   "max_prefix_zero"
+  ],
+  [
+   7,
+   5,
+   "drawdown"
+  ],
+  [
+   7,
+   -5,
+   "max_prefix_zero"
+  ],
+  [
+   7,
+   -5,
+   "drawdown"
+  ],
+  [
+   9,
+   4,
+   "max_prefix_zero"
+  ],
+  [
+   9,
+   4,
+   "drawdown"
+  ],
+  [
+   9,
+   -4,
+   "max_prefix_zero"
+  ],
+  [
+   9,
+   -4,
+   "drawdown"
+  ],
+  [
+   9,
+   5,
+   "max_prefix_zero"
+  ],
+  [
+   9,
+   5,
+   "drawdown"
+  ],
+  [
+   9,
+   -5,
+   "max_prefix_zero"
+  ],
+  [
+   9,
+   -5,
+   "drawdown"
+  ],
+  [
+   14,
+   4,
+   "max_prefix_zero"
+  ],
+  [
+   14,
+   4,
+   "drawdown"
+  ],
+  [
+   14,
+   -4,
+   "max_prefix_zero"
+  ],
+  [
+   14,
+   -4,
+   "drawdown"
+  ],
+  [
+   14,
+   5,
+   "max_prefix_zero"
+  ],
+  [
+   14,
+   5,
+   "drawdown"
+  ],
+  [
+   14,
+   -5,
+   "max_prefix_zero"
+  ],
+  [
+   14,
+   -5,
+   "drawdown"
+  ],
+  [
+   18,
+   4,
+   "max_prefix_zero"
+  ],
+  [
+   18,
+   4,
+   "drawdown"
+  ],
+  [
+   18,
+   -4,
+   "max_prefix_zero"
+  ],
+  [
+   18,
+   -4,
+   "drawdown"
+  ],
+  [
+   18,
+   5,
+   "max_prefix_zero"
+  ],
+  [
+   18,
+   5,
+   "drawdown"
+  ],
+  [
+   18,
+   -5,
+   "max_prefix_zero"
+  ],
+  [
+   18,
+   -5,
+   "drawdown"
+  ]
+ ],
+ "held_seeds": [
+  54349,
+  21097,
+  32742,
+  97526,
+  47303,
+  29566,
+  93814,
+  82313,
+  27470,
+  37253,
+  76728,
+  16266
+ ],
+ "dev_seeds": [
+  9501,
+  9502,
+  9503
+ ],
+ "validity_gate": "structural only: no 2-stage, no 8 depth-3 recipe, no 628 IR fit; primitive fits. The 16000-op engine result is an outcome (H1), not an admission criterion.",
+ "arms": [
+  "BASE",
+  "BASE_8X",
+  "BASE_16X",
+  "INVENT",
+  "ABLATE",
+  "RAND_PRIM",
+  "ORACLE"
+ ],
+ "hypotheses": {
+  "H1": "BASE_16X <= 0.10",
+  "H2": "INVENT >= 0.80",
+  "H3": "INVENT > RAND_PRIM p<0.05",
+  "H4": "INVENT > ABLATE p<0.05",
+  "H5": "INVENT ops <= 2.0 * BASE_16X ops",
+  "H6": "fitted parameters functionally correct on >= 0.80"
+ },
+ "decision": "PRIMITIVE_GENERALIZES iff H1-H6; TEMPLATE_OVERFIT iff H1,H2,H4 and not (H3 and H6); NOT_SUPPORTED otherwise.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724826,
+  "randomness": "dfbf97e934ed5384ef1cc1bfea2225a475b87cee785a7487a2f72a18bd1b7e1f"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inv2_generalize.py": "b968593a6cd6d007e9f33266fb4fe2c98d58ad521b349aeb555d4f8648605572",
+  "cain/meta_evo_v10/inv1_len_scale.py": "d7209a44bf29027f733cc56baa8a6ae392c49a3695dca4a065d98454c224b636",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0"
+ }
+}

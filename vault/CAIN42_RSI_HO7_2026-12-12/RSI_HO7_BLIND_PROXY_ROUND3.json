@@ -1,0 +1,774 @@
+{
+  "schema": "cain42.rsi_ho7.blind_proxy_round3.v1",
+  "generated_at": "2026-12-12T07:03:29Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "architectures": [
+    {
+      "name": "R3_A",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "entropy_strata",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "R3_B",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "entropy_strata",
+      "screen_k": 7,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "R3_C",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 10
+    },
+    {
+      "name": "R3_D",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "entropy_strata",
+      "screen_k": 5,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 12
+    },
+    {
+      "name": "R3_E",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "entropy_strata",
+      "screen_k": 3,
+      "sequential_racing": true,
+      "max_arity": 2,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": true,
+      "cand_cap": 8
+    },
+    {
+      "name": "R3_F",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 6,
+      "sequential_racing": true,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": false,
+      "cand_cap": 12
+    },
+    {
+      "name": "R3_G",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "full_batch",
+      "screen_k": 2,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "R3_H",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 8,
+      "sequential_racing": false,
+      "max_arity": 1,
+      "agnostic_synergy": false,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": false,
+      "cand_cap": 10
+    },
+    {
+      "name": "R3_I",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "entropy_strata",
+      "screen_k": 4,
+      "sequential_racing": false,
+      "max_arity": 3,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": false,
+      "plateau_early_stop": true,
+      "cand_cap": 6
+    },
+    {
+      "name": "R3_J",
+      "level": 4,
+      "mechanism": "ho7_round3",
+      "screen_mode": "interleaved_fixed",
+      "screen_k": 6,
+      "sequential_racing": true,
+      "max_arity": 1,
+      "agnostic_synergy": true,
+      "cumulative_refine": true,
+      "thompson_bandit": true,
+      "plateau_early_stop": false,
+      "cand_cap": 14
+    }
+  ],
+  "cap_proxy": {
+    "R3_A": 1.6,
+    "R3_B": 3.0,
+    "R3_C": 2.5,
+    "R3_D": 2.2,
+    "R3_E": 1.6,
+    "R3_F": 2.2,
+    "R3_G": 2.2,
+    "R3_H": 2.5,
+    "R3_I": 3.3,
+    "R3_J": 1.5
+  },
+  "ops_proxy": {
+    "R3_A": 31641.3,
+    "R3_B": 28957.9,
+    "R3_C": 29984.8,
+    "R3_D": 29854.2,
+    "R3_E": 28744.1,
+    "R3_F": 22038.5,
+    "R3_G": 26923.9,
+    "R3_H": 23464.9,
+    "R3_I": 30915.2,
+    "R3_J": 26682.1
+  },
+  "board": {
+    "R3_A": 0.791667,
+    "R3_B": 0.779762,
+    "R3_C": 0.779762,
+    "R3_D": 0.779762,
+    "R3_E": 0.791667,
+    "R3_F": 0.279762,
+    "R3_G": 0.714286,
+    "R3_H": 0.440476,
+    "R3_I": 0.779762,
+    "R3_J": 0.565476
+  },
+  "actual_ops": {
+    "R3_A": 28320.1,
+    "R3_B": 29358.2,
+    "R3_C": 29809.5,
+    "R3_D": 29824.8,
+    "R3_E": 28271.9,
+    "R3_F": 21206.1,
+    "R3_G": 30590.2,
+    "R3_H": 26687.5,
+    "R3_I": 29206.5,
+    "R3_J": 28300.1
+  },
+  "cm_ref_ops": 25852.1,
+  "proxy_selected": "R3_H",
+  "board_selected_within_budget": "R3_A",
+  "top1_match": false,
+  "ops_proxy_spearman": 0.5152,
+  "cap_proxy_spearman": -0.0927,
+  "board_seeds": [
+    997001,
+    997002,
+    997003,
+    997004,
+    997005,
+    997006,
+    997007,
+    997008
+  ],
+  "raw_board_rows": [
+    {
+      "name": "R3_A",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 28997,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997002,
+      "solve": 0.666667,
+      "ops": 38062,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997003,
+      "solve": 0.761905,
+      "ops": 29088,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997004,
+      "solve": 0.761905,
+      "ops": 28418,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997005,
+      "solve": 0.833333,
+      "ops": 23092,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 27757,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997007,
+      "solve": 0.833333,
+      "ops": 23242,
+      "fp": 0
+    },
+    {
+      "name": "R3_A",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 27905,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 28997,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997002,
+      "solve": 0.666667,
+      "ops": 38062,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997003,
+      "solve": 0.761905,
+      "ops": 29209,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997004,
+      "solve": 0.761905,
+      "ops": 28683,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997005,
+      "solve": 0.738095,
+      "ops": 29544,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 28707,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997007,
+      "solve": 0.833333,
+      "ops": 27543,
+      "fp": 0
+    },
+    {
+      "name": "R3_B",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 24121,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 28997,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997002,
+      "solve": 0.666667,
+      "ops": 38062,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997003,
+      "solve": 0.761905,
+      "ops": 29209,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997004,
+      "solve": 0.761905,
+      "ops": 27926,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997005,
+      "solve": 0.738095,
+      "ops": 30084,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 28478,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997007,
+      "solve": 0.833333,
+      "ops": 27708,
+      "fp": 0
+    },
+    {
+      "name": "R3_C",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 28012,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 28997,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997002,
+      "solve": 0.666667,
+      "ops": 38062,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997003,
+      "solve": 0.761905,
+      "ops": 29088,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997004,
+      "solve": 0.761905,
+      "ops": 28172,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997005,
+      "solve": 0.738095,
+      "ops": 30360,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 28201,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997007,
+      "solve": 0.833333,
+      "ops": 27543,
+      "fp": 0
+    },
+    {
+      "name": "R3_D",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 28175,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 28997,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997002,
+      "solve": 0.666667,
+      "ops": 38062,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997003,
+      "solve": 0.761905,
+      "ops": 29088,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997004,
+      "solve": 0.761905,
+      "ops": 28418,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997005,
+      "solve": 0.833333,
+      "ops": 23092,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 27757,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997007,
+      "solve": 0.833333,
+      "ops": 23242,
+      "fp": 0
+    },
+    {
+      "name": "R3_E",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 27519,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997001,
+      "solve": 0.095238,
+      "ops": 22297,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997002,
+      "solve": 0.309524,
+      "ops": 18766,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997003,
+      "solve": 0.095238,
+      "ops": 21639,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997004,
+      "solve": 0.357143,
+      "ops": 19510,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997005,
+      "solve": 0.833333,
+      "ops": 26208,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997006,
+      "solve": 0.095238,
+      "ops": 21599,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997007,
+      "solve": 0.357143,
+      "ops": 17990,
+      "fp": 0
+    },
+    {
+      "name": "R3_F",
+      "seed": 997008,
+      "solve": 0.095238,
+      "ops": 21640,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 32694,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997002,
+      "solve": 0.714286,
+      "ops": 40063,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997003,
+      "solve": 0.857143,
+      "ops": 33048,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997004,
+      "solve": 0.095238,
+      "ops": 22368,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997005,
+      "solve": 0.809524,
+      "ops": 29692,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997006,
+      "solve": 0.809524,
+      "ops": 31353,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997007,
+      "solve": 0.738095,
+      "ops": 31223,
+      "fp": 0
+    },
+    {
+      "name": "R3_G",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 24281,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997001,
+      "solve": 0.47619,
+      "ops": 25744,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997002,
+      "solve": 0.380952,
+      "ops": 24442,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997003,
+      "solve": 0.261905,
+      "ops": 24035,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997004,
+      "solve": 0.309524,
+      "ops": 20556,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997005,
+      "solve": 0.547619,
+      "ops": 26695,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997006,
+      "solve": 0.357143,
+      "ops": 23682,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997007,
+      "solve": 0.642857,
+      "ops": 44161,
+      "fp": 0
+    },
+    {
+      "name": "R3_H",
+      "seed": 997008,
+      "solve": 0.547619,
+      "ops": 24185,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997001,
+      "solve": 0.833333,
+      "ops": 28997,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997002,
+      "solve": 0.666667,
+      "ops": 38062,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997003,
+      "solve": 0.761905,
+      "ops": 29088,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997004,
+      "solve": 0.761905,
+      "ops": 27926,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997005,
+      "solve": 0.738095,
+      "ops": 29946,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 28454,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997007,
+      "solve": 0.833333,
+      "ops": 23167,
+      "fp": 0
+    },
+    {
+      "name": "R3_I",
+      "seed": 997008,
+      "solve": 0.857143,
+      "ops": 28012,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997001,
+      "solve": 0.738095,
+      "ops": 28377,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997002,
+      "solve": 0.142857,
+      "ops": 21263,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997003,
+      "solve": 0.095238,
+      "ops": 21925,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997004,
+      "solve": 0.52381,
+      "ops": 41447,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997005,
+      "solve": 0.738095,
+      "ops": 27913,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997006,
+      "solve": 0.785714,
+      "ops": 27799,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997007,
+      "solve": 0.738095,
+      "ops": 29495,
+      "fp": 0
+    },
+    {
+      "name": "R3_J",
+      "seed": 997008,
+      "solve": 0.761905,
+      "ops": 28182,
+      "fp": 0
+    }
+  ],
+  "wall_seconds": 15.9
+}

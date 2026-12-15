@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.rsi_prim2.ledger.v1",
+ "organization": "FIRME AI CORPORATION",
+ "system": "CAIN-42 AGI-RSI Superorganism",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-2-GLOBAL-CONTEXT",
+ "prereg_sha256": "2dec7ab743bdd0e26040488b7bbdeb6e37b76b889537b5f23854ae66636f1021",
+ "claims": [
+  {"id": "C1", "claim": "Global-context gating functions are outside the engine's representational space", "status": "PASS", "evidence": "engine 0.000 at 1x and 8x on 384 tasks; 0 catalog 2-stage/3-stage equivalents"},
+  {"id": "C2", "claim": "The synthesis procedure recovers exact global-context programs", "status": "PASS", "evidence": "eq01/max/sum, eq01/min/sum, idx_eq/max/sum; 100% exact on held-out"},
+  {"id": "C3", "claim": "The synthesized programs solve held-out tasks", "status": "PASS", "evidence": "1.000 on all three families, 0 FP"},
+  {"id": "C4", "claim": "The primitive is causal", "status": "PASS", "evidence": "ablation 0.000; synth vs random 105/0, 112/0, 125/0 (p<=2.5e-32)"},
+  {"id": "C5", "claim": "The procedure transfers: different programs for different targets", "status": "PASS", "evidence": "three distinct selected programs"},
+  {"id": "C6", "claim": "Synthesis cost is small relative to engine 8x", "status": "PASS", "evidence": "22-41 fit ops vs 1,114-1,290 engine ops"},
+  {"id": "C7", "claim": "The grammar itself is invented", "status": "FAIL", "evidence": "grammar declared; synthesis within 24 programs"},
+  {"id": "C8", "claim": "Unaffiliated external reproduction", "status": "FAIL", "evidence": "0 external"}
+ ],
+ "gate_assessment": {
+  "B": "PASS (a second, structurally different primitive class synthesized; bounded grammar)",
+  "C": "PASS (primitive discovered by synthesis over a generic IR)",
+  "G": "PASS (capability 0 -> 1.000 at 22-41 ops vs 1,114-1,290 engine ops)",
+  "J": "PASS (three target programs, one procedure)",
+  "K": "PARTIAL (constructed 1D families; one host)",
+  "O": "FAIL (0 external)",
+  "I": "FAIL (prior third-order audit; not re-tested)"
+ },
+ "final_answer": "A second, structurally different primitive class (global-context gating) was synthesized from a generic IR, solves tasks the engine cannot at 8x budget, is novel against the catalog, causal, transferable across three targets, and cheap. The grammar is declared; inventing the grammar remains open.",
+ "successor_created": false,
+ "public_status_changed": false
+}

@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.rsi_comp1.dev.v1",
+ "dev_domains": [
+  "algebraic",
+  "graph",
+  "sequential",
+  "dynamic"
+ ],
+ "dev_seeds": [
+  9101,
+  9102,
+  9103,
+  9104,
+  9105,
+  9106,
+  9107,
+  9108,
+  9109,
+  9110,
+  9111,
+  9112
+ ],
+ "full_all": 0.7188,
+ "single_removal_deltas": {
+  "el_adaptive_budget_allocator": 0.05,
+  "el_cegis_residual_repair": 0.0,
+  "el_dual_register_grammar": -0.0333,
+  "el_fail_fast": -0.1354,
+  "el_fixpoint_graph_grammar": -0.025,
+  "el_io_signature_prior": 0.0,
+  "el_semantic_dedup": 0.0021,
+  "el_stage1_beam_abstraction": -0.0417,
+  "el_three_stage_pipeline_synth": 0.0,
+  "el_two_stage_compositional_synth": -0.0479
+ },
+ "lodo_bundle": [
+  "el_dual_register_grammar",
+  "el_fail_fast",
+  "el_fixpoint_graph_grammar",
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth"
+ ],
+ "forward_steps": [],
+ "fwd_bundle": [
+  "el_dual_register_grammar",
+  "el_fail_fast",
+  "el_fixpoint_graph_grammar",
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth"
+ ],
+ "fwd_gain_over_lodo": 0.0,
+ "wall_seconds": 144.1
+}

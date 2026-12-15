@@ -1,0 +1,88 @@
+{
+  "schema": "cain42.rsi_ho7.final_selector.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-HO7-FINAL",
+  "frozen_at": "2026-12-12T06:47:37Z",
+  "hypothesis": "The Q1 meta-5200 selector beats the compute-matched nonrecursive control and the HO6 specialist selector on fresh seeds, within 1.10x ops.",
+  "arms": [
+    "Q1_META5200",
+    "Q1_STATIC",
+    "HO6_SELECTED",
+    "COMPUTE_MATCHED"
+  ],
+  "n_seeds": 48,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720901,
+    "randomness": "8c383c3c0290a2f7365104b7bd6129f83cd1741185457d07bbd6c881a0fc7df9"
+  },
+  "seeds": [
+    1426087,
+    1408545,
+    1421479,
+    1409330,
+    1486710,
+    1436654,
+    1425134,
+    1405076,
+    1453466,
+    1428637,
+    1413928,
+    1478891,
+    1478036,
+    1447415,
+    1477975,
+    1425405,
+    1443593,
+    1489442,
+    1469020,
+    1465695,
+    1441169,
+    1488200,
+    1461289,
+    1463961,
+    1446374,
+    1479748,
+    1418604,
+    1419362,
+    1419122,
+    1479799,
+    1480304,
+    1410969,
+    1437761,
+    1470533,
+    1419389,
+    1462767,
+    1402102,
+    1404279,
+    1434516,
+    1456290,
+    1401462,
+    1409143,
+    1419269,
+    1437544,
+    1485814,
+    1436101,
+    1482478,
+    1479148
+  ],
+  "primary": {
+    "contrast": "Q1_META5200 - COMPUTE_MATCHED",
+    "sesoi": 0.03,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true
+  },
+  "secondary": [
+    {
+      "contrast": "Q1_META5200 - HO6_SELECTED",
+      "sesoi": 0.03,
+      "max_ops_ratio": 1.1
+    }
+  ],
+  "multiplicity": "Holm across P1/P2 alpha=0.05",
+  "decision_rule": "SUPPORTED iff P1 and P2 mean>=SESOI, CI low>0, ops<=1.10, FP=0, Holm p<0.05. Else NOT_SUPPORTED.",
+  "code_hashes": {
+    "cain/meta_evo_v5/ho7_budgeted_runner.py": "3f6e5bb6c198553e9df96b42e8abde347579c322f29b3fd662088417dec0b0d7",
+    "cain/meta_evo_v5/phase_rsi_ho7_final_selector_confirm.py": "697f2f866173eabc8f593c58840c165ee4c7fbe11b499e2ed36e612dd1e7eb13"
+  }
+}

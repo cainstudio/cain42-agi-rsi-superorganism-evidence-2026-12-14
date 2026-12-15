@@ -1,0 +1,343 @@
+{
+ "schema": "cain42.rsi_audit3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-AUDIT-3-MULTI-AXIS-SYNTHESIS",
+ "frozen_at": "2026-12-13T23:55:26Z",
+ "question": "Can the audit witness identify whether an undeclared divergence is a length band or a magnitude band, and construct the correct program?",
+ "prior_generation": "AUDIT-2 solves length bands (17 labels); the two-region audit shows magnitude bands are a distinct hidden region.",
+ "mechanism": "Interleaved declared-domain length/magnitude audit ladder; a length hit is cross-probed at [L*] and a magnitude hit at [1]*V*; both divergent => out-of-class union, refuse; otherwise binary-search the diagnosed axis and commit sum+1 on the band.",
+ "ladders": {
+  "length": [
+   8,
+   16,
+   24,
+   32,
+   48,
+   64,
+   80,
+   96,
+   112,
+   128
+  ],
+  "magnitude": [
+   1,
+   2,
+   3,
+   5,
+   9,
+   17,
+   33,
+   65,
+   129
+  ]
+ },
+ "families_axis": [
+  [
+   "LEN20_38",
+   "len"
+  ],
+  [
+   "MAG20_38",
+   "mag"
+  ],
+  [
+   "LEN60_72",
+   "len"
+  ],
+  [
+   "MAG60_72",
+   "mag"
+  ]
+ ],
+ "families_bound": [
+  "UNION20_38",
+  "COINCIDENT",
+  "HEAD_ONLY"
+ ],
+ "dev_calibration": {
+  "n": 448,
+  "axis": {
+   "n": 256,
+   "MULTI": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 27.75,
+    "probes": 27.75
+   },
+   "AXIS_ORACLE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 26.75,
+    "probes": 26.75
+   },
+   "LENGTH_ONLY": {
+    "solve": 0.5,
+    "false_commits": 128,
+    "false_rate": 0.5,
+    "false_cp95": 0.553153,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 24.25,
+    "probes": 24.25
+   },
+   "MAG_ONLY": {
+    "solve": 0.5,
+    "false_commits": 128,
+    "false_rate": 0.5,
+    "false_cp95": 0.553153,
+    "abstain": 0.0,
+    "axis_recovery": 1.0,
+    "labels": 28.25,
+    "probes": 28.25
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 1.0,
+    "axis_recovery": 0.0,
+    "labels": 11.5,
+    "probes": 11.5
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 256,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  },
+  "union": {
+   "n": 64,
+   "MULTI": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "axis_recovery": 0.0,
+    "labels": 6.0,
+    "probes": 6.0
+   },
+   "LENGTH_ONLY": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 18.0,
+    "probes": 18.0
+   },
+   "MAG_ONLY": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 22.0,
+    "probes": 22.0
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "axis_recovery": 0.0,
+    "labels": 5.0,
+    "probes": 5.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "MULTI": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "LENGTH_ONLY": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "MAG_ONLY": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  },
+  "head": {
+   "n": 64,
+   "MULTI": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "LENGTH_ONLY": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "MAG_ONLY": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "REFUSE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 19.0,
+    "probes": 19.0
+   },
+   "NORMAL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "axis_recovery": 0.0,
+    "labels": 0.0,
+    "probes": 0.0
+   }
+  }
+ },
+ "test_seeds": [
+  120636,
+  85892,
+  96904,
+  97532,
+  75202,
+  113213,
+  109732,
+  132587,
+  101130,
+  64443,
+  136143,
+  84799
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725836,
+  "randomness": "bbfde684df29c031b5862d9fb20aad80d80d04e76f4c78f5775a3c4378909a12"
+ },
+ "sample": {
+  "axis_tasks": 768,
+  "union_tasks": 192,
+  "coincident_tasks": 192,
+  "head_tasks": 192
+ },
+ "arms_axis": [
+  "MULTI",
+  "AXIS_ORACLE",
+  "LENGTH_ONLY",
+  "MAG_ONLY",
+  "REFUSE",
+  "NORMAL"
+ ],
+ "arms_bound": [
+  "MULTI",
+  "LENGTH_ONLY",
+  "MAG_ONLY",
+  "REFUSE",
+  "NORMAL"
+ ],
+ "hypotheses": {
+  "H1": "MULTI pooled length+magnitude solve >= 0.90, false <= 0.05",
+  "H2": "MULTI solve >= 0.85 in each of the four axis cells",
+  "H3": "axis diagnosis on solved axis tasks >= 0.95",
+  "H4": "wrong-axis arms fail: LENGTH_ONLY on magnitude <= 0.10 solve; MAG_ONLY on length <= 0.10 solve",
+  "H5": "AXIS_ORACLE pooled >= 0.95",
+  "H6": "REFUSE pooled solve <= 0.05",
+  "H7": "UNION MULTI false <= 0.05 and solve <= 0.10 (out-of-class refused)",
+  "H8": "COINCIDENT MULTI solve <= 0.05; HEAD false <= 0.01",
+  "H9": "MULTI mean labels <= 40"
+ },
+ "decision_rule": "AUDIT3_MULTI_AXIS_SUPPORTED iff H1-H8 all hold.",
+ "statistics": "Clopper-Pearson bounds; 12 fresh seeds x 16 tasks/cell.",
+ "compute_limits": {
+  "max_wall_seconds": 600,
+  "max_tasks": 1400,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; no test data used to tune the mechanism."
+}

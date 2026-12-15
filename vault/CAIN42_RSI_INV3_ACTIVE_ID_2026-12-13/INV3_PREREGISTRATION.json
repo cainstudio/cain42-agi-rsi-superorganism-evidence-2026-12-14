@@ -1,0 +1,132 @@
+{
+ "schema": "cain42.rsi_inv3.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-INV-3-ACTIVE-ID",
+ "frozen_at": "2026-12-13T15:33:36Z",
+ "question": "Can active boundary membership queries resolve the parameter ambiguity that passive fitting cannot (INV-2's 3/384 failures)?",
+ "visible_lengths": [
+  3,
+  4,
+  5,
+  6,
+  10,
+  11,
+  12,
+  20,
+  21,
+  22
+ ],
+ "hidden_lengths": [
+  3,
+  5,
+  7,
+  8,
+  9,
+  10,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  21,
+  24
+ ],
+ "T_grid": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "k_grid": [
+  4,
+  5,
+  -4,
+  -5
+ ],
+ "qmax": 6,
+ "held_seeds": [
+  8588953,
+  8584783,
+  8555931,
+  8516337,
+  8513082,
+  8516892,
+  8527391,
+  8522669,
+  8536147,
+  8559331,
+  8540056,
+  8545379
+ ],
+ "tasks": [
+  [
+   7,
+   "sum"
+  ],
+  [
+   7,
+   "max_prefix_zero"
+  ],
+  [
+   9,
+   "sum"
+  ],
+  [
+   9,
+   "max_prefix_zero"
+  ],
+  [
+   14,
+   "sum"
+  ],
+  [
+   14,
+   "max_prefix_zero"
+  ],
+  [
+   18,
+   "sum"
+  ],
+  [
+   18,
+   "max_prefix_zero"
+  ]
+ ],
+ "arms": [
+  "PASSIVE",
+  "ACTIVE",
+  "ACTIVE_R",
+  "ORACLE",
+  "ABLATE"
+ ],
+ "hypotheses": {
+  "H1": "ambiguous: ACTIVE > PASSIVE p<0.05",
+  "H2": "ACTIVE >= 0.95",
+  "H3": "ACTIVE > ACTIVE_R p<0.05",
+  "H4": "mean queries <= 3",
+  "H5": "unambiguous: ACTIVE >= PASSIVE - 0.01"
+ },
+ "decision": "ACTIVE_IDENTIFIABILITY_SUPPORTED iff H1,H2,H3,H4,H5; PARTIAL iff H1,H2,H4; else NOT_SUPPORTED",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724833,
+  "randomness": "7f17241431d10af5b1e83c09438782c7cfe71c98d97684ddb0d96a52b04b3234"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/inv3_active_id.py": "b8489ae2a77982fd18ba44c118d3be7f97bc2bbfa90b8a4ca1d45dce322e14c3",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.rsi_bench1.g0_manifest.v1",
+ "frozen_at": "2026-12-14T02:28:49Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "description": "Frozen G0 baseline modules for RSI-LINEAGE-1; hashes pin the exact code.",
+ "modules": {
+  "cain/meta_evo_v10/separating_certificate.py": {
+   "sha256": "f8e7b633725a32a28250e554bb76e549d7ef7da94fd21d513039c4c144d8fba6",
+   "bytes": 7791
+  },
+  "cain/meta_evo_v10/query_or_invent.py": {
+   "sha256": "3e42e12ce3ae9ebe4f9fcebeceaa4f1a5fe58668c940ccf9b0a61882f11a229d",
+   "bytes": 7197
+  },
+  "cain/meta_evo_v10/validity_gate.py": {
+   "sha256": "8c5a870930409c97b0d27a2d866ad10552b7bf9cb8d7fe5a8712cda218a6200d",
+   "bytes": 14468
+  },
+  "cain/meta_evo_v10/adequacy_critic.py": {
+   "sha256": "ce60a18517c0b51dacf45a5cc43559bff6a630196f4dd028e5aa71375823f833",
+   "bytes": 13610
+  },
+  "cain/meta_evo_v10/schema_critic.py": {
+   "sha256": "ff4b24fef5bb94c2d5cf5a00ab70c2336c2e89d7cdba09faf1169af3a7d5728d",
+   "bytes": 9901
+  },
+  "cain/meta_evo_v10/validation_probe.py": {
+   "sha256": "43a050f977b49dd4ef89946c808440687a36fb414c1f444cfe4ac8e31a6829a2",
+   "bytes": 1685
+  },
+  "cain/meta_evo_v10/axis_selection.py": {
+   "sha256": "1201a96733f84f349335dfa69efac534a67b5bcc3655ddd3f2e235ec963bd52f",
+   "bytes": 8249
+  },
+  "cain/meta_evo_v10/feature_compose.py": {
+   "sha256": "dd6984c6c962085d5c1a48de5b0fd662261b060035d35c5c64802e0c4c76e76d",
+   "bytes": 9057
+  },
+  "cain/meta_evo_v10/multi_axis.py": {
+   "sha256": "cf91cdab2d1a66d352158e162ad70c1c3e6bce3057b328b068b5285a24ac8a96",
+   "bytes": 6431
+  },
+  "cain/meta_evo_v10/band_synthesis.py": {
+   "sha256": "f232f0e16927612f2a05e49c2707ce6e1c6d78c4e695afad961c9a5c24a1649d",
+   "bytes": 4942
+  },
+  "cain/meta_evo_v10/label_bound.py": {
+   "sha256": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+   "bytes": 8793
+  },
+  "cain/meta_evo_v10/stop_cover.py": {
+   "sha256": "75fba7e27bb825142d423e264cb00af7bed691b619152efddb9122057406cac9",
+   "bytes": 4712
+  },
+  "cain/meta_evo_v10/tiered_cover.py": {
+   "sha256": "c99cd5e254604875cbfbe071354a768831c068cba802f93b06b35d6b935df641",
+   "bytes": 5184
+  },
+  "cain/meta_evo_v10/ontology_audit.py": {
+   "sha256": "6cebeed9d157d9bc9c6f8f8f09f6df56b3ab9e681197348d7d5fcf3dfe6859c8",
+   "bytes": 4095
+  },
+  "cain/meta_evo_v10/observability_limit.py": {
+   "sha256": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5",
+   "bytes": 12468
+  },
+  "cain/meta_evo_v10/probe_policy.py": {
+   "sha256": "c2c8f7dc2aba74cf8c7c93b0df6e90e22ecf02d98321fdb699df923ca08a8cce",
+   "bytes": 7916
+  },
+  "cain/rsi_bench_v1/bench.py": {
+   "sha256": "0ae87e96e9a0ebce533b70e7187404912037eb1653184e9562d9badb9547c6d8",
+   "bytes": 4687,
+   "status": "RECONSTRUCTED_STAGE2A_AMENDMENT"
+  }
+ },
+ "amended_at": "2026-12-14T03:00:33Z",
+ "amendment_note": "Original evaluator was absent from git history. This reconstruction uses the frozen synth modules and reproduces G0/REL2, C, and R1 exactly; B7 decisions match with +2.08 labels/+4.17 ops dev."
+}

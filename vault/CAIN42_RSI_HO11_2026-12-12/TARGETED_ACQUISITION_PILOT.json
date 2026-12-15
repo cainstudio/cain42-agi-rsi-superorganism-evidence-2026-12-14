@@ -1,0 +1,123 @@
+{
+ "schema": "cain42.rsi_ho11.targeted_acq.v1",
+ "seeds": [
+  4601,
+  4602,
+  4603
+ ],
+ "board": {
+  "n": 3,
+  "solve_mean": 0.6667,
+  "graph_lever_rate": 1.0,
+  "dyn_lever_rate": 1.0,
+  "per_domain": {
+   "sequential": 0.0,
+   "graph": 1.0,
+   "dynamic": 1.0
+  }
+ },
+ "rows": [
+  {
+   "seed": 4601,
+   "final": 0.666667,
+   "final_per_domain": {
+    "sequential": 0.0,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "levers": [
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ],
+   "trace": [
+    {
+     "stage": "base",
+     "per_domain": {
+      "sequential": 0.0,
+      "graph": 0.0,
+      "dynamic": 0.0
+     },
+     "levers": []
+    },
+    {
+     "stage": "graph",
+     "base": 0.25,
+     "cand": 1.0
+    },
+    {
+     "stage": "dynamic",
+     "base": 0.125,
+     "cand": 1.0
+    }
+   ]
+  },
+  {
+   "seed": 4602,
+   "final": 0.666667,
+   "final_per_domain": {
+    "sequential": 0.0,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "levers": [
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ],
+   "trace": [
+    {
+     "stage": "base",
+     "per_domain": {
+      "sequential": 0.0,
+      "graph": 0.0,
+      "dynamic": 0.0
+     },
+     "levers": []
+    },
+    {
+     "stage": "graph",
+     "base": 0.0,
+     "cand": 1.0
+    },
+    {
+     "stage": "dynamic",
+     "base": 0.0,
+     "cand": 1.0
+    }
+   ]
+  },
+  {
+   "seed": 4603,
+   "final": 0.666667,
+   "final_per_domain": {
+    "sequential": 0.0,
+    "graph": 1.0,
+    "dynamic": 1.0
+   },
+   "levers": [
+    "el_graph_bfs",
+    "el_dynamic_schema"
+   ],
+   "trace": [
+    {
+     "stage": "base",
+     "per_domain": {
+      "sequential": 0.0,
+      "graph": 0.0,
+      "dynamic": 0.125
+     },
+     "levers": []
+    },
+    {
+     "stage": "graph",
+     "base": 0.125,
+     "cand": 1.0
+    },
+    {
+     "stage": "dynamic",
+     "base": 0.125,
+     "cand": 1.0
+    }
+   ]
+  }
+ ]
+}

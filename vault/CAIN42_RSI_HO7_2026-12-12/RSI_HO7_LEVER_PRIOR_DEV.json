@@ -1,0 +1,181 @@
+{
+  "seeds": [
+    8101,
+    8102,
+    8103,
+    8104,
+    8105,
+    8106,
+    8107,
+    8108
+  ],
+  "counts": {
+    "abstraction": 7,
+    "allocation": 0,
+    "cegis": 0,
+    "composition": 8,
+    "diagnosis": 0,
+    "efficiency": 3,
+    "grammar": 6
+  },
+  "priors": {
+    "abstraction": [
+      4.5,
+      1.5
+    ],
+    "allocation": [
+      1.0,
+      5.0
+    ],
+    "cegis": [
+      1.0,
+      5.0
+    ],
+    "composition": [
+      5.0,
+      1.0
+    ],
+    "diagnosis": [
+      1.0,
+      5.0
+    ],
+    "efficiency": [
+      2.5,
+      3.5
+    ],
+    "grammar": [
+      4.0,
+      2.0
+    ]
+  },
+  "per_seed": [
+    {
+      "seed": 8101,
+      "levers": [
+        "el_dual_register_grammar",
+        "el_three_stage_pipeline_synth"
+      ],
+      "families": [
+        "composition",
+        "grammar"
+      ],
+      "meta_ops": 9284,
+      "fp": 0
+    },
+    {
+      "seed": 8102,
+      "levers": [
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition"
+      ],
+      "meta_ops": 11258,
+      "fp": 0
+    },
+    {
+      "seed": 8103,
+      "levers": [
+        "el_dual_register_grammar",
+        "el_three_stage_pipeline_synth",
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition",
+        "grammar"
+      ],
+      "meta_ops": 11054,
+      "fp": 0
+    },
+    {
+      "seed": 8104,
+      "levers": [
+        "el_fail_fast",
+        "el_semantic_dedup",
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth",
+        "el_dual_register_grammar",
+        "el_three_stage_pipeline_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition",
+        "efficiency",
+        "grammar"
+      ],
+      "meta_ops": 10197,
+      "fp": 0
+    },
+    {
+      "seed": 8105,
+      "levers": [
+        "el_fail_fast",
+        "el_semantic_dedup",
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth",
+        "el_dual_register_grammar",
+        "el_three_stage_pipeline_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition",
+        "efficiency",
+        "grammar"
+      ],
+      "meta_ops": 8130,
+      "fp": 0
+    },
+    {
+      "seed": 8106,
+      "levers": [
+        "el_dual_register_grammar",
+        "el_three_stage_pipeline_synth",
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition",
+        "grammar"
+      ],
+      "meta_ops": 11617,
+      "fp": 0
+    },
+    {
+      "seed": 8107,
+      "levers": [
+        "el_dual_register_grammar",
+        "el_three_stage_pipeline_synth",
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition",
+        "grammar"
+      ],
+      "meta_ops": 11601,
+      "fp": 0
+    },
+    {
+      "seed": 8108,
+      "levers": [
+        "el_fail_fast",
+        "el_semantic_dedup",
+        "el_stage1_beam_abstraction",
+        "el_two_stage_compositional_synth"
+      ],
+      "families": [
+        "abstraction",
+        "composition",
+        "efficiency"
+      ],
+      "meta_ops": 8604,
+      "fp": 0
+    }
+  ]
+}

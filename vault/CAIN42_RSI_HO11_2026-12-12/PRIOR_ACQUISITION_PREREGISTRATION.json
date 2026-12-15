@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.rsi_ho11.prior.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-11-PRIOR",
+ "frozen_at": "2026-12-12T07:34:49Z",
+ "disclosure": "Prior lever set derived from development greedy search; this is a feature-prior validation on fresh seeds.",
+ "prior_full": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth",
+  "el_graph_bfs",
+  "el_dynamic_schema"
+ ],
+ "prior_no_schema": [
+  "el_stage1_beam_abstraction",
+  "el_two_stage_compositional_synth",
+  "el_three_stage_pipeline_synth"
+ ],
+ "n_seeds": 24,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6720995,
+  "randomness": "71219be617ff83d37f8f7124ba8f867294983035ba80f318b46b8aee53eb1598"
+ },
+ "seeds": [
+  1681101,
+  1676733,
+  1632073,
+  1616561,
+  1684115,
+  1672286,
+  1671310,
+  1609791,
+  1674725,
+  1664518,
+  1689785,
+  1602071,
+  1624557,
+  1602990,
+  1681267,
+  1607457,
+  1656139,
+  1663724,
+  1637228,
+  1626736,
+  1684381,
+  1615240,
+  1610807,
+  1679787
+ ],
+ "arms": [
+  "PRIOR_FULL",
+  "PRIOR_NO_SCHEMA",
+  "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+ ],
+ "primary": {
+  "contrast": "PRIOR_FULL - COMPUTE_MATCHED_UNIVERSAL_NONREC",
+  "sesoi": 0.03,
+  "max_ops_ratio": 1.1,
+  "require_zero_fp": true,
+  "require_all_domains_nonzero": true
+ },
+ "decision_rule": "PRIOR_ACQUISITION_SUPPORTED iff primary mean >= +0.03, CI low > 0, ops ratio <= 1.10, 0 FP, all domains non-zero.",
+ "code_hashes": {
+  "cain/meta_evo_v7/prior_acquisition_confirm.py": "0c53ae6f292132e5ca6ad4b9c1ba5fd4a68554392ac51d39541584bf56dc07ac",
+  "cain/meta_evo_v7/expanded_engine.py": "9fc7e12c516216267fdee9056252cc55ed57b9f7b637acde7b60dca3a9baaa5d",
+  "cain/meta_evo_v7/structural_family.py": "7c002542f5c989f8d5971ea68bd5e09df8ef6e2207cd43bbd3d13954675e0565",
+  "cain/meta_evo_v7/dynamic_family.py": "3b876be5185a2fa2c1f05b069b2c410cbbff8753d71be43d980a8fe6c65312e5"
+ }
+}

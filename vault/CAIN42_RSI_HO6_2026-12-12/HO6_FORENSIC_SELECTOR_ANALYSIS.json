@@ -1,0 +1,571 @@
+{
+ "schema": "cain42.rsi_ho6.forensic_selector.v1",
+ "generated_at": "2026-12-12T06:30:23Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "source": "CAIN42_RSI_HO6_2026-12-12/RSI_HO6_RESULTS.json",
+ "n_seeds": 24,
+ "arms": {
+  "Q_STAR_VAL_V5_POOL": {
+   "unseen": 0.327381,
+   "levers": 2.583,
+   "ops": 21719.0,
+   "fp": 0
+  },
+  "Q_STAR_VAL_V4_POOL": {
+   "unseen": 0.385913,
+   "levers": 3.75,
+   "ops": 21194.3,
+   "fp": 0
+  },
+  "LEVEL3_STATIC_Q1": {
+   "unseen": 0.446429,
+   "levers": 3.375,
+   "ops": 25654.0,
+   "fp": 0
+  },
+  "LEVEL4_V4_TRAIN_SPECIALIST": {
+   "unseen": 0.309524,
+   "levers": 2.583,
+   "ops": 21460.1,
+   "fp": 0
+  },
+  "LEVEL2_STATIC_Q0": {
+   "unseen": 0.383929,
+   "levers": 1.875,
+   "ops": 27546.9,
+   "fp": 0
+  },
+  "COMPUTE_MATCHED_UNIVERSAL_NONREC": {
+   "unseen": 0.360119,
+   "levers": 0.0,
+   "ops": 25800.9,
+   "fp": 0
+  }
+ },
+ "paired": {
+  "Q1_minus_specialist": {
+   "n": 24,
+   "mean": 0.136905,
+   "sd": 0.330306,
+   "ci95": [
+    -0.002594,
+    0.276404
+   ],
+   "p_one_sided": 0.021151806603766424,
+   "wins": 15,
+   "losses": 6
+  },
+  "Q1_minus_HO6_selected": {
+   "n": 24,
+   "mean": 0.119048,
+   "sd": 0.338761,
+   "ci95": [
+    -0.024022,
+    0.262117
+   ],
+   "p_one_sided": 0.042570601463507364,
+   "wins": 17,
+   "losses": 6
+  }
+ },
+ "oracle_mean": 0.633929,
+ "selectors": {
+  "VAL_MAX_HO6": {
+   "mean_final": 0.327381,
+   "mean_regret_vs_oracle": 0.306548,
+   "selection_counts": {
+    "Q_STAR_VAL_V5_POOL": 24
+   },
+   "picks": {
+    "946553": "Q_STAR_VAL_V5_POOL",
+    "942480": "Q_STAR_VAL_V5_POOL",
+    "910833": "Q_STAR_VAL_V5_POOL",
+    "940086": "Q_STAR_VAL_V5_POOL",
+    "894477": "Q_STAR_VAL_V5_POOL",
+    "959041": "Q_STAR_VAL_V5_POOL",
+    "957204": "Q_STAR_VAL_V5_POOL",
+    "956122": "Q_STAR_VAL_V5_POOL",
+    "941569": "Q_STAR_VAL_V5_POOL",
+    "948508": "Q_STAR_VAL_V5_POOL",
+    "894680": "Q_STAR_VAL_V5_POOL",
+    "953871": "Q_STAR_VAL_V5_POOL",
+    "926902": "Q_STAR_VAL_V5_POOL",
+    "874718": "Q_STAR_VAL_V5_POOL",
+    "890750": "Q_STAR_VAL_V5_POOL",
+    "900448": "Q_STAR_VAL_V5_POOL",
+    "878112": "Q_STAR_VAL_V5_POOL",
+    "886775": "Q_STAR_VAL_V5_POOL",
+    "879841": "Q_STAR_VAL_V5_POOL",
+    "958794": "Q_STAR_VAL_V5_POOL",
+    "930567": "Q_STAR_VAL_V5_POOL",
+    "873155": "Q_STAR_VAL_V5_POOL",
+    "931315": "Q_STAR_VAL_V5_POOL",
+    "924109": "Q_STAR_VAL_V5_POOL"
+   }
+  },
+  "VAL_ACCURACY": {
+   "mean_final": 0.327381,
+   "mean_regret_vs_oracle": 0.306548,
+   "selection_counts": {
+    "Q_STAR_VAL_V5_POOL": 24
+   },
+   "picks": {
+    "946553": "Q_STAR_VAL_V5_POOL",
+    "942480": "Q_STAR_VAL_V5_POOL",
+    "910833": "Q_STAR_VAL_V5_POOL",
+    "940086": "Q_STAR_VAL_V5_POOL",
+    "894477": "Q_STAR_VAL_V5_POOL",
+    "959041": "Q_STAR_VAL_V5_POOL",
+    "957204": "Q_STAR_VAL_V5_POOL",
+    "956122": "Q_STAR_VAL_V5_POOL",
+    "941569": "Q_STAR_VAL_V5_POOL",
+    "948508": "Q_STAR_VAL_V5_POOL",
+    "894680": "Q_STAR_VAL_V5_POOL",
+    "953871": "Q_STAR_VAL_V5_POOL",
+    "926902": "Q_STAR_VAL_V5_POOL",
+    "874718": "Q_STAR_VAL_V5_POOL",
+    "890750": "Q_STAR_VAL_V5_POOL",
+    "900448": "Q_STAR_VAL_V5_POOL",
+    "878112": "Q_STAR_VAL_V5_POOL",
+    "886775": "Q_STAR_VAL_V5_POOL",
+    "879841": "Q_STAR_VAL_V5_POOL",
+    "958794": "Q_STAR_VAL_V5_POOL",
+    "930567": "Q_STAR_VAL_V5_POOL",
+    "873155": "Q_STAR_VAL_V5_POOL",
+    "931315": "Q_STAR_VAL_V5_POOL",
+    "924109": "Q_STAR_VAL_V5_POOL"
+   }
+  },
+  "VAL_EFFICIENCY": {
+   "mean_final": 0.327381,
+   "mean_regret_vs_oracle": 0.306548,
+   "selection_counts": {
+    "Q_STAR_VAL_V5_POOL": 24
+   },
+   "picks": {
+    "946553": "Q_STAR_VAL_V5_POOL",
+    "942480": "Q_STAR_VAL_V5_POOL",
+    "910833": "Q_STAR_VAL_V5_POOL",
+    "940086": "Q_STAR_VAL_V5_POOL",
+    "894477": "Q_STAR_VAL_V5_POOL",
+    "959041": "Q_STAR_VAL_V5_POOL",
+    "957204": "Q_STAR_VAL_V5_POOL",
+    "956122": "Q_STAR_VAL_V5_POOL",
+    "941569": "Q_STAR_VAL_V5_POOL",
+    "948508": "Q_STAR_VAL_V5_POOL",
+    "894680": "Q_STAR_VAL_V5_POOL",
+    "953871": "Q_STAR_VAL_V5_POOL",
+    "926902": "Q_STAR_VAL_V5_POOL",
+    "874718": "Q_STAR_VAL_V5_POOL",
+    "890750": "Q_STAR_VAL_V5_POOL",
+    "900448": "Q_STAR_VAL_V5_POOL",
+    "878112": "Q_STAR_VAL_V5_POOL",
+    "886775": "Q_STAR_VAL_V5_POOL",
+    "879841": "Q_STAR_VAL_V5_POOL",
+    "958794": "Q_STAR_VAL_V5_POOL",
+    "930567": "Q_STAR_VAL_V5_POOL",
+    "873155": "Q_STAR_VAL_V5_POOL",
+    "931315": "Q_STAR_VAL_V5_POOL",
+    "924109": "Q_STAR_VAL_V5_POOL"
+   }
+  },
+  "LEVER_MIN_SIMPLICITY": {
+   "mean_final": 0.383929,
+   "mean_regret_vs_oracle": 0.25,
+   "selection_counts": {
+    "LEVEL2_STATIC_Q0": 24
+   },
+   "picks": {
+    "946553": "LEVEL2_STATIC_Q0",
+    "942480": "LEVEL2_STATIC_Q0",
+    "910833": "LEVEL2_STATIC_Q0",
+    "940086": "LEVEL2_STATIC_Q0",
+    "894477": "LEVEL2_STATIC_Q0",
+    "959041": "LEVEL2_STATIC_Q0",
+    "957204": "LEVEL2_STATIC_Q0",
+    "956122": "LEVEL2_STATIC_Q0",
+    "941569": "LEVEL2_STATIC_Q0",
+    "948508": "LEVEL2_STATIC_Q0",
+    "894680": "LEVEL2_STATIC_Q0",
+    "953871": "LEVEL2_STATIC_Q0",
+    "926902": "LEVEL2_STATIC_Q0",
+    "874718": "LEVEL2_STATIC_Q0",
+    "890750": "LEVEL2_STATIC_Q0",
+    "900448": "LEVEL2_STATIC_Q0",
+    "878112": "LEVEL2_STATIC_Q0",
+    "886775": "LEVEL2_STATIC_Q0",
+    "879841": "LEVEL2_STATIC_Q0",
+    "958794": "LEVEL2_STATIC_Q0",
+    "930567": "LEVEL2_STATIC_Q0",
+    "873155": "LEVEL2_STATIC_Q0",
+    "931315": "LEVEL2_STATIC_Q0",
+    "924109": "LEVEL2_STATIC_Q0"
+   }
+  },
+  "LEVER_MAX_COMPLEXITY": {
+   "mean_final": 0.327381,
+   "mean_regret_vs_oracle": 0.306548,
+   "selection_counts": {
+    "Q_STAR_VAL_V5_POOL": 24
+   },
+   "picks": {
+    "946553": "Q_STAR_VAL_V5_POOL",
+    "942480": "Q_STAR_VAL_V5_POOL",
+    "910833": "Q_STAR_VAL_V5_POOL",
+    "940086": "Q_STAR_VAL_V5_POOL",
+    "894477": "Q_STAR_VAL_V5_POOL",
+    "959041": "Q_STAR_VAL_V5_POOL",
+    "957204": "Q_STAR_VAL_V5_POOL",
+    "956122": "Q_STAR_VAL_V5_POOL",
+    "941569": "Q_STAR_VAL_V5_POOL",
+    "948508": "Q_STAR_VAL_V5_POOL",
+    "894680": "Q_STAR_VAL_V5_POOL",
+    "953871": "Q_STAR_VAL_V5_POOL",
+    "926902": "Q_STAR_VAL_V5_POOL",
+    "874718": "Q_STAR_VAL_V5_POOL",
+    "890750": "Q_STAR_VAL_V5_POOL",
+    "900448": "Q_STAR_VAL_V5_POOL",
+    "878112": "Q_STAR_VAL_V5_POOL",
+    "886775": "Q_STAR_VAL_V5_POOL",
+    "879841": "Q_STAR_VAL_V5_POOL",
+    "958794": "Q_STAR_VAL_V5_POOL",
+    "930567": "Q_STAR_VAL_V5_POOL",
+    "873155": "Q_STAR_VAL_V5_POOL",
+    "931315": "Q_STAR_VAL_V5_POOL",
+    "924109": "Q_STAR_VAL_V5_POOL"
+   }
+  },
+  "Q1_FIXED_HUMAN": {
+   "mean_final": 0.446429,
+   "mean_regret_vs_oracle": 0.1875,
+   "selection_counts": {
+    "LEVEL3_STATIC_Q1": 24
+   },
+   "picks": {
+    "946553": "LEVEL3_STATIC_Q1",
+    "942480": "LEVEL3_STATIC_Q1",
+    "910833": "LEVEL3_STATIC_Q1",
+    "940086": "LEVEL3_STATIC_Q1",
+    "894477": "LEVEL3_STATIC_Q1",
+    "959041": "LEVEL3_STATIC_Q1",
+    "957204": "LEVEL3_STATIC_Q1",
+    "956122": "LEVEL3_STATIC_Q1",
+    "941569": "LEVEL3_STATIC_Q1",
+    "948508": "LEVEL3_STATIC_Q1",
+    "894680": "LEVEL3_STATIC_Q1",
+    "953871": "LEVEL3_STATIC_Q1",
+    "926902": "LEVEL3_STATIC_Q1",
+    "874718": "LEVEL3_STATIC_Q1",
+    "890750": "LEVEL3_STATIC_Q1",
+    "900448": "LEVEL3_STATIC_Q1",
+    "878112": "LEVEL3_STATIC_Q1",
+    "886775": "LEVEL3_STATIC_Q1",
+    "879841": "LEVEL3_STATIC_Q1",
+    "958794": "LEVEL3_STATIC_Q1",
+    "930567": "LEVEL3_STATIC_Q1",
+    "873155": "LEVEL3_STATIC_Q1",
+    "931315": "LEVEL3_STATIC_Q1",
+    "924109": "LEVEL3_STATIC_Q1"
+   }
+  },
+  "SPECIALIST_FIXED": {
+   "mean_final": 0.309524,
+   "mean_regret_vs_oracle": 0.324405,
+   "selection_counts": {
+    "LEVEL4_V4_TRAIN_SPECIALIST": 24
+   },
+   "picks": {
+    "946553": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "942480": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "910833": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "940086": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "894477": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "959041": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "957204": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "956122": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "941569": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "948508": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "894680": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "953871": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "926902": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "874718": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "890750": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "900448": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "878112": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "886775": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "879841": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "958794": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "930567": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "873155": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "931315": "LEVEL4_V4_TRAIN_SPECIALIST",
+    "924109": "LEVEL4_V4_TRAIN_SPECIALIST"
+   }
+  },
+  "COMPLEXITY_PENALTY_0.01": {
+   "mean_final": 0.327381,
+   "mean_regret_vs_oracle": 0.306548,
+   "selection_counts": {
+    "Q_STAR_VAL_V5_POOL": 24
+   },
+   "picks": {
+    "946553": "Q_STAR_VAL_V5_POOL",
+    "942480": "Q_STAR_VAL_V5_POOL",
+    "910833": "Q_STAR_VAL_V5_POOL",
+    "940086": "Q_STAR_VAL_V5_POOL",
+    "894477": "Q_STAR_VAL_V5_POOL",
+    "959041": "Q_STAR_VAL_V5_POOL",
+    "957204": "Q_STAR_VAL_V5_POOL",
+    "956122": "Q_STAR_VAL_V5_POOL",
+    "941569": "Q_STAR_VAL_V5_POOL",
+    "948508": "Q_STAR_VAL_V5_POOL",
+    "894680": "Q_STAR_VAL_V5_POOL",
+    "953871": "Q_STAR_VAL_V5_POOL",
+    "926902": "Q_STAR_VAL_V5_POOL",
+    "874718": "Q_STAR_VAL_V5_POOL",
+    "890750": "Q_STAR_VAL_V5_POOL",
+    "900448": "Q_STAR_VAL_V5_POOL",
+    "878112": "Q_STAR_VAL_V5_POOL",
+    "886775": "Q_STAR_VAL_V5_POOL",
+    "879841": "Q_STAR_VAL_V5_POOL",
+    "958794": "Q_STAR_VAL_V5_POOL",
+    "930567": "Q_STAR_VAL_V5_POOL",
+    "873155": "Q_STAR_VAL_V5_POOL",
+    "931315": "Q_STAR_VAL_V5_POOL",
+    "924109": "Q_STAR_VAL_V5_POOL"
+   }
+  },
+  "COMPLEXITY_PENALTY_0.02": {
+   "mean_final": 0.327381,
+   "mean_regret_vs_oracle": 0.306548,
+   "selection_counts": {
+    "Q_STAR_VAL_V5_POOL": 24
+   },
+   "picks": {
+    "946553": "Q_STAR_VAL_V5_POOL",
+    "942480": "Q_STAR_VAL_V5_POOL",
+    "910833": "Q_STAR_VAL_V5_POOL",
+    "940086": "Q_STAR_VAL_V5_POOL",
+    "894477": "Q_STAR_VAL_V5_POOL",
+    "959041": "Q_STAR_VAL_V5_POOL",
+    "957204": "Q_STAR_VAL_V5_POOL",
+    "956122": "Q_STAR_VAL_V5_POOL",
+    "941569": "Q_STAR_VAL_V5_POOL",
+    "948508": "Q_STAR_VAL_V5_POOL",
+    "894680": "Q_STAR_VAL_V5_POOL",
+    "953871": "Q_STAR_VAL_V5_POOL",
+    "926902": "Q_STAR_VAL_V5_POOL",
+    "874718": "Q_STAR_VAL_V5_POOL",
+    "890750": "Q_STAR_VAL_V5_POOL",
+    "900448": "Q_STAR_VAL_V5_POOL",
+    "878112": "Q_STAR_VAL_V5_POOL",
+    "886775": "Q_STAR_VAL_V5_POOL",
+    "879841": "Q_STAR_VAL_V5_POOL",
+    "958794": "Q_STAR_VAL_V5_POOL",
+    "930567": "Q_STAR_VAL_V5_POOL",
+    "873155": "Q_STAR_VAL_V5_POOL",
+    "931315": "Q_STAR_VAL_V5_POOL",
+    "924109": "Q_STAR_VAL_V5_POOL"
+   }
+  },
+  "COMPLEXITY_PENALTY_0.021": {
+   "mean_final": 0.446429,
+   "mean_regret_vs_oracle": 0.1875,
+   "selection_counts": {
+    "LEVEL3_STATIC_Q1": 24
+   },
+   "picks": {
+    "946553": "LEVEL3_STATIC_Q1",
+    "942480": "LEVEL3_STATIC_Q1",
+    "910833": "LEVEL3_STATIC_Q1",
+    "940086": "LEVEL3_STATIC_Q1",
+    "894477": "LEVEL3_STATIC_Q1",
+    "959041": "LEVEL3_STATIC_Q1",
+    "957204": "LEVEL3_STATIC_Q1",
+    "956122": "LEVEL3_STATIC_Q1",
+    "941569": "LEVEL3_STATIC_Q1",
+    "948508": "LEVEL3_STATIC_Q1",
+    "894680": "LEVEL3_STATIC_Q1",
+    "953871": "LEVEL3_STATIC_Q1",
+    "926902": "LEVEL3_STATIC_Q1",
+    "874718": "LEVEL3_STATIC_Q1",
+    "890750": "LEVEL3_STATIC_Q1",
+    "900448": "LEVEL3_STATIC_Q1",
+    "878112": "LEVEL3_STATIC_Q1",
+    "886775": "LEVEL3_STATIC_Q1",
+    "879841": "LEVEL3_STATIC_Q1",
+    "958794": "LEVEL3_STATIC_Q1",
+    "930567": "LEVEL3_STATIC_Q1",
+    "873155": "LEVEL3_STATIC_Q1",
+    "931315": "LEVEL3_STATIC_Q1",
+    "924109": "LEVEL3_STATIC_Q1"
+   }
+  },
+  "COMPLEXITY_PENALTY_0.03": {
+   "mean_final": 0.446429,
+   "mean_regret_vs_oracle": 0.1875,
+   "selection_counts": {
+    "LEVEL3_STATIC_Q1": 24
+   },
+   "picks": {
+    "946553": "LEVEL3_STATIC_Q1",
+    "942480": "LEVEL3_STATIC_Q1",
+    "910833": "LEVEL3_STATIC_Q1",
+    "940086": "LEVEL3_STATIC_Q1",
+    "894477": "LEVEL3_STATIC_Q1",
+    "959041": "LEVEL3_STATIC_Q1",
+    "957204": "LEVEL3_STATIC_Q1",
+    "956122": "LEVEL3_STATIC_Q1",
+    "941569": "LEVEL3_STATIC_Q1",
+    "948508": "LEVEL3_STATIC_Q1",
+    "894680": "LEVEL3_STATIC_Q1",
+    "953871": "LEVEL3_STATIC_Q1",
+    "926902": "LEVEL3_STATIC_Q1",
+    "874718": "LEVEL3_STATIC_Q1",
+    "890750": "LEVEL3_STATIC_Q1",
+    "900448": "LEVEL3_STATIC_Q1",
+    "878112": "LEVEL3_STATIC_Q1",
+    "886775": "LEVEL3_STATIC_Q1",
+    "879841": "LEVEL3_STATIC_Q1",
+    "958794": "LEVEL3_STATIC_Q1",
+    "930567": "LEVEL3_STATIC_Q1",
+    "873155": "LEVEL3_STATIC_Q1",
+    "931315": "LEVEL3_STATIC_Q1",
+    "924109": "LEVEL3_STATIC_Q1"
+   }
+  },
+  "COMPLEXITY_PENALTY_0.05": {
+   "mean_final": 0.446429,
+   "mean_regret_vs_oracle": 0.1875,
+   "selection_counts": {
+    "LEVEL3_STATIC_Q1": 24
+   },
+   "picks": {
+    "946553": "LEVEL3_STATIC_Q1",
+    "942480": "LEVEL3_STATIC_Q1",
+    "910833": "LEVEL3_STATIC_Q1",
+    "940086": "LEVEL3_STATIC_Q1",
+    "894477": "LEVEL3_STATIC_Q1",
+    "959041": "LEVEL3_STATIC_Q1",
+    "957204": "LEVEL3_STATIC_Q1",
+    "956122": "LEVEL3_STATIC_Q1",
+    "941569": "LEVEL3_STATIC_Q1",
+    "948508": "LEVEL3_STATIC_Q1",
+    "894680": "LEVEL3_STATIC_Q1",
+    "953871": "LEVEL3_STATIC_Q1",
+    "926902": "LEVEL3_STATIC_Q1",
+    "874718": "LEVEL3_STATIC_Q1",
+    "890750": "LEVEL3_STATIC_Q1",
+    "900448": "LEVEL3_STATIC_Q1",
+    "878112": "LEVEL3_STATIC_Q1",
+    "886775": "LEVEL3_STATIC_Q1",
+    "879841": "LEVEL3_STATIC_Q1",
+    "958794": "LEVEL3_STATIC_Q1",
+    "930567": "LEVEL3_STATIC_Q1",
+    "873155": "LEVEL3_STATIC_Q1",
+    "931315": "LEVEL3_STATIC_Q1",
+    "924109": "LEVEL3_STATIC_Q1"
+   }
+  },
+  "COMPLEXITY_PENALTY_0.1": {
+   "mean_final": 0.446429,
+   "mean_regret_vs_oracle": 0.1875,
+   "selection_counts": {
+    "LEVEL3_STATIC_Q1": 24
+   },
+   "picks": {
+    "946553": "LEVEL3_STATIC_Q1",
+    "942480": "LEVEL3_STATIC_Q1",
+    "910833": "LEVEL3_STATIC_Q1",
+    "940086": "LEVEL3_STATIC_Q1",
+    "894477": "LEVEL3_STATIC_Q1",
+    "959041": "LEVEL3_STATIC_Q1",
+    "957204": "LEVEL3_STATIC_Q1",
+    "956122": "LEVEL3_STATIC_Q1",
+    "941569": "LEVEL3_STATIC_Q1",
+    "948508": "LEVEL3_STATIC_Q1",
+    "894680": "LEVEL3_STATIC_Q1",
+    "953871": "LEVEL3_STATIC_Q1",
+    "926902": "LEVEL3_STATIC_Q1",
+    "874718": "LEVEL3_STATIC_Q1",
+    "890750": "LEVEL3_STATIC_Q1",
+    "900448": "LEVEL3_STATIC_Q1",
+    "878112": "LEVEL3_STATIC_Q1",
+    "886775": "LEVEL3_STATIC_Q1",
+    "879841": "LEVEL3_STATIC_Q1",
+    "958794": "LEVEL3_STATIC_Q1",
+    "930567": "LEVEL3_STATIC_Q1",
+    "873155": "LEVEL3_STATIC_Q1",
+    "931315": "LEVEL3_STATIC_Q1",
+    "924109": "LEVEL3_STATIC_Q1"
+   }
+  }
+ },
+ "hold_one_domain_out": {
+  "dynamic": {
+   "mean_held": 0.470833,
+   "mean_oracle": 0.591667,
+   "mean_regret": 0.120833,
+   "counts": {
+    "Q_STAR_VAL_V5_POOL": 2,
+    "Q_STAR_VAL_V4_POOL": 4,
+    "LEVEL3_STATIC_Q1": 9,
+    "LEVEL4_V4_TRAIN_SPECIALIST": 1,
+    "LEVEL2_STATIC_Q0": 5,
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC": 3
+   }
+  },
+  "automata_pattern": {
+   "mean_held": 0.645833,
+   "mean_oracle": 0.71875,
+   "mean_regret": 0.072917,
+   "counts": {
+    "Q_STAR_VAL_V5_POOL": 3,
+    "Q_STAR_VAL_V4_POOL": 7,
+    "LEVEL3_STATIC_Q1": 9,
+    "LEVEL4_V4_TRAIN_SPECIALIST": 1,
+    "LEVEL2_STATIC_Q0": 3,
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC": 1
+   }
+  },
+  "symbolic_logic_boolean": {
+   "mean_held": 0.75,
+   "mean_oracle": 0.817708,
+   "mean_regret": 0.067708,
+   "counts": {
+    "Q_STAR_VAL_V5_POOL": 3,
+    "Q_STAR_VAL_V4_POOL": 6,
+    "LEVEL3_STATIC_Q1": 10,
+    "LEVEL4_V4_TRAIN_SPECIALIST": 1,
+    "LEVEL2_STATIC_Q0": 4,
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC": 0
+   }
+  },
+  "physics_conservation_ode": {
+   "mean_held": 0.609375,
+   "mean_oracle": 0.671875,
+   "mean_regret": 0.0625,
+   "counts": {
+    "Q_STAR_VAL_V5_POOL": 3,
+    "Q_STAR_VAL_V4_POOL": 5,
+    "LEVEL3_STATIC_Q1": 10,
+    "LEVEL4_V4_TRAIN_SPECIALIST": 0,
+    "LEVEL2_STATIC_Q0": 4,
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC": 2
+   }
+  },
+  "information_theory_coding": {
+   "mean_held": 0.567708,
+   "mean_oracle": 0.598958,
+   "mean_regret": 0.03125,
+   "counts": {
+    "Q_STAR_VAL_V5_POOL": 4,
+    "Q_STAR_VAL_V4_POOL": 5,
+    "LEVEL3_STATIC_Q1": 9,
+    "LEVEL4_V4_TRAIN_SPECIALIST": 0,
+    "LEVEL2_STATIC_Q0": 5,
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC": 1
+   }
+  }
+ },
+ "interpretation": "HO6's validation selector ranked the V4 specialist first because it maximized validation solve and lever count. On the untouched 5 domains, static Q1 was better. A simplicity or complexity-penalized selector would have chosen Q1; a pure validation selector does not. This is a selection-objective failure, not a task-solving failure."
+}

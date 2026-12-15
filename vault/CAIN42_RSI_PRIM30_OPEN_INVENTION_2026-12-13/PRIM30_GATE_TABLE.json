@@ -1,0 +1,864 @@
+{
+ "gates": {
+  "A": "PASS",
+  "B": "PARTIAL",
+  "C": "PARTIAL",
+  "D": "PARTIAL",
+  "E": "PASS",
+  "F": "PARTIAL",
+  "G": "PASS",
+  "H": "PASS",
+  "I": "PARTIAL",
+  "soundness": "PASS",
+  "J": "BLOCKED",
+  "forensic": "PASS"
+ },
+ "checks": {
+  "A": {
+   "brq_dense_solve": true,
+   "exact_fails": true,
+   "permissive_fp": true,
+   "envelope": true,
+   "heldout_params": true,
+   "paired": true,
+   "stats": {
+    "DENSE_CONST_in": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.263256414560601e-14
+    },
+    "DENSE_CONST_out": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.263256414560601e-14
+    },
+    "DENSE_LINEAR_in": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.263256414560601e-14
+    },
+    "DENSE_LINEAR_out": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.263256414560601e-14
+    },
+    "SPARSE_CORRUPT_in": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.263256414560601e-14
+    },
+    "SPARSE_CORRUPT_out": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.263256414560601e-14
+    }
+   }
+  },
+  "B": {
+   "relation_solve": true,
+   "two_template_fails": true,
+   "fp": true,
+   "paired": true,
+   "novelty": true,
+   "novelty_classes": {
+    "SELF_DIAG": "KNOWN_SCHEMA",
+    "FIXED_FACTOR": "KNOWN_SCHEMA",
+    "AFFINE_SQ": "NEW_SCHEMA_FAMILY",
+    "SQ_PLUS_U2": "NEW_SCHEMA_FAMILY",
+    "NESTED": "NEW_TERM",
+    "SQUARE_OF_SUM": "NEW_SCHEMA_FAMILY",
+    "SQ_PLUS_C": "NEW_SCHEMA_FAMILY",
+    "AFFINE_SQ_LIN": "NEW_SCHEMA_FAMILY",
+    "SQ_MINUS_U2": "NEW_SCHEMA_FAMILY",
+    "PROD_PLUS_LIN": "NEW_SCHEMA_FAMILY"
+   },
+   "stats": {
+    "AFFINE_SQ": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    },
+    "SQ_PLUS_U2": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    },
+    "SQUARE_OF_SUM": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    },
+    "SQ_PLUS_C": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    },
+    "AFFINE_SQ_LIN": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    },
+    "SQ_MINUS_U2": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    },
+    "PROD_PLUS_LIN": {
+     "wins": 48,
+     "losses": 0,
+     "ties": 0,
+     "p_exact": 7.105427357601002e-15,
+     "p_holm": 4.973799150320701e-14
+    }
+   }
+  },
+  "C": {
+   "gain_vs_best_frozen": 0.4278403370639855,
+   "ops_advantage": false,
+   "cost_within_2x": false,
+   "delay": true,
+   "false_alarms": true,
+   "recovery": true,
+   "stationary_no_loss": true,
+   "base": {
+    "FROZEN_EXACT_C0": {
+     "solve_rate": 0.2192800205774265,
+     "ops": 10788.041666666666,
+     "ops_per_task": 195.55325055306199,
+     "detection_delay": 12.395833333333334,
+     "recovery": 14.552083333333334,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 35.958333333333336,
+     "false_positives": 0.0,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "FROZEN_EXACT_C1": {
+     "solve_rate": 0.4403060087371695,
+     "ops": 11329.291666666666,
+     "ops_per_task": 205.36448924375335,
+     "detection_delay": 9.510416666666666,
+     "recovery": 10.015625,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 23.75,
+     "false_positives": 0.0,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "FROZEN_EXACT_C2": {
+     "solve_rate": 0.4403060087371695,
+     "ops": 11896.25,
+     "ops_per_task": 215.64380251660634,
+     "detection_delay": 9.510416666666666,
+     "recovery": 10.015625,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 23.75,
+     "false_positives": 0.0,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "FROZEN_SCHEMA2": {
+     "solve_rate": 0.4403060087371695,
+     "ops": 27020.25,
+     "ops_per_task": 489.717859171821,
+     "detection_delay": 9.510416666666666,
+     "recovery": 10.015625,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 23.75,
+     "false_positives": 0.0,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 0.20151363747022186,
+     "n_streams": 24
+    },
+    "FROZEN_BRQ": {
+     "solve_rate": 0.41884125301332026,
+     "ops": 122812.79166666667,
+     "ops_per_task": 2216.440632089371,
+     "detection_delay": 4.802083333333333,
+     "recovery": 5.5625,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 24.916666666666668,
+     "false_positives": 0.125,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "FROZEN_LINEAR": {
+     "solve_rate": 0.38770916881936635,
+     "ops": 417828.8333333333,
+     "ops_per_task": 7572.723589624984,
+     "detection_delay": 5.328125,
+     "recovery": 6.302083333333333,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 26.666666666666668,
+     "false_positives": 0.4166666666666667,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "RANDOM": {
+     "solve_rate": 0.33218711261551925,
+     "ops": 288118.8333333333,
+     "ops_per_task": 5223.776523916008,
+     "detection_delay": 4.8125,
+     "recovery": 12.489583333333334,
+     "false_alarm_rate": 0.9422113253846344,
+     "oracle_regret": 29.708333333333332,
+     "false_positives": 0.125,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 0.9672729263719185,
+     "n_streams": 24
+    },
+    "NONREC_ADAPTIVE": {
+     "solve_rate": 0.513623274897111,
+     "ops": 191772.125,
+     "ops_per_task": 3472.8656683003005,
+     "detection_delay": 4.520833333333333,
+     "recovery": 6.067708333333333,
+     "false_alarm_rate": 0.15253835484722256,
+     "oracle_regret": 19.666666666666668,
+     "false_positives": 0.2916666666666667,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 0.9224447030964588,
+     "n_streams": 24
+    },
+    "S2_DEFAULT": {
+     "solve_rate": 0.8532513792771984,
+     "ops": 925270.3333333334,
+     "ops_per_task": 16769.089739556563,
+     "detection_delay": 0.71875,
+     "recovery": 1.1354166666666667,
+     "false_alarm_rate": 0.4160456668395645,
+     "oracle_regret": 0.9583333333333334,
+     "false_positives": 0.20833333333333334,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "T3": {
+     "solve_rate": 0.868146345801155,
+     "ops": 890684.625,
+     "ops_per_task": 16140.29146648413,
+     "detection_delay": 0.671875,
+     "recovery": 0.9270833333333334,
+     "false_alarm_rate": 0.0,
+     "oracle_regret": 0.125,
+     "false_positives": 0.16666666666666666,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    },
+    "HIGHER_ORDER_DISABLED": {
+     "solve_rate": 0.8532513792771984,
+     "ops": 925270.3333333334,
+     "ops_per_task": 16769.089739556563,
+     "detection_delay": 0.71875,
+     "recovery": 1.1354166666666667,
+     "false_alarm_rate": 0.4160456668395645,
+     "oracle_regret": 0.9583333333333334,
+     "false_positives": 0.20833333333333334,
+     "schema_wrong_accepts": 0.0,
+     "schema_rejection_accuracy": 1.0,
+     "n_streams": 24
+    }
+   }
+  },
+  "D": {
+   "phi_changed": true,
+   "primary_effect": true,
+   "solve_delta": 0.01489496652395661,
+   "ops_advantage": false,
+   "fa_advantage": true,
+   "paired": {
+    "wins": 14,
+    "losses": 0,
+    "ties": 10,
+    "p_exact": 0.0001220703125,
+    "n": 24
+   },
+   "independent_family": false,
+   "generations": true,
+   "ablation": true,
+   "second_order_metric": true,
+   "generation_detail": [
+    {
+     "generation": 1,
+     "dev_seeds": [
+      660001,
+      660002
+     ],
+     "phi": {
+      "window": 16,
+      "lambda_cost": 2e-06,
+      "explore": 0.08,
+      "epsilon": 0.0,
+      "alloc_cap": 400000,
+      "max_tries": 9,
+      "enable_relation": true,
+      "enable_primitive": false,
+      "routing": "quotient_first",
+      "hysteresis": 0.0
+     },
+     "dev_score": 0.8548931643342023,
+     "holdout": {
+      "FROZEN_EXACT_C0": {
+       "solve_rate": 0.2192800205774265,
+       "ops": 10788.041666666666,
+       "ops_per_task": 195.55325055306199,
+       "detection_delay": 12.395833333333334,
+       "recovery": 14.552083333333334,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 35.958333333333336,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_EXACT_C1": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 11329.291666666666,
+       "ops_per_task": 205.36448924375335,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_EXACT_C2": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 11896.25,
+       "ops_per_task": 215.64380251660634,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_SCHEMA2": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 27020.25,
+       "ops_per_task": 489.717859171821,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.20151363747022186,
+       "n_streams": 24
+      },
+      "FROZEN_BRQ": {
+       "solve_rate": 0.41884125301332026,
+       "ops": 122812.79166666667,
+       "ops_per_task": 2216.440632089371,
+       "detection_delay": 4.802083333333333,
+       "recovery": 5.5625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 24.916666666666668,
+       "false_positives": 0.125,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_LINEAR": {
+       "solve_rate": 0.38770916881936635,
+       "ops": 417828.8333333333,
+       "ops_per_task": 7572.723589624984,
+       "detection_delay": 5.328125,
+       "recovery": 6.302083333333333,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 26.666666666666668,
+       "false_positives": 0.4166666666666667,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "RANDOM": {
+       "solve_rate": 0.33218711261551925,
+       "ops": 288118.8333333333,
+       "ops_per_task": 5223.776523916008,
+       "detection_delay": 4.8125,
+       "recovery": 12.489583333333334,
+       "false_alarm_rate": 0.9422113253846344,
+       "oracle_regret": 29.708333333333332,
+       "false_positives": 0.125,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.9672729263719185,
+       "n_streams": 24
+      },
+      "NONREC_ADAPTIVE": {
+       "solve_rate": 0.513623274897111,
+       "ops": 191772.125,
+       "ops_per_task": 3472.8656683003005,
+       "detection_delay": 4.520833333333333,
+       "recovery": 6.067708333333333,
+       "false_alarm_rate": 0.15253835484722256,
+       "oracle_regret": 19.666666666666668,
+       "false_positives": 0.2916666666666667,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.9224447030964588,
+       "n_streams": 24
+      },
+      "S2_DEFAULT": {
+       "solve_rate": 0.8532513792771984,
+       "ops": 925270.3333333334,
+       "ops_per_task": 16769.089739556563,
+       "detection_delay": 0.71875,
+       "recovery": 1.1354166666666667,
+       "false_alarm_rate": 0.4160456668395645,
+       "oracle_regret": 0.9583333333333334,
+       "false_positives": 0.20833333333333334,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "T3": {
+       "solve_rate": 0.868146345801155,
+       "ops": 890684.625,
+       "ops_per_task": 16140.29146648413,
+       "detection_delay": 0.671875,
+       "recovery": 0.9270833333333334,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 0.125,
+       "false_positives": 0.16666666666666666,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "HIGHER_ORDER_DISABLED": {
+       "solve_rate": 0.8532513792771984,
+       "ops": 925270.3333333334,
+       "ops_per_task": 16769.089739556563,
+       "detection_delay": 0.71875,
+       "recovery": 1.1354166666666667,
+       "false_alarm_rate": 0.4160456668395645,
+       "oracle_regret": 0.9583333333333334,
+       "false_positives": 0.20833333333333334,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      }
+     }
+    },
+    {
+     "generation": 2,
+     "dev_seeds": [
+      660003,
+      660004
+     ],
+     "phi": {
+      "window": 16,
+      "lambda_cost": 2e-06,
+      "explore": 0.08,
+      "epsilon": 0.0,
+      "alloc_cap": 400000,
+      "max_tries": 9,
+      "enable_relation": true,
+      "enable_primitive": false,
+      "routing": "quotient_first",
+      "hysteresis": 0.0
+     },
+     "dev_score": 0.8717349204524355,
+     "holdout": {
+      "FROZEN_EXACT_C0": {
+       "solve_rate": 0.2192800205774265,
+       "ops": 10788.041666666666,
+       "ops_per_task": 195.55325055306199,
+       "detection_delay": 12.395833333333334,
+       "recovery": 14.552083333333334,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 35.958333333333336,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_EXACT_C1": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 11329.291666666666,
+       "ops_per_task": 205.36448924375335,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_EXACT_C2": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 11896.25,
+       "ops_per_task": 215.64380251660634,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_SCHEMA2": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 27020.25,
+       "ops_per_task": 489.717859171821,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.20151363747022186,
+       "n_streams": 24
+      },
+      "FROZEN_BRQ": {
+       "solve_rate": 0.41884125301332026,
+       "ops": 122812.79166666667,
+       "ops_per_task": 2216.440632089371,
+       "detection_delay": 4.802083333333333,
+       "recovery": 5.5625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 24.916666666666668,
+       "false_positives": 0.125,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_LINEAR": {
+       "solve_rate": 0.38770916881936635,
+       "ops": 417828.8333333333,
+       "ops_per_task": 7572.723589624984,
+       "detection_delay": 5.328125,
+       "recovery": 6.302083333333333,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 26.666666666666668,
+       "false_positives": 0.4166666666666667,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "RANDOM": {
+       "solve_rate": 0.33218711261551925,
+       "ops": 288118.8333333333,
+       "ops_per_task": 5223.776523916008,
+       "detection_delay": 4.8125,
+       "recovery": 12.489583333333334,
+       "false_alarm_rate": 0.9422113253846344,
+       "oracle_regret": 29.708333333333332,
+       "false_positives": 0.125,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.9672729263719185,
+       "n_streams": 24
+      },
+      "NONREC_ADAPTIVE": {
+       "solve_rate": 0.513623274897111,
+       "ops": 191772.125,
+       "ops_per_task": 3472.8656683003005,
+       "detection_delay": 4.520833333333333,
+       "recovery": 6.067708333333333,
+       "false_alarm_rate": 0.15253835484722256,
+       "oracle_regret": 19.666666666666668,
+       "false_positives": 0.2916666666666667,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.9224447030964588,
+       "n_streams": 24
+      },
+      "S2_DEFAULT": {
+       "solve_rate": 0.8532513792771984,
+       "ops": 925270.3333333334,
+       "ops_per_task": 16769.089739556563,
+       "detection_delay": 0.71875,
+       "recovery": 1.1354166666666667,
+       "false_alarm_rate": 0.4160456668395645,
+       "oracle_regret": 0.9583333333333334,
+       "false_positives": 0.20833333333333334,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "T3": {
+       "solve_rate": 0.868146345801155,
+       "ops": 890684.625,
+       "ops_per_task": 16140.29146648413,
+       "detection_delay": 0.671875,
+       "recovery": 0.9270833333333334,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 0.125,
+       "false_positives": 0.16666666666666666,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "HIGHER_ORDER_DISABLED": {
+       "solve_rate": 0.8532513792771984,
+       "ops": 925270.3333333334,
+       "ops_per_task": 16769.089739556563,
+       "detection_delay": 0.71875,
+       "recovery": 1.1354166666666667,
+       "false_alarm_rate": 0.4160456668395645,
+       "oracle_regret": 0.9583333333333334,
+       "false_positives": 0.20833333333333334,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      }
+     }
+    },
+    {
+     "generation": 3,
+     "dev_seeds": [
+      660005,
+      660006
+     ],
+     "phi": {
+      "window": 16,
+      "lambda_cost": 2e-06,
+      "explore": 0.08,
+      "epsilon": 0.0,
+      "alloc_cap": 400000,
+      "max_tries": 9,
+      "enable_relation": true,
+      "enable_primitive": false,
+      "routing": "quotient_first",
+      "hysteresis": 0.0
+     },
+     "dev_score": 0.8563723424205605,
+     "holdout": {
+      "FROZEN_EXACT_C0": {
+       "solve_rate": 0.2192800205774265,
+       "ops": 10788.041666666666,
+       "ops_per_task": 195.55325055306199,
+       "detection_delay": 12.395833333333334,
+       "recovery": 14.552083333333334,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 35.958333333333336,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_EXACT_C1": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 11329.291666666666,
+       "ops_per_task": 205.36448924375335,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_EXACT_C2": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 11896.25,
+       "ops_per_task": 215.64380251660634,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_SCHEMA2": {
+       "solve_rate": 0.4403060087371695,
+       "ops": 27020.25,
+       "ops_per_task": 489.717859171821,
+       "detection_delay": 9.510416666666666,
+       "recovery": 10.015625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 23.75,
+       "false_positives": 0.0,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.20151363747022186,
+       "n_streams": 24
+      },
+      "FROZEN_BRQ": {
+       "solve_rate": 0.41884125301332026,
+       "ops": 122812.79166666667,
+       "ops_per_task": 2216.440632089371,
+       "detection_delay": 4.802083333333333,
+       "recovery": 5.5625,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 24.916666666666668,
+       "false_positives": 0.125,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "FROZEN_LINEAR": {
+       "solve_rate": 0.38770916881936635,
+       "ops": 417828.8333333333,
+       "ops_per_task": 7572.723589624984,
+       "detection_delay": 5.328125,
+       "recovery": 6.302083333333333,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 26.666666666666668,
+       "false_positives": 0.4166666666666667,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "RANDOM": {
+       "solve_rate": 0.33218711261551925,
+       "ops": 288118.8333333333,
+       "ops_per_task": 5223.776523916008,
+       "detection_delay": 4.8125,
+       "recovery": 12.489583333333334,
+       "false_alarm_rate": 0.9422113253846344,
+       "oracle_regret": 29.708333333333332,
+       "false_positives": 0.125,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.9672729263719185,
+       "n_streams": 24
+      },
+      "NONREC_ADAPTIVE": {
+       "solve_rate": 0.513623274897111,
+       "ops": 191772.125,
+       "ops_per_task": 3472.8656683003005,
+       "detection_delay": 4.520833333333333,
+       "recovery": 6.067708333333333,
+       "false_alarm_rate": 0.15253835484722256,
+       "oracle_regret": 19.666666666666668,
+       "false_positives": 0.2916666666666667,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 0.9224447030964588,
+       "n_streams": 24
+      },
+      "S2_DEFAULT": {
+       "solve_rate": 0.8532513792771984,
+       "ops": 925270.3333333334,
+       "ops_per_task": 16769.089739556563,
+       "detection_delay": 0.71875,
+       "recovery": 1.1354166666666667,
+       "false_alarm_rate": 0.4160456668395645,
+       "oracle_regret": 0.9583333333333334,
+       "false_positives": 0.20833333333333334,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "T3": {
+       "solve_rate": 0.868146345801155,
+       "ops": 890684.625,
+       "ops_per_task": 16140.29146648413,
+       "detection_delay": 0.671875,
+       "recovery": 0.9270833333333334,
+       "false_alarm_rate": 0.0,
+       "oracle_regret": 0.125,
+       "false_positives": 0.16666666666666666,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      },
+      "HIGHER_ORDER_DISABLED": {
+       "solve_rate": 0.8532513792771984,
+       "ops": 925270.3333333334,
+       "ops_per_task": 16769.089739556563,
+       "detection_delay": 0.71875,
+       "recovery": 1.1354166666666667,
+       "false_alarm_rate": 0.4160456668395645,
+       "oracle_regret": 0.9583333333333334,
+       "false_positives": 0.20833333333333334,
+       "schema_wrong_accepts": 0.0,
+       "schema_rejection_accuracy": 1.0,
+       "n_streams": 24
+      }
+     }
+    }
+   ]
+  },
+  "E": {
+   "depth4": true,
+   "depth5": true,
+   "nonrecursive_fails": true,
+   "mixed_stateful": true,
+   "semantic": true
+  },
+  "F": {
+   "primitive_solve": true,
+   "catalog_fails": true,
+   "compositional": true,
+   "novelty": true,
+   "termination": true
+  },
+  "G": {
+   "targets": [
+    [
+     "T_SQUARE_D3",
+     4
+    ],
+    [
+     "T_SHARED_D3",
+     4
+    ]
+   ],
+   "transfer": true,
+   "negative_transfer_max": 0.031523642732049106,
+   "negative_ok": true
+  },
+  "H": {
+   "efficiency_equal_solve": [
+    true,
+    true
+   ],
+   "correctness": true,
+   "adversarial_pruning": true
+  },
+  "I": {
+   "families_over_0.5": 4,
+   "families": {
+    "ST1_monomial": 1.0,
+    "ST2_additive": 1.0,
+    "ST3_square": 1.0,
+    "ST4_residual": 1.0
+   }
+  },
+  "soundness": {
+   "accepted": 2780,
+   "false_positives": 0,
+   "cp95": 0.0010770211332132298
+  },
+  "J": {
+   "external_replications": 0,
+   "reason": "no unaffiliated researcher has executed the package"
+  }
+ }
+}

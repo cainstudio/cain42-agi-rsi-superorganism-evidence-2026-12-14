@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.rsi_xcomp1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-XCOMP-1-TWO-INVENTED-PRIMITIVES",
+ "frozen_at": "2026-12-13T15:44:17Z",
+ "design": {
+  "families": {
+   "X1_count_flip": [
+    "neg_10",
+    [
+     "eq01",
+     "max",
+     "sum"
+    ]
+   ],
+   "X2_idxsum_flip": [
+    "neg_12",
+    [
+     "idx_eq",
+     "max",
+     "sum"
+    ]
+   ]
+  },
+  "preprocessors": [
+   "id",
+   "scale_10_2",
+   "scale_10_-2",
+   "neg_10",
+   "shift_10_3",
+   "shift_10_-3",
+   "scale_12_2",
+   "scale_12_-2",
+   "neg_12",
+   "shift_12_3",
+   "shift_12_-3"
+  ],
+  "global_programs": 24,
+  "dev_seeds": [
+   9801,
+   9802,
+   9803
+  ],
+  "confirm_seeds": [
+   9173660,
+   9181248,
+   9165841,
+   9176410,
+   9130724,
+   9181195,
+   9183078,
+   9107109,
+   9186681,
+   9180987,
+   9176025,
+   9157371,
+   9116054,
+   9147251,
+   9181273,
+   9169537
+  ],
+  "n_confirm": 16,
+  "budget": 1000,
+  "budget8": 8000
+ },
+ "hypotheses": {
+  "H1": "engine 1x/8x <=0.05; gate_only and global_only <=0.10",
+  "H2": "composed >=0.90 on both families",
+  "H3": "0 catalog equivalents; compositions differ across families",
+  "H4": "ablations <=0.10; composed > random p<0.05",
+  "H5": "different compositions selected for X1/X2",
+  "H6": "fit ops + 20 <=3.0x engine 8x"
+ },
+ "decision": "TWO_INVENTED_PRIMITIVES_COMPOSE iff H1,H2,H3,H4,H5,H6.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724854,
+  "randomness": "8fcf358f30e0c5e71f80c7174bfabffeb27f39b9f3bc6cec6cd346573c46abd4"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/xcomp1_two_primitives.py": "bad96b7dce9636108b924a6e12d82361a6536f7f077b47c449fe11eb8f7cff9d",
+  "cain/meta_evo_v10/prim2_global_context.py": "278084c514e3cde51071e43cb2e30de57b5a08a455762e30f725ab1fbc977443",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

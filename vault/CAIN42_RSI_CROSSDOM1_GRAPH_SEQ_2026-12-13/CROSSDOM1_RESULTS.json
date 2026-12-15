@@ -1,0 +1,4467 @@
+{
+ "schema": "cain42.rsi_crossdom1.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-CROSS-DOM-1",
+ "prereg_sha256": "e6b0b31285dc31ba50c149df7b7dc7c0442a898a679ef1af47bb28a50924c0cf",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "held_seeds": [
+  14981,
+  12875,
+  25052,
+  81339,
+  71512,
+  66696,
+  21864,
+  59180,
+  42542,
+  75281,
+  59327,
+  42448
+ ],
+ "dev_calibration": {
+  "arms": {
+   "ALL12": {
+    "S1": 1.0,
+    "G1": 1.0,
+    "D3": 1.0,
+    "D2": 1.0,
+    "ops": 804.7083333333334,
+    "fp": 0,
+    "used": {
+     "SEQ": 0,
+     "GRAPH": 0
+    }
+   },
+   "ALWAYS": {
+    "S1": 1.0,
+    "G1": 1.0,
+    "D3": 1.0,
+    "D2": 1.0,
+    "ops": 901.0,
+    "fp": 0,
+    "used": {
+     "SEQ": 0,
+     "GRAPH": 0
+    }
+   }
+  },
+  "predicted_saving": 0.1069,
+  "H3_threshold": 0.0855
+ },
+ "stats": {
+  "ALL12": {
+   "S1": 0.9583333333333334,
+   "G1": 1.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 802.25,
+   "fp": 0,
+   "used": {
+    "SEQ": 23,
+    "GRAPH": 24
+   }
+  },
+  "NO_GRAPH": {
+   "S1": 0.9583333333333334,
+   "G1": 0.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 792.5625,
+   "fp": 0,
+   "used": {
+    "SEQ": 23,
+    "GRAPH": 0
+   }
+  },
+  "NO_SEQ": {
+   "S1": 0.0,
+   "G1": 1.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 741.8958333333334,
+   "fp": 0,
+   "used": {
+    "SEQ": 0,
+    "GRAPH": 24
+   }
+  },
+  "ALL10": {
+   "S1": 0.0,
+   "G1": 0.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 732.2083333333334,
+   "fp": 0,
+   "used": {
+    "SEQ": 0,
+    "GRAPH": 0
+   }
+  },
+  "ALWAYS": {
+   "S1": 0.9583333333333334,
+   "G1": 1.0,
+   "D3": 1.0,
+   "D2": 1.0,
+   "ops": 899.6145833333334,
+   "fp": 0,
+   "used": {
+    "SEQ": 23,
+    "GRAPH": 24
+   }
+  }
+ },
+ "flags": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true
+ },
+ "verdict": "CROSS_DOMAIN_SELECTION_SUPPORTED",
+ "external_replications": 0,
+ "raw_rows": [
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 992,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1140,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:14981:0",
+   "solve": 1.0,
+   "ops": 611,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:14981:0",
+   "solve": 1.0,
+   "ops": 646,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 958,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1127,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:12875:0",
+   "solve": 1.0,
+   "ops": 601,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:12875:0",
+   "solve": 1.0,
+   "ops": 640,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1084,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:25052:0",
+   "solve": 1.0,
+   "ops": 603,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:25052:0",
+   "solve": 1.0,
+   "ops": 641,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1025,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1087,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:81339:0",
+   "solve": 1.0,
+   "ops": 605,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:81339:0",
+   "solve": 1.0,
+   "ops": 635,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1019,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1134,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:71512:0",
+   "solve": 1.0,
+   "ops": 612,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:71512:0",
+   "solve": 1.0,
+   "ops": 735,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 990,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1125,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:66696:0",
+   "solve": 1.0,
+   "ops": 605,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:66696:0",
+   "solve": 1.0,
+   "ops": 670,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1059,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:21864:0",
+   "solve": 1.0,
+   "ops": 601,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:21864:0",
+   "solve": 1.0,
+   "ops": 647,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1062,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1106,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59180:0",
+   "solve": 1.0,
+   "ops": 619,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59180:0",
+   "solve": 1.0,
+   "ops": 627,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 987,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1099,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42542:0",
+   "solve": 1.0,
+   "ops": 606,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42542:0",
+   "solve": 1.0,
+   "ops": 650,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1004,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:75281:0",
+   "solve": 1.0,
+   "ops": 616,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:75281:0",
+   "solve": 1.0,
+   "ops": 649,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 694,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59327:0",
+   "solve": 1.0,
+   "ops": 611,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59327:0",
+   "solve": 1.0,
+   "ops": 640,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1001,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1108,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42448:0",
+   "solve": 1.0,
+   "ops": 635,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42448:0",
+   "solve": 1.0,
+   "ops": 639,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL12",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 992,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1140,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:14981:0",
+   "solve": 0.0,
+   "ops": 590,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:14981:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 958,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1127,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:12875:0",
+   "solve": 0.0,
+   "ops": 580,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:12875:0",
+   "solve": 0.0,
+   "ops": 589,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1084,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:25052:0",
+   "solve": 0.0,
+   "ops": 582,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:25052:0",
+   "solve": 0.0,
+   "ops": 588,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1025,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1087,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:81339:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:81339:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1019,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1134,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:71512:0",
+   "solve": 0.0,
+   "ops": 591,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:71512:0",
+   "solve": 0.0,
+   "ops": 682,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 990,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1125,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:66696:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:66696:0",
+   "solve": 0.0,
+   "ops": 600,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1059,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:21864:0",
+   "solve": 0.0,
+   "ops": 580,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:21864:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1062,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1106,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59180:0",
+   "solve": 0.0,
+   "ops": 598,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59180:0",
+   "solve": 0.0,
+   "ops": 576,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 987,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1099,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42542:0",
+   "solve": 0.0,
+   "ops": 585,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42542:0",
+   "solve": 0.0,
+   "ops": 594,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1004,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:75281:0",
+   "solve": 0.0,
+   "ops": 595,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:75281:0",
+   "solve": 0.0,
+   "ops": 592,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 694,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59327:0",
+   "solve": 0.0,
+   "ops": 590,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59327:0",
+   "solve": 0.0,
+   "ops": 586,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1001,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1108,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42448:0",
+   "solve": 0.0,
+   "ops": 614,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42448:0",
+   "solve": 0.0,
+   "ops": 582,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_GRAPH",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:14981:0",
+   "solve": 1.0,
+   "ops": 611,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:14981:0",
+   "solve": 1.0,
+   "ops": 646,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 809,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:12875:0",
+   "solve": 1.0,
+   "ops": 601,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:12875:0",
+   "solve": 1.0,
+   "ops": 640,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:25052:0",
+   "solve": 1.0,
+   "ops": 603,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:25052:0",
+   "solve": 1.0,
+   "ops": 641,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:81339:0",
+   "solve": 1.0,
+   "ops": 605,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:81339:0",
+   "solve": 1.0,
+   "ops": 635,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 834,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:71512:0",
+   "solve": 1.0,
+   "ops": 612,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:71512:0",
+   "solve": 1.0,
+   "ops": 735,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:66696:0",
+   "solve": 1.0,
+   "ops": 605,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:66696:0",
+   "solve": 1.0,
+   "ops": 670,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:21864:0",
+   "solve": 1.0,
+   "ops": 601,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:21864:0",
+   "solve": 1.0,
+   "ops": 647,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 810,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59180:0",
+   "solve": 1.0,
+   "ops": 619,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59180:0",
+   "solve": 1.0,
+   "ops": 627,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 814,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42542:0",
+   "solve": 1.0,
+   "ops": 606,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42542:0",
+   "solve": 1.0,
+   "ops": 650,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:75281:0",
+   "solve": 1.0,
+   "ops": 616,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:75281:0",
+   "solve": 1.0,
+   "ops": 649,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 694,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 813,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59327:0",
+   "solve": 1.0,
+   "ops": 611,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59327:0",
+   "solve": 1.0,
+   "ops": 640,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42448:0",
+   "solve": 1.0,
+   "ops": 635,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42448:0",
+   "solve": 1.0,
+   "ops": 639,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "NO_SEQ",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:14981:0",
+   "solve": 0.0,
+   "ops": 590,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:14981:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 809,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:12875:0",
+   "solve": 0.0,
+   "ops": 580,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:12875:0",
+   "solve": 0.0,
+   "ops": 589,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:25052:0",
+   "solve": 0.0,
+   "ops": 582,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:25052:0",
+   "solve": 0.0,
+   "ops": 588,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:81339:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:81339:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 834,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:71512:0",
+   "solve": 0.0,
+   "ops": 591,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:71512:0",
+   "solve": 0.0,
+   "ops": 682,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 826,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:66696:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:66696:0",
+   "solve": 0.0,
+   "ops": 600,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:21864:0",
+   "solve": 0.0,
+   "ops": 580,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:21864:0",
+   "solve": 0.0,
+   "ops": 584,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 810,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59180:0",
+   "solve": 0.0,
+   "ops": 598,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59180:0",
+   "solve": 0.0,
+   "ops": 576,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 825,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 695,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 814,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42542:0",
+   "solve": 0.0,
+   "ops": 585,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42542:0",
+   "solve": 0.0,
+   "ops": 594,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 689,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:75281:0",
+   "solve": 0.0,
+   "ops": 595,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:75281:0",
+   "solve": 0.0,
+   "ops": 592,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 694,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 808,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 813,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59327:0",
+   "solve": 0.0,
+   "ops": 590,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59327:0",
+   "solve": 0.0,
+   "ops": 586,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 823,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 684,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 822,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 0.0,
+   "ops": 815,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42448:0",
+   "solve": 0.0,
+   "ops": 614,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42448:0",
+   "solve": 0.0,
+   "ops": 582,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 820,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 821,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 700,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALL10",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 716,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 992,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1140,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:14981:0",
+   "solve": 1.0,
+   "ops": 611,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:14981:0",
+   "solve": 1.0,
+   "ops": 646,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 994,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1030,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 889,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 913,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 0.0,
+   "ops": 958,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1127,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:12875:0",
+   "solve": 1.0,
+   "ops": 601,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:12875:0",
+   "solve": 1.0,
+   "ops": 640,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1005,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1021,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 898,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 910,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1084,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:25052:0",
+   "solve": 1.0,
+   "ops": 603,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:25052:0",
+   "solve": 1.0,
+   "ops": 641,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1016,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1017,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 869,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 901,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1025,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1087,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:81339:0",
+   "solve": 1.0,
+   "ops": 605,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:81339:0",
+   "solve": 1.0,
+   "ops": 635,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1040,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1026,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 894,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 919,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1019,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1134,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:71512:0",
+   "solve": 1.0,
+   "ops": 612,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:71512:0",
+   "solve": 1.0,
+   "ops": 735,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 994,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1012,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 883,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 901,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 990,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1125,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:66696:0",
+   "solve": 1.0,
+   "ops": 605,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:66696:0",
+   "solve": 1.0,
+   "ops": 670,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 994,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1025,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 874,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 882,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1059,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:21864:0",
+   "solve": 1.0,
+   "ops": 601,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:21864:0",
+   "solve": 1.0,
+   "ops": 647,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1005,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1012,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 880,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 890,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1062,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1106,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59180:0",
+   "solve": 1.0,
+   "ops": 619,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59180:0",
+   "solve": 1.0,
+   "ops": 627,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1014,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1027,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 906,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 901,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 987,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1099,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42542:0",
+   "solve": 1.0,
+   "ops": 606,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42542:0",
+   "solve": 1.0,
+   "ops": 650,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1007,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1030,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 874,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 911,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1004,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:75281:0",
+   "solve": 1.0,
+   "ops": 616,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:75281:0",
+   "solve": 1.0,
+   "ops": 649,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1006,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1107,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 894,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 908,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 998,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:59327:0",
+   "solve": 1.0,
+   "ops": 611,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:59327:0",
+   "solve": 1.0,
+   "ops": 640,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1007,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1045,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 877,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 890,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_10_2_sum",
+   "solve": 1.0,
+   "ops": 1001,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "S1",
+   "task": "len_scale_12_-2_max",
+   "solve": 1.0,
+   "ops": 1108,
+   "fp": 0,
+   "used": "SEQ"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G2_hop1_max:42448:0",
+   "solve": 1.0,
+   "ops": 635,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "G1",
+   "task": "crossinv1:G3_hop2_min:42448:0",
+   "solve": 1.0,
+   "ops": 639,
+   "fp": 0,
+   "used": "GRAPH"
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_absmax_d2",
+   "solve": 1.0,
+   "ops": 1040,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D3",
+   "task": "d3_signchg_nz_d1",
+   "solve": 1.0,
+   "ops": 1015,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_max_diff1",
+   "solve": 1.0,
+   "ops": 895,
+   "fp": 0,
+   "used": null
+  },
+  {
+   "arm": "ALWAYS",
+   "kind": "D2",
+   "task": "d2_sum_prefix",
+   "solve": 1.0,
+   "ops": 910,
+   "fp": 0,
+   "used": null
+  }
+ ],
+ "analysis_correction": {
+  "issue": "routing counter compared used to kind (S1/G1) instead of primitive (SEQ/GRAPH)",
+  "old": {
+   "flags": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "H5": false
+   },
+   "verdict": "PARTIAL"
+  },
+  "new_flags": {
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "H4": true,
+   "H5": true
+  },
+  "new_verdict": "CROSS_DOMAIN_SELECTION_SUPPORTED",
+  "raw_rows_unchanged": true
+ }
+}

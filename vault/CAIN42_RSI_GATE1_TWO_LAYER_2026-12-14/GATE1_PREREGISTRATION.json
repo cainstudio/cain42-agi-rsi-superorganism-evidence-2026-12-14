@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.rsi_gate1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-GATE-1-TWO-LAYER",
+ "frozen_at": "2026-12-14T00:08:43Z",
+ "question": "Does a two-layer gate (sealed-package provenance/semantics + code preflight) fix the PACKAGE-1 false positives and block injected package defects and code mutations?",
+ "packages": {
+  "historical_invalid": {
+   "OBS1_ATT1": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/ATTEMPT1_INVALID/OBS1_PREREGISTRATION.json",
+   "POL1_ATT1": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/ATTEMPT1_INVALID/POL1_PREREGISTRATION.json",
+   "AUDIT1_ATT1": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/ATTEMPT1_INVALID/AUDIT1_PREREGISTRATION.json"
+  },
+  "valid": {
+   "OBS1_ATT2": "CAIN42_RSI_OBS1_OBSERVABILITY_2026-12-14/OBS1_PREREGISTRATION.json",
+   "POL1_ATT2": "CAIN42_RSI_POL1_PROBE_POLICY_2026-12-14/POL1_PREREGISTRATION.json",
+   "AUDIT1_ATT2": "CAIN42_RSI_AUDIT1_ONTOLOGY_AUDIT_2026-12-14/AUDIT1_PREREGISTRATION.json",
+   "AUDIT2": "CAIN42_RSI_AUDIT2_TWO_REGIONS_2026-12-14/AUDIT2_PREREGISTRATION.json",
+   "BOUND1": "CAIN42_RSI_BOUND1_LABEL_BOUND_2026-12-14/BOUND1_PREREGISTRATION.json",
+   "AUDIT3": "CAIN42_RSI_AUDIT3_MULTI_AXIS_2026-12-14/AUDIT3_PREREGISTRATION.json",
+   "PREFLIGHT1": "CAIN42_RSI_PREFLIGHT1_GATE_2026-12-14/PREFLIGHT1_PREREGISTRATION.json"
+  }
+ },
+ "injected": [
+  "clean",
+  "floor",
+  "stale_hash",
+  "no_log",
+  "seed_overlap"
+ ],
+ "code_mutations": [
+  "RNG_INDEPENDENCE",
+  "STATE_WIDTH",
+  "METRIC_DENOMINATOR",
+  "ARM_KEY"
+ ],
+ "hypotheses": {
+  "H1": "3/3 historical invalid packages flagged; all are NO_PUBLICATION_LOG; POL1 also IMPOSSIBLE_FLOOR; OBS1/AUDIT1 also CODE_HASH_DRIFT.",
+  "H2": "0/7 false alarms on the sealed valid packages.",
+  "H3": "4/4 injected package defects blocked; the clean package passes.",
+  "H4": "4/4 design code mutations blocked; the clean reference passes.",
+  "H5": "The combined gate BLOCKs every defect pair and PASSes clean package + clean code."
+ },
+ "decision": "TWO_LAYER_GATE_SUPPORTED iff H1-H5.",
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/package_audit_v2.py": "e8ec7ada6df796e600e9505f7f46aeeea6cd9beffed8cc066fd99e939417c688",
+  "cain/meta_evo_v10/preflight_audit.py": "06de349a02438ac407b9aea579cceebb5b83ee42965ee44a072cd59533623114",
+  "cain/meta_evo_v10/preflight_mutants.py": "244976dd8f425f7a66d160d13edea462ef00a3fd429d08a06f55771b173ecd66",
+  "cain/meta_evo_v10/preflight_reference.py": "f4d38862e444dad6fb650476b8fd9a3323337292d528bb3a4a70d7c5b147e739"
+ }
+}

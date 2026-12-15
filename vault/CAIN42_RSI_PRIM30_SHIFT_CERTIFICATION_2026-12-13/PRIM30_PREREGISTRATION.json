@@ -1,0 +1,166 @@
+{
+ "schema": "cain42.rsi_prim30.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-30-SHIFT-CERTIFICATION",
+ "frozen_at": "2026-12-13T19:51:16Z",
+ "question": "Does same-distribution validation certify a primitive that is wrong under a distribution shift, and do structural probes repair the certification?",
+ "ambiguous_families": {
+  "A": "nonnegative lists containing 0: range=max; true len*range vs decoy len*max",
+  "B": "0/1 lists: sum_sq=sum; true len*sum vs decoy len*sum_sq"
+ },
+ "domains": {
+  "A_in": "values 0..9, at least one 0",
+  "A_ood": "values -9..9, at least one <0",
+  "B_in": "values 0/1",
+  "B_ood": "values 0..4, at least one >1"
+ },
+ "arms": [
+  "STD",
+  "PROBE"
+ ],
+ "probe_set": "12 inputs per task: 6 with negatives, 6 with values 0..4 and at least one >1; 2 charged ops per probe (candidate evaluation + oracle query)",
+ "inference": {
+  "A": {
+   "D": 2,
+   "ops": 138,
+   "per_task": [
+    2,
+    2,
+    2
+   ]
+  },
+  "B": {
+   "D": 2,
+   "ops": 147,
+   "per_task": [
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "hypotheses": {
+  "G1": "ambiguous, STD: same-dist held solve>=0.95 and OOD solve<=0.70",
+  "G2": "ambiguous, PROBE: OOD solve>=0.90 and same-dist solve>=0.95",
+  "G3": "controls: PROBE solve>=STD-0.02 and PROBE ops<=1.5*STD ops",
+  "G4": "STD attribution: accepted-decoy tasks OOD-fail>=0.95; accepted-true OOD-solve>=0.95"
+ },
+ "predictions": {
+  "G1": "supported (gap ~0.5)",
+  "G2": "supported",
+  "G3": "supported",
+  "G4": "supported"
+ },
+ "decision": "SHIFT_CERTIFICATION_GAP_CONFIRMED_AND_REPAIRED iff G1..G4; GAP_CONFIRMED_REPAIR_FAILED if G1 and not G2; NO_GAP_UNDER_CONSTRUCTION if not G1",
+ "cost_cap": 20000000,
+ "external_replications": 0,
+ "model_calls": 0,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725348,
+  "randomness": "4841eab9da00415e52ec10291396621a958f376c22445dd2193afcad5308748b"
+ },
+ "pilot": {
+  "inferred_D": {
+   "A": 2,
+   "B": 2
+  },
+  "both_twins_fit_ambiguous_domain": true,
+  "probes_separating_twins": 8,
+  "std": {
+   "n": 6,
+   "solve": 0.6666666666666666,
+   "ops_total": 491,
+   "decoy_accepted": 2,
+   "null_accepted": 0
+  },
+  "probe": {
+   "n": 6,
+   "solve": 1.0,
+   "ops_total": 1074,
+   "decoy_accepted": 0,
+   "null_accepted": 0
+  },
+  "std_examples": [
+   {
+    "term": "len*range",
+    "solved_ood": true,
+    "ops": 75,
+    "decoy": false
+   },
+   {
+    "term": "len*max",
+    "solved_ood": false,
+    "ops": 71,
+    "decoy": true
+   },
+   {
+    "term": "len*range",
+    "solved_ood": true,
+    "ops": 130,
+    "decoy": false
+   },
+   {
+    "term": "len*sum",
+    "solved_ood": true,
+    "ops": 56,
+    "decoy": false
+   },
+   {
+    "term": "len*sum",
+    "solved_ood": true,
+    "ops": 101,
+    "decoy": false
+   },
+   {
+    "term": "len*sum_sq",
+    "solved_ood": false,
+    "ops": 58,
+    "decoy": true
+   }
+  ],
+  "probe_examples": [
+   {
+    "term": "len*range",
+    "solved_ood": true,
+    "ops": 189,
+    "decoy": false
+   },
+   {
+    "term": "len*range",
+    "solved_ood": true,
+    "ops": 217,
+    "decoy": false
+   },
+   {
+    "term": "len*range",
+    "solved_ood": true,
+    "ops": 103,
+    "decoy": false
+   },
+   {
+    "term": "len*sum",
+    "solved_ood": true,
+    "ops": 119,
+    "decoy": false
+   },
+   {
+    "term": "len*sum",
+    "solved_ood": true,
+    "ops": 232,
+    "decoy": false
+   },
+   {
+    "term": "len*sum",
+    "solved_ood": true,
+    "ops": 214,
+    "decoy": false
+   }
+  ]
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/prim30_shift_certification.py": "69985446d1904bc8371393c376568c6c71b3a7fcb13a1b10badf4411af623347",
+  "cain/meta_evo_v10/prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ }
+}

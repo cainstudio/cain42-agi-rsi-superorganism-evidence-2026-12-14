@@ -1,0 +1,138 @@
+{
+ "schema": "cain42.rsi_query3.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-QUERY-3-SCALING",
+ "frozen_at": "2026-12-13T17:20:38Z",
+ "question": "Is QUERY-2's one-query identification advantage a property of the elimination criterion or of the small (104-program) hypothesis space?",
+ "mechanism": "The same tasks are solved against two nested spaces; LARGE adds 296 candidates (extra T and k values). Strategies: elim and pairwise.",
+ "spaces": {
+  "SMALL": "IDENTITY(red) + LEN_SCALE(T,k,red), T in {8,10,12}, k in {2,-2} = 16+... = 104",
+  "LARGE": "adds T in {6,7,9,11,13,14,15,16}, k in {-5,-4,-3,-1,3,4,5} = 400"
+ },
+ "budgets": [
+  1,
+  2,
+  3
+ ],
+ "identification_criterion": "one behaviour class on a held-out 4-per-length check set",
+ "hypotheses": {
+  "S1": "SMALL elim ident_rate at budget 1 >= 0.50 (replicates QUERY-2 in this harness)",
+  "S2": "LARGE elim ident_rate at budget 1 <= 0.10 (the one-query advantage does not scale)",
+  "S3": "LARGE elim ident_rate at budget 3 >= 0.90",
+  "S4": "LARGE elim ident_rate at budget 3 >= LARGE pairwise ident_rate at budget 3 + 0.50",
+  "S5": "post_ident_error <= 0.02 for elim in both spaces at budget 3"
+ },
+ "decision": "ELIMINATION_SCALING_CHARACTERISED iff S1-S5; PARTIAL iff S3,S4; else NOT_SUPPORTED.",
+ "sample": {
+  "dev_seeds": [
+   99601,
+   99602,
+   99603
+  ],
+  "n_test_seeds": 8,
+  "tasks_per_seed": 288,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725047,
+   "randomness": "7e35be73af6217a92df7b287c33aec08efb3eac6c14a7dda9f2d9281efed2d34"
+  }
+ },
+ "dev_base_rates": {
+  "b1": {
+   "n": 864,
+   "SMALL:elim": {
+    "ident_rate": 0.851852,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.851852,
+    "mean_queries": 1.0,
+    "mean_ops": 70.7
+   },
+   "SMALL:pairwise": {
+    "ident_rate": 0.319444,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.319444,
+    "mean_queries": 1.0,
+    "mean_ops": 72.2
+   },
+   "LARGE:elim": {
+    "ident_rate": 0.0,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.0,
+    "mean_queries": 1.0,
+    "mean_ops": 1049.8
+   },
+   "LARGE:pairwise": {
+    "ident_rate": 0.0,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.0,
+    "mean_queries": 1.0,
+    "mean_ops": 999.9
+   }
+  },
+  "b2": {
+   "n": 864,
+   "SMALL:elim": {
+    "ident_rate": 0.997685,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.997685,
+    "mean_queries": 1.148,
+    "mean_ops": 70.7
+   },
+   "SMALL:pairwise": {
+    "ident_rate": 1.0,
+    "post_ident_error": 0.0,
+    "solved_rate": 1.0,
+    "mean_queries": 1.681,
+    "mean_ops": 72.2
+   },
+   "LARGE:elim": {
+    "ident_rate": 0.619213,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.619213,
+    "mean_queries": 2.0,
+    "mean_ops": 1049.8
+   },
+   "LARGE:pairwise": {
+    "ident_rate": 0.0,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.0,
+    "mean_queries": 2.0,
+    "mean_ops": 999.9
+   }
+  },
+  "b3": {
+   "n": 864,
+   "SMALL:elim": {
+    "ident_rate": 1.0,
+    "post_ident_error": 0.0,
+    "solved_rate": 1.0,
+    "mean_queries": 1.15,
+    "mean_ops": 70.7
+   },
+   "SMALL:pairwise": {
+    "ident_rate": 1.0,
+    "post_ident_error": 0.0,
+    "solved_rate": 1.0,
+    "mean_queries": 1.681,
+    "mean_ops": 72.2
+   },
+   "LARGE:elim": {
+    "ident_rate": 0.929398,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.929398,
+    "mean_queries": 2.381,
+    "mean_ops": 1049.8
+   },
+   "LARGE:pairwise": {
+    "ident_rate": 0.188657,
+    "post_ident_error": 0.0,
+    "solved_rate": 0.188657,
+    "mean_queries": 3.0,
+    "mean_ops": 999.9
+   }
+  }
+ },
+ "compute_policy": "all fits, evaluations and labels charged",
+ "external_replications": 0
+}

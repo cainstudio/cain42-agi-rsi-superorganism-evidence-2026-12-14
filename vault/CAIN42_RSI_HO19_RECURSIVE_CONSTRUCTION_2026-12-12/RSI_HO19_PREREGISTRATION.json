@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.rsi_ho19.recursive_construction.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-19-RECURSIVE-CONSTRUCTION",
+ "frozen_at": "2026-12-12T08:25:39Z",
+ "question": "Does self-extension of the abstraction hierarchy yield depth-4 capability, and does it equal from-scratch enumeration under realistic search budgets?",
+ "seeds": [
+  14054981,
+  14028224,
+  14028950,
+  14006764,
+  14057377,
+  14024477,
+  14039850,
+  14010270,
+  14083878,
+  14064574,
+  14006392,
+  14004802
+ ],
+ "arms": [
+  "BASE",
+  "L1",
+  "L2",
+  "L3_SELF",
+  "L3_DEEP",
+  "S4_SCRATCH"
+ ],
+ "budgets": [
+  800,
+  3200,
+  12800,
+  51200
+ ],
+ "n_tasks": 8,
+ "catalog": {
+  "n2_candidates": 1420,
+  "n3_candidates": 8800,
+  "n4_scratch_candidates": 9999,
+  "sizes": {
+   "BASE": 10,
+   "L1": 71,
+   "L2": 440,
+   "L3_SELF": 2411,
+   "L3_DEEP": 2411,
+   "S4_SCRATCH": 2411
+  }
+ },
+ "calibration": "depth-4 targets that no depth-3 (L2) program fits on train+adv+test; hidden_eval never consulted for selection",
+ "hypotheses": {
+  "P1": "held(L3_DEEP @12800) >= 0.50 (self-extended catalog with deepest-first ordering)",
+  "P2": "|held(L3_DEEP)-held(S4_SCRATCH)| <= 0.10 at 12800",
+  "P3": "held(L3_SELF @12800) <= held(S4_SCRATCH @12800) - 0.10 (search-order penalty)",
+  "P4": "held(L3_SELF @51200) >= held(L3_SELF @12800) + 0.20 (budget compensates)"
+ },
+ "decision": "RECURSIVE_CONSTRUCTION_SUPPORTED iff P1 and P2; SEARCH_ORDER_EFFECT iff P3.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721097,
+  "randomness": "fb3d9d4f54d272aa3e4ddfdc1fdc1d6e33bb35927d740437e11db0b9213363c2"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho19_recursive_construction.py": "bebef8364a101b85b5a71b9ae0b9e0706e4631dc0c66f692a9458ab30fc7024e",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

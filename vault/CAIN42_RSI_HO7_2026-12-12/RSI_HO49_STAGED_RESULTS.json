@@ -1,0 +1,218 @@
+{
+  "schema": "cain42.rsi_ho49.staged.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "b741d1fb8c9e1615b8c09f88bfc910080375aff9fcfede2f566b885c7b107812",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 8,
+  "arch": {
+    "solve": 0.625,
+    "ops_per_task": 7592.0,
+    "fp": 0
+  },
+  "per_task": {
+    "density_pct": 0.0,
+    "avg_degree": 1.0,
+    "edges_per_node_pct": 0.875,
+    "deg_var_num": 0.25,
+    "deg_sum_over_edges": 0.75,
+    "tree_flag": 0.875
+  },
+  "programs": {
+    "density_pct": [],
+    "avg_degree": [
+      "st:1*deg_sum//n_nodes"
+    ],
+    "edges_per_node_pct": [
+      "st:1*(n_edges*100)//n_nodes"
+    ],
+    "deg_var_num": [
+      "st:1*deg_sum_sq*n_nodes+-1*deg_sum*deg_sum"
+    ],
+    "deg_sum_over_edges": [
+      "st:1*deg_sum//n_edges"
+    ],
+    "tree_flag": [
+      "st:1*EQ(n_components,n_nodes_minus_edges)"
+    ]
+  },
+  "verdict": "STAGED_PARTIAL",
+  "raw_rows": [
+    {
+      "seed": 8822957,
+      "solve": 0.5,
+      "ops": 40674,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 0,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": null,
+        "tree_flag": "st:1*EQ(n_components,n_nodes_minus_edges)"
+      }
+    },
+    {
+      "seed": 8838860,
+      "solve": 0.833333,
+      "ops": 44076,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 1,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": "st:1*deg_sum_sq*n_nodes+-1*deg_sum*deg_sum",
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8881159,
+      "solve": 0.5,
+      "ops": 40542,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 0,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": null,
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8868696,
+      "solve": 0.666667,
+      "ops": 46716,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_components,n_nodes_minus_edges)"
+      }
+    },
+    {
+      "seed": 8885074,
+      "solve": 0.666667,
+      "ops": 46860,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8827944,
+      "solve": 0.666667,
+      "ops": 46644,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8868908,
+      "solve": 0.5,
+      "ops": 51630,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 0,
+        "deg_var_num": 0,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 1
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": null,
+        "deg_var_num": null,
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": "st:1*EQ(n_edges,n_minus_comp)"
+      }
+    },
+    {
+      "seed": 8886212,
+      "solve": 0.666667,
+      "ops": 47274,
+      "fp": 0,
+      "per": {
+        "density_pct": 0,
+        "avg_degree": 1,
+        "edges_per_node_pct": 1,
+        "deg_var_num": 1,
+        "deg_sum_over_edges": 1,
+        "tree_flag": 0
+      },
+      "programs": {
+        "density_pct": null,
+        "avg_degree": "st:1*deg_sum//n_nodes",
+        "edges_per_node_pct": "st:1*(n_edges*100)//n_nodes",
+        "deg_var_num": "st:1*deg_sum_sq*n_nodes+-1*deg_sum*deg_sum",
+        "deg_sum_over_edges": "st:1*deg_sum//n_edges",
+        "tree_flag": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.rsi_rgd3.per_task_region.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-RGD-3-PER-TASK-REGION",
+ "frozen_at": "2026-12-13T17:18:03Z",
+ "question": "Can residual disagreement (among version-space fits that survive the deployed short probes) infer each task's error region without labels, beating the population-level learned region and random in a MIXED population?",
+ "motivation": "RGD-2 (65dd965da): population region ~ random in MIXED (p = 0.067); told per-task band 340 vs 411 wrong.",
+ "design": {
+  "arms": [
+   "S8_RAND8",
+   "S8_REGION8",
+   "S8_RESID8",
+   "S8_RESIDNS8",
+   "S8_RESIDB8",
+   "S8_RESIDM8",
+   "S8_BAND8",
+   "S8_RAND24"
+  ],
+  "regimes": [
+   "MIXED",
+   "MIDBAND",
+   "LONGBAND"
+  ],
+  "n_test": 200,
+  "n_train": 8,
+  "orders": 4,
+  "fit_cap": 48,
+  "selection_ops": "charged per row: budgeted fits + S8 filtering + residual scoring"
+ },
+ "seed_bases": {
+  "MIXED": {
+   "train": 316991287,
+   "test": 308763749
+  },
+  "MIDBAND": {
+   "train": 303348004,
+   "test": 334764729
+  },
+  "LONGBAND": {
+   "train": 318939109,
+   "test": 318930144
+  }
+ },
+ "primary_endpoint": "MIXED per-task wrong accepts over 4 search orders; exact one-sided sign test",
+ "hypotheses": {
+  "B1": "MIXED S8_RESID8 < S8_REGION8, p < 0.05",
+  "B2": "MIXED S8_RESID8 < S8_RAND8, p < 0.05",
+  "B4": "MIXED wrong(S8_RESID8) <= 1.15 x wrong(S8_BAND8)",
+  "B5": "MIXED S8_RESID8 < S8_RESIDM8 (composition-matched random), p < 0.05: the per-input ranking, not the band mix, carries the gain",
+  "D1_descriptive": "S8_RESID8 vs S8_RAND24 (twice the labels, ~250-400x less compute)",
+  "D2_descriptive": "S8_RESID8 (length-blind) vs S8_RESIDNS8 (non-short hint)",
+  "D3_descriptive": "S8_RESIDB8 band-choice accuracy and wrong accepts"
+ },
+ "decision": "RESIDUAL_SELECTION_SUPPORTED iff B1, B2, B4, B5; PARTIAL iff B2; NOT_SUPPORTED otherwise.",
+ "pilot_disclosure": "Two pilots on non-sealed seed bases 9300000-9800000 (n=40/regime). Pilot 1 ranked non-short inputs only (a hidden length hint); the primary arm was changed to rank ALL remaining inputs (length-blind) and the hint version kept as RESIDNS8; RAND24 was added. Pilot 2: RESID 44 vs REGION 67, RAND 73, BAND 70, RAND24 52 (MIXED).",
+ "prediction": "B1, B2, B4, B5 pass -> RESIDUAL_SELECTION_SUPPORTED. D1: RESID8 matches or beats RAND24 (not significant in MIXED/MIDBAND, better in LONGBAND); selection costs ~250-400x the compute of a fixed battery, so it buys labels, not compute. D3: band choice is weak (the gain is instance-level, not region inference).",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725042,
+  "randomness": "7367e1058f1b2759085a78b071773c597b1bb340f2f17926dbbce21f5078ebcf"
+ },
+ "code_hashes": {
+  "cain/rgd3/run.py": "a4757a62e2421245ce8bf6f52940b1de23567ab8d0749a2b169aba91b9fd8723",
+  "cain/rgd2/run.py": "031e8c45200cb6197d00fe4ff13604e603bf4fe11b53bdd2d95837f3f9a545f0",
+  "cain/rgd1/run.py": "5f0e0a817962823611cb9b1d4cd56e2a7c0de85571a5758049e9f912846c73d1",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3"
+ }
+}

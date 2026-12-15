@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.rsi.repro_suite_index.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-12T15:39:06Z",
+ "kits": [
+  {
+   "id": "v1_integer_lists",
+   "claim": "entropy-guided probes beat a passive order on 12 integer-list atoms",
+   "directory": "CAIN42_RSI_EXTERNAL_REPRO_KIT_2026-12-12",
+   "kit_sha256": "f225f4175046a5bcd9d413c0c7111ea4588bd18b41387e45e0b9e6f4f22f4ada",
+   "expected_sha256": "a28b8acf16ef3d3a1655eff689a5da28716c8a6be730b9f41b84a2c7453c5ac3",
+   "verifier": "verify_kit.py",
+   "verifier_exit": 0,
+   "manifest_signature_verified": true,
+   "internal_validation": "PASS",
+   "external_replication": "0 (none recorded)"
+  },
+  {
+   "id": "v2_adversarial",
+   "claim": "the gain is information-guided, not merely adaptive or fixed",
+   "directory": "CAIN42_RSI_EXTERNAL_REPRO_KIT_V2_2026-12-12",
+   "kit_sha256": "b14f50e985828e500862afa27786f49579d1a5699c2d19e21c01af48d40e0e0e",
+   "expected_sha256": "9be8858a1974bef373ff00ecbb29e33e7aad3a60e0622f097b169f78f7929184",
+   "verifier": "verify_kit_v2.py",
+   "verifier_exit": 0,
+   "manifest_signature_verified": true,
+   "internal_validation": "PASS",
+   "external_replication": "0 (none recorded)"
+  },
+  {
+   "id": "v3_strings",
+   "claim": "the mechanism transfers to string inputs and a new atom catalog",
+   "directory": "CAIN42_RSI_EXTERNAL_REPRO_KIT_V3_2026-12-12",
+   "kit_sha256": "0acd8dfc7ae686a22f4412769e3f0b045d14dd91e75d4a3bbf761a7a66e6f3ed",
+   "expected_sha256": "619ee55b3b16659369aef802b12c2f011ab41a011ec6e119c9e1a62316a373c4",
+   "verifier": "verify_kit_v3.py",
+   "verifier_exit": 0,
+   "manifest_signature_verified": true,
+   "internal_validation": "PASS",
+   "external_replication": "0 (none recorded)"
+  },
+  {
+   "id": "v4_noisy20",
+   "claim": "the mechanism survives 20 atoms and observation noise",
+   "directory": "CAIN42_RSI_EXTERNAL_REPRO_KIT_V4_2026-12-12",
+   "kit_sha256": "dc1e313f5403696dbf70d8adb3f2d246952d03cd8561e4f9c4dc1eb48f5bd13b",
+   "expected_sha256": "4b98865ad1878f0c075576db245aa9c37a900ca4dc7e88b6345bbdaadda8751f",
+   "verifier": "verify_kit_v4.py",
+   "verifier_exit": 0,
+   "manifest_signature_verified": true,
+   "internal_validation": "PASS",
+   "external_replication": "0 (none recorded)"
+  }
+ ],
+ "external_replications_recorded": 0,
+ "canonical_ledger": "CAIN42_EXTERNAL_REPRODUCTIONS.json",
+ "canonical_ledger_definition": "An unaffiliated external party reproduced a published clean-room verifier on a machine not controlled by the CAIN-42 team.",
+ "all_internal_checks_pass": true,
+ "failures": [],
+ "note": "A local suite run is internal validation. Only an unaffiliated run recorded by the canonical append-only ledger counts as replication."
+}

@@ -1,0 +1,5685 @@
+{
+ "schema": "cain42.rsi_oos7.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-OOS-7",
+ "prereg_sha256": "ad70aee72ab9d1694d4ba01ca01b3ab5160b1499e8ba022e4d9d090f4536b8e5",
+ "rfc3161_verified": true,
+ "rfc3161_tsa": "https://timestamp.sectigo.com",
+ "held_seeds": [
+  104721,
+  152990,
+  102578,
+  166584,
+  152896,
+  130545,
+  136766,
+  87068,
+  168014,
+  169748,
+  136314,
+  163241
+ ],
+ "libraries": {
+  "A": [
+   "diff1+win3_sum",
+   "prefix_sum+square"
+  ],
+  "B": [
+   "prefix_sum+mod3",
+   "square+diff1"
+  ],
+  "C": [
+   [
+    "C11",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ],
+   [
+    "C12",
+    "diff1+win3_sum+square+diff1"
+   ],
+   [
+    "C21",
+    "prefix_sum+square+prefix_sum+mod3"
+   ],
+   [
+    "C22",
+    "prefix_sum+square+square+diff1"
+   ]
+  ],
+  "D": [
+   "abs_diff1+square",
+   "win3_sum+sign"
+  ],
+  "D_dev_solved": 12,
+  "D_counts": {
+   "abs_diff1+square": 6,
+   "win3_sum+sign": 6
+  }
+ },
+ "stats": {
+  "BASE": {
+   "solve": 0.4083333333333333,
+   "ops": 67098.5,
+   "n": 120
+  },
+  "LIB_C": {
+   "solve": 0.6,
+   "ops": 111028.43333333333,
+   "n": 120
+  },
+  "LIB_CD": {
+   "solve": 1.0,
+   "ops": 52257.23333333333,
+   "n": 120
+  },
+  "GATE_CD": {
+   "solve": 1.0,
+   "ops": 26327.95,
+   "n": 120
+  }
+ },
+ "contrasts": {
+  "cross": {
+   "BASE": {
+    "solve": 0.0,
+    "ops": 93254.0,
+    "n": 48
+   },
+   "LIB_C": {
+    "solve": 0.0,
+    "ops": 188902.0,
+    "n": 48
+   },
+   "LIB_CD": {
+    "solve": 1.0,
+    "ops": 52852.0,
+    "n": 48
+   },
+   "GATE_CD": {
+    "solve": 1.0,
+    "ops": 29667.5,
+    "n": 48
+   }
+  },
+  "controls": {
+   "BASE": {
+    "solve": 0.5208333333333334,
+    "ops": 54329.5,
+    "n": 48
+   },
+   "LIB_C": {
+    "solve": 1.0,
+    "ops": 39568.333333333336,
+    "n": 48
+   },
+   "LIB_CD": {
+    "solve": 1.0,
+    "ops": 20353.333333333332,
+    "n": 48
+   },
+   "GATE_CD": {
+    "solve": 1.0,
+    "ops": 11699.625,
+    "n": 48
+   }
+  },
+  "unrepresented": {
+   "BASE": {
+    "solve": 1.0,
+    "ops": 40325.5,
+    "n": 24
+   },
+   "LIB_C": {
+    "solve": 1.0,
+    "ops": 98201.5,
+    "n": 24
+   },
+   "LIB_CD": {
+    "solve": 1.0,
+    "ops": 114875.5,
+    "n": 24
+   },
+   "GATE_CD": {
+    "solve": 1.0,
+    "ops": 48905.5,
+    "n": 24
+   }
+  }
+ },
+ "fp": {
+  "accepted": 361,
+  "wrong": 0,
+  "rate": 0.0
+ },
+ "flags": {
+  "X1": true,
+  "X2": true,
+  "X3": true,
+  "X4": true,
+  "X5": true
+ },
+ "verdict": "UNSEEN_PAIRING_COMPOSITION_SUPPORTED",
+ "external_replications": 0,
+ "raw_rows": [
+  {
+   "arm": "BASE",
+   "task": "oos5:104721:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:104721:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:104721:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:104721:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:104721:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:104721:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:104721:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:104721:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:104721:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:104721:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 37018,
+   "fp": 0,
+   "program": "add(min,sum(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:152990:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:152990:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152990:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152990:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152990:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152990:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152990:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152990:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:152990:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:152990:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 74594,
+   "fp": 0,
+   "program": "max2(min,first(negate))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:102578:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:102578:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:102578:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:102578:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:102578:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:102578:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:102578:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:102578:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:102578:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:102578:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 40238,
+   "fp": 0,
+   "program": "add(len,max(negate))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:166584:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:166584:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:166584:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:166584:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:166584:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:166584:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:166584:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:166584:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:166584:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:166584:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 42282,
+   "fp": 0,
+   "program": "add(first,min(negate))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:152896:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:152896:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152896:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152896:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152896:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152896:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152896:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:152896:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:152896:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:152896:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 38194,
+   "fp": 0,
+   "program": "add(min,sum(negate))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:130545:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:130545:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:130545:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:130545:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:130545:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:130545:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:130545:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:130545:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:130545:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:130545:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 80782,
+   "fp": 0,
+   "program": "max2(last,len(nz_filter))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:136766:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:136766:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136766:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136766:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136766:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136766:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136766:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136766:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:136766:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:136766:1009:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 53510,
+   "fp": 0,
+   "program": "sub(first,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:87068:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:87068:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:87068:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:87068:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:87068:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:87068:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:87068:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:87068:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:87068:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:87068:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 85766,
+   "fp": 0,
+   "program": "mul(min,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:168014:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:168014:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:168014:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:168014:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:168014:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:168014:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:168014:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:168014:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:168014:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:168014:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 35954,
+   "fp": 0,
+   "program": "add(max,first(reverse))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:169748:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:169748:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:169748:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:169748:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:169748:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:169748:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:169748:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:169748:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:169748:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:169748:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 41106,
+   "fp": 0,
+   "program": "add(first,min(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:136314:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 22766,
+   "fp": 0,
+   "program": "max(sign+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:136314:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136314:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136314:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136314:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136314:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136314:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:136314:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:136314:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:136314:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 88986,
+   "fp": 0,
+   "program": "mul(len,min(parity_mask))",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:163241:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos5:163241:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:163241:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:163241:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:163241:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:163241:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 93254,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:163241:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4692,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos7:163241:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 31992,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:163241:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 25272,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "BASE",
+   "task": "oos3:163241:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 46118,
+   "fp": 0,
+   "program": "sub(sum,max(square))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:104721:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 18300,
+   "fp": 0,
+   "program": "last(diff1+win3_sum+prefix_sum+mod3+nz_filter)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:104721:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 62778,
+   "fp": 0,
+   "program": "min(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:104721:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:104721:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:104721:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:104721:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:104721:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:104721:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:104721:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:104721:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 95034,
+   "fp": 0,
+   "program": "add(min,sum(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:152990:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 18594,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+parity_mask)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:152990:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 60020,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152990:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152990:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152990:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152990:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152990:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152990:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:152990:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:152990:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 156802,
+   "fp": 0,
+   "program": "max2(min,first(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:102578:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 884,
+   "fp": 0,
+   "program": "last(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:102578:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 62806,
+   "fp": 0,
+   "program": "first(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:102578:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:102578:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:102578:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:102578:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:102578:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:102578:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:102578:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:102578:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 99598,
+   "fp": 0,
+   "program": "add(len,max(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:166584:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 20330,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:166584:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 50514,
+   "fp": 0,
+   "program": "sign_changes(prefix_sum+square+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:166584:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:166584:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:166584:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:166584:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:166584:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:166584:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:166584:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:166584:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 102986,
+   "fp": 0,
+   "program": "add(first,min(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:152896:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 18020,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:152896:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 2774,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152896:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152896:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152896:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152896:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152896:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:152896:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:152896:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:152896:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 96210,
+   "fp": 0,
+   "program": "add(min,sum(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:130545:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 870,
+   "fp": 0,
+   "program": "first(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:130545:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 60034,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:130545:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:130545:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:130545:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:130545:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:130545:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:130545:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:130545:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:130545:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 167022,
+   "fp": 0,
+   "program": "max2(last,len(nz_filter))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:136766:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 20274,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+sort_asc)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:136766:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 62764,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136766:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136766:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136766:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136766:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136766:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136766:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:136766:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:136766:1009:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 122278,
+   "fp": 0,
+   "program": "sub(first,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:87068:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 17124,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:87068:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 58816,
+   "fp": 0,
+   "program": "first(prefix_sum+square+square+diff1+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:87068:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:87068:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:87068:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:87068:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:87068:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:87068:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:87068:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:87068:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 176038,
+   "fp": 0,
+   "program": "mul(min,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:168014:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 20778,
+   "fp": 0,
+   "program": "min(diff1+win3_sum+prefix_sum+mod3+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:168014:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 2788,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:168014:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:168014:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:168014:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:168014:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:168014:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:168014:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:168014:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:168014:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 92626,
+   "fp": 0,
+   "program": "add(max,first(reverse))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:169748:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 870,
+   "fp": 0,
+   "program": "first(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:169748:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 62778,
+   "fp": 0,
+   "program": "min(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:169748:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:169748:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:169748:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:169748:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:169748:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:169748:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:169748:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:169748:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 101810,
+   "fp": 0,
+   "program": "add(first,min(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:136314:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 828,
+   "fp": 0,
+   "program": "max(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:136314:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 60020,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136314:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136314:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136314:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136314:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136314:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:136314:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:136314:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:136314:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 180602,
+   "fp": 0,
+   "program": "mul(len,min(parity_mask))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:163241:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 18258,
+   "fp": 0,
+   "program": "min(diff1+win3_sum+prefix_sum+mod3+nz_filter)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos5:163241:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 59978,
+   "fp": 0,
+   "program": "longest_run(prefix_sum+square+square+diff1+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:163241:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:163241:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:163241:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:163241:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 0.0,
+   "ops": 188902,
+   "fp": 0,
+   "program": null,
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:163241:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7730,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos7:163241:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 87110,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:163241:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 71360,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_C",
+   "task": "oos3:163241:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 109510,
+   "fp": 0,
+   "program": "sub(sum,max(square))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:104721:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 24782,
+   "fp": 0,
+   "program": "last(diff1+win3_sum+prefix_sum+mod3+nz_filter)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:104721:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 73460,
+   "fp": 0,
+   "program": "min(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:104721:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:104721:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:104721:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:104721:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:104721:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:104721:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:104721:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:104721:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 113738,
+   "fp": 0,
+   "program": "add(min,sum(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:152990:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 25076,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+parity_mask)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:152990:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 70702,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152990:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152990:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152990:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152990:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152990:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152990:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:152990:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:152990:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 181554,
+   "fp": 0,
+   "program": "max2(min,first(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:102578:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 1080,
+   "fp": 0,
+   "program": "last(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:102578:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 73488,
+   "fp": 0,
+   "program": "first(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:102578:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:102578:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:102578:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:102578:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:102578:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:102578:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:102578:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:102578:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 118638,
+   "fp": 0,
+   "program": "add(len,max(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:166584:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26812,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:166584:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 60146,
+   "fp": 0,
+   "program": "sign_changes(prefix_sum+square+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:166584:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:166584:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:166584:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:166584:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:166584:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:166584:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:166584:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:166584:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 122362,
+   "fp": 0,
+   "program": "add(first,min(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:152896:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 24502,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:152896:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 2970,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152896:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152896:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152896:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152896:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152896:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:152896:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:152896:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:152896:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 114914,
+   "fp": 0,
+   "program": "add(min,sum(negate))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:130545:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 1066,
+   "fp": 0,
+   "program": "first(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:130545:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 70716,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:130545:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:130545:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:130545:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:130545:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:130545:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:130545:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:130545:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:130545:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 192782,
+   "fp": 0,
+   "program": "max2(last,len(nz_filter))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:136766:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26756,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+sort_asc)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:136766:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 73446,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136766:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136766:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136766:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136766:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136766:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136766:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:136766:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:136766:1009:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 143670,
+   "fp": 0,
+   "program": "sub(first,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:87068:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 23606,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:87068:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 69288,
+   "fp": 0,
+   "program": "first(prefix_sum+square+square+diff1+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:87068:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:87068:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:87068:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:87068:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:87068:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:87068:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:87068:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:87068:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 202806,
+   "fp": 0,
+   "program": "mul(min,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:168014:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 27260,
+   "fp": 0,
+   "program": "min(diff1+win3_sum+prefix_sum+mod3+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:168014:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 2984,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:168014:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:168014:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:168014:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:168014:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:168014:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:168014:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:168014:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:168014:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 110994,
+   "fp": 0,
+   "program": "add(max,first(reverse))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:169748:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 1066,
+   "fp": 0,
+   "program": "first(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:169748:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 73460,
+   "fp": 0,
+   "program": "min(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:169748:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:169748:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:169748:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:169748:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:169748:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:169748:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:169748:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:169748:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 121186,
+   "fp": 0,
+   "program": "add(first,min(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:136314:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 1024,
+   "fp": 0,
+   "program": "max(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:136314:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 70702,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+negate)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136314:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136314:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136314:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136314:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136314:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:136314:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:136314:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:136314:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 207706,
+   "fp": 0,
+   "program": "mul(len,min(parity_mask))",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:163241:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 24740,
+   "fp": 0,
+   "program": "min(diff1+win3_sum+prefix_sum+mod3+nz_filter)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos5:163241:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 70660,
+   "fp": 0,
+   "program": "longest_run(prefix_sum+square+square+diff1+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:163241:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 23242,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:163241:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 73642,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:163241:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 10012,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:163241:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 104512,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:163241:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 422,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos7:163241:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4342,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:163241:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 83092,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "LIB_CD",
+   "task": "oos3:163241:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 129558,
+   "fp": 0,
+   "program": "sub(sum,max(square))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:104721:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 11804,
+   "fp": 0,
+   "program": "last(diff1+win3_sum+prefix_sum+mod3+nz_filter)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:104721:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 28199,
+   "fp": 0,
+   "program": "min(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:104721:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:104721:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:104721:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:104721:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:104721:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:104721:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:104721:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:104721:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 45598,
+   "fp": 0,
+   "program": "add(min,sum(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:152990:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 12155,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+parity_mask)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:152990:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26431,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+negate)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152990:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152990:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152990:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152990:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152990:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152990:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:152990:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:152990:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 83174,
+   "fp": 0,
+   "program": "max2(min,first(negate))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:102578:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 2734,
+   "fp": 0,
+   "program": "last(diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:102578:2001:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 28233,
+   "fp": 0,
+   "program": "first(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:102578:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:102578:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:102578:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:102578:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:102578:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:102578:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:102578:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:102578:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 48818,
+   "fp": 0,
+   "program": "add(len,max(negate))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:166584:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 12901,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+square)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:166584:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 22673,
+   "fp": 0,
+   "program": "sign_changes(prefix_sum+square+abs_diff1)",
+   "subset": [
+    "prefix_sum+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:166584:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:166584:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:166584:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:166584:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:166584:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:166584:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:166584:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:166584:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 50862,
+   "fp": 0,
+   "program": "add(first,min(negate))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:152896:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 11470,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+negate)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:152896:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 5150,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152896:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152896:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152896:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152896:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152896:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:152896:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:152896:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:152896:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 46774,
+   "fp": 0,
+   "program": "add(min,sum(negate))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:130545:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 9417,
+   "fp": 0,
+   "program": "first(diff1+win3_sum+mod3)",
+   "subset": [
+    "diff1+win3_sum"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:130545:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26448,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1+negate)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:130545:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:130545:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:130545:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:130545:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:130545:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:130545:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:130545:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:130545:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 89362,
+   "fp": 0,
+   "program": "max2(last,len(nz_filter))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:136766:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 12800,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+sort_asc)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:136766:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 28182,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136766:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136766:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136766:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136766:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136766:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136766:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:136766:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:136766:1009:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 62090,
+   "fp": 0,
+   "program": "sub(first,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:87068:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 10715,
+   "fp": 0,
+   "program": "sign_changes(diff1+win3_sum+prefix_sum+mod3+diff1)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:87068:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 25596,
+   "fp": 0,
+   "program": "first(prefix_sum+square+square+diff1+abs_diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:87068:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:87068:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:87068:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:87068:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:87068:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:87068:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:87068:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:87068:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 94346,
+   "fp": 0,
+   "program": "mul(min,max(prefix_sum))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:168014:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 13028,
+   "fp": 0,
+   "program": "min(diff1+win3_sum+prefix_sum+mod3+win3_sum)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:168014:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 5167,
+   "fp": 0,
+   "program": "max(prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:168014:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:168014:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:168014:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:168014:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:168014:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:168014:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:168014:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:168014:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 44534,
+   "fp": 0,
+   "program": "add(max,first(reverse))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:169748:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 9417,
+   "fp": 0,
+   "program": "first(diff1+win3_sum+mod3)",
+   "subset": [
+    "diff1+win3_sum"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:169748:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 28199,
+   "fp": 0,
+   "program": "min(prefix_sum+square+square+diff1+win3_sum)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:169748:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:169748:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:169748:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:169748:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:169748:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:169748:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:169748:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:169748:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 49686,
+   "fp": 0,
+   "program": "add(first,min(abs_diff1))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:136314:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26637,
+   "fp": 0,
+   "program": "max(sign+abs_diff1)",
+   "subset": [
+    "square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:136314:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26431,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+negate)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136314:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136314:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136314:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136314:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136314:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:136314:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:136314:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:136314:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 97566,
+   "fp": 0,
+   "program": "mul(len,min(parity_mask))",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:163241:0:C11",
+   "role": "C11",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 11753,
+   "fp": 0,
+   "program": "min(diff1+win3_sum+prefix_sum+mod3+nz_filter)",
+   "subset": [
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos5:163241:1:C22",
+   "role": "C22",
+   "shape": "c",
+   "solve": 1.0,
+   "ops": 26542,
+   "fp": 0,
+   "program": "longest_run(prefix_sum+square+square+diff1+mod3)",
+   "subset": [
+    "prefix_sum+square+square+diff1"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:163241:2:X1",
+   "role": "X1",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 18764,
+   "fp": 0,
+   "program": "sum(diff1+win3_sum+prefix_sum+mod3+abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:163241:3:X2",
+   "role": "X2",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 34136,
+   "fp": 0,
+   "program": "sum(prefix_sum+square+square+diff1+win3_sum+sign)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:163241:4:X3",
+   "role": "X3",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 14591,
+   "fp": 0,
+   "program": "sum(abs_diff1+square+diff1+win3_sum+prefix_sum+mod3)",
+   "subset": [
+    "abs_diff1+square",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:163241:5:X4",
+   "role": "X4",
+   "shape": "cross",
+   "solve": 1.0,
+   "ops": 51179,
+   "fp": 0,
+   "program": "sum(win3_sum+sign+prefix_sum+square+square+diff1)",
+   "subset": [
+    "prefix_sum+square+square+diff1",
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:163241:6:D1",
+   "role": "D1",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 4481,
+   "fp": 0,
+   "program": "sum(abs_diff1+square)",
+   "subset": [
+    "abs_diff1+square"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos7:163241:7:D2",
+   "role": "D2",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 7144,
+   "fp": 0,
+   "program": "sum(win3_sum+sign)",
+   "subset": [
+    "win3_sum+sign"
+   ]
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:163241:8:U",
+   "role": "U",
+   "shape": "d3",
+   "solve": 1.0,
+   "ops": 33852,
+   "fp": 0,
+   "program": "sum(sort_asc+abs_diff1)",
+   "subset": []
+  },
+  {
+   "arm": "GATE_CD",
+   "task": "oos3:163241:9:bin",
+   "role": "bin",
+   "shape": "bin",
+   "solve": 1.0,
+   "ops": 54698,
+   "fp": 0,
+   "program": "sub(sum,max(square))",
+   "subset": []
+  }
+ ]
+}

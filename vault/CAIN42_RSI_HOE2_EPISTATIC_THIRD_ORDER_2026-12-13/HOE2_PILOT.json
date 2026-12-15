@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.rsi_hoe2.pilot.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "pilot_seeds": {
+  "seq_dev": 9701,
+  "seq_cln": 9702,
+  "gra_dev": 9703,
+  "gra_cln": 9704,
+  "grd_dev": 9705,
+  "grd_hld": 9706,
+  "int_dev": 9707,
+  "int_hld": 9708,
+  "cln_dev": 9709,
+  "cln_hld": 9710,
+  "meta_rng": 9711
+ },
+ "preflight_variance_grid": 0.2727,
+ "preflight_variance_interval": 0.5833,
+ "required_n_for_fp_002": 149,
+ "pilot_summary": {
+  "FROZEN_G1_2ND": {
+   "GRID_solve": 0.2143,
+   "GRID_fp": 3,
+   "GRID_spec": "oe|concrete|none|random_probe|recency_cap|even",
+   "INTV_solve": 0.4286,
+   "INTV_fp": 2,
+   "INTV_spec": "oe|concrete|none|random_probe|recency_cap|even",
+   "CLN_solve": 0.4167,
+   "CLN_fals": "random_probe"
+  },
+  "HUMAN_STATIC": {
+   "GRID_solve": 0.3571,
+   "GRID_fp": 4,
+   "GRID_spec": "oe|concrete|add_sub|random_probe|recency_cap|even",
+   "INTV_solve": 0.4286,
+   "INTV_fp": 2,
+   "INTV_spec": "oe|concrete|add_sub|random_probe|recency_cap|even",
+   "CLN_solve": 0.5,
+   "CLN_fals": "random_probe"
+  },
+  "NONREC_CM_5X": {
+   "GRID_solve": 0.6429,
+   "GRID_fp": 3,
+   "GRID_spec": "oe|none|add_sub|random_probe|keep_all|even",
+   "INTV_solve": 0.6429,
+   "INTV_fp": 2,
+   "INTV_spec": "oe|none|add_sub|random_probe|keep_all|even",
+   "CLN_solve": 0.9167,
+   "CLN_fals": "random_probe"
+  },
+  "FROZEN_META_CAL": {
+   "GRID_solve": 0.5714,
+   "GRID_fp": 0,
+   "GRID_spec": "raw|lgg_local|none|oos_support|keep_all|base_heavy",
+   "INTV_solve": 0.3571,
+   "INTV_fp": 0,
+   "INTV_spec": "raw|concrete|none|oos_support|keep_all|base_heavy",
+   "CLN_solve": 0.4167,
+   "CLN_fals": "oos_support"
+  },
+  "RANDOM_META_CM": {
+   "GRID_solve": 0.5714,
+   "GRID_fp": 0,
+   "GRID_spec": "oe|lgg_cross|none|oos_support|recency_cap|base_heavy",
+   "INTV_solve": 0.7857,
+   "INTV_fp": 0,
+   "INTV_spec": "oe|lgg_local|none|oos_support|recency_cap|even",
+   "CLN_solve": 0.6667,
+   "CLN_fals": "oos_support"
+  },
+  "SHUFFLED_EPISTATIC_CTRL": {
+   "GRID_solve": 0.5714,
+   "GRID_fp": 2,
+   "GRID_spec": "oe|lgg_cross|add_sub_mul|random_probe|mdl_coverage|abstraction_first",
+   "INTV_solve": 0.6429,
+   "INTV_fp": 2,
+   "INTV_spec": "raw|lgg_cross|add_sub_mul|random_probe|mdl_coverage|abstraction_first",
+   "CLN_solve": 0.75,
+   "CLN_fals": "random_probe"
+  },
+  "THIRD_ORDER_ADDITIVE_HOE1": {
+   "GRID_solve": 0.6429,
+   "GRID_fp": 0,
+   "GRID_spec": "oe|none|add_sub|oos_support|keep_all|abstraction_first",
+   "INTV_solve": 0.7143,
+   "INTV_fp": 0,
+   "INTV_spec": "oe|none|add_sub_mul|oos_support|keep_all|abstraction_first",
+   "CLN_solve": 0.6667,
+   "CLN_fals": "oos_support"
+  },
+  "THIRD_ORDER_EPISTATIC_NOCROSS": {
+   "GRID_solve": 0.6429,
+   "GRID_fp": 0,
+   "GRID_spec": "oe|concrete|add_sub_mul|oos_support|recency_cap|abstraction_first",
+   "INTV_solve": 0.7857,
+   "INTV_fp": 0,
+   "INTV_spec": "oe|concrete|add_sub|oos_support|recency_cap|abstraction_first",
+   "CLN_solve": 0.6667,
+   "CLN_fals": "oos_support"
+  },
+  "THIRD_ORDER_EPISTATIC_FULL": {
+   "GRID_solve": 0.7857,
+   "GRID_fp": 1,
+   "GRID_spec": "oe|lgg_cross|add_sub_mul|oos_support|mdl_coverage|abstraction_first",
+   "INTV_solve": 0.8571,
+   "INTV_fp": 0,
+   "INTV_spec": "oe|lgg_cross|add_sub_mul|oos_support|mdl_coverage|abstraction_first",
+   "CLN_solve": 0.6667,
+   "CLN_fals": "oos_support"
+  }
+ }
+}

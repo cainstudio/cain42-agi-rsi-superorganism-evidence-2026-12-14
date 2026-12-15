@@ -1,0 +1,37 @@
+{
+  "caught": 6,
+  "total": 6,
+  "all_caught": true,
+  "details": {
+    "1_flip_solved_flag": {
+      "caught": true,
+      "n_errors": 2,
+      "sample_error": "row 0: None AST marked solved/fp"
+    },
+    "2_corrupt_accepted_ast": {
+      "caught": true,
+      "n_errors": 2,
+      "sample_error": "row 1 (f1A_neq_pairs/COLD_FLAT_G0): accepted AST fails visible replay"
+    },
+    "3_zero_ops_accepted_row": {
+      "caught": true,
+      "n_errors": 3,
+      "sample_error": "row 1: accepted AST with 0 ops"
+    },
+    "4_tamper_governance_hash": {
+      "caught": true,
+      "n_errors": 4,
+      "sample_error": "governance hash mismatch in s168207_A seq 0"
+    },
+    "5_forge_verdict_string": {
+      "caught": true,
+      "n_errors": 1,
+      "sample_error": "verdict mismatch: recomputed=ALGORITHMIC_LGG_SCHEMA_RECURSION_SUPPORTED recorded=AGI_ESTABLISHED_FORGED"
+    },
+    "6_corrupt_sealed_manifest_file": {
+      "caught": true,
+      "n_errors": 3,
+      "sample_error": "prereg_sha256 mismatch in AST1_RESULTS.json"
+    }
+  }
+}

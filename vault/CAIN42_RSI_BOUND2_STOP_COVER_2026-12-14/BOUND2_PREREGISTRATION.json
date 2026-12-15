@@ -1,0 +1,1351 @@
+{
+ "schema": "cain42.rsi_bound2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-BOUND-2-STOP-COVER",
+ "frozen_at": "2026-12-13T23:48:38Z",
+ "question": "Can an explicit stop/abstain action close BOUND-1's no-error certification label gap on mixture B without losing divergent detection?",
+ "mechanism": {
+  "dp": "finite-horizon exact belief-state DP with stop",
+  "cost": 0.01,
+  "tau": 0.99,
+  "stop_reward": "P(empty|S); stop commits base only when S contains no divergent candidate, else abstains",
+  "boundaries": [
+   "held-out band",
+   "coincident",
+   "head-only"
+  ]
+ },
+ "hypotheses": {
+  "H1": "STOP_B mixture-B detection >= 0.98 and labels <= ORACLE_POLICY + 0.5",
+  "H2": "STOP_A mixture-A detection >= 0.98 and labels <= ORACLE_POLICY + 0.5",
+  "H3": "STOP_B head-only false <= 0.01 and solve >= 0.99",
+  "H4": "held-out band STOP_B detection <= 0.10 (no claimed detection)",
+  "H5": "COINCIDENT STOP_B false >= 0.99 or abstain",
+  "H6": "STOP_B mixture-B labels <= DP4B labels",
+  "H7": "stop rate on head+coincident >= 0.50"
+ },
+ "primary_endpoint": "mixture-B labels and divergent detection, STOP_B",
+ "decision": "STOP_COVER_SUPPORTED iff H1,H2,H3,H6. H4,H5,H7 descriptive.",
+ "sample": {
+  "dev_seeds": [
+   99831,
+   99832,
+   99833
+  ],
+  "n_test_seeds": 12,
+  "per_family_per_seed": 16,
+  "families": [
+   "TAIL_LEN_40",
+   "TAIL_LEN_64",
+   "TAIL_LEN_96",
+   "TAIL_LEN_120",
+   "TAIL_LEN_126",
+   "TAIL_MAG_9",
+   "TAIL_MAG_65",
+   "TAIL_MAG_513",
+   "TAIL_MAG_1025",
+   "BAND_LEN_40_56",
+   "BAND_LEN_80_96",
+   "BAND_LEN_110_124",
+   "COINCIDENT",
+   "HEAD_ONLY",
+   "BAND_LEN_20_38"
+  ],
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725823,
+   "randomness": "7c08e3d493d3b274fb7eb17fdd57a7453f8083294af7dd323ba7588fe99c1f1f"
+  },
+  "test_seeds": [
+   97950,
+   135256,
+   135424,
+   123615,
+   118596,
+   114324,
+   112500,
+   88453,
+   133143,
+   134643,
+   128709,
+   79376
+  ],
+  "excluded_existing_seeds": 4921
+ },
+ "test_seeds": [
+  97950,
+  135256,
+  135424,
+  123615,
+  118596,
+  114324,
+  112500,
+  88453,
+  133143,
+  134643,
+  128709,
+  79376
+ ],
+ "compute_accounting": "every fit, probe, label, refit and DP evaluation is charged",
+ "compute_ceiling": 200000000,
+ "dev_base_rates": {
+  "TAIL_LEN_40": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_LEN_64": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_LEN_96": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 610.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_LEN_120": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_LEN_126": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_MAG_9": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_MAG_65": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_MAG_513": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "TAIL_MAG_1025": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   }
+  },
+  "BAND_LEN_40_56": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 0.5625,
+    "false_rate": 0.4375,
+    "solve": 0.0,
+    "labels": 6.1042,
+    "ops": 483.75,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 0.854167,
+    "false_rate": 0.145833,
+    "solve": 0.0,
+    "labels": 8.0208,
+    "ops": 671.75,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 0.5625,
+    "false_rate": 0.4375,
+    "solve": 0.0,
+    "labels": 4.9792,
+    "ops": 473.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 0.770833,
+    "false_rate": 0.229167,
+    "solve": 0.0,
+    "labels": 8.3542,
+    "ops": 615.75,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   }
+  },
+  "BAND_LEN_80_96": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 0.520833,
+    "false_rate": 0.479167,
+    "solve": 0.0,
+    "labels": 6.3958,
+    "ops": 471.58,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 0.791667,
+    "false_rate": 0.208333,
+    "solve": 0.0,
+    "labels": 8.8542,
+    "ops": 650.75,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 0.458333,
+    "false_rate": 0.541667,
+    "solve": 0.0,
+    "labels": 5.125,
+    "ops": 428.67,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 0.875,
+    "false_rate": 0.125,
+    "solve": 0.0,
+    "labels": 6.7708,
+    "ops": 643.75,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 610.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 610.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 610.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 610.0,
+    "stop_rate": 0.0
+   }
+  },
+  "BAND_LEN_110_124": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 0.520833,
+    "false_rate": 0.479167,
+    "solve": 0.0,
+    "labels": 6.3333,
+    "ops": 469.33,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 0.791667,
+    "false_rate": 0.208333,
+    "solve": 0.0,
+    "labels": 8.5417,
+    "ops": 639.5,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 0.395833,
+    "false_rate": 0.604167,
+    "solve": 0.0,
+    "labels": 5.0417,
+    "ops": 395.92,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 0.75,
+    "false_rate": 0.25,
+    "solve": 0.0,
+    "labels": 8.0625,
+    "ops": 588.25,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 610.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 2.0,
+    "ops": 574.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 1.0,
+    "ops": 538.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 1.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 646.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 236.0,
+    "stop_rate": 1.0
+   }
+  },
+  "COINCIDENT": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 8.0,
+    "ops": 246.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 16.0,
+    "ops": 262.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 6.0,
+    "ops": 242.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 236.0,
+    "stop_rate": 1.0
+   }
+  },
+  "HEAD_ONLY": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 8.0,
+    "ops": 246.0,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 16.0,
+    "ops": 262.0,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 6.0,
+    "ops": 242.0,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 1.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 236.0,
+    "stop_rate": 1.0
+   }
+  },
+  "BAND_LEN_20_38": {
+   "n": 48,
+   "BASE": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 0.0,
+    "ops": 230.0,
+    "stop_rate": 0.0
+   },
+   "EXT8": {
+    "detect_rate": 0.645833,
+    "false_rate": 0.354167,
+    "solve": 0.0,
+    "labels": 5.625,
+    "ops": 511.83,
+    "stop_rate": 0.0
+   },
+   "EXT16": {
+    "detect_rate": 0.895833,
+    "false_rate": 0.104167,
+    "solve": 0.0,
+    "labels": 6.9792,
+    "ops": 668.25,
+    "stop_rate": 0.0
+   },
+   "SEQ8T25": {
+    "detect_rate": 0.4375,
+    "false_rate": 0.5625,
+    "solve": 0.0,
+    "labels": 4.8333,
+    "ops": 408.25,
+    "stop_rate": 0.0
+   },
+   "ORACLE_POLICY": {
+    "detect_rate": 0.979167,
+    "false_rate": 0.020833,
+    "solve": 0.0,
+    "labels": 5.0625,
+    "ops": 667.25,
+    "stop_rate": 0.0
+   },
+   "DP4A": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "DP4B": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_A": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B": {
+    "detect_rate": 0.0,
+    "false_rate": 1.0,
+    "solve": 0.0,
+    "labels": 4.0,
+    "ops": 238.0,
+    "stop_rate": 0.0
+   },
+   "STOP_B_NOTAU": {
+    "detect_rate": 0.0,
+    "false_rate": 0.0,
+    "solve": 0.0,
+    "labels": 3.0,
+    "ops": 236.0,
+    "stop_rate": 1.0
+   }
+  }
+ },
+ "disclosures": [
+  "constructed OBS-1 families; one held-out band; one host; 0 external",
+  "the stop reward uses P(empty|S); tau=0.99 is fixed on dev",
+  "the oracle policy is the family-aware diagnostic upper bound"
+ ],
+ "code_sha256": {
+  "cain/meta_evo_v10/stop_cover.py": "75fba7e27bb825142d423e264cb00af7bed691b619152efddb9122057406cac9",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5"
+ },
+ "external_replications": 0,
+ "model_calls": 0
+}

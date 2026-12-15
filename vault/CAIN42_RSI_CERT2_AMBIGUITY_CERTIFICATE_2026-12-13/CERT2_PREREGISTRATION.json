@@ -1,0 +1,311 @@
+{
+ "schema": "cain42.rsi_cert2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-CERT-2-AMBIGUITY-CERTIFICATE",
+ "frozen_at": "2026-12-13T20:06:41Z",
+ "question": "Does a minimal separating certificate eliminate silent false commits on in-class underdetermined tasks (AMBIGUOUS_IN_BASE), and does declared-domain coverage reduce masquerade false commits, on fresh seeds?",
+ "provenance": "CERT-1 primary endpoint (MASQUERADE RANDOM3 vs CERT) was NOT_SUPPORTED; the hypotheses here were generated from CERT-1's frozen data and are confirmed on disjoint seeds.",
+ "mechanism": "Declared domain lengths 1..32 x 7 patterns; greedy minimal separating certificate; query-or-invent controller; probe evaluations and query-design evaluations charged.",
+ "arms": {
+  "PRIOR": {
+   "probe": "PRIOR",
+   "k": 0,
+   "budget": 4
+  },
+  "RANDOM3": {
+   "probe": "RANDOM",
+   "k": 3,
+   "budget": 4
+  },
+  "RANDOM6": {
+   "probe": "RANDOM",
+   "k": 6,
+   "budget": 4
+  },
+  "CERT": {
+   "probe": "CERT",
+   "k": 0,
+   "budget": 4
+  }
+ },
+ "hypotheses": {
+  "H1": "CERT AMBIGUOUS_IN_BASE false_rate <= 0.01",
+  "H2": "RANDOM3 AMBIGUOUS_IN_BASE false_rate >= 0.03",
+  "H3": "risk difference (RANDOM3 - CERT) >= 0.03 AND Fisher exact p < 0.005",
+  "H4": "CERT MASQUERADE false_rate <= 0.03 AND PRIOR >= 2 x CERT",
+  "H5": "CERT probe_ops <= 0.6 x RANDOM6 probe_ops",
+  "H6": "CERT MASQUERADE false set == RANDOM6"
+ },
+ "decision": "CERT2_AMBIGUITY_SOUNDNESS_CONFIRMED iff H1 and H2 and H3 and H5; H4/H6 reported separately.",
+ "sample": {
+  "dev_seeds": [
+   99301,
+   99302,
+   99303,
+   99304,
+   99305,
+   99306
+  ],
+  "n_test_seeds": 8,
+  "tasks_per_kind_per_seed": 32,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725379,
+   "randomness": "7d15aaf2362e9566e4bd42880f18ec8e310f2751cba63b7a479b8bb656a74b55"
+  }
+ },
+ "test_seeds": [
+  105970,
+  122189,
+  108346,
+  92913,
+  126351,
+  71722,
+  100534,
+  98017
+ ],
+ "dev_base_rates": {
+  "AMBIGUOUS_IN_BASE": {
+   "n": 192,
+   "PRIOR": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 1.391,
+    "ops": 2327.2,
+    "probe_ops": 1219.7,
+    "search_ops": 875.8,
+    "expanded": 0.0
+   },
+   "RANDOM3": {
+    "solve": 0.927083,
+    "ident": 1.0,
+    "false_commits": 14,
+    "false_rate": 0.072917,
+    "labels": 1.047,
+    "ops": 948.9,
+    "probe_ops": 28.3,
+    "search_ops": 690.5,
+    "expanded": 0.0
+   },
+   "RANDOM6": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 1.125,
+    "ops": 1019.5,
+    "probe_ops": 55.9,
+    "search_ops": 733.1,
+    "expanded": 0.0
+   },
+   "CERT": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 1.391,
+    "ops": 1133.9,
+    "probe_ops": 26.4,
+    "search_ops": 875.8,
+    "expanded": 0.0
+   }
+  },
+  "IDENTIFIED_IN_BASE": {
+   "n": 192,
+   "PRIOR": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.901,
+    "ops": 1297.9,
+    "probe_ops": 709.7,
+    "search_ops": 360.7,
+    "expanded": 0.0
+   },
+   "RANDOM3": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.167,
+    "ops": 311.6,
+    "probe_ops": 14.5,
+    "search_ops": 72.5,
+    "expanded": 0.0
+   },
+   "RANDOM6": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.307,
+    "ops": 388.0,
+    "probe_ops": 28.9,
+    "search_ops": 133.9,
+    "expanded": 0.0
+   },
+   "CERT": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.901,
+    "ops": 603.2,
+    "probe_ops": 15.1,
+    "search_ops": 360.7,
+    "expanded": 0.0
+   }
+  },
+  "OUT_OF_BASE": {
+   "n": 192,
+   "PRIOR": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.0,
+    "ops": 666.0,
+    "probe_ops": 170.0,
+    "search_ops": 0.0,
+    "expanded": 1.0
+   },
+   "RANDOM3": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.0,
+    "ops": 502.0,
+    "probe_ops": 6.0,
+    "search_ops": 0.0,
+    "expanded": 1.0
+   },
+   "RANDOM6": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.0,
+    "ops": 508.0,
+    "probe_ops": 12.0,
+    "search_ops": 0.0,
+    "expanded": 1.0
+   },
+   "CERT": {
+    "solve": 1.0,
+    "ident": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "labels": 0.0,
+    "ops": 502.0,
+    "probe_ops": 6.0,
+    "search_ops": 0.0,
+    "expanded": 1.0
+   }
+  },
+  "MASQUERADE": {
+   "n": 192,
+   "PRIOR": {
+    "solve": 0.880208,
+    "ident": 0.979167,
+    "false_commits": 19,
+    "false_rate": 0.098958,
+    "labels": 2.255,
+    "ops": 1227.2,
+    "probe_ops": 399.2,
+    "search_ops": 339.7,
+    "expanded": 0.901
+   },
+   "RANDOM3": {
+    "solve": 0.880208,
+    "ident": 1.0,
+    "false_commits": 23,
+    "false_rate": 0.119792,
+    "labels": 2.203,
+    "ops": 927.3,
+    "probe_ops": 59.9,
+    "search_ops": 355.6,
+    "expanded": 0.9844
+   },
+   "RANDOM6": {
+    "solve": 0.984375,
+    "ident": 1.0,
+    "false_commits": 3,
+    "false_rate": 0.015625,
+    "labels": 2.24,
+    "ops": 989.0,
+    "probe_ops": 119.3,
+    "search_ops": 357.8,
+    "expanded": 0.9844
+   },
+   "CERT": {
+    "solve": 0.984375,
+    "ident": 1.0,
+    "false_commits": 3,
+    "false_rate": 0.015625,
+    "labels": 2.24,
+    "ops": 929.3,
+    "probe_ops": 59.6,
+    "search_ops": 357.8,
+    "expanded": 0.9844
+   }
+  },
+  "all": {
+   "n": 768,
+   "PRIOR": {
+    "solve": 0.970052,
+    "ident": 0.994792,
+    "false_commits": 19,
+    "false_rate": 0.02474,
+    "labels": 1.137,
+    "ops": 1379.6,
+    "probe_ops": 624.6,
+    "search_ops": 394.0,
+    "expanded": 0.4753
+   },
+   "RANDOM3": {
+    "solve": 0.951823,
+    "ident": 1.0,
+    "false_commits": 37,
+    "false_rate": 0.048177,
+    "labels": 0.854,
+    "ops": 672.5,
+    "probe_ops": 27.2,
+    "search_ops": 279.7,
+    "expanded": 0.4961
+   },
+   "RANDOM6": {
+    "solve": 0.996094,
+    "ident": 1.0,
+    "false_commits": 3,
+    "false_rate": 0.003906,
+    "labels": 0.918,
+    "ops": 726.1,
+    "probe_ops": 54.0,
+    "search_ops": 306.2,
+    "expanded": 0.4961
+   },
+   "CERT": {
+    "solve": 0.996094,
+    "ident": 1.0,
+    "false_commits": 3,
+    "false_rate": 0.003906,
+    "labels": 1.133,
+    "ops": 792.1,
+    "probe_ops": 26.8,
+    "search_ops": 398.6,
+    "expanded": 0.4961
+   }
+  }
+ },
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/separating_certificate.py": "f8e7b633725a32a28250e554bb76e549d7ef7da94fd21d513039c4c144d8fba6",
+  "cain/meta_evo_v10/query_or_invent.py": "3e42e12ce3ae9ebe4f9fcebeceaa4f1a5fe58668c940ccf9b0a61882f11a229d"
+ }
+}

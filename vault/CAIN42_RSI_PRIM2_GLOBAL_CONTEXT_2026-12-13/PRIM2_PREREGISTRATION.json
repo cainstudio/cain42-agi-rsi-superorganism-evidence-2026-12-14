@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.rsi_prim2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PRIM-2-GLOBAL-CONTEXT",
+ "frozen_at": "2026-12-13T15:37:55Z",
+ "design": {
+  "families": {
+   "A_count_max": [
+    "eq01",
+    "max",
+    "sum"
+   ],
+   "B_count_min": [
+    "eq01",
+    "min",
+    "sum"
+   ],
+   "C_idx_sum_max": [
+    "idx_eq",
+    "max",
+    "sum"
+   ]
+  },
+  "space": {
+   "aggs": [
+    "max",
+    "min"
+   ],
+   "masks": [
+    "eq01",
+    "ge01",
+    "le01",
+    "idx_eq"
+   ],
+   "reducers": [
+    "sum",
+    "count",
+    "max"
+   ],
+   "programs": 24
+  },
+  "dev_seeds": [
+   9701,
+   9702,
+   9703
+  ],
+  "confirm_seeds": [
+   8926464,
+   8970172,
+   8986204,
+   8982365,
+   8907848,
+   8906034,
+   8902127,
+   8960739,
+   8981989,
+   8933847,
+   8971720,
+   8952580,
+   8951808,
+   8971951,
+   8910502,
+   8956941
+  ],
+  "n_confirm": 16,
+  "budget": 1000,
+  "budget8": 8000
+ },
+ "hypotheses": {
+  "H1": "engine 1x and 8x <=0.05 on all families",
+  "H2": "synth >=0.90 on all families",
+  "H3": "0 catalog equivalents; per-family selected programs differ",
+  "H4": "ablate <=0.05 and synth > random p<0.05",
+  "H5": "procedure selects a different program for each family",
+  "H6": "fit ops + scoring <=2.0x engine 8x"
+ },
+ "decision": "SECOND_PRIMITIVE_INVENTED iff H1,H2,H3,H4,H5,H6.",
+ "prediction": "The engine fails at 8x; the synthesized global-context programs solve all three families; the procedure selects different programs.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724841,
+  "randomness": "d4cbb143e00dc9fdfac361803e3cd1ad4a8fa3cfed464f1e99158dc3807e8ddf"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/prim2_global_context.py": "278084c514e3cde51071e43cb2e30de57b5a08a455762e30f725ab1fbc977443",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

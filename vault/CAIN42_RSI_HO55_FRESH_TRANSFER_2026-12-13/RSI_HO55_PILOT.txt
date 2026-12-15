@@ -1,0 +1,5 @@
+PILOT v1 family C (ops abs/cummin/sort/sign/diff; reducers max/sum/last/longest_const_run/val_changes; depth 4), non-sealed seeds 1..12 x2, BASE only:
+pilot B: n=24 accepted=22 true=16 accepted_but_wrong=6
+pilot C: n=24 accepted=24 true=24 accepted_but_wrong=0  -> NO HEADROOM, family revised before freezing
+PILOT v2 family C (ops abs/cummin/sort/rle/diff; reducers longest_const_run/val_changes/last/max_prefix_zero/drawdown; depth 5): accepted=24 true=24 accepted_but_wrong=0 -> NO HEADROOM. Family C abandoned; cross-family arm switched to the pre-existing family A (HO-29), chosen because its documented 22pp reported-vs-true gap (HO-29) guarantees something to repair. Not tuned further.
+PILOT v3 family A (HO-22/29 generator, budget 3200), same non-sealed seeds: n=24 accepted=15 true=12 accepted_but_wrong=3 -> headroom present; used as the cross-family arm.

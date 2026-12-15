@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.rsi_pgi5r.powered_replication.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-PGI-5R-POWERED-REPLICATION",
+ "frozen_at": "2026-12-13T17:09:05Z",
+ "question": "Does PGI-5's W > U contrast on the LB family replicate at adequate power across independent harvests?",
+ "prior_result": "PGI-5 ca47dfe94: LB W 0.586 vs U 0.560, 207/179, Holm p 0.085, NOT_SUPPORTED",
+ "power": "PGI-5 z=1.43 at 480 tasks -> ~1,465 tasks for 80% power (single harvest); 1,600 used over 4 harvests",
+ "design": {
+  "harvests": 4,
+  "train_per_harvest": 120,
+  "test_per_harvest": 400,
+  "mechanisms": "frozen pgi5 W (per-accept weighted) and U (pooled), unchanged"
+ },
+ "primary": {
+  "P1": "pooled exact one-sided sign test W > U over all test tasks, alpha 0.05 (single test)",
+  "P2": "mean(W) >= mean(U) in >= 3 of 4 harvests"
+ },
+ "decision": "WEIGHTING_EFFECT_REPLICATED iff GATE,P1,P2; else WEIGHTING_EFFECT_NOT_REPLICATED",
+ "secondary_reported": [
+  "W vs LONG",
+  "U vs LONG",
+  "replay wrong accepts"
+ ],
+ "pilot": "none; this is a confirmatory replication of a sealed contrast",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725024,
+  "randomness": "367cabe29926ed55b78bfceede30e93a1833112c4456ff4b295fdc35fa6eb149"
+ },
+ "seed_bases": [
+  [
+   79065072,
+   79166476
+  ],
+  [
+   79275949,
+   79328004
+  ],
+  [
+   79433904,
+   79580538
+  ],
+  [
+   79614651,
+   79783100
+  ]
+ ],
+ "code_hashes": {
+  "cain/prior_induction/pgi5r.py": "69e22a509566055e824f17f39ed4729050289dfcaaa7e14959cb5891ea626336",
+  "cain/prior_induction/pgi5.py": "f269eee609425c3136ef6c45b26409e649cb719ad212a01ae2c739306cdc848b",
+  "cain/prior_induction/pgi4.py": "20012063515f72b513d50160fe03e3a945134f6a7c3bcd53d71345d9285e697d",
+  "cain/prior_induction/pgi3.py": "9de4ac93c88f25083cfbd5b3e22a91cf68dc9dc2cd685be8b3b070995d3b77e5",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a"
+ }
+}

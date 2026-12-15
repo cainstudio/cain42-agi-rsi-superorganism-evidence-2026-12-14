@@ -1,0 +1,3561 @@
+{
+ "schema": "cain42.rsi_prim2.budget_falsification.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "label": "ADVERSARIAL_NEGATIVE_CONTROL",
+ "question": "Does the PRIM-2 representational gap survive 8x-64x engine budgets?",
+ "seeds": [
+  9711,
+  9712,
+  9713,
+  9714
+ ],
+ "n_tasks_per_family": 32,
+ "budgets": [
+  8000,
+  16000,
+  32000,
+  64000
+ ],
+ "stats": {
+  "A_count_max": {
+   "8000": {
+    "solve": 0.0,
+    "mean_ops": 1283.6,
+    "max_ops": 1510,
+    "fp": 0
+   },
+   "16000": {
+    "solve": 0.0,
+    "mean_ops": 1283.6,
+    "max_ops": 1510,
+    "fp": 0
+   },
+   "32000": {
+    "solve": 0.0,
+    "mean_ops": 1283.6,
+    "max_ops": 1510,
+    "fp": 0
+   },
+   "64000": {
+    "solve": 0.0,
+    "mean_ops": 1283.6,
+    "max_ops": 1510,
+    "fp": 0
+   }
+  },
+  "B_count_min": {
+   "8000": {
+    "solve": 0.0,
+    "mean_ops": 1244.0,
+    "max_ops": 1475,
+    "fp": 0
+   },
+   "16000": {
+    "solve": 0.0,
+    "mean_ops": 1244.0,
+    "max_ops": 1475,
+    "fp": 0
+   },
+   "32000": {
+    "solve": 0.0,
+    "mean_ops": 1244.0,
+    "max_ops": 1475,
+    "fp": 0
+   },
+   "64000": {
+    "solve": 0.0,
+    "mean_ops": 1244.0,
+    "max_ops": 1475,
+    "fp": 0
+   }
+  },
+  "C_idx_sum_max": {
+   "8000": {
+    "solve": 0.0,
+    "mean_ops": 1168.5,
+    "max_ops": 1752,
+    "fp": 0
+   },
+   "16000": {
+    "solve": 0.0,
+    "mean_ops": 1168.5,
+    "max_ops": 1752,
+    "fp": 0
+   },
+   "32000": {
+    "solve": 0.0,
+    "mean_ops": 1168.5,
+    "max_ops": 1752,
+    "fp": 0
+   },
+   "64000": {
+    "solve": 0.0,
+    "mean_ops": 1168.5,
+    "max_ops": 1752,
+    "fp": 0
+   }
+  }
+ },
+ "ops_saturate_below_budget": true,
+ "gap_holds_at_all_budgets": true,
+ "interpretation": "The engine's candidate space is finite and exhausts at ~1.2k ops; raising the budget does not add a global-context primitive. The representational-gap claim is supported at 64k, not merely 8k.",
+ "external_replications": 0,
+ "raw_rows": [
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1226,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1226,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1226,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1226,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1160,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1160,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1160,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1160,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1401,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1401,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1401,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1401,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1510,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1510,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1510,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1510,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1265,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1265,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1265,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1265,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1380,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1380,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1380,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1380,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1314,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1132,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1132,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1132,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1132,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1352,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1352,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1352,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1352,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1296,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1163,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1163,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1163,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1163,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1307,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1471,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1471,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1471,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1471,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1394,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1394,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1394,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1394,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1174,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1174,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1174,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1174,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1272,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1272,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1272,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1272,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1202,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1202,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1202,
+   "fp": 0
+  },
+  {
+   "family": "A_count_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1202,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1247,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1247,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1247,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1247,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1209,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1181,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1282,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1282,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1282,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1282,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1251,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1370,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1370,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1370,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1370,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1335,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1349,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1048,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1048,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1048,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1048,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1279,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1230,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1363,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1114,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1114,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1114,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1114,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1075,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1075,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1075,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1075,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1177,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1177,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1177,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1177,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1125,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1125,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1125,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1125,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1258,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1093,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1093,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1093,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1093,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1097,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1097,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1097,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1097,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1475,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1475,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1475,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1475,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "B_count_min",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1237,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1118,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1223,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1139,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1139,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1139,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1139,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1447,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1065,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1065,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1065,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1065,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9711,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1324,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1324,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1324,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1324,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1090,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1377,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1377,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1377,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1377,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1055,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1055,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1055,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9712,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1055,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1216,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1216,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1216,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1216,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1300,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1027,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1244,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1244,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1244,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1244,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1167,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1167,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1167,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1167,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1468,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1468,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1468,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1468,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9713,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1188,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1752,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1752,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1752,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 0,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1752,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 1,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1020,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1076,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1076,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1076,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 2,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1076,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 3,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1146,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1069,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1069,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1069,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 4,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1069,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 5,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1041,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1051,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1051,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1051,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 6,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1051,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 8000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 16000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 32000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  },
+  {
+   "family": "C_idx_sum_max",
+   "seed": 9714,
+   "vid": 7,
+   "budget": 64000,
+   "solved": false,
+   "ops": 1286,
+   "fp": 0
+  }
+ ]
+}

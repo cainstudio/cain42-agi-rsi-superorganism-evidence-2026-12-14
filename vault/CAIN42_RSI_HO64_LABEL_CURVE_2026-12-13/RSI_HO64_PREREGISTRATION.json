@@ -1,0 +1,116 @@
+{
+ "schema": "cain42.rsi_ho64.label_curve.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-64-LABEL-CURVE",
+ "frozen_at": "2026-12-13T12:16:29Z",
+ "question": "Does sequential version-space pruning save oracle labels relative to one-shot disagreement selection and designed batteries, across label budgets 4/8/16/32, on a short-sufficient family (A) and a short-insufficient family (C)? And is HO-62's failure of length-blind selection an artifact of its short-input scoring?",
+ "audit_of_ho62": "HO-62 rank_universe scores SHORT inputs as |fits| distinct outputs (outs.add(('s', pid))). Measured on 31 tasks: coded ~32 vs real 2.7 (short) / 3.1 (mid). DSBBUG_16 reproduces that scoring; DSB_B uses real outputs.",
+ "design": {
+  "budgets": [
+   4,
+   8,
+   16,
+   32
+  ],
+  "fit_sample": 48,
+  "C": {
+   "construction": "HO-62 (phase_ho62_nearmiss_battery precompute + index draws)",
+   "tasks": 480,
+   "headroom": "|N| >= 8, frozen scan order from c_base",
+   "arms": [
+    "SHORT_4",
+    "MID_4",
+    "RAND_4",
+    "DSB_4",
+    "SEQ_4",
+    "SEQF_4",
+    "SHORT_8",
+    "MID_8",
+    "RAND_8",
+    "DSB_8",
+    "SEQ_8",
+    "SEQF_8",
+    "SHORT_16",
+    "MID_16",
+    "RAND_16",
+    "DSB_16",
+    "SEQ_16",
+    "SEQF_16",
+    "SHORT_32",
+    "MID_32",
+    "RAND_32",
+    "DSB_32",
+    "SEQ_32",
+    "SEQF_32",
+    "DSBBUG_16"
+   ],
+   "endpoint": "rejection rate of N; paired sign tests over tasks"
+  },
+  "A": {
+   "construction": "HO-61/63 search harness, disjoint MIXED_TRUTH, universe 64+64",
+   "streams": 40,
+   "stream_length": 12,
+   "budget": 3200,
+   "arms": [
+    "BASE",
+    "SHORT_4",
+    "RAND_4",
+    "DSB_4",
+    "SEQ_4",
+    "SEQF_4",
+    "SHORT_8",
+    "RAND_8",
+    "DSB_8",
+    "SEQ_8",
+    "SEQF_8",
+    "SHORT_16",
+    "RAND_16",
+    "DSB_16",
+    "SEQ_16",
+    "SEQF_16",
+    "SHORT_32",
+    "RAND_32",
+    "DSB_32",
+    "SEQ_32",
+    "SEQF_32"
+   ],
+   "endpoint": "THIN wrong accepts; discordant-task sign tests"
+  },
+  "SEQ": "label argmax-disagreement input over surviving candidates (<=48 sampled), prune contradicting candidates, repeat until B labels or agreement",
+  "SEQF": "SEQ, then spend unused labels on random universe inputs"
+ },
+ "smoke": {
+  "file": "HO64_SMOKE_NOT_SEALED.json",
+  "sha256": "51ee69bf48d7633cc96bcfeac26b6900cd97800349420f0a3099ece6417cef46",
+  "note": "non-sealed correctness/runtime smoke on separate seeds; thresholds were set from HO-62/HO-63 and not changed after it"
+ },
+ "seeds": {
+  "tag": "3259eabf5d48bcde"
+ },
+ "hypotheses": {
+  "G1": "DSBBUG_16: mean short probes >= 12 AND mean rejection <= 0.10 (HO-62 reproduced)",
+  "C1": "DSB_16 > DSBBUG_16 p<0.05 AND mean DSB_16 >= mean MID_16 - 0.05",
+  "C2": "C: SEQF_8 > DSB_8 on rejection, p<0.05",
+  "C3": "C: mean SEQF_8 >= mean MID_16 - 0.02 (8 sequential labels ~ 16 band-hinted labels)",
+  "A1": "A: SEQF_8 fewer wrong accepts than DSB_8, p<0.05",
+  "A2": "A: wrong(SEQF_8) <= wrong(SHORT_16)",
+  "DISJOINT": "every battery disjoint from truth in both blocks"
+ },
+ "decision": "Audit: HO62_SCORING_ARTIFACT_CONFIRMED iff G1 and C1. Main: SEQUENTIAL_LABEL_SAVING_SUPPORTED iff C2,C3,A1,A2; PARTIAL iff (C2 and C3) or (A1 and A2); else NOT_SUPPORTED; DESIGN_INVALID_OVERLAP if not DISJOINT. The full curve (all budgets, all pairs) is reported descriptively.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724438,
+  "randomness": "3259eabf5d48bcdeaa0c043beeeabe436a9161cdcec1589e526e9488965e93c7"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho64_label_curve.py": "a04c436a21415c83806b0e09aa6a02337757d2092b45d15bceb853abc0d3c315",
+  "cain/ho10_power/phase_ho62_nearmiss_battery.py": "b3ce7c383aa9b77deec4dd397d027d4f522e11805ff589fcdaa99c2a5a82b55a",
+  "cain/ho10_power/phase_ho61_disjoint_discovery.py": "5f88a883d4c6b2adb3fb9df386595018e2699ab90ce73e8e3f0beafc9187241b",
+  "cain/ho10_power/phase_ho60_disjoint_coverage.py": "d53c0108fffe54e9ea7374b073da7a4900badf07582002192a8c55e9acb07398",
+  "cain/ho10_power/phase_ho57_headroom_carryover.py": "c12109f3f456d41cf82b46b459f22c92672cf0d964d963e4a9d8e45cddabce24",
+  "cain/ho10_power/phase_ho55_fresh_transfer.py": "4e895e00b5712f77279de8a57ee8593a6d92b2797502637d2746b53e9686160c",
+  "cain/ho10_power/family_c.py": "86149d9064e5798bd868d1ad770bb1a17129f547e926f92ca65709ba1beca2e3",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.rsi_comp2.dev.v1",
+ "dev_seeds": [
+  9201,
+  9202,
+  9203
+ ],
+ "full": {
+  "d3": 1.0,
+  "d2": 1.0,
+  "d1": 1.0,
+  "rand": 0.0
+ },
+ "loo": {
+  "el_adaptive_budget_allocator": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": 0.0
+  },
+  "el_cegis_residual_repair": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": 0.0
+  },
+  "el_dual_register_grammar": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": 0.0
+  },
+  "el_fail_fast": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": 0.0
+  },
+  "el_fixpoint_graph_grammar": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": 0.0
+  },
+  "el_io_signature_prior": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": -0.1667
+  },
+  "el_semantic_dedup": {
+   "d3": 0.0,
+   "d2": 0.0,
+   "all": 0.0
+  },
+  "el_stage1_beam_abstraction": {
+   "d3": 0.0,
+   "d2": -1.0,
+   "all": -0.25
+  },
+  "el_three_stage_pipeline_synth": {
+   "d3": -1.0,
+   "d2": 0.0,
+   "all": -0.25
+  },
+  "el_two_stage_compositional_synth": {
+   "d3": 0.0,
+   "d2": -1.0,
+   "all": -0.5
+  }
+ },
+ "lodo": [
+  "el_io_signature_prior",
+  "el_stage1_beam_abstraction",
+  "el_three_stage_pipeline_synth",
+  "el_two_stage_compositional_synth"
+ ],
+ "fwd_from_lodo": {
+  "bundle": [
+   "el_fail_fast",
+   "el_io_signature_prior",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "units": 11,
+  "steps": [
+   {
+    "lever": "el_fail_fast",
+    "gain": 0.5,
+    "units": 6
+   }
+  ]
+ },
+ "fwd_from_empty": {
+  "bundle": [
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "units": 27,
+  "steps": [
+   {
+    "lever": "el_three_stage_pipeline_synth",
+    "gain": 0.25,
+    "units": 10
+   },
+   {
+    "lever": "el_two_stage_compositional_synth",
+    "gain": 0.25,
+    "units": 19
+   }
+  ]
+ },
+ "comp1_lodo_eval": {
+  "d3": 0.0,
+  "d2": 0.8333333333333334,
+  "d1": 0.6666666666666666,
+  "rand": 0.0
+ },
+ "only3_eval": {
+  "d3": 1.0,
+  "d2": 0.0,
+  "d1": 0.0,
+  "rand": 0.0
+ },
+ "no3_eval": {
+  "d3": 0.0,
+  "d2": 1.0,
+  "d1": 1.0,
+  "rand": 0.0
+ }
+}

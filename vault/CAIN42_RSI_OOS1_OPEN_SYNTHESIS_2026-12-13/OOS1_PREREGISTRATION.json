@@ -1,0 +1,174 @@
+{
+ "schema": "cain42.rsi_oos1.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-OOS-1",
+ "frozen_at": "2026-12-13T16:30:35Z",
+ "question": "Can the process construct programs outside any supplied catalog, and invent a reusable primitive vocabulary by compressing solved tasks?",
+ "dsl": {
+  "atoms": [
+   "sum",
+   "max",
+   "min",
+   "len",
+   "first",
+   "last",
+   "distinct",
+   "count_pos",
+   "count_neg",
+   "count_even",
+   "max_abs",
+   "sign_changes",
+   "longest_run"
+  ],
+  "unary": [
+   "diff1",
+   "abs_diff1",
+   "sign",
+   "prefix_sum",
+   "win3_sum",
+   "sort_asc",
+   "reverse",
+   "square",
+   "negate",
+   "nz_filter",
+   "parity_mask",
+   "mod3"
+  ],
+  "binary": [
+   "add",
+   "sub",
+   "absdiff",
+   "max2",
+   "mul"
+  ],
+  "binary_atoms": [
+   "sum",
+   "max",
+   "min",
+   "len",
+   "first",
+   "last"
+  ]
+ },
+ "motifs": {
+  "M1": [
+   "diff1",
+   "win3_sum"
+  ],
+  "M2": [
+   "abs_diff1",
+   "sign"
+  ],
+  "M3": [
+   "prefix_sum",
+   "mod3"
+  ],
+  "M4": [
+   "sort_asc",
+   "parity_mask"
+  ]
+ },
+ "targets": {
+  "roles_dev": [
+   "M1",
+   "M2",
+   "M3",
+   "M1",
+   "bin",
+   "bin"
+  ],
+  "roles_held": [
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "bin",
+   "bin"
+  ],
+  "dev_seeds": [
+   12001,
+   12002,
+   12003,
+   12004,
+   12005,
+   12006
+  ],
+  "held_seeds": [
+   98998,
+   67201,
+   51926,
+   26944,
+   78285,
+   79002,
+   85321,
+   93257,
+   110419,
+   94641,
+   102486,
+   39317,
+   90044,
+   103269,
+   58615,
+   79119
+  ],
+  "per_seed": 6,
+  "hidden_lengths": [
+   15,
+   20
+  ],
+  "constraint": "no depth-1 expression matches train+val"
+ },
+ "search": {
+  "order": "MDL (chain length asc, then name)",
+  "ops_unit": "primitive application per example"
+ },
+ "library_learning": {
+  "dev_solved": 36,
+  "stage_counts": {
+   "diff1+win3_sum": 9,
+   "abs_diff1+sign": 7,
+   "prefix_sum+mod3": 4,
+   "abs_diff1+win3_sum": 2,
+   "abs_diff1+parity_mask": 2
+  },
+  "promoted": [
+   "diff1+win3_sum",
+   "abs_diff1+sign",
+   "prefix_sum+mod3"
+  ],
+  "random_control": [
+   "abs_diff1+square",
+   "reverse+sign",
+   "square+negate"
+  ],
+  "rule": "promote 2-stage chains in >=3 solved dev tasks, top 3"
+ },
+ "arms": [
+  "CATALOG",
+  "SYNTH",
+  "SYNTH_LIB",
+  "SYNTH_RLIB",
+  "RANDOM_SEARCH",
+  "ENGINE"
+ ],
+ "hypotheses": {
+  "M1": "CATALOG held solve == 0",
+  "H1": "SYNTH held solve >= 0.95",
+  "H2": "on promoted motifs: SYNTH_LIB solve >= SYNTH solve and SYNTH_LIB ops <= 0.75 * SYNTH ops",
+  "H3": "on promoted motifs: SYNTH_LIB ops < SYNTH_RLIB ops",
+  "H4": "unseen M4: SYNTH_LIB solve == SYNTH_RLIB solve and SYNTH_LIB ops <= 1.10 * SYNTH_RLIB ops",
+  "H5": "accepted-but-hidden-wrong rate <= 0.02"
+ },
+ "decision": "CONSTRUCTION_AND_LIBRARY_SUPPORTED iff M1,H1,H2,H3,H4,H5; CONSTRUCTION_SUPPORTED iff M1,H1,H5; PARTIAL iff M1; else NOT_SUPPORTED.",
+ "compute_limit": "dev 6 seeds x 6 tasks (library learning); held 16 seeds x 6 tasks x 6 arms; every primitive application charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724947,
+  "randomness": "cfcf25d04a7d7fdc9cb1d62aad222d438c914823b0843fe25b31fc87abafc2c2"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.rsi.leakage_audit.v1",
+ "short_space": {
+  "A": 155,
+  "B": 155,
+  "A_intersect_B": 39
+ },
+ "studies": {
+  "HO-58": {
+   "BASE": {
+    "size": 0,
+    "in_A_short_space": 0,
+    "fraction": 0.0
+   },
+   "EMPTY": {
+    "size": 0,
+    "in_A_short_space": 0,
+    "fraction": 0.0
+   },
+   "CARRY": {
+    "size": 86,
+    "in_A_short_space": 10,
+    "fraction": 0.1163
+   },
+   "CARRY_LEN": {
+    "size": 86,
+    "in_A_short_space": 29,
+    "fraction": 0.3372
+   },
+   "CARRY_SHORT": {
+    "size": 86,
+    "in_A_short_space": 24,
+    "fraction": 0.2791
+   },
+   "CARRY_ALLSHORT": {
+    "size": 155,
+    "in_A_short_space": 39,
+    "fraction": 0.2516
+   }
+  },
+  "HO-59A": {
+   "A": {
+    "battery": "STATIC_SHORT = all short",
+    "size": 155,
+    "in_truth": 155,
+    "fraction": 1.0
+   },
+   "B": {
+    "battery": "STATIC_SHORT = all short",
+    "size": 155,
+    "in_truth": 155,
+    "fraction": 1.0
+   }
+  },
+  "HO-59B": {
+   "SHORT": {
+    "size": 86,
+    "in_A_short_space": 86,
+    "fraction": 1.0
+   },
+   "LONG": {
+    "size": 86,
+    "in_A_short_space": 0,
+    "fraction": 0.0
+   },
+   "note": "A short space is in every task truth set; long inputs are not."
+  }
+ }
+}

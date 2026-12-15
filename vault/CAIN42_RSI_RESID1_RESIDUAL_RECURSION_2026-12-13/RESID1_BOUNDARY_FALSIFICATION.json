@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.rsi_boundary_falsification.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bursty_distractor_trap": {
+  "NO_FORGET": {
+   "n": 12,
+   "mean_solve_rate": 1.0,
+   "mean_shift_triggers": 0
+  },
+  "LRU_FORGET": {
+   "n": 12,
+   "mean_solve_rate": 0.8,
+   "mean_shift_triggers": 0
+  },
+  "LFU_SPAN_FORGET": {
+   "n": 12,
+   "mean_solve_rate": 1.0,
+   "mean_shift_triggers": 0
+  },
+  "ADAPTIVE_META_FORGET": {
+   "n": 12,
+   "mean_solve_rate": 0.8,
+   "mean_shift_triggers": 2
+  }
+ },
+ "noise_and_coeff_boundaries": {
+  "noise_pm1_N12_PEEL3": {
+   "n": 12,
+   "solved": 0,
+   "fp": 0
+  },
+  "noise_pm1_M1_ADD_RESID": {
+   "n": 12,
+   "solved": 0,
+   "fp": 0
+  },
+  "out_of_grid_coeff_3F1_plus_R": {
+   "n": 12,
+   "solved": 0,
+   "fp": 0
+  },
+  "out_of_grid_coeff_F1_plus_3R": {
+   "n": 12,
+   "solved": 0,
+   "fp": 0
+  }
+ }
+}

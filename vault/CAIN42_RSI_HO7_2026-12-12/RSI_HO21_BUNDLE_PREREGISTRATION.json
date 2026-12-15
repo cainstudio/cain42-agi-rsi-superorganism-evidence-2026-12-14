@@ -1,0 +1,60 @@
+{
+  "schema": "cain42.rsi_ho21.bundle.v1",
+  "frozen_at": "2026-12-12T15:07:14Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "hypothesis": "A bundle derived on the 4 LODO dev domains recovers all-lever performance on the 8 unseen domains.",
+  "bundle": [
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+  ],
+  "dev_domains": [
+    "algebraic",
+    "graph",
+    "sequential",
+    "dynamic"
+  ],
+  "confirm_domains": [
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding",
+    "optimization_scheduling",
+    "causal_counterfactual",
+    "program_transformation",
+    "adversarial_nonstationary"
+  ],
+  "n_seeds": 24,
+  "seeds": [
+    8601,
+    8602,
+    8603,
+    8604,
+    8605,
+    8606,
+    8607,
+    8608,
+    8609,
+    8610,
+    8611,
+    8612,
+    8613,
+    8614,
+    8615,
+    8616,
+    8617,
+    8618,
+    8619,
+    8620,
+    8621,
+    8622,
+    8623,
+    8624
+  ],
+  "primary": {
+    "criterion": "ALL - BUNDLE <= 0.03 and ops ratio <= 1.05",
+    "require_zero_fp": true
+  }
+}

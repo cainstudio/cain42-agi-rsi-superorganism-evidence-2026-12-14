@@ -1,0 +1,659 @@
+{
+ "schema": "cain42.rsi_ho19.pilot.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "UNLABELED_DISCOVERY_NOT_SUPPORTED_PILOT",
+ "design": "3 dev tasks per latent atom + 6 one-off distractors; top-6 winners by frequency; 8 seeds; two vocabularies",
+ "summary": {
+  "A_hash": {
+   "mean_recovery": 3.5,
+   "min": 2,
+   "max": 5,
+   "n": 8
+  },
+  "B_diverse": {
+   "mean_recovery": 1.375,
+   "min": 0,
+   "max": 3,
+   "n": 8
+  }
+ },
+ "rows": [
+  {
+   "vocab": "A_hash",
+   "seed": 18001,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "abs_o_cummin",
+    "cummax_o_cummin",
+    "diff_o_prefix_sum",
+    "reverse_o_cummax",
+    "reverse_o_cummin",
+    "reverse_o_diff"
+   ],
+   "recovery": 3,
+   "winner_counts": {
+    "cummax_o_cummin": 2,
+    "reverse_o_prefix_sum": 1,
+    "abs_o_cummin": 2,
+    "reverse_o_cummin": 2,
+    "cummin_o_rle": 1,
+    "reverse_o_diff": 2,
+    "rle_o_diff": 1,
+    "diff_o_prefix_sum": 2,
+    "prefix_sum_o_diff": 1,
+    "reverse_o_cummax": 2,
+    "sort_o_rle": 1,
+    "sign": 1,
+    "cummax_o_prefix_sum": 1,
+    "rle_o_prefix_sum": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18002,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "abs_o_cummin",
+    "cummax",
+    "cummax_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "recovery": 5,
+   "winner_counts": {
+    "cummax_o_cummin": 1,
+    "reverse_o_prefix_sum": 1,
+    "reverse": 1,
+    "abs_o_cummin": 1,
+    "cummin": 1,
+    "sign_o_cummin": 1,
+    "reverse_o_cummin": 1,
+    "prefix_sum_o_cummin": 1,
+    "diff": 1,
+    "rle_o_diff": 1,
+    "sort_o_diff": 1,
+    "diff_o_prefix_sum": 1,
+    "rle_o_cummax": 1,
+    "sort": 1,
+    "prefix_sum_o_sign": 1,
+    "rle_o_prefix_sum": 1,
+    "cummax": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18003,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "cummax",
+    "cummax_o_cummin",
+    "cummin",
+    "diff_o_prefix_sum",
+    "reverse_o_cummin",
+    "rle_o_diff"
+   ],
+   "recovery": 3,
+   "winner_counts": {
+    "cummax_o_cummin": 2,
+    "reverse": 1,
+    "abs_o_cummin": 1,
+    "cummin": 2,
+    "reverse_o_cummin": 2,
+    "sign_o_cummin": 1,
+    "cummin_o_rle": 1,
+    "rle_o_diff": 2,
+    "sort_o_diff": 1,
+    "diff_o_prefix_sum": 2,
+    "sign_o_cummax": 1,
+    "cummax": 2,
+    "sign_o_reverse": 1,
+    "cummax_o_prefix_sum": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18004,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "cummin",
+    "abs_o_cummin",
+    "rle_o_cummin",
+    "cummax",
+    "cummax_o_abs",
+    "cummax_o_cummin"
+   ],
+   "recovery": 3,
+   "winner_counts": {
+    "cummax_o_cummin": 1,
+    "rle_o_cummin": 2,
+    "abs_o_cummin": 2,
+    "cummin_o_rle": 1,
+    "cummin": 3,
+    "sign_o_cummin": 1,
+    "reverse_o_cummin": 1,
+    "cummax_o_diff": 1,
+    "rle_o_diff": 1,
+    "sort_o_diff": 1,
+    "prefix_sum_o_diff": 1,
+    "rle_o_cummax": 1,
+    "cummax_o_abs": 1,
+    "prefix_sum_o_sign": 1,
+    "cummax_o_prefix_sum": 1,
+    "cummax": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18005,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "rle_o_cummin",
+    "abs_o_cummin",
+    "rle_o_diff",
+    "sign_o_cummax",
+    "sign_o_cummin",
+    "cummax"
+   ],
+   "recovery": 2,
+   "winner_counts": {
+    "cummax_o_cummin": 1,
+    "rle_o_cummin": 3,
+    "abs_o_cummin": 2,
+    "cummin": 1,
+    "sign_o_cummin": 2,
+    "cummin_o_rle": 1,
+    "prefix_sum_o_cummin": 1,
+    "rle_o_diff": 2,
+    "diff": 1,
+    "sign_o_cummax": 2,
+    "sign": 1,
+    "rle_o_prefix_sum": 1,
+    "cummax": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18006,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "abs_o_cummin",
+    "cummin",
+    "diff_o_prefix_sum",
+    "prefix_sum_o_cummax",
+    "sign_o_cummin",
+    "cummax_o_cummin"
+   ],
+   "recovery": 5,
+   "winner_counts": {
+    "cummax_o_cummin": 1,
+    "reverse_o_rle": 1,
+    "rle_o_cummin": 1,
+    "abs_o_cummin": 3,
+    "sign_o_cummin": 2,
+    "cummin": 2,
+    "reverse_o_cummin": 1,
+    "reverse_o_diff": 1,
+    "diff": 1,
+    "rle_o_diff": 1,
+    "diff_o_prefix_sum": 2,
+    "prefix_sum_o_diff": 1,
+    "prefix_sum_o_cummax": 2,
+    "rle_o_cummax": 1,
+    "sign_o_sort": 1,
+    "cummax_o_prefix_sum": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18007,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "reverse_o_cummin",
+    "cummin_o_rle",
+    "prefix_sum_o_cummax",
+    "rle_o_diff",
+    "sign_o_cummin",
+    "cummax_o_cummin"
+   ],
+   "recovery": 2,
+   "winner_counts": {
+    "cummax_o_cummin": 1,
+    "reverse_o_cummin": 3,
+    "cummin_o_rle": 2,
+    "sign_o_cummin": 2,
+    "cummin": 1,
+    "cummax_o_diff": 1,
+    "rle_o_diff": 2,
+    "prefix_sum_o_diff": 1,
+    "sign_o_cummax": 1,
+    "prefix_sum_o_cummax": 2,
+    "cummax_o_prefix_sum": 1,
+    "rle_o_prefix_sum": 1
+   }
+  },
+  {
+   "vocab": "A_hash",
+   "seed": 18008,
+   "latent": [
+    "cummax_o_cummin",
+    "abs_o_cummin",
+    "sign_o_cummin",
+    "cummin",
+    "diff",
+    "diff_o_prefix_sum"
+   ],
+   "discovered": [
+    "cummin",
+    "diff_o_prefix_sum",
+    "reverse_o_cummin",
+    "sign_o_cummin",
+    "abs_o_cummin",
+    "cummax_o_cummin"
+   ],
+   "recovery": 5,
+   "winner_counts": {
+    "cummax_o_cummin": 1,
+    "rle_o_cummin": 1,
+    "reverse_o_rle": 1,
+    "cummin": 2,
+    "reverse_o_cummin": 2,
+    "sign_o_cummin": 2,
+    "abs_o_cummin": 1,
+    "sort_o_diff": 1,
+    "rle_o_diff": 1,
+    "reverse_o_diff": 1,
+    "diff_o_prefix_sum": 2,
+    "prefix_sum_o_diff": 1,
+    "sign_o_cummax": 1,
+    "cummax_o_diff": 1,
+    "sign_o_sort": 1,
+    "cummax_o_prefix_sum": 1,
+    "rle_o_prefix_sum": 1,
+    "prefix_sum_o_cummax": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18001,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "reverse_o_abs",
+    "rle_o_prefix_sum",
+    "prefix_sum_o_sign",
+    "rle_o_diff",
+    "cummax",
+    "cummax_o_rle"
+   ],
+   "recovery": 0,
+   "winner_counts": {
+    "diff_o_rle": 1,
+    "reverse_o_diff": 1,
+    "rle_o_diff": 2,
+    "rle_o_prefix_sum": 3,
+    "sign_o_rle": 1,
+    "rle_o_sort": 1,
+    "id": 1,
+    "prefix_sum_o_sign": 2,
+    "sign_o_prefix_sum": 1,
+    "reverse_o_abs": 3,
+    "cummax_o_rle": 1,
+    "rle": 1,
+    "rle_o_abs": 1,
+    "cummax": 1,
+    "rle_o_cummin": 1,
+    "prefix_sum_o_sort": 1,
+    "cummin_o_rle": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18002,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "diff",
+    "prefix_sum_o_sign",
+    "rle_o_abs",
+    "abs",
+    "abs_o_prefix_sum",
+    "cummin_o_rle"
+   ],
+   "recovery": 2,
+   "winner_counts": {
+    "diff": 2,
+    "rle_o_diff": 1,
+    "sort_o_prefix_sum": 1,
+    "prefix_sum_o_rle": 1,
+    "prefix_sum_o_sign": 2,
+    "reverse_o_rle": 1,
+    "rle_o_sort": 1,
+    "rle": 1,
+    "sign": 1,
+    "sign_o_prefix_sum": 1,
+    "reverse": 1,
+    "rle_o_abs": 2,
+    "sort_o_rle": 1,
+    "sign_o_abs": 1,
+    "abs": 1,
+    "reverse_o_cummax": 1,
+    "cummin_o_rle": 1,
+    "abs_o_prefix_sum": 1,
+    "rle_o_prefix_sum": 1,
+    "reverse_o_cummin": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18003,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "abs",
+    "cummin_o_rle",
+    "rle_o_diff",
+    "cummax_o_abs",
+    "cummax_o_cummin",
+    "cummax_o_rle"
+   ],
+   "recovery": 1,
+   "winner_counts": {
+    "diff": 1,
+    "rle_o_diff": 2,
+    "sort_o_prefix_sum": 1,
+    "reverse_o_prefix_sum": 1,
+    "prefix_sum_o_reverse": 1,
+    "rle_o_sign": 1,
+    "id": 1,
+    "sign": 1,
+    "sign_o_rle": 1,
+    "prefix_sum_o_sign": 1,
+    "rle_o_sort": 1,
+    "cummax_o_abs": 1,
+    "reverse_o_sort": 1,
+    "abs": 2,
+    "reverse_o_abs": 1,
+    "cummax_o_rle": 1,
+    "cummin_o_rle": 2,
+    "prefix_sum_o_sort": 1,
+    "cummax_o_cummin": 1,
+    "reverse_o_cummin": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18004,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "rle",
+    "rle_o_cummax",
+    "cummin_o_rle",
+    "sign",
+    "sign_o_abs",
+    "abs_o_prefix_sum"
+   ],
+   "recovery": 2,
+   "winner_counts": {
+    "diff_o_rle": 1,
+    "cummax_o_diff": 1,
+    "rle_o_diff": 1,
+    "sort_o_prefix_sum": 1,
+    "prefix_sum": 1,
+    "rle_o_prefix_sum": 1,
+    "rle": 3,
+    "cummax_o_cummin": 1,
+    "sign": 2,
+    "sign_o_prefix_sum": 1,
+    "abs_o_sort": 1,
+    "rle_o_cummax": 3,
+    "sign_o_abs": 2,
+    "rle_o_abs": 1,
+    "cummin_o_rle": 2,
+    "abs_o_prefix_sum": 1,
+    "reverse_o_cummin": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18005,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "rle",
+    "abs",
+    "prefix_sum",
+    "rle_o_cummin",
+    "cummax_o_cummin",
+    "cummax_o_rle"
+   ],
+   "recovery": 3,
+   "winner_counts": {
+    "reverse_o_diff": 1,
+    "rle_o_diff": 1,
+    "diff": 1,
+    "sort_o_prefix_sum": 1,
+    "prefix_sum": 2,
+    "reverse_o_prefix_sum": 1,
+    "rle": 3,
+    "cummax_o_cummin": 1,
+    "sign": 1,
+    "sign_o_abs": 1,
+    "prefix_sum_o_sign": 1,
+    "reverse_o_cummax": 1,
+    "id": 1,
+    "abs": 2,
+    "rle_o_abs": 1,
+    "cummax_o_rle": 1,
+    "rle_o_cummin": 2,
+    "reverse_o_cummin": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18006,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "reverse_o_rle",
+    "abs",
+    "reverse_o_diff",
+    "reverse_o_prefix_sum",
+    "abs_o_cummax",
+    "cummin"
+   ],
+   "recovery": 1,
+   "winner_counts": {
+    "reverse_o_diff": 2,
+    "diff": 1,
+    "reverse_o_prefix_sum": 2,
+    "sign_o_prefix_sum": 1,
+    "reverse_o_rle": 3,
+    "rle_o_cummax": 1,
+    "id": 1,
+    "sign": 1,
+    "sign_o_diff": 1,
+    "prefix_sum_o_sign": 1,
+    "abs_o_cummax": 1,
+    "abs": 2,
+    "reverse_o_abs": 1,
+    "reverse_o_cummax": 1,
+    "cummin": 1,
+    "prefix_sum_o_sort": 1,
+    "rle_o_diff": 1,
+    "cummin_o_rle": 1,
+    "reverse_o_cummin": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18007,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "rle",
+    "rle_o_diff",
+    "sign_o_abs",
+    "cummax_o_diff",
+    "cummax_o_rle",
+    "cummin_o_rle"
+   ],
+   "recovery": 1,
+   "winner_counts": {
+    "sort_o_diff": 1,
+    "cummax_o_diff": 1,
+    "rle_o_diff": 2,
+    "sort_o_prefix_sum": 1,
+    "prefix_sum_o_rle": 1,
+    "rle_o_prefix_sum": 1,
+    "rle": 2,
+    "id": 1,
+    "sign": 1,
+    "sign_o_rle": 1,
+    "sign_o_reverse": 1,
+    "reverse_o_abs": 1,
+    "rle_o_sort": 1,
+    "sign_o_abs": 2,
+    "rle_o_abs": 1,
+    "cummax_o_rle": 1,
+    "rle_o_cummin": 1,
+    "reverse_o_sort": 1,
+    "rle_o_sign": 1,
+    "cummin_o_rle": 1,
+    "reverse_o_cummin": 1
+   }
+  },
+  {
+   "vocab": "B_diverse",
+   "seed": 18008,
+   "latent": [
+    "diff",
+    "prefix_sum",
+    "rle",
+    "sign",
+    "sort",
+    "abs"
+   ],
+   "discovered": [
+    "rle_o_prefix_sum",
+    "abs",
+    "sort_o_diff",
+    "cummax_o_abs",
+    "cummax_o_rle",
+    "cummin_o_rle"
+   ],
+   "recovery": 1,
+   "winner_counts": {
+    "sort_o_diff": 2,
+    "rle_o_diff": 1,
+    "sort_o_prefix_sum": 1,
+    "prefix_sum": 1,
+    "rle_o_prefix_sum": 4,
+    "reverse_o_rle": 1,
+    "prefix_sum_o_diff": 1,
+    "prefix_sum_o_sign": 1,
+    "sign_o_rle": 1,
+    "sign_o_reverse": 1,
+    "rle_o_cummax": 1,
+    "cummax_o_abs": 1,
+    "sort": 1,
+    "abs": 3,
+    "cummax_o_rle": 1,
+    "cummin_o_rle": 1,
+    "sign_o_cummin": 1
+   }
+  }
+ ]
+}

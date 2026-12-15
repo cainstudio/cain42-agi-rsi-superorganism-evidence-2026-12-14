@@ -1,0 +1,102 @@
+{
+ "schema": "cain42.rsi_oos5.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-OOS-5",
+ "frozen_at": "2026-12-13T17:29:27Z",
+ "question": "Should promoted primitives that are never used be forgotten, and does zero-use pruning recover the oracle alphabet without losing capability?",
+ "libraries": {
+  "A": [
+   "diff1+win3_sum",
+   "prefix_sum+square"
+  ],
+  "B": [
+   "prefix_sum+mod3",
+   "square+diff1"
+  ],
+  "composites": [
+   [
+    "C11",
+    "diff1+win3_sum+prefix_sum+mod3"
+   ],
+   [
+    "C12",
+    "diff1+win3_sum+square+diff1"
+   ],
+   [
+    "C21",
+    "prefix_sum+square+prefix_sum+mod3"
+   ],
+   [
+    "C22",
+    "prefix_sum+square+square+diff1"
+   ]
+  ]
+ },
+ "stream": {
+  "roles": [
+   "C11",
+   "A1",
+   "C22",
+   "B1",
+   "U",
+   "bin",
+   "C11",
+   "C22"
+  ],
+  "warmup": 4,
+  "post_window": [
+   5,
+   8
+  ],
+  "seeds": [
+   113333,
+   136132,
+   81688,
+   115831,
+   87776,
+   93873,
+   65478,
+   74055,
+   143628,
+   128949,
+   135818,
+   75450
+  ],
+  "needed": [
+   "C11",
+   "C22"
+  ],
+  "distractors": [
+   "C12",
+   "C21"
+  ]
+ },
+ "arms": [
+  "BASE",
+  "KEEP_ALL",
+  "ORACLE",
+  "USAGE"
+ ],
+ "hypotheses": {
+  "F1": "KEEP_ALL post-warmup ops >=1.10*ORACLE",
+  "F2": "USAGE post-warmup ops <=0.90*KEEP_ALL and solve>=KEEP_ALL",
+  "F3": "C tasks solve>=0.95 and USAGE ops<=1.10*KEEP_ALL",
+  "F4": "USAGE post-warmup ops <=1.10*ORACLE",
+  "F5": "USAGE overall ops <=0.95*KEEP_ALL and solve>=BASE",
+  "F6": "accepted-but-hidden-wrong rate <=0.02"
+ },
+ "decision": "VOCABULARY_PRUNING_SUPPORTED iff F1..F6; PARTIAL iff F1,F2,F3,F6; NOT_SUPPORTED otherwise.",
+ "compute_limit": "12 seeds x 8 tasks x 4 arms, sequential per seed; every primitive application charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6725064,
+  "randomness": "29d8f7b7586a6dbcd7e7745acadb7481b71e0c6b3d392e4121bc02efd72243dc"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/oos5_vocabulary_pruning.py": "98d87a3cd46e27f215d02e5d606b805cebacf30705536fe87ca69f7196b47bd8",
+  "cain/meta_evo_v10/oos4_primitive_promotion.py": "f4e015c521359ae583b48d67599101d611b9b535866063747ffc9b838c75b4d8",
+  "cain/meta_evo_v10/oos3_compositional_library.py": "8083a8110cf329b8c6fab93a634699c90e9bf71a6e21b544a085179f78572a12",
+  "cain/meta_evo_v10/oos1_open_synth.py": "43b9612e3bc7a2cb05f437cc79a65c13936456f2cf5ec695662a785b6524001e"
+ }
+}

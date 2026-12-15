@@ -1,0 +1,217 @@
+{
+  "schema": "cain42.rsi_ho37.duality.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "prereg_sha256": "8617588c2f89651afa122cb532c0b5378bdf7df22826d8a37c9e98c6f68fd5de",
+  "rfc3161_verified": true,
+  "tsa": "https://timestamp.sectigo.com",
+  "n_seeds": 8,
+  "arch": {
+    "solve": 0.666667,
+    "ops": 19439.6,
+    "fp": 0
+  },
+  "per_task": {
+    "pos_minus_neg": 0.0,
+    "zero_count": 1.0,
+    "sum_pos_minus_neg": 1.0,
+    "mean_pos": 1.0,
+    "pos_over_zero_plus1": 0.0,
+    "abs_mean": 1.0
+  },
+  "programs": {
+    "pos_minus_neg": [],
+    "zero_count": [
+      "sc:1*n_zero"
+    ],
+    "sum_pos_minus_neg": [
+      "el2:last(prefix_sum)",
+      "el2:sum(id)"
+    ],
+    "mean_pos": [
+      "sc:1*sum_pos//n_pos"
+    ],
+    "pos_over_zero_plus1": [],
+    "abs_mean": [
+      "sc:1*sum_abs//len"
+    ]
+  },
+  "verdict": "DUALITY_VOCAB_PARTIAL",
+  "raw_rows": [
+    {
+      "seed": 7301761,
+      "solve": 0.666667,
+      "ops": 19444,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7323386,
+      "solve": 0.666667,
+      "ops": 19418,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:sum(id)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7323058,
+      "solve": 0.666667,
+      "ops": 19412,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:sum(id)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7373126,
+      "solve": 0.666667,
+      "ops": 19439,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7328613,
+      "solve": 0.666667,
+      "ops": 19442,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7345650,
+      "solve": 0.666667,
+      "ops": 19471,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7345077,
+      "solve": 0.666667,
+      "ops": 19444,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    },
+    {
+      "seed": 7358661,
+      "solve": 0.666667,
+      "ops": 19447,
+      "fp": 0,
+      "per": {
+        "pos_minus_neg": 0,
+        "zero_count": 1,
+        "sum_pos_minus_neg": 1,
+        "mean_pos": 1,
+        "pos_over_zero_plus1": 0,
+        "abs_mean": 1
+      },
+      "programs": {
+        "pos_minus_neg": null,
+        "zero_count": "sc:1*n_zero",
+        "sum_pos_minus_neg": "el2:last(prefix_sum)",
+        "mean_pos": "sc:1*sum_pos//n_pos",
+        "pos_over_zero_plus1": null,
+        "abs_mean": "sc:1*sum_abs//len"
+      }
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+ "schema": "cain42.rsi_comp2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-2-COMPOSITION-EXPOSING",
+ "frozen_at": "2026-12-13T15:02:29Z",
+ "family_spec_sha256": "2abbdc007d142e2dceb496b290ce1a94a6f2bcc01370ef1d36c7a06d6c0e6dad",
+ "dev_evidence_sha256": "5f82e27a10ea56439b1d3282735fea118e66d8ef216ccefe91ab889abaacef27",
+ "design": {
+  "family": {
+   "functions": [
+    "t1_second_diff_peak"
+   ],
+   "regimes": {
+    "r1": {
+     "lo": 8,
+     "hi": 16,
+     "vmax": 9,
+     "p_zero": 0.18,
+     "p_rep": 0.2,
+     "spike": false
+    },
+    "r2": {
+     "lo": 4,
+     "hi": 8,
+     "vmax": 5,
+     "p_zero": 0.1,
+     "p_rep": 0.4,
+     "spike": false
+    },
+    "r3": {
+     "lo": 16,
+     "hi": 24,
+     "vmax": 20,
+     "p_zero": 0.05,
+     "p_rep": 0.1,
+     "spike": true
+    },
+    "r4": {
+     "lo": 6,
+     "hi": 10,
+     "vmax": 9,
+     "p_zero": 0.0,
+     "p_rep": 0.3,
+     "spike": false
+    },
+    "r5": {
+     "lo": 20,
+     "hi": 30,
+     "vmax": 12,
+     "p_zero": 0.02,
+     "p_rep": 0.05,
+     "spike": false
+    },
+    "r6": {
+     "lo": 5,
+     "hi": 7,
+     "vmax": 3,
+     "p_zero": 0.25,
+     "p_rep": 0.25,
+     "spike": false
+    },
+    "r7": {
+     "lo": 10,
+     "hi": 14,
+     "vmax": 30,
+     "p_zero": 0.1,
+     "p_rep": 0.15,
+     "spike": true
+    },
+    "r8": {
+     "lo": 12,
+     "hi": 18,
+     "vmax": 6,
+     "p_zero": 0.3,
+     "p_rep": 0.35,
+     "spike": false
+    }
+   },
+   "tasks": [
+    [
+     "t1_second_diff_peak",
+     "r1"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r2"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r3"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r4"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r5"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r6"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r7"
+    ],
+    [
+     "t1_second_diff_peak",
+     "r8"
+    ]
+   ],
+   "budget": 1000,
+   "lodo": [
+    "el_dual_register_grammar",
+    "el_fail_fast",
+    "el_fixpoint_graph_grammar",
+    "el_stage1_beam_abstraction",
+    "el_two_stage_compositional_synth"
+   ],
+   "arms": [
+    "ALL10",
+    "ALL9_no3",
+    "ONLY3",
+    "TWO_STAGE",
+    "EMPTY",
+    "ONLY_el_adaptive_budget_allocator",
+    "ONLY_el_cegis_residual_repair",
+    "ONLY_el_dual_register_grammar",
+    "ONLY_el_fail_fast",
+    "ONLY_el_fixpoint_graph_grammar",
+    "ONLY_el_io_signature_prior",
+    "ONLY_el_semantic_dedup",
+    "ONLY_el_stage1_beam_abstraction",
+    "ONLY_el_two_stage_compositional_synth"
+   ]
+  },
+  "dev_seeds": [
+   9201,
+   9202,
+   9203,
+   9204,
+   9205,
+   9206,
+   9207,
+   9208,
+   9209,
+   9210,
+   9211,
+   9212
+  ],
+  "dev2_seeds": [
+   9301,
+   9302,
+   9303,
+   9304,
+   9305,
+   9306,
+   9307,
+   9308,
+   9309,
+   9310,
+   9311,
+   9312
+  ],
+  "confirm_seeds": [
+   8357041,
+   8307843,
+   8372285,
+   8383056,
+   8386096,
+   8358571,
+   8335780,
+   8372581,
+   8359043,
+   8357098,
+   8365517,
+   8365556,
+   8338240,
+   8386738,
+   8320724,
+   8385781,
+   8382157,
+   8371679,
+   8363204,
+   8372031,
+   8334249,
+   8381563,
+   8354003,
+   8329146
+  ],
+  "n_confirm": 24,
+  "forward_start": [
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_stage1_beam_abstraction",
+   "el_two_stage_compositional_synth"
+  ],
+  "forward_gain_threshold": 0.02,
+  "max_forward_steps": 6
+ },
+ "hypotheses": {
+  "H1": "FWD > LODO on held-out solve (paired one-sided p<0.05)",
+  "H2": "FWD recovers ALL10 within <=6 forward steps AND ALL10-FWD <= 0.03",
+  "H3": "FWD > RAND (same size) (p<0.05)",
+  "H4": "FWD - LODO >= 0.03",
+  "H5": "ops(FWD)/ops(ALL10) <= 1.05",
+  "H6": "ALL10 - FWD <= 0.03 (capability parity with static all-lever)"
+ },
+ "decision": "SUPPORTED iff H1,H2,H3,H4,H6; PARTIAL_SUFFICIENT_BUNDLE iff H1,H3,H4,H6 and not H2; NOT_SUPPORTED otherwise.",
+ "prediction": "The 3-stage lever is added first (dev gain ~1.0). The four other dropped levers may show ~0 on this family, so FWD may reach 6 levers, not ALL10; H2 is genuinely at risk and will be reported as measured.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724770,
+  "randomness": "d7755d28dbc08f63ef455544e236199a2c873ba16b68311634e8b253b2689fa9"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp2_composition_exposing.py": "f384705925fdb397dafe328ae5337752833e99841bed7ef0dc1a6eec4fa320d0",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v5/universal_nonrec_control_v5.py": "076462df0e8060968de3e0fa2cdb3155a88c01035c4c534a9d179717be0d9c86"
+ }
+}

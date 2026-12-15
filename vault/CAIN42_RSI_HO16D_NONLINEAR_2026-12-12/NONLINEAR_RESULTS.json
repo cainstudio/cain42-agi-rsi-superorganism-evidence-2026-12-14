@@ -1,0 +1,100 @@
+{
+ "schema": "cain42.rsi_ho16d.nonlinear.v1",
+ "generated_at": "2026-12-12T09:06:51Z",
+ "dev_seeds": [
+  8001,
+  8002,
+  8003,
+  8004,
+  8005,
+  8006,
+  8007,
+  8008
+ ],
+ "held_seeds": [
+  8101,
+  8102,
+  8103,
+  8104,
+  8105,
+  8106,
+  8107,
+  8108,
+  8109,
+  8110,
+  8111,
+  8112
+ ],
+ "true_params": [
+  2,
+  1,
+  1,
+  11
+ ],
+ "observables": {
+  "nl_final": {
+   "consistent_set": [
+    [
+     2,
+     1,
+     1,
+     11
+    ]
+   ],
+   "size": 1,
+   "true_in_set": true,
+   "member_held_rates": {
+    "(2, 1, 1, 11)": 1.0
+   },
+   "true_rate": 1.0,
+   "max_member_rate": 1.0
+  },
+  "nl_sum": {
+   "consistent_set": [
+    [
+     2,
+     1,
+     1,
+     11
+    ]
+   ],
+   "size": 1,
+   "true_in_set": true,
+   "member_held_rates": {
+    "(2, 1, 1, 11)": 1.0
+   },
+   "true_rate": 1.0,
+   "max_member_rate": 1.0
+  },
+  "nl_distinct": {
+   "consistent_set": [
+    [
+     1,
+     2,
+     2,
+     11
+    ],
+    [
+     2,
+     1,
+     1,
+     11
+    ]
+   ],
+   "size": 2,
+   "true_in_set": true,
+   "member_held_rates": {
+    "(1, 2, 2, 11)": 0.4,
+    "(2, 1, 1, 11)": 1.0
+   },
+   "true_rate": 1.0,
+   "max_member_rate": 1.0
+  }
+ },
+ "flags": {
+  "nonlinear_recovery": true,
+  "calibrated_ambiguity": true
+ },
+ "verdict": "NONLINEAR_RECOVERY_AND_AMBIGUITY_DEMONSTRATED",
+ "wall_seconds": 0.25
+}

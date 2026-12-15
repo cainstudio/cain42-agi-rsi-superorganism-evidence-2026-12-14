@@ -1,0 +1,239 @@
+{
+ "schema": "cain42.rsi_ho14.depth3.preregistration.v3",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-14-DEPTH3-REPRESENTATION",
+ "frozen_at": "2026-12-12T08:02:54Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721050,
+  "randomness": "79a63d32b19f20caea4089301d462ddc170edd166b8f0c1370be3a85fc8c1b4b"
+ },
+ "disclosure": "Pilots on non-main seeds (8101-8103, 8201-8203, 9101-9102) showed: v4 floors; new-primitive depth-3 lifts; existing-atom depth-3 floors; at 300 ops random depth-3 matches or beats structured, while at 600 ops structured is ~1.0 and random ~0.83. The two-budget design was chosen from those pilots before this freeze. No main seed is a pilot seed.",
+ "seeds": {
+  "dev": [
+   3216557,
+   3259378,
+   3205370,
+   3289382,
+   3285452,
+   3272601,
+   3209752,
+   3256748,
+   3282948,
+   3228888,
+   3275075,
+   3261679,
+   3254405,
+   3277070,
+   3213147,
+   3273832,
+   3247167,
+   3250998,
+   3269278,
+   3287734,
+   3284884,
+   3203538,
+   3213707,
+   3225330
+  ],
+  "held": [
+   3316557,
+   3359378,
+   3305370,
+   3389382,
+   3385452,
+   3372601,
+   3309752,
+   3356748,
+   3382948,
+   3328888,
+   3375075,
+   3361679,
+   3354405,
+   3377070,
+   3313147,
+   3373832,
+   3347167,
+   3350998,
+   3369278,
+   3387734,
+   3384884,
+   3303538,
+   3313707,
+   3325330
+  ],
+  "disjoint": true
+ },
+ "substrate": {
+  "dev_pairs": [
+   [
+    "cummax",
+    "median3",
+    "drawdown"
+   ],
+   [
+    "digit_sum_seq",
+    "rle_values",
+    "sign_changes"
+   ],
+   [
+    "median3",
+    "rank_transform",
+    "longest_pos_run"
+   ],
+   [
+    "rle_values",
+    "cummax",
+    "max_prefix_zero"
+   ],
+   [
+    "digit_sum_seq",
+    "median3",
+    "abs_max"
+   ],
+   [
+    "cummax",
+    "rank_transform",
+    "distinct"
+   ],
+   [
+    "median3",
+    "rle_values",
+    "val_changes"
+   ],
+   [
+    "rank_transform",
+    "digit_sum_seq",
+    "sum"
+   ],
+   [
+    "median3",
+    "cummax",
+    "longest_const_run"
+   ],
+   [
+    "digit_sum_seq",
+    "rle_values",
+    "max"
+   ],
+   [
+    "median3",
+    "rank_transform",
+    "drawdown"
+   ],
+   [
+    "digit_sum_seq",
+    "cummax",
+    "sign_changes"
+   ]
+  ],
+  "held_pairs": [
+   [
+    "rle_values",
+    "median3",
+    "drawdown"
+   ],
+   [
+    "rank_transform",
+    "rle_values",
+    "sign_changes"
+   ],
+   [
+    "cummax",
+    "digit_sum_seq",
+    "max_prefix_zero"
+   ],
+   [
+    "median3",
+    "digit_sum_seq",
+    "longest_pos_run"
+   ],
+   [
+    "rle_values",
+    "rank_transform",
+    "abs_max"
+   ],
+   [
+    "cummax",
+    "median3",
+    "distinct"
+   ],
+   [
+    "digit_sum_seq",
+    "cummax",
+    "val_changes"
+   ],
+   [
+    "rank_transform",
+    "median3",
+    "sum"
+   ]
+  ],
+  "n_dev_tasks": 12,
+  "n_held_tasks": 8,
+  "new_atoms": [
+   "cummax",
+   "rle_values",
+   "digit_sum_seq",
+   "median3",
+   "rank_transform"
+  ],
+  "frozen_atoms": [
+   "id",
+   "diff1",
+   "abs_diff1",
+   "sq_diff1",
+   "pos_mask",
+   "odd_mask",
+   "sign_pm1",
+   "nz_filter",
+   "prefix_sum",
+   "win3_sum",
+   "win3_span",
+   "win3_maj_pos",
+   "adj_impl_viol",
+   "adj_or_pos",
+   "adj_eq",
+   "adj_inc",
+   "adj_spike3",
+   "horner_97_b3"
+  ],
+  "budget_primary": 600,
+  "budget_low": 300
+ },
+ "arms": [
+  "V4_ALL",
+  "D3_NEW_STRUCT",
+  "D3_NEW_RANDOM",
+  "D3_EXIST_STRUCT",
+  "D3_EXIST_RANDOM"
+ ],
+ "hypotheses": {
+  "H1_floor": "at 600, V4_ALL dev <= 0.15",
+  "H2_representation": "at 600, D3_NEW_STRUCT dev >= 0.85 and >= V4_ALL + 0.50",
+  "H3_necessity": "at 600, D3_EXIST_STRUCT dev <= 0.15",
+  "H4_policy": "at 600, D3_NEW_STRUCT dev >= D3_NEW_RANDOM + 0.05",
+  "H5_transfer": "at 600, D3_NEW_STRUCT held >= 0.60 and >= V4_ALL held + 0.40",
+  "H6_low_budget": "at 300, D3_NEW_STRUCT dev >= 0.20 and >= V4_ALL + 0.15"
+ },
+ "primary_endpoints": [
+  "H1_floor",
+  "H2_representation",
+  "H3_necessity",
+  "H4_policy",
+  "H5_transfer"
+ ],
+ "main_verdict_rule": "DEPTH3_REPRESENTATION_SUPPORTED iff H1..H5. H6 and the 300-op policy contrast are reported separately.",
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=23"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/depth3_synth.py": "4ad9601f168711a27eb94e316a185c1464176c75550257effe8ec150fb1f3faa",
+  "cain/meta_evo_v9/phase_rsi_ho14.py": "23e08d5381a89102d0da555d2ac7b917b03e5b157b614327c763cbcdffbd9023",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ },
+ "amendment": "v2 froze at 2026-12-12T08:02:15Z and crashed before writing any result. v3 reuses the identical seeds, tasks, arms, budgets and hypotheses; the only change is a variable-name fix (h3 collision) and the corresponding code hash. See RSI_HO14_ABORTED_RUN_V2.json."
+}

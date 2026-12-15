@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.rsi_prim33.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "study_id": "RSI-PRIM-33-ADAPTIVE-WINDOW-CHANGE-DETECTION",
+ "attempt": 1,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-13T23:15:42Z",
+ "parent_commit": "a64284c6d",
+ "head_commit_at_freeze": "b985fe637b30cc0b33b2ca94fc272c64fec054aa",
+ "question": "Can a two-timescale adaptive window with a CUSUM change detector retain the PRIM-32 S1/S2/S3 false-alarm gain, recover short-regime adaptation on a new S5 order, and preserve capability coverage including STATEFUL?",
+ "predecessor": {
+  "study": "RSI-PRIM-32-DEFAULT-RELATIVE-COVERAGE-AND-HARD-BUDGET",
+  "verdict": "COVERAGE_AND_INHERITANCE_NOT_SUPPORTED",
+  "exact_failure": "Global window=128 preserved reliability but lost the ADD regime on S4 (0.43 vs 0.92) and S4 solve 0.782 vs 0.853."
+ },
+ "partitions": {
+  "dev_seeds": [
+   663001,
+   663002,
+   663003,
+   663004,
+   663005,
+   663006
+  ],
+  "confirm_seeds": [
+   773001,
+   773002,
+   773003,
+   773004,
+   773005,
+   773006,
+   773007,
+   773008,
+   773009,
+   773010,
+   773011,
+   773012
+  ],
+  "independent_s3_seeds": [
+   995001,
+   995002,
+   995003,
+   995004,
+   995005,
+   995006
+  ],
+  "new_s5_seeds": [
+   997001,
+   997002,
+   997003,
+   997004,
+   997005,
+   997006
+  ],
+  "dev_orders": [
+   "S1",
+   "S2",
+   "D4 (S4-like reordered order)"
+  ],
+  "confirm_orders": [
+   "S1",
+   "S2",
+   "S3",
+   "S5 (not used in development)"
+  ],
+  "rule": "PRIM-33 confirm seeds are disjoint from PRIM-30/31/32. S5 is a new order; D4 is only a development probe."
+ },
+ "new_mechanisms": {
+  "cusum": "CUSUM on the per-task success stream; baseline is the long-window mean, drift=0.05..0.10, threshold=1.5..3.0.",
+  "two_timescale_score": "During recovery, score = 0.7*short-window estimate + 0.3*long-window estimate, so a short window adapts without forgetting a capability like PRIMITIVE/STATEFUL.",
+  "full_portfolio": "max_tries is raised to 10 so a capability is not dropped.",
+  "selection": "Grid over short {4,8,16}, long {64,128}, drift {0.05,0.10}, threshold {1.5,2.0,2.5,3.0}, recovery {6,12,18}; default-relative per-regime constraint, no regime may fall >0.05 below default."
+ },
+ "hypotheses": {
+  "H1_preserve_S1S2": "AW solve >= S2 - 0.01 and (FA <= S2 - 0.05 or solve >= S2 + 0.02) on 12 seeds x S1/S2.",
+  "H2_independent_S3": "Same with solve >= S2 - 0.02 on 6 S3 seeds.",
+  "H3_new_S5": "Same with solve >= S2 - 0.02 on 6 new S5 seeds.",
+  "H4_recover_vs_global128": "On S5, AW solve >= global128 + 0.05 or (within 0.01 and FA <= global128 - 0.05).",
+  "H5_fp_probe": "0 false positives on the two known PRIM-31/32 failure tasks."
+ },
+ "gate_rules": {
+  "PASS": "all H1-H5 -> ADAPTIVE_WINDOW_CHANGE_DETECTION_SUPPORTED",
+  "PARTIAL": "H1-H3,H5 and not H4 -> PARTIAL_ADAPTIVE_WINDOW",
+  "FAIL": "otherwise -> ADAPTIVE_WINDOW_NOT_SUPPORTED"
+ },
+ "statistics": {
+  "paired_tests": "exact two-sided sign test AW vs S2 per stream",
+  "confidence": "Wilson 95% for proportions",
+  "minimum_meaningful_effect": {
+   "solve": 0.02,
+   "false_alarm": 0.05,
+   "recovery_vs_global": 0.05
+  },
+  "power": "24 hold streams; 6 S3; 6 S5"
+ },
+ "stopping_rules": {
+  "single_confirmatory_run": true,
+  "no_retry_until_pass": true,
+  "preserve_negative_results": true
+ },
+ "operation_budgets": {
+  "stream_cap": 300000,
+  "wall_target_seconds": 900
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/prim30_core.py": "130ae4f312a7ce54f516dd1eb7337fce8868e2910de193d5c14f9ebf03bb8bab",
+  "cain/meta_evo_v10/prim30_discovery.py": "8edcdfa42723b46524f7c7cc1a1270c58e706a5d160dc0d04f4561d7da8c2f61",
+  "cain/meta_evo_v10/prim30_schemas.py": "aae1c2ba1d9a9eadfed83f4fea48849a904af52b741d74b571ea82af9e35790a",
+  "cain/meta_evo_v10/prim30_families.py": "fd87f9661c09f3ef7e4aac76ea11f13d50685765308c079b4f61950821c3cc1c",
+  "cain/meta_evo_v10/prim30_compose.py": "82ad9d1cc2c14c42115edf837b04aa71f54b0a1f03722728be7be788f6901196",
+  "cain/meta_evo_v10/prim30_regime.py": "338210c44cec3e50f98214cda0763b1c84f376a4b3f1a0c41ad2f1ebb57f6de2",
+  "cain/meta_evo_v10/prim30_experiments.py": "5270ef0a9142e17550258084d4bfcb87484eb141ae62a100088067119c5017cb",
+  "cain/meta_evo_v10/prim31_coverage.py": "d933c3785383514ca05edf88e9112ec6c26ae277aed5ef245726f204ad747c08",
+  "cain/meta_evo_v10/prim31_run.py": "7fc816d91b7b5aed704a1c9fb0d26aca5cd15821f8392fd244160b136be1cab6",
+  "cain/meta_evo_v10/prim32_control.py": "f61f9c7b39fcbabb546767404015d1251ac3fa54f736712b761b11cfd13e66de",
+  "cain/meta_evo_v10/prim32_run.py": "0e29bec9790691d61f3709eba207802bd90ef7d8a526dc3787213ca7cce4107d",
+  "cain/meta_evo_v10/prim33_adaptive.py": "1257aea96c6e0ca9c531201caee759b3086587a97f6552e3fa892b8d61150f5c",
+  "cain/meta_evo_v10/prim33_freeze.py": "7370a897d4d26e93dfbfab879de29d06a265dacfe17e34c7c76e301d71d19cf0",
+  "cain/meta_evo_v10/prim33_run.py": "70f4cbb7e29adc3a2027d7bb812477081707ae73e27c9cbc69e38dcfd5187da3"
+ },
+ "code_hash_rule": "confirmatory runner refuses to start on any mismatch",
+ "external_replications": 0,
+ "model_calls": 0,
+ "authorization": "AGENT PROPOSES -> CAIN DECIDES -> MCPGATE ENFORCES -> SYSTEM EXECUTES -> EVIDENCE REMEMBERS",
+ "prereg_payload_sha256": "554217b163fc11745addcd720290c30d0794b21b605cf3c57629b268a0cc86f5"
+}

@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.rsi_ow4.verification.v1",
+ "preregistration_sha256": "82f914694b2ca06a9d725861614509cbb2a8ae2d7f4bf843f76c3bb1b0091b98",
+ "raw_rows_sha256": "61e6f8cf5cbffe0ee224ee9f718d2f72d65188da53d5e0228252386890f88350",
+ "results_sha256": "058047edcca0a97f6e277d7914a2e9a3faf340bd3ce9901859b299e3b1365e93",
+ "recomputed_verdict": "OBSERVABILITY_MODEL_FAILS",
+ "recomputed_checks": {
+  "C0_calibration": true,
+  "H1_calibration": false,
+  "H2_adaptive": true,
+  "H3_model_gain": true,
+  "H4_nested": true,
+  "H5_non_inferiority": true,
+  "H6_observability": false
+ },
+ "mae_M3": 0.13165338553123665,
+ "mae_M1": 0.1916513748483962,
+ "spearman_o_detection": 0.29611604748148124,
+ "rfc3161_verified": {
+  "v2": true,
+  "v1": true
+ },
+ "tamper_tests": 2,
+ "external_replications": 0,
+ "integrity": "PASS",
+ "fails": []
+}

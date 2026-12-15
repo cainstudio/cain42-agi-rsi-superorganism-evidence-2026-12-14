@@ -1,0 +1,107 @@
+{
+ "schema": "cain42.rsi_audit2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-AUDIT-2-TWO-REGIONS",
+ "frozen_at": "2026-12-13T23:47:38Z",
+ "question": "AUDIT-1 audited the candidate-complement.  Is an error that sits inside a declared candidate but outside the cover's probes a distinct hidden region, and can any single audit pool cover both?",
+ "pools": {
+  "cand_size": 127,
+  "cover_size": 730,
+  "cover_probes": [
+   193,
+   543,
+   393,
+   733
+  ],
+  "portfolio": "2 CAND + 2 COVER"
+ },
+ "held_out": {
+  "BAND_LEN_20_38": {
+   "size": 107,
+   "cand": 42,
+   "cover": 107,
+   "pred_cand4": 0.804078,
+   "pred_cover4": 0.470281
+  },
+  "HELD_MAG_20_38": {
+   "size": 65,
+   "cand": 0,
+   "cover": 65,
+   "pred_cand4": 0.0,
+   "pred_cover4": 0.31191
+  },
+  "HELD_HEAD_1_10": {
+   "size": 96,
+   "cand": 61,
+   "cover": 96,
+   "pred_cand4": 0.930262,
+   "pred_cover4": 0.431771
+  },
+  "HELD_SPARSE_MOD7_3": {
+   "size": 90,
+   "cand": 15,
+   "cover": 89,
+   "pred_cand4": 0.399028,
+   "pred_cover4": 0.406196
+  },
+  "HELD_TWO_20_25_60_65": {
+   "size": 72,
+   "cand": 12,
+   "cover": 72,
+   "pred_cand4": 0.331051,
+   "pred_cover4": 0.340492
+  }
+ },
+ "policies": {
+  "DP4A/B": "BOUND-1 cover",
+  "CAND4A/B": "cover + 4 candidate-complement probes",
+  "COVER4A/B": "cover + 4 cover-complement probes",
+  "PORT4A/B": "cover + 2 candidate + 2 cover probes",
+  "EXT16": "fixed hedge",
+  "ORACLE1": "diagnostic in-band probe"
+ },
+ "hypotheses": {
+  "H1": "Ontology gaps: CAND4B false <= 0.30 on HELD_LEN_20_38 and HELD_HEAD_1_10; DP4B false 1.0.",
+  "H2": "Cover gap: CAND4B detection <= 0.10 on HELD_MAG_20_38 and COVER4B detection >= CAND4B + 0.20.",
+  "H3": "Coverage law: for LEN, MAG, HEAD, TWO, observed CAND4B/COVER4B detection is within +/-0.10 of 1 - C(N-K,4)/C(N,4).",
+  "H4": "No universal pool: no single pool (CAND/COVER/PORT) has false <= 0.30 on all five held-out types.",
+  "H5": "Cover-aligned case (descriptive): HELD_SPARSE_MOD7_3 has DP4B detection >= 0.50; the cover itself catches it.",
+  "H6": "Declared B cost: CAND4B/COVER4B/PORT4B divergent detection >= 0.98 and labels <= DP4B + 1.0.",
+  "H7": "Boundaries: coincident false 1.0 for every arm; head-only false 0.0 and solve 1.0."
+ },
+ "decision": "TWO_REGION_TAXONOMY_SUPPORTED iff H1, H2, H3, H4, H6, H7; PARTIAL otherwise.  H5 is descriptive.",
+ "sample": {
+  "n_test_seeds": 12,
+  "tasks_per_family_per_seed": 16,
+  "n_families": 19,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725821,
+   "randomness": "390d9394b7ca1b41bcf8ec1577ef9568b5fc1869673012f1b429f9b2ea2b7871"
+  }
+ },
+ "test_seeds": [
+  58740,
+  22362,
+  20706,
+  37363,
+  67670,
+  34889,
+  55306,
+  22550,
+  43708,
+  85731,
+  54623,
+  36756
+ ],
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/audit_regions.py": "22c5bd0b69558f46d2faba481eb36777f492f581de4153d3bd0b9bc6770125a1",
+  "cain/meta_evo_v10/label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5",
+  "cain/meta_evo_v10/ontology_audit.py": "6cebeed9d157d9bc9c6f8f8f09f6df56b3ab9e681197348d7d5fcf3dfe6859c8",
+  "cain/meta_evo_v10/probe_policy.py": "c2c8f7dc2aba74cf8c7c93b0df6e90e22ecf02d98321fdb699df923ca08a8cce"
+ }
+}

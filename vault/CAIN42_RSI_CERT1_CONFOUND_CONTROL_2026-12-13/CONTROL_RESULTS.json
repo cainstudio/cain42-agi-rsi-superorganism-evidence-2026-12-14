@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rsi_cert1.confound_control.v1",
+ "note": "post-hoc supplementary control; not a preregistered endpoint",
+ "reads_prereg_sha256": "a63439b74989d414d84445bd35fe6b3e7d05393b47da0782e94a7aef4a88451c",
+ "test_seeds": [
+  92734,
+  66944,
+  125632,
+  61807,
+  81890,
+  123904,
+  122367,
+  127698
+ ],
+ "tasks_per_kind": 256,
+ "arms": {
+  "PRIOR_plus_revision": {
+   "MASQUERADE": {
+    "false_commits": 18,
+    "n": 256,
+    "solve": 0.929688,
+    "labels": 2.25
+   },
+   "AMBIGUOUS_IN_BASE": {
+    "false_commits": 0,
+    "n": 256,
+    "solve": 1.0,
+    "labels": 1.402
+   }
+  }
+ },
+ "sealed_reference": {
+  "PRIOR": {
+   "MASQUERADE": {
+    "false_commits": 18,
+    "n": 256
+   }
+  },
+  "CERT": {
+   "MASQUERADE": {
+    "false_commits": 3,
+    "n": 256
+   }
+  }
+ },
+ "conclusion": "revision budget does not change the narrow-check false-commit rate; the gap is probe coverage"
+}

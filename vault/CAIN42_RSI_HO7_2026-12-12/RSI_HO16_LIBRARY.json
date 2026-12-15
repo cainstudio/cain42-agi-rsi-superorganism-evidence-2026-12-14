@@ -1,0 +1,48 @@
+{
+  "dev_seeds": [
+    8201,
+    8202,
+    8203,
+    8204
+  ],
+  "counts": {
+    "abs_diff1|pos_mask|sum": 3,
+    "diff1|nz_filter|abs_max": 2,
+    "abs_diff1|nz_filter|sum": 2,
+    "diff1|diff1|abs_max": 1,
+    "diff1|nz_filter|sign_changes": 1,
+    "diff1|pos_mask|sum": 1
+  },
+  "library": [
+    [
+      "abs_diff1",
+      "pos_mask",
+      "sum"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "abs_max"
+    ],
+    [
+      "abs_diff1",
+      "nz_filter",
+      "sum"
+    ],
+    [
+      "diff1",
+      "diff1",
+      "abs_max"
+    ],
+    [
+      "diff1",
+      "nz_filter",
+      "sign_changes"
+    ],
+    [
+      "diff1",
+      "pos_mask",
+      "sum"
+    ]
+  ]
+}

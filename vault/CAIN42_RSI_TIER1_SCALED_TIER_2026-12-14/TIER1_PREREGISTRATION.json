@@ -1,0 +1,388 @@
+{
+ "schema": "cain42.rsi_tier1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-TIER-1-SCALED-TIER",
+ "frozen_at": "2026-12-14T00:09:39Z",
+ "question": "Does AUDIT-4's witness-scaled synthesis compose into BOUND-4's tier, reducing held-out band labels with unchanged solve and boundaries?",
+ "prior_generation": "BOUND-4 tier: held-out AXIS solve 1.000 at 31.75 labels; AUDIT-4 scaled search: magnitude 4\u20137 labels cheaper.",
+ "mechanism": "Exact 4-label cover first; on cover silence, AUDIT-4 SCALED synthesis (min(4096, 2V*+2)); identical tier status mapping to BOUND-4.",
+ "dev_calibration": {
+  "n": 1344,
+  "axis": {
+   "n": 256,
+   "TIER_FIXED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 1.0,
+    "labels": 31.75,
+    "ops": 523.5
+   },
+   "TIER_SCALED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 1.0,
+    "labels": 28.5,
+    "ops": 517.0
+   },
+   "COVER": {
+    "solve": 0.0,
+    "false_commits": 256,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 4.0,
+    "ops": 238.0
+   },
+   "SYNTH_FIXED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 27.75,
+    "ops": 285.5
+   },
+   "SYNTH_SCALED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.011634,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 24.5,
+    "ops": 279.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 256,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  },
+  "decl_nonempty": {
+   "n": 768,
+   "TIER_FIXED": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 1.0,
+    "detect": 1.0,
+    "labels": 2.583,
+    "ops": 595.0
+   },
+   "TIER_SCALED": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 1.0,
+    "detect": 1.0,
+    "labels": 2.583,
+    "ops": 595.0
+   },
+   "COVER": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.003893,
+    "abstain": 1.0,
+    "detect": 1.0,
+    "labels": 2.583,
+    "ops": 595.0
+   },
+   "SYNTH_FIXED": {
+    "solve": 0.833333,
+    "false_commits": 128,
+    "false_rate": 0.166667,
+    "false_cp95": 0.190381,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 28.167,
+    "ops": 286.3
+   },
+   "SYNTH_SCALED": {
+    "solve": 0.833333,
+    "false_commits": 128,
+    "false_rate": 0.166667,
+    "false_cp95": 0.190381,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 27.583,
+    "ops": 285.2
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 768,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  },
+  "union": {
+   "n": 64,
+   "TIER_FIXED": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "detect": 0.0,
+    "labels": 10.0,
+    "ops": 480.0
+   },
+   "TIER_SCALED": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "detect": 0.0,
+    "labels": 10.0,
+    "ops": 480.0
+   },
+   "COVER": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 4.0,
+    "ops": 238.0
+   },
+   "SYNTH_FIXED": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "detect": 0.0,
+    "labels": 6.0,
+    "ops": 242.0
+   },
+   "SYNTH_SCALED": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 1.0,
+    "detect": 0.0,
+    "labels": 6.0,
+    "ops": 242.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "TIER_FIXED": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 23.0,
+    "ops": 506.0
+   },
+   "TIER_SCALED": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0,
+    "ops": 510.0
+   },
+   "COVER": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 4.0,
+    "ops": 238.0
+   },
+   "SYNTH_FIXED": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 19.0,
+    "ops": 268.0
+   },
+   "SYNTH_SCALED": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 21.0,
+    "ops": 272.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  },
+  "head": {
+   "n": 64,
+   "TIER_FIXED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 23.0,
+    "ops": 506.0
+   },
+   "TIER_SCALED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 25.0,
+    "ops": 510.0
+   },
+   "COVER": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 4.0,
+    "ops": 238.0
+   },
+   "SYNTH_FIXED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 19.0,
+    "ops": 268.0
+   },
+   "SYNTH_SCALED": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 21.0,
+    "ops": 272.0
+   },
+   "NORMAL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "detect": 0.0,
+    "labels": 0.0,
+    "ops": 230.0
+   }
+  }
+ },
+ "test_seeds": [
+  127189,
+  123342,
+  71727,
+  133899,
+  124540,
+  66091,
+  64869,
+  109416,
+  131202,
+  122462,
+  94592,
+  72543
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725865,
+  "randomness": "aac0f496e121622e254ff0b16d6043062679896e2680b57e82c6f62d3b24c038"
+ },
+ "families": {
+  "declared": 14,
+  "axis": [
+   "LEN20_38",
+   "MAG20_38",
+   "LEN60_72",
+   "MAG60_72"
+  ],
+  "union": 1,
+  "coincident": 1,
+  "head": 1
+ },
+ "sample": {
+  "tasks_per_seed": 336
+ },
+ "arms": [
+  "TIER_FIXED",
+  "TIER_SCALED",
+  "COVER",
+  "SYNTH_FIXED",
+  "SYNTH_SCALED",
+  "NORMAL"
+ ],
+ "hypotheses": {
+  "H1": "TIER_SCALED AXIS solve >= 0.95, false <= 0.05",
+  "H2": "magnitude AXIS paired TIER_FIXED-TIER_SCALED labels: mean >= 2.5 and strictly lower on >= 90% of tasks",
+  "H3": "declared nonempty: TIER_SCALED detect >= 0.99, labels equal COVER, solve 0 (detection only, as BOUND-4)",
+  "H4": "UNION TIER_SCALED false <= 0.05 and solve <= 0.10",
+  "H5": "COINCIDENT TIER_SCALED false >= 0.95",
+  "H6": "HEAD_ONLY TIER_SCALED solve >= 0.95, false <= 0.01",
+  "H7": "AXIS TIER_SCALED mean labels <= 32; no-error labels <= 26"
+ },
+ "decision_rule": "TIER_SCALED_SUPPORTED iff H1-H6 all hold.",
+ "statistics": "Clopper-Pearson bounds; paired per-task label differences; 12 fresh seeds x 16 tasks/family.",
+ "compute_limits": {
+  "max_wall_seconds": 1200,
+  "max_tasks": 4200,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; only the synthesis bound inside the tier changes."
+}

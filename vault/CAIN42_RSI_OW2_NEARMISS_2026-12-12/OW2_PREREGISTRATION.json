@@ -1,0 +1,149 @@
+{
+ "schema": "cain42.rsi_ow2.nearmiss.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-OW-2-NEAR-MISS-OPEN-WORLD",
+ "frozen_at": "2026-12-12T21:09:10Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6722624,
+  "randomness": "8b7101c27261471811a25de6d73838f7801b4c9e1e7293b913e371c1d60b5705"
+ },
+ "seeds": [
+  4505627,
+  4511444,
+  4582699,
+  4535986,
+  4525644,
+  4542382,
+  4529826,
+  4551042,
+  4558686,
+  4505592,
+  4528853,
+  4510174,
+  4534965,
+  4538166,
+  4563318,
+  4569030
+ ],
+ "in_world_atoms": [
+  "(sign_o_cummax)o(cummin_o_abs)",
+  "(sort_o_prefix_sum)o(sign_o_cummax)",
+  "(sign_o_rle)o(diff_o_abs)",
+  "(sign_o_prefix_sum)o(rle_o_abs)",
+  "(reverse_o_rle)o(sort_o_abs)",
+  "(diff_o_diff)o(prefix_sum_o_cummax)",
+  "(sign)o(cummin_o_rle)",
+  "(diff_o_prefix_sum)o(diff_o_reverse)"
+ ],
+ "near_miss_pairs": [
+  {
+   "parent": "diff_o_rle",
+   "condition": "first==-7",
+   "delta": 1,
+   "q_cal": 0.05
+  },
+  {
+   "parent": "id",
+   "condition": "last==-7",
+   "delta": -1,
+   "q_cal": 0.065
+  },
+  {
+   "parent": "rle_o_prefix_sum",
+   "condition": "first==-5",
+   "delta": 2,
+   "q_cal": 0.04
+  },
+  {
+   "parent": "cummin_o_rle",
+   "condition": "last==-5",
+   "delta": 1,
+   "q_cal": 0.06
+  },
+  {
+   "parent": "prefix_sum_o_prefix_sum",
+   "condition": "first==-4",
+   "delta": -1,
+   "q_cal": 0.0525
+  },
+  {
+   "parent": "cummin_o_reverse",
+   "condition": "last==-4",
+   "delta": 2,
+   "q_cal": 0.06
+  },
+  {
+   "parent": "(diff_o_reverse)o(abs_o_diff)",
+   "condition": "first==-3",
+   "delta": 1,
+   "q_cal": 0.0575
+  },
+  {
+   "parent": "rle",
+   "condition": "last==-3",
+   "delta": -1,
+   "q_cal": 0.0475
+  }
+ ],
+ "far_atoms": [
+  "prefix_sum_o_prefix_sum_o_cummin",
+  "cummin_o_cummax_o_sign",
+  "prefix_sum_o_cummin_o_cummax",
+  "cummax_o_abs_o_sign",
+  "abs_o_prefix_sum_o_diff",
+  "prefix_sum_o_cummin_o_diff",
+  "diff_o_diff_o_sign",
+  "prefix_sum_o_cummax_o_reverse"
+ ],
+ "catalog_size": 103,
+ "pool_size": 200,
+ "cap": 20,
+ "K1": 10,
+ "arms": [
+  "PASSIVE",
+  "RANDOM",
+  "ACTIVE",
+  "VAL5",
+  "VAL10",
+  "VAL20",
+  "REUSE5"
+ ],
+ "design": "NEAR truth equals a catalog parent except on a rare condition (q in [0.03,0.08] calibration, [0.02,0.12] per pool), so accepting the parent is always wrong; FAR truth is globally distinct depth-3; IN truth is calibrated catalog atoms. Arms share the observation budget and the ACTIVE trajectory.",
+ "hypotheses": {
+  "C0_calibration": "ACTIVE in-world success@10 >= 0.95",
+  "H1_severity": "NEAR ACTIVE false-accept >= 0.80",
+  "H2_gate_collapse": "NEAR VAL10 false-accept >= 0.30",
+  "H3_dose": "NEAR VAL20 false-accept < VAL10 false-accept with >=3 new detections",
+  "H4_contrast": "NEAR VAL20 false-accept - FAR VAL20 false-accept >= 0.20 (paired by seed, bootstrap lower > 0)",
+  "H5_non_inferiority": "IN VAL20 success@10 >= ACTIVE - 0.05 and mean queries <= ACTIVE + 20.5",
+  "C1_instrument": "|NEAR REUSE5 false-accept - ACTIVE| <= 0.001",
+  "H6_exploratory": "Spearman(q, detection) > 0 across the 8 NEAR atoms"
+ },
+ "primary_endpoint": "H1_severity",
+ "secondary_endpoints": [
+  "C0_calibration",
+  "H2_gate_collapse",
+  "H3_dose",
+  "H4_contrast",
+  "H5_non_inferiority",
+  "C1_instrument",
+  "H6_exploratory"
+ ],
+ "statistics": {
+  "unit": "(seed, atom); 16 seeds x 8 atoms per world",
+  "paired": true,
+  "ci": "percentile bootstrap, 5000 reps",
+  "mcnemar": "exact one-sided binomial for H3 direction checks",
+  "multiplicity": "primary H1; secondaries reported individually"
+ },
+ "selection_rule": "IN: G2 atoms ACTIVE-solved on calibration in <=10 queries, hash order. NEAR: for each catalog parent in hash order, first condition in {first==v, last==v} with q in [0.03,0.08], delta in {1,-1,2}, distinct from every catalog atom on calibration and all pools, q in [0.02,0.12] on all pools. FAR: depth-3 base compositions globally distinct on calibration and all pools, hash order. Selection is identifiability-only and independent of outcomes.",
+ "disclosure": "OW-1 found far-novelty false-accept 0.531 for ACTIVE and a 0.0625 residual under VAL10. OW-2 tests the boundary OW-1 named: rare-exception near-misses. The near-miss construction is a conditional perturbation, not a natural domain; this is disclosed as an analogue of rare anomalies.",
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ow1.py": "b50f9eed8a703e02de5ce8881776a28161239cae03251348f22e7c9673494a97",
+  "cain/meta_evo_v9/phase_rsi_ow2.py": "f4b3f65111912e000a1803fbb7df23d59a2e0bcc3818c203dea9165c710385bb"
+ }
+}

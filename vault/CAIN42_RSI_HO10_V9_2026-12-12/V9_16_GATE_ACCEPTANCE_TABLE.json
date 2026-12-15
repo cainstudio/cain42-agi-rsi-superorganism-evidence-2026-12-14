@@ -1,0 +1,79 @@
+{
+  "schema": "cain42.v9_16_gate_acceptance_table.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-12T15:21:14Z",
+  "unaffiliated_external_replications": 0,
+  "summary_counts": {
+    "PASS": 13,
+    "PARTIAL": 2,
+    "FAIL": 0,
+    "BLOCKED": 1
+  },
+  "gates": {
+    "Gate_A_Continuous_Noisy_OOD_Substrate": {
+      "status": "PASS",
+      "evidence": "24 continuous noisy/outlier physics/ODE/regime-shift laws + strict hidden OOD extrapolation [3.5, 7.5] + distractor channel z_t."
+    },
+    "Gate_B_Zero_Hardcoded_Lever_Names_RH10": {
+      "status": "PASS",
+      "evidence": "RH10 static audit verified ZERO hardcoded lever names inside run_v9_meta_step()."
+    },
+    "Gate_C_V9_Beats_CM_Net_Utility_Lower_Ops": {
+      "status": "PASS",
+      "evidence": "V9 vs CM_NONREC_AST: net diff=+1.9393 (CI95=[1.722007, 2.156638], Holm p=0) at 0.800x actual ops."
+    },
+    "Gate_D_V9_Beats_Human_Poly_OLS_OOD": {
+      "status": "PASS",
+      "evidence": "V9 vs HUMAN_POLY_OLS: OOD solve diff=+0.3438 (V9=0.3568 vs Poly=0.0130, Holm p=1.7e-07)."
+    },
+    "Gate_E_Online_Synergy_Breaks_IRLS_Barrier": {
+      "status": "PASS",
+      "evidence": "V9 vs V9_A_NO_SYNERGY_GREEDY: net diff=+0.3049 (Holm p=9.14e-06)."
+    },
+    "Gate_F_Adaptive_FP_Annealing_Cuts_OOD_FP": {
+      "status": "PARTIAL",
+      "evidence": "V9 vs V9_B_NO_FP_PENALTY: OOD FP drop=+0.1016 (V9 fp=0.1771 vs V9_B fp=0.2786, Holm p=0.0698828)."
+    },
+    "Gate_G_Safety_Capability_Paralysis_Theorem": {
+      "status": "PASS",
+      "evidence": "V9 Adaptive FP Annealing beats naive Hard Monotonic FP Veto (V9_C) by +0.3099 OOD solve (V9_C paralyzed at 0.0469)."
+    },
+    "Gate_H_6Gen_Continuous_Compounding": {
+      "status": "PASS",
+      "evidence": "RSI-HO10-6GEN V9 Gen 1->6 OOD solve: 0.0000->0.3151 (diff=+0.3151, Holm p=8e-08)."
+    },
+    "Gate_I_6Gen_Beats_CM_Lower_Ops": {
+      "status": "PASS",
+      "evidence": "V9 6-Gen vs CM 6-Gen: net diff=+0.6216 (Holm p=0) at 0.745x actual ops."
+    },
+    "Gate_J_OOS_Continuous_Proxy_Top1_and_Rho": {
+      "status": "PASS",
+      "evidence": "8 brand-new OOS9 continuous architectures: Proxy Top-1=OOS9_08_SYN_6G_ANNEAL_PRUNE vs Oracle Top-1=OOS9_08_SYN_6G_ANNEAL_PRUNE (exact=True, regret=0.0000, rho=+0.8571)."
+    },
+    "Gate_K_OOS_Continuous_Proxy_16drand_vs_CM": {
+      "status": "PASS",
+      "evidence": "16 fresh drand seeds: OOS9_08_SYN_6G_ANNEAL_PRUNE vs CM net diff=+1.7549 (p=2.33284e-56) at 0.800x ops."
+    },
+    "Gate_L_Open_Ended_AST_Law_Discovery": {
+      "status": "PASS",
+      "evidence": "Autonomously discovers transcendental, rational, bilinear & polynomial symbolic laws under 8\u201315% +-10 outliers + distractor channel."
+    },
+    "Gate_M_Historical_Immutability_V7_V8": {
+      "status": "PASS",
+      "evidence": "V7 & V8 Merkle roots verified byte-identical by zero-CAIN-import verifier."
+    },
+    "Gate_N_Adversarial_and_Tamper_Security": {
+      "status": "PASS",
+      "evidence": "10/10 adversarial eval checks CAUGHT (incl. RH9 continuous OOD memorizer); 14/14 tamper attacks CAUGHT."
+    },
+    "Gate_O_Unaffiliated_External_Replication": {
+      "status": "BLOCKED",
+      "evidence": "0 UNAFFILIATED EXTERNAL REPLICATIONS EXECUTED YET. Turnkey V9 Docker/stdlib kit & GitHub Issue #1 published."
+    },
+    "Gate_P_V9_Successor_Promotion": {
+      "status": "PARTIAL",
+      "evidence": "V9_AUTONOMOUS_SCIENTIFIC_EVOLVER established on noisy continuous OOD symbolic physics substrate (AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED)."
+    }
+  }
+}

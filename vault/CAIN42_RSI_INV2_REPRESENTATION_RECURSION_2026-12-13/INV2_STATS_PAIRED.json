@@ -1,0 +1,271 @@
+{
+ "schema": "cain42.rsi_inv2.paired_stats.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-INV-2-REPRESENTATION-RECURSION",
+ "prereg_sha256": "5a49010b3fbeef8ac673f977752b27118c15ce498cfd1da15e64f4ac23987f99",
+ "note": "Preregistered Fisher tests are retained in INV2_RESULTS.json. This file adds the appropriate paired exact (McNemar) tests and matched-subset cost ratios. The paired test is weaker than the independent-sample Fisher test and is the honest primary inference.",
+ "tests": [
+  {
+   "arm": "ITER1",
+   "baseline": "BASE57",
+   "family": "H8",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P1",
+   "batches": [
+    "confirm"
+   ],
+   "holm_adjusted_p": 9.1552734375e-05
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "BASE57",
+   "family": "H12",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P2",
+   "batches": [
+    "confirm"
+   ],
+   "holm_adjusted_p": 9.1552734375e-05
+  },
+  {
+   "arm": "LIN_ITER1",
+   "baseline": "LIN_BASE",
+   "family": "L1",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P5a",
+   "batches": [
+    "confirm"
+   ],
+   "holm_adjusted_p": 9.1552734375e-05
+  },
+  {
+   "arm": "LIN_ITER1",
+   "baseline": "LIN_BASE",
+   "family": "L2",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P5b",
+   "batches": [
+    "confirm"
+   ],
+   "holm_adjusted_p": 9.1552734375e-05
+  },
+  {
+   "arm": "ITER1",
+   "baseline": "BASE57",
+   "family": "H8s",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P7a",
+   "batches": [
+    "confirm"
+   ],
+   "holm_adjusted_p": 9.1552734375e-05
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "BASE57",
+   "family": "H12s",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P7b",
+   "batches": [
+    "confirm"
+   ],
+   "holm_adjusted_p": 9.1552734375e-05
+  },
+  {
+   "arm": "ITER1",
+   "baseline": "BASE57",
+   "family": "H8",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P10a",
+   "batches": [
+    "repl"
+   ]
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "BASE57",
+   "family": "H12",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P10b",
+   "batches": [
+    "repl"
+   ]
+  },
+  {
+   "arm": "LIN_ITER1",
+   "baseline": "LIN_BASE",
+   "family": "L1",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P10c",
+   "batches": [
+    "repl"
+   ]
+  },
+  {
+   "arm": "ITER1",
+   "baseline": "BASE57",
+   "family": "H8s",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P10d",
+   "batches": [
+    "repl"
+   ]
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "BASE57",
+   "family": "H12s",
+   "pairs": 16,
+   "arm_solves": 16,
+   "base_solves": 0,
+   "discordant_win": 16,
+   "discordant_loss": 0,
+   "mcnemar_p": 1.52587890625e-05,
+   "cp_lower_arm": 0.829250277017519,
+   "id": "P10e",
+   "batches": [
+    "repl"
+   ]
+  }
+ ],
+ "matched_cost_ratios": [
+  {
+   "arm": "ITER1",
+   "baseline": "FLAT2",
+   "family": "H8",
+   "n": 6,
+   "arm_mean_ops": 3732.0,
+   "baseline_mean_ops": 343433.0,
+   "ratio": 0.010866748390515763,
+   "arm_solves": 6,
+   "baseline_solves": 6
+  },
+  {
+   "arm": "ITER1",
+   "baseline": "QUAD57",
+   "family": "H8",
+   "n": 6,
+   "arm_mean_ops": 3732.0,
+   "baseline_mean_ops": 154848.66666666666,
+   "ratio": 0.02410095017500958,
+   "arm_solves": 6,
+   "baseline_solves": 6
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "TRIPLE1",
+   "family": "H12",
+   "n": 6,
+   "arm_mean_ops": 3964.0,
+   "baseline_mean_ops": 113562.5,
+   "ratio": 0.03490588882773803,
+   "arm_solves": 6,
+   "baseline_solves": 6
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "FLAT2",
+   "family": "H12",
+   "n": 6,
+   "arm_mean_ops": 3964.0,
+   "baseline_mean_ops": 2357760.0,
+   "ratio": 0.001681256786102063,
+   "arm_solves": 6,
+   "baseline_solves": 0
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "QUAD57",
+   "family": "H12",
+   "n": 6,
+   "arm_mean_ops": 3964.0,
+   "baseline_mean_ops": 1950540.0,
+   "ratio": 0.0020322577337557805,
+   "arm_solves": 6,
+   "baseline_solves": 0
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "TRIPLE1",
+   "family": "H12s",
+   "n": 6,
+   "arm_mean_ops": 3964.0,
+   "baseline_mean_ops": 113562.0,
+   "ratio": 0.03490604251422131,
+   "arm_solves": 6,
+   "baseline_solves": 6
+  },
+  {
+   "arm": "ITER2",
+   "baseline": "FLAT2",
+   "family": "H12s",
+   "n": 6,
+   "arm_mean_ops": 3964.0,
+   "baseline_mean_ops": 2357760.0,
+   "ratio": 0.001681256786102063,
+   "arm_solves": 6,
+   "baseline_solves": 0
+  }
+ ],
+ "verdict_unchanged": "SELECTIVE_REPRESENTATION_RECURSION_SUPPORTED"
+}

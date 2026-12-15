@@ -1,0 +1,104 @@
+{
+ "schema": "cain42.rsi_ho16.generations.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-16-GENERATIONAL-COMPOUNDING",
+ "frozen_at": "2026-12-12T08:24:52Z",
+ "drand_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721095,
+  "randomness": "50f81810d6bae7824393ae016b1ef0d1138e042423a110e85a801352154ee73e"
+ },
+ "disclosure": "Pilot on non-main seeds (13001-13002) showed GEN1 0.000, GEN2 1.000 with a smaller catalog (32 vs 71 atoms), and random GEN2 1.000. The study tests depth compounding on fresh seeds and reports the policy contrast separately.",
+ "seeds": {
+  "dev": [
+   3618328,
+   3669623,
+   3664811,
+   3619588,
+   3662253,
+   3654861,
+   3639780,
+   3678851,
+   3628722,
+   3689770,
+   3667537,
+   3675164,
+   3643223,
+   3608659,
+   3625474,
+   3652357
+  ],
+  "held": [
+   3718328,
+   3769623,
+   3764811,
+   3719588,
+   3762253,
+   3754861,
+   3739780,
+   3778851,
+   3728722,
+   3789770,
+   3767537,
+   3775164,
+   3743223,
+   3708659,
+   3725474,
+   3752357
+  ],
+  "disjoint": true
+ },
+ "substrate": {
+  "base_ops": [
+   "id",
+   "diff",
+   "sign",
+   "cummax",
+   "cummin",
+   "reverse",
+   "rle",
+   "abs",
+   "prefix_sum",
+   "sort"
+  ],
+  "gen1_size": 71,
+  "gen2_strict_n": 32,
+  "n_tasks": 8,
+  "budget_primary": 800,
+  "budget_low": 400,
+  "calibration": "no GEN1 atom x reducer may fit train+adv+test",
+  "gen2_smaller_than_gen1": true
+ },
+ "arms": [
+  "BASE",
+  "GEN1",
+  "GEN2",
+  "GEN2_RANDOM"
+ ],
+ "hypotheses": {
+  "H1_floor": "GEN1 dev @800 <= 0.05",
+  "H2_compounding": "GEN2 dev @800 >= 0.60 and >= GEN1 + 0.40",
+  "H3_transfer": "GEN2 held @800 >= 0.50 and >= GEN1 + 0.30",
+  "H4_low_budget": "GEN2 dev @400 >= 0.20 and >= GEN1 + 0.10",
+  "H5_policy": "GEN2 dev @800 >= GEN2_RANDOM + 0.05"
+ },
+ "primary_endpoints": [
+  "H1_floor",
+  "H2_compounding",
+  "H3_transfer",
+  "H4_low_budget"
+ ],
+ "main_verdict_rule": "GENERATIONAL_COMPOUNDING_SUPPORTED iff H1..H4. H5 is reported separately as POLICY_SUPERIOR / POLICY_NOT_SUPERIOR.",
+ "statistics": {
+  "paired_seed_effects": true,
+  "ci": "two-sided t, df=15"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2",
+  "cain/meta_evo_v9/generational_atoms.py": "7b5b689b6e344ba5590c5193c52e546ba71e1b9fb15bebf3913d644f09ecbadb",
+  "cain/meta_evo_v9/phase_rsi_ho16.py": "86fcfa9c7f12eea0c947dd05a0beff4ae4b58ace15610ec0321e4b19a1350166",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+  "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+ }
+}

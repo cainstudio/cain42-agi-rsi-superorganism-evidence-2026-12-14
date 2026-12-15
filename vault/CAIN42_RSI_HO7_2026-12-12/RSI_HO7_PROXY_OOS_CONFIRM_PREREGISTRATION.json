@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.rsi_ho7.proxy_oos.confirm_preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-7-PROXY-OOS-CONFIRM",
+ "frozen_at": "2026-12-12T07:00:33Z",
+ "main_prereg_sha256": "14e636fab74e700f3c78c6c25a5409fba82231d96b1a6f557430ff6ebf131adb",
+ "proxy_top1": "N8_RACE_SYN_ARITY1_CAP6",
+ "proxy_architecture": {
+  "name": "N8_RACE_SYN_ARITY1_CAP6",
+  "level": 4,
+  "mechanism": "race_syn_arity1",
+  "screen_mode": "entropy_strata",
+  "screen_k": 2,
+  "sequential_racing": true,
+  "max_arity": 1,
+  "agnostic_synergy": true,
+  "cumulative_refine": true,
+  "thompson_bandit": false,
+  "plateau_early_stop": true,
+  "cand_cap": 6
+ },
+ "oracle_top1_after_selection": "N1_RACE_SYN_CAP8",
+ "note": "Oracle has already been observed; this confirm tests only whether the proxy's fixed pick beats CM, not whether Top-1 matched.",
+ "n_seeds": 24,
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6720927,
+  "randomness": "9060181d4f12c00e899da7e1563d59f4fa7365290488689f519a3deab9423f5d"
+ },
+ "seeds": [
+  1357536,
+  1350275,
+  1421729,
+  1385867,
+  1372556,
+  1438682,
+  1385915,
+  1407374,
+  1370265,
+  1411235,
+  1352565,
+  1422290,
+  1425171,
+  1409523,
+  1432791,
+  1430773,
+  1367769,
+  1418712,
+  1371361,
+  1423451,
+  1375780,
+  1358415,
+  1351333,
+  1366689
+ ],
+ "arms": [
+  "PROXY_SELECTED_2GEN",
+  "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+ ],
+ "primary": {
+  "contrast": "PROXY_SELECTED_2GEN - COMPUTE_MATCHED_UNIVERSAL_NONREC",
+  "sesoi": 0.03,
+  "max_ops_ratio": 1.1,
+  "require_zero_fp": true
+ },
+ "decision_rule": "CONFIRM_PASS iff mean >= +0.03, CI low > 0, ops ratio <= 1.10, 0 FP."
+}

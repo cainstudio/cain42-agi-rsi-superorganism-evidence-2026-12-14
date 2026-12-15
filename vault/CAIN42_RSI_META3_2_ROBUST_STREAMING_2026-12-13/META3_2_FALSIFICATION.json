@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.rsi_meta3_2.falsification.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "label_shuffle": {
+  "solved": 0,
+  "fp": 0,
+  "n": 112
+ },
+ "byzantine_40pct_boundary_breakdown": {
+  "solved": 0,
+  "fp": 0,
+  "n": 16,
+  "note": "Predicted boundary failure: 41.7% corruption exceeds 70% exact-inlier quorum tolerance."
+ },
+ "noise_10_boundary_breakdown": {
+  "solved": 0,
+  "fp": 0,
+  "n": 16,
+  "note": "Predicted boundary failure: |eps|=10 exceeds delta_cap=3; refuses cleanly with 0 FP."
+ },
+ "router_reversal_ablation": {
+  "orig_mean_ops": 12970.5,
+  "rev_mean_ops": 17431.8,
+  "inflation_ratio": 1.344
+ },
+ "byzantine_ood_twin_probe_ablation": {
+  "n": 16,
+  "with_probe_solve": 16,
+  "with_probe_fp": 0,
+  "no_probe_solve": 0,
+  "no_probe_fp": 16
+ }
+}

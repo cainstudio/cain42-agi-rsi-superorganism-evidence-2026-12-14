@@ -1,0 +1,48 @@
+{
+  "schema": "cain42.rsi_ho41.strings.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:24:35Z",
+  "hypothesis": "The HO-40 selection procedure, unchanged, reaches >=0.75 on a string-input suite.",
+  "tasks": [
+    "vowel_minus_digit",
+    "distinct_plus_space",
+    "upper_over_len",
+    "max_run_plus_len",
+    "digit_over_len",
+    "cons_minus_upper"
+  ],
+  "base_features": [
+    "len",
+    "n_vowel",
+    "n_cons",
+    "n_digit",
+    "n_upper",
+    "n_space",
+    "n_distinct",
+    "max_run",
+    "sum_ord",
+    "first_ord",
+    "last_ord",
+    "n_alpha"
+  ],
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722655,
+    "randomness": "b168d80c110be802252fa9d23c55cd1a71f945974c566a1b01a53214c74abea1"
+  },
+  "seeds": [
+    7857619,
+    7825957,
+    7841279,
+    7849081,
+    7820900,
+    7814559,
+    7813038,
+    7854106
+  ],
+  "primary": {
+    "sesoi": 0.75,
+    "require_zero_fp": true
+  }
+}

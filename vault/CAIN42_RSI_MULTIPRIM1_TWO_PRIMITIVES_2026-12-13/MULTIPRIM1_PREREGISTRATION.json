@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.rsi_multiprim1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-MULTIPRIM-1-TWO-PRIMITIVES",
+ "frozen_at": "2026-12-13T15:42:52Z",
+ "question": "Can one process retain two structurally different invented primitives, route to the right one, and invoke them conditionally on a four-type mixed family?",
+ "family": {
+  "P1": [
+   [
+    10,
+    2,
+    "sum"
+   ],
+   [
+    12,
+    -2,
+    "max"
+   ]
+  ],
+  "P2": [
+   "A_count_max",
+   "C_idx_sum_max"
+  ],
+  "D3": [
+   "d3_absmax_d2",
+   "d3_signchg_nz_d1"
+  ],
+  "D2": [
+   "d2_max_diff1",
+   "d2_sum_prefix"
+  ],
+  "held_seeds": [
+   79002,
+   19878,
+   38627,
+   84112,
+   54565,
+   60207,
+   24548,
+   28289,
+   28255,
+   65408,
+   61303,
+   74949
+  ],
+  "budget": 1000
+ },
+ "catalog": {
+  "levers": [
+   "el_adaptive_budget_allocator",
+   "el_cegis_residual_repair",
+   "el_dual_register_grammar",
+   "el_fail_fast",
+   "el_fixpoint_graph_grammar",
+   "el_io_signature_prior",
+   "el_semantic_dedup",
+   "el_stage1_beam_abstraction",
+   "el_three_stage_pipeline_synth",
+   "el_two_stage_compositional_synth"
+  ],
+  "primitives": [
+   "LEN_SCALE",
+   "GLOBAL_CONTEXT"
+  ]
+ },
+ "arms": {
+  "ALL12": "ALL12",
+  "NO_P2": "NO_P2",
+  "NO_P1": "NO_P1",
+  "ALL10": "ALL10",
+  "ALWAYS": "ALWAYS"
+ },
+ "hypotheses": {
+  "H1": "ALL12 P1,P2,D3,D2 each >= 0.95",
+  "H2": "NO_P2 P2 <= 0.05 and NO_P1 P1 <= 0.05",
+  "H3": "ALL12 ops <= 0.80 * ALWAYS ops",
+  "H4": "ALL12 ops <= 1.50 * ALL10 ops",
+  "H5": "correct primitive solves its type on >= 0.90 (P1 by LEN_SCALE, P2 by GLOBAL)"
+ },
+ "decision": "MULTI_PRIMITIVE_COMPOSITION_SUPPORTED iff H1-H5; PARTIAL iff H1,H2; NOT_SUPPORTED otherwise.",
+ "prediction": "ALL12 covers all four types; removing either primitive zeroes its type; conditional invocation costs far less than ALWAYS (fits only on the 4/8 failing tasks) and within 1.5x ALL10. The P2-first order is cheap because the global-context fit is ~30 ops.",
+ "compute_limit": "12 held seeds x 8 tasks x 5 arms; all engine/fit ops charged.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724851,
+  "randomness": "cf27ecbf57c299577b5904eb8282708256dd0a768a5da15b849336c1920f6b51"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/multiprim1.py": "7fa62340b58a787ca21f4616d5ab9b9a2cf4222bd653e5b6e0d3a7deae32426e",
+  "cain/meta_evo_v10/comp2_depth3.py": "0b10771721a7827456d3f472ee5008ea689ec46c2205397a5b6d7ba02035f0c7",
+  "cain/meta_evo_v10/inv1_len_scale.py": "d7209a44bf29027f733cc56baa8a6ae392c49a3695dca4a065d98454c224b636",
+  "cain/meta_evo_v10/inv5_fast_fit.py": "abf58776f2d05ee1fea8f704f685306b2e18432a766f7e96005dff9bd14017f9",
+  "cain/meta_evo_v10/prim2_global_context.py": "278084c514e3cde51071e43cb2e30de57b5a08a455762e30f725ab1fbc977443",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

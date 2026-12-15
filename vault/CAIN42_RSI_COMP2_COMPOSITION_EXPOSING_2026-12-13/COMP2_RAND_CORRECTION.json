@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rsi_comp2.rand_correction.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "parent_prereg_sha256": "8d5ef04b40a5a0d8329592aa879bcd5f9e11d3d0e3e0ce6e968754c879c927b1",
+ "label": "POST_HOC_CONTROL_REPAIR_DEVIATION",
+ "reason": "The frozen RAND sampled min(|FWD|,|dropped|)=5 of 5 dropped levers, making it identical to ALL10. Corrected to 20 independent same-size additions (LODO + 1 random dropped lever).",
+ "fwd_solve": 1.0,
+ "rand_bundle_means": {
+  "0": 0.0,
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.0,
+  "5": 1.0,
+  "6": 1.0,
+  "7": 0.0,
+  "8": 0.0,
+  "9": 0.0,
+  "10": 0.0,
+  "11": 0.0,
+  "12": 1.0,
+  "13": 0.0,
+  "14": 0.0,
+  "15": 0.0,
+  "16": 0.0,
+  "17": 1.0,
+  "18": 1.0,
+  "19": 0.0
+ },
+ "rand_mean": 0.25,
+ "rand_max": 1.0,
+ "bundles_including_3stage": [
+  5,
+  6,
+  12,
+  17,
+  18
+ ],
+ "nonzero_bundles": [
+  5,
+  6,
+  12,
+  17,
+  18
+ ],
+ "note": "Only bundles that happen to include el_three_stage_pipeline_synth can solve the family; all others score 0. The random control is a 1-in-5 lottery on the necessary lever."
+}

@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.rsi_ho20.param_invention.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-20-PARAMETER-INVENTION",
+ "frozen_at": "2026-12-12T08:44:44Z",
+ "question": "Can the system fit a parameterised primitive outside every catalog it was given, and does that beat composition-only search?",
+ "seeds": [
+  15050012,
+  15026617,
+  15012613,
+  15037984,
+  15076533,
+  15004239,
+  15023709,
+  15040731,
+  15020930,
+  15074584,
+  15028866,
+  15004526
+ ],
+ "arms": [
+  "BASE",
+  "DEPTH3",
+  "PARAM",
+  "ORACLE",
+  "RANDOM_M"
+ ],
+ "budget_ops": 3200,
+ "true_params": [
+  5,
+  7,
+  11,
+  13
+ ],
+ "param_grid": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "tasks": "4 per seed: reducer(mod_m(x)) for m in {5,7,11,13}, reducers max/drawdown/sign_changes/distinct",
+ "hypotheses": {
+  "Q1": "held(PARAM) >= 0.70",
+  "Q2": "held(PARAM) - held(ORACLE) >= -0.10",
+  "Q3": "held(PARAM) - held(DEPTH3) >= +0.50"
+ },
+ "decision": "PARAM_INVENTION_SUPPORTED iff Q1 and Q2 and Q3.",
+ "framing": "parameter selection within a declared family, NOT open-ended primitive invention",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721135,
+  "randomness": "c6919ae00d3581f786405b1e77c17fa4b16f4db10551cc3e62ef22ca4515c352"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho20_param_invention.py": "9275d1e99e9ca40507c2c5672fdfb029a87567e400c93fda272943fe1ea96e89",
+  "cain/ho10_power/param_dsl.py": "747c9712b5945e0f4acafd9de9d540fe84d6de0217e2bf28aa3e69b237b916d3",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

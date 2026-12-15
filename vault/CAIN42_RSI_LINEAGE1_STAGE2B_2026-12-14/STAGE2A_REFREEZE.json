@@ -1,0 +1,54 @@
+{
+ "schema": "cain42.rsi_lineage1.stage2a_refreeze.v1",
+ "frozen_at": "2026-12-14T03:25:33Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "base_commit": "c5bf46b8a",
+ "amendment": "STAGE2A_AMENDMENT.md",
+ "evaluator": {
+  "path": "cain/rsi_bench_v1/bench.py",
+  "sha256": "0ae87e96e9a0ebce533b70e7187404912037eb1653184e9562d9badb9547c6d8",
+  "status": "RECONSTRUCTED_STAGE2A_AMENDMENT"
+ },
+ "g0_manifest_sha256": "27530e7ea343345e78aed9e3bbe365683be33a2df73baccfd7d15c80f35cf379",
+ "mechanism_map": {
+  "M1_adequacy": "R1",
+  "M2_validation_placement": "C",
+  "M3_witness_synthesis": "B7",
+  "M4_cost_tier": "REFUSE",
+  "M5_grammar_composition": "C",
+  "M6_noise_selector": "REL2"
+ },
+ "dev_seeds": [
+  99901,
+  99902,
+  99903,
+  99904,
+  99905,
+  99906
+ ],
+ "protected_seeds": [
+  133272,
+  112115,
+  128448,
+  92494,
+  111027,
+  128090,
+  100602,
+  88822,
+  64202,
+  131006,
+  112450,
+  65524
+ ],
+ "protected_task_commitment": "eee498179178acbff5f345faa18621c1af6726e78e68116a22808c0a12a1b934",
+ "protected_tasks": 64,
+ "t5_rule": "T5_STRUCTURALLY_DISTINCT is a declared held-out slot with no current claim; P4 is evaluated on the withheld family RING_40_80.",
+ "compute_ceiling_per_generation": 100000000,
+ "rfc3161": {
+  "obtained": false,
+  "note": "No external timestamp requested for this refreeze; the Stage 2b run preceded this file. Ordering is not proven."
+ },
+ "external_replications": 0,
+ "model_calls": 0,
+ "caveat": "The Stage 2b run used the amended evaluator and seeds. The amendment MD and G0_MANIFEST were written before the run; this refreeze file and its timestamp were written after it."
+}

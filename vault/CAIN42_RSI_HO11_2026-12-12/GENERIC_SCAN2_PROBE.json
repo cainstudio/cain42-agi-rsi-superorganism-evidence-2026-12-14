@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.rsi_ho11.generic_scan2.v1",
+ "seeds": [4900],
+ "per_task": {
+  "cs_max_prefix_fit": false,
+  "cs_peak_count": true,
+  "cs_longest_increasing": false,
+  "cs_inversion_count": false,
+  "cs_max_overlap": false,
+  "cs_min_abs_diff": false,
+  "cs_alternating_max": false,
+  "cs_weighted_sum": true
+ },
+ "solved": 2,
+ "n": 8,
+ "comparators": {
+  "schema_free_prior": 0.0833,
+  "existing_composition_pipe_two_stage_dual": 0.125,
+  "generic_scan2": 0.25,
+  "hand_designed_constraint_schema": 1.0
+ },
+ "verdict": "GENERIC_SCAN2_INSUFFICIENT",
+ "interpretation": "A generic two-lookback scan family raises the fifth family to 2/8 but not above 50%. The remaining tasks require pair-state (inversions), event-sweep (interval overlap), and threshold-dependent accumulators (prefix capacity). The 1.0 result comes from a hand-designed constraint schema, not autonomous invention."
+}

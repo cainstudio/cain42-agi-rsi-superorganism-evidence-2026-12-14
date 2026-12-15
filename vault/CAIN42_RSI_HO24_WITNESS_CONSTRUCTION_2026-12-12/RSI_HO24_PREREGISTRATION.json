@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.rsi_ho24.witness_construction.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-HO-24-WITNESS-CONSTRUCTION",
+ "frozen_at": "2026-12-12T14:54:26Z",
+ "question": "Does a constructed short-input witness space break the 3% over-report floor, and is the gain due to the space or to adaptivity?",
+ "seeds": [
+  19045914,
+  19026633,
+  19005497,
+  19072492,
+  19061621,
+  19053615,
+  19023178,
+  19080968,
+  19037446,
+  19010547,
+  19063618,
+  19041707,
+  19065597,
+  19037938,
+  19080421,
+  19007905,
+  19055203,
+  19077540,
+  19027912,
+  19000542,
+  19056558,
+  19081158,
+  19050010,
+  19038515
+ ],
+ "tasks": 48,
+ "k_max": 8,
+ "short_space": {
+  "alphabet": [
+   -3,
+   0,
+   1,
+   2,
+   3
+  ],
+  "lengths": [
+   1,
+   2,
+   3
+  ],
+  "size": 155
+ },
+ "arms": [
+  "FIXED",
+  "SHORT_RANDOM",
+  "SHORT_WITNESS"
+ ],
+ "hypotheses": {
+  "W1": "SHORT_WITNESS over-report <= 1% at k <= 8",
+  "W2": "SHORT_WITNESS <= FIXED - 2pp at k=8",
+  "W3": "SHORT_WITNESS candidate evals <= 4x FIXED"
+ },
+ "decision": "CONSTRUCTION_SUPPORTED iff W1 and W2; COST_OK iff W3.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6721874,
+  "randomness": "8d760cc7e76d610129c4c6e316d8b3cbd28781d594fa1b50c16a81fc1f644afb"
+ },
+ "code_hashes": {
+  "cain/ho10_power/phase_ho24_witness_construction.py": "cac064748eb629934a5179e6cd5e333596bedfab03477ac944940c3914184790",
+  "cain/ho10_power/phase_ho22_witness_repair.py": "8a920da208bf18fe431f11e45447cc9513c7457043a587530ce64819ef0ca300",
+  "cain/ho10_power/depth_closure.py": "933037a42a71cd0395ccde02426f6711d8f6957e9b19c06f792b62b5171a392b",
+  "cain/meta_evo_v9/atom_dsl.py": "17567de6596e8a33bc0bf5a7b23285d3d3661244e775ec19a337cc533f30a1d2"
+ }
+}

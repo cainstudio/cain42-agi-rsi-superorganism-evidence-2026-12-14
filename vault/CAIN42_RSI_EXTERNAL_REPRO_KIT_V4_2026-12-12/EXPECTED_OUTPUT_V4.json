@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.external_repro.active_probe.v4",
+ "implementation": "20 string atoms, observation noise {-1,0,+1}; stdlib only",
+ "trials": 300,
+ "success": {
+  "passive@2": 0.143333,
+  "fixed@2": 0.153333,
+  "random@2": 0.156667,
+  "active@2": 0.393333,
+  "reversed@2": 0.033333,
+  "passive@4": 0.36,
+  "fixed@4": 0.373333,
+  "random@4": 0.36,
+  "active@4": 0.72,
+  "reversed@4": 0.053333,
+  "passive@6": 0.593333,
+  "fixed@6": 0.576667,
+  "random@6": 0.54,
+  "active@6": 0.84,
+  "reversed@6": 0.056667
+ },
+ "predictions": {
+  "P1_active_at_4_ge_0.65": true,
+  "P2_active_minus_passive_at_4_ge_0.20": true,
+  "P3_active_minus_random_at_4_ge_0.20": true,
+  "P4_active_at_6_ge_0.75": true,
+  "P5_reversed_at_4_le_passive_at_4": true
+ },
+ "passed": true,
+ "note": "Local execution is internal validation, not external replication."
+}

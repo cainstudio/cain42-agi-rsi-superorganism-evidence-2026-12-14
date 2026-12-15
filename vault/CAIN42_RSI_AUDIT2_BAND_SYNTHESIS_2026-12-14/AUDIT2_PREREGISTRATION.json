@@ -1,0 +1,263 @@
+{
+ "schema": "cain42.rsi_audit2.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-AUDIT-2-WITNESS-BAND-SYNTHESIS",
+ "frozen_at": "2026-12-13T23:47:40Z",
+ "question": "Can the AUDIT-1 witness be used to construct the undeclared divergent program (a length band) instead of merely refusing?",
+ "prior_generation": "AUDIT-1: held-out band detection 0.807, false 0.193, but solve 0.000; refusal is not a solve.",
+ "mechanism": "Declared length-ladder audit until sum+1 is observed; binary-search the contiguous band boundaries with [1]*L membership probes; commit sum+1 on [lo,hi] after checking every label.",
+ "audit_ladder": [
+  8,
+  16,
+  24,
+  32,
+  48,
+  64,
+  80,
+  96,
+  112,
+  128
+ ],
+ "maxlen": 160,
+ "bands": {
+  "BAND20_38": [
+   20,
+   38
+  ],
+  "BAND60_72": [
+   60,
+   72
+  ]
+ },
+ "dev_calibration": {
+  "n": 256,
+  "band": {
+   "n": 128,
+   "INFER": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.023132,
+    "abstain": 0.0,
+    "labels": 17.0,
+    "probes": 17.0,
+    "band_ops": 34.0
+   },
+   "INFER2": {
+    "solve": 0.0,
+    "false_commits": 128,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 6.5,
+    "probes": 6.5,
+    "band_ops": 13.0
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.023132,
+    "abstain": 1.0,
+    "labels": 4.5,
+    "probes": 4.5,
+    "band_ops": 9.0
+   },
+   "ORACLE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.023132,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0,
+    "band_ops": 0.0
+   },
+   "EXT16": {
+    "solve": 0.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.023132,
+    "abstain": 1.0,
+    "labels": 20.5,
+    "probes": 20.5,
+    "band_ops": 41.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 128,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0,
+    "band_ops": 0.0
+   }
+  },
+  "coincident": {
+   "n": 64,
+   "INFER": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "INFER2": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "REFUSE": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "EXT16": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "NORMAL": {
+    "solve": 0.0,
+    "false_commits": 64,
+    "false_rate": 1.0,
+    "false_cp95": 1.0,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0,
+    "band_ops": 0.0
+   }
+  },
+  "head": {
+   "n": 64,
+   "INFER": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "INFER2": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "REFUSE": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "EXT16": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 10.0,
+    "probes": 10.0,
+    "band_ops": 20.0
+   },
+   "NORMAL": {
+    "solve": 1.0,
+    "false_commits": 0,
+    "false_rate": 0.0,
+    "false_cp95": 0.04573,
+    "abstain": 0.0,
+    "labels": 0.0,
+    "probes": 0.0,
+    "band_ops": 0.0
+   }
+  }
+ },
+ "test_seeds": [
+  68740,
+  62362,
+  100706,
+  67363,
+  77670,
+  64889,
+  135306,
+  102550,
+  93708,
+  65731,
+  134623,
+  106756
+ ],
+ "beacon": {
+  "source": "drand_public_latest",
+  "round": 6725821,
+  "randomness": "390d9394b7ca1b41bcf8ec1577ef9568b5fc1869673012f1b429f9b2ea2b7871"
+ },
+ "sample": {
+  "band_tasks": 384,
+  "coincident_tasks": 192,
+  "head_tasks": 192
+ },
+ "arms_band": [
+  "INFER",
+  "INFER2",
+  "REFUSE",
+  "ORACLE",
+  "EXT16",
+  "NORMAL"
+ ],
+ "arms_bound": [
+  "INFER",
+  "INFER2",
+  "REFUSE",
+  "EXT16",
+  "NORMAL"
+ ],
+ "hypotheses": {
+  "H1": "INFER pooled solve >= 0.95, false <= 0.05",
+  "H2": "INFER solve >= 0.90 on each held-out band",
+  "H3": "the <=2-label repair fails: INFER2 solve <= 0.10 (negative target sub-hypothesis)",
+  "H4": "REFUSE solve <= 0.05 (refusal is not a solve)",
+  "H5": "ORACLE solve >= 0.95 (upper bound)",
+  "H6": "COINCIDENT INFER solve <= 0.05 (f=0 boundary)",
+  "H7": "HEAD_ONLY false <= 0.01 (no false alarms)",
+  "H8": "INFER labels <= 24 (cost bound)"
+ },
+ "decision_rule": "AUDIT2_SOLVE_SUPPORTED iff H1,H2,H4,H5,H6,H7.",
+ "statistics": "Clopper-Pearson bounds; 12 fresh seeds x 16 tasks per cell. 0/384 has CP95 0.00774.",
+ "compute_limits": {
+  "max_wall_seconds": 600,
+  "max_tasks": 1000,
+  "no_external_api": true,
+  "no_model_calls": true
+ },
+ "protected": "Fresh drand seeds after dev calibration; all prior preregistration seeds excluded; no test data used to tune the mechanism."
+}

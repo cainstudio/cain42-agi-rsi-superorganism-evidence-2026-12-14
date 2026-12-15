@@ -1,0 +1,37 @@
+{
+  "schema": "cain42.rsi_ho36.scaled.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "frozen_at": "2026-12-12T21:15:55Z",
+  "hypothesis": "Beam selection with 8 base features and up to 3 terms reaches >=0.90 on a larger fresh suite.",
+  "tasks": [
+    "var_num",
+    "mean",
+    "range_sq_minus_sum",
+    "len_times_range",
+    "abs_sum_over_len",
+    "pos_minus_neg"
+  ],
+  "beam": 25,
+  "max_terms": 3,
+  "coefficient_bound": 3,
+  "n_seeds": 8,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6722637,
+    "randomness": "280e7f5939659cd723cd358103b6fdf270ec1e154ad7cdee8bdd72f1fe14b018"
+  },
+  "seeds": [
+    7100156,
+    7141839,
+    7179767,
+    7113685,
+    7184944,
+    7159815,
+    7172596,
+    7176562
+  ],
+  "primary": {
+    "sesoi": 0.9,
+    "require_zero_fp": true
+  }
+}

@@ -1,0 +1,155 @@
+{
+ "schema": "cain42.resid7.statistics.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "prereg_sha256": "78592e78217f0656354b1247cea964a24746ed2bbc0570d80df80aadcbd718b4",
+ "seeds": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "n": 16,
+ "STATIC": {
+  "solve": 0.8529411764705882,
+  "ops": 14362.255514705883,
+  "efficiency": 0.7380431323529412
+ },
+ "BUDGET3": {
+  "solve": 0.9411764705882353,
+  "ops": 15178.854779411764,
+  "efficiency": 0.8197456323529412
+ },
+ "BEAM": {
+  "solve": 0.8529411764705882,
+  "ops": 15900.57169117647,
+  "efficiency": 0.7257366029411765
+ },
+ "delta_solve": 0.08823529411764708,
+ "sign_test_p": 3.0517578125e-05,
+ "ops_ratio": 1.0568573135236137,
+ "delta_efficiency": 0.08170250000000004,
+ "eff_sign_test_p": 3.0517578125e-05,
+ "per_phase": {
+  "P1_CLEAN_A": {
+   "static": {
+    "solve": 1.0
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 1.0
+   }
+  },
+  "P2_TRAPS": {
+   "static": {
+    "solve": 0.6
+   },
+   "budget3": {
+    "solve": 0.6
+   },
+   "beam": {
+    "solve": 0.6
+   }
+  },
+  "P3_NOISY": {
+   "static": {
+    "solve": 1.0
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 1.0
+   }
+  },
+  "P4_SHIFT_B": {
+   "static": {
+    "solve": 0.6
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 0.6
+   }
+  },
+  "P5_SIMULTANEOUS": {
+   "static": {
+    "solve": 0.8333333333333334
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 0.8333333333333334
+   }
+  },
+  "P6_GRADUAL": {
+   "static": {
+    "solve": 1.0
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 1.0
+   }
+  },
+  "P7_SURPRISE": {
+   "static": {
+    "solve": 1.0
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 1.0
+   }
+  },
+  "P8_RETURN": {
+   "static": {
+    "solve": 1.0
+   },
+   "budget3": {
+    "solve": 1.0
+   },
+   "beam": {
+    "solve": 1.0
+   }
+  }
+ },
+ "phase_gains": {
+  "P1_CLEAN_A": 0.0,
+  "P2_TRAPS": 0.0,
+  "P3_NOISY": 0.0,
+  "P4_SHIFT_B": 0.4,
+  "P5_SIMULTANEOUS": 0.16666666666666663,
+  "P6_GRADUAL": 0.0,
+  "P7_SURPRISE": 0.0,
+  "P8_RETURN": 0.0
+ },
+ "gates": {
+  "H1_capability": true,
+  "H2_cost": true,
+  "H3_efficiency": true,
+  "H4_specificity": true,
+  "H5_structure_control": true
+ },
+ "compute_charged_ops": 727066,
+ "wall_seconds": 31.488431453704834,
+ "external_replications": 0,
+ "model_calls": 0
+}

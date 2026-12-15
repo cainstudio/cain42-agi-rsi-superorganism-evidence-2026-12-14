@@ -1,0 +1,54 @@
+{
+ "schema": "cain42.rsi_ho39b.curriculum_precheck.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "n_tasks": 144,
+ "n_defective": 24,
+ "catalog_size": 2411,
+ "pool": 160,
+ "fixed_order": {
+  "n": 24,
+  "median": 7,
+  "p95": 41,
+  "max": 65
+ },
+ "greedy_order": {
+  "n": 24,
+  "median": 2,
+  "p95": 3,
+  "max": 4
+ },
+ "fn_fixed": {
+  "1": 0.916667,
+  "2": 0.708333,
+  "4": 0.583333,
+  "8": 0.416667,
+  "16": 0.25,
+  "24": 0.208333,
+  "32": 0.166667,
+  "48": 0.083333,
+  "64": 0.041667,
+  "96": 0.0,
+  "128": 0.0
+ },
+ "fn_greedy": {
+  "1": 0.708333,
+  "2": 0.166667,
+  "4": 0.0,
+  "8": 0.0,
+  "16": 0.0,
+  "24": 0.0,
+  "32": 0.0,
+  "48": 0.0,
+  "64": 0.0,
+  "96": 0.0,
+  "128": 0.0
+ },
+ "min_V_fixed": 64,
+ "min_V_greedy": 4,
+ "gates": {
+  "G1_cover": true,
+  "G2_budget": true,
+  "G3_quality": false
+ },
+ "verdict": "CURRICULUM_PRECHECK_CONFIRMED"
+}

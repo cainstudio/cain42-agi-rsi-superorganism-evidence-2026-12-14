@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.rsi_comp4.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-COMP-4-INVENTED-COMPOSITION",
+ "frozen_at": "2026-12-13T15:32:05Z",
+ "design": {
+  "families": {
+   "X": "scale(10,2) then absmax(ddiff)",
+   "Y": "shift(12,-3) then drawdown(horner)"
+  },
+  "space": {
+   "preprocessors": [
+    "id",
+    "scale_10_2",
+    "scale_10_-2",
+    "neg_10",
+    "shift_10_3",
+    "shift_10_-3",
+    "scale_12_2",
+    "scale_12_-2",
+    "neg_12",
+    "shift_12_3",
+    "shift_12_-3"
+   ],
+   "recipes": [
+    "drawdown_horner",
+    "absmax_ddiff",
+    "sign_nz_diff",
+    "lpr_prefix",
+    "mpz_sign",
+    "max_win3",
+    "sum_maj",
+    "absdiff_x0"
+   ]
+  },
+  "dev_seeds": [
+   9601,
+   9602,
+   9603
+  ],
+  "confirm_seeds": [
+   8743399,
+   8782498,
+   8772099,
+   8703231,
+   8728885,
+   8729785,
+   8771465,
+   8708407,
+   8719402,
+   8730778,
+   8773128,
+   8745898,
+   8759741,
+   8704072,
+   8742563,
+   8747755
+  ],
+  "n_confirm": 16,
+  "budget": 1000,
+  "budget8": 8000
+ },
+ "hypotheses": {
+  "H1": "engine 1x and 8x <=0.05 on X and Y",
+  "H2": "composed >=0.90 on both",
+  "H3": "fitted composition matches true >=0.90",
+  "H4": "ablate and ablate_pre <=0.10",
+  "H5": "composed > random composition p<0.05",
+  "H6": "procedure selects different compositions for X and Y",
+  "H7": "composed total <=2.0x engine_8x total"
+ },
+ "decision": "INVENTED_COMPOSITION_SUPPORTED iff H1,H2,H4,H5,H6.",
+ "randomness_beacon": {
+  "source": "drand_public_latest",
+  "round": 6724830,
+  "randomness": "edd476f0e9878e49a2a4db6e833ee5d63b50a729e4dc74adbdb10a391e368e49"
+ },
+ "code_hashes": {
+  "cain/meta_evo_v10/comp4_invented_composition.py": "c2f241c6c0f91546728af9b00ce58c87774786f034467a38850b750edea47433",
+  "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80"
+ }
+}

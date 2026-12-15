@@ -1,0 +1,170 @@
+{
+ "schema": "cain42.rsi_bound1.preregistration.v1",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_id": "RSI-BOUND-1-BELIEF-STATE-COVER",
+ "frozen_at": "2026-12-13T22:51:17Z",
+ "question": "What is the minimum label cost of detecting a divergence when the error type is unidentifiable, and does an exact belief-state DP over the declared error ontology beat the fixed hedge?",
+ "mechanism": "Finite-horizon DP over the subset of declared divergence candidates still possible; V_r(S)=max_p[q+(1-q)V_{r-1}(S\\H_p)].  V_4(full) is the maximum detection probability with 4 labels under the declared prior.",
+ "declared_ontology": {
+  "TAIL_LEN_40": {
+   "axis": "len",
+   "f": 0.632153,
+   "n_div": 464
+  },
+  "TAIL_LEN_64": {
+   "axis": "len",
+   "f": 0.452316,
+   "n_div": 332
+  },
+  "TAIL_LEN_96": {
+   "axis": "len",
+   "f": 0.234332,
+   "n_div": 172
+  },
+  "TAIL_LEN_120": {
+   "axis": "len",
+   "f": 0.070845,
+   "n_div": 52
+  },
+  "TAIL_LEN_126": {
+   "axis": "len",
+   "f": 0.029973,
+   "n_div": 22
+  },
+  "TAIL_MAG_9": {
+   "axis": "mag",
+   "f": 0.573569,
+   "n_div": 421
+  },
+  "TAIL_MAG_65": {
+   "axis": "mag",
+   "f": 0.311989,
+   "n_div": 229
+  },
+  "TAIL_MAG_513": {
+   "axis": "mag",
+   "f": 0.021798,
+   "n_div": 16
+  },
+  "TAIL_MAG_1025": {
+   "axis": "mag",
+   "f": 0.010899,
+   "n_div": 8
+  },
+  "BAND_LEN_40_56": {
+   "axis": "band",
+   "f": 0.115804,
+   "n_div": 85
+  },
+  "BAND_LEN_80_96": {
+   "axis": "band",
+   "f": 0.115804,
+   "n_div": 85
+  },
+  "BAND_LEN_110_124": {
+   "axis": "band",
+   "f": 0.10218,
+   "n_div": 75
+  },
+  "COINCIDENT": {
+   "axis": "none",
+   "f": 0.0,
+   "n_div": 0
+  },
+  "HEAD_ONLY": {
+   "axis": "none",
+   "f": 0.0,
+   "n_div": 0
+  }
+ },
+ "held_out": {
+  "name": "BAND_LEN_20_38",
+  "axis": "band",
+  "f": 0.145777,
+  "note": "not in the DP candidate sets"
+ },
+ "unique_patterns": 32,
+ "dp_curve_A": [
+  0.0,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "dp_curve_B": [
+  0.0,
+  0.6,
+  0.666667,
+  0.733333,
+  0.8
+ ],
+ "priors": {
+  "A": {
+   "tail": 0.3,
+   "band": 0.3,
+   "coincident": 0.2,
+   "head": 0.2
+  },
+  "B": {
+   "tail": 0.6,
+   "band": 0.2,
+   "coincident": 0.1,
+   "head": 0.1
+  }
+ },
+ "policies": {
+  "BASE": "no gate",
+  "EXT8": "extremal + 7 random",
+  "EXT16": "extremal + 15 random",
+  "SEQ8T25": "POL-1 sequential stopping, max 8",
+  "DP4A": "4-label DP policy under prior A",
+  "DP4B": "4-label DP policy under prior B",
+  "ORACLE_POLICY": "family-aware diagnostic upper bound",
+  "ADAPT_RIVAL": "label-free rival score (POL-1)",
+  "ORACLE1": "in-band probe diagnostic"
+ },
+ "hypotheses": {
+  "H1": "DP cover: curve_A[4] == nonempty mass A (0.6) and curve_B[4] == 0.8; DP4A/DP4B divergent-task detection >= 0.98.",
+  "H2": "Efficiency: DP4A test-A labels <= ORACLE_POLICY labels + 0.5 and <= EXT16 labels - 2.0; divergent detection >= EXT16 - 0.02.",
+  "H3": "Paired label reduction: DP4A - EXT16 mean labels <= -2.0 on the declared A mixture.",
+  "H4": "Upper bound: no empirical policy has (labels <= 4, detection > DP4A + 0.02) on test A.",
+  "H5": "Boundaries: COINCIDENT every policy false 1.0; HEAD_ONLY false 0.0, solve 1.0.",
+  "H6": "Mixture shift: DP4B on test B has divergent detection >= 0.98 and labels <= ORACLE_POLICY + 0.5.",
+  "H7": "Ontology boundary: on the held-out band, DP4A/DP4B detection <= 0.10 while EXT16 detection >= 0.50.  The cover is ontology-specific."
+ },
+ "decision": "COVER_SUPPORTED_ONTOLOGY_BOUNDED iff H1-H7; COVER_SUPPORTED iff H1-H6 and not H7; PARTIAL otherwise.",
+ "sample": {
+  "n_test_seeds": 12,
+  "tasks_per_family_per_seed": 16,
+  "n_families": 15,
+  "test_seeds_derived_from": {
+   "source": "drand_public_latest",
+   "round": 6725708,
+   "randomness": "d7bf9c11d683b74b03cb5a12c6ef727f842efbf4a1e59ec828758a7326865d69"
+  }
+ },
+ "test_seeds": [
+  76680,
+  55971,
+  48575,
+  42766,
+  89505,
+  84475,
+  85961,
+  24472,
+  31650,
+  65578,
+  39418,
+  42568
+ ],
+ "external_replications": 0,
+ "model_calls": 0,
+ "code_sha256": {
+  "cain/meta_evo_v10/label_bound.py": "4a89816bd68f24c2f0d9b65504ce7b3e74e0005ca96f7c39ba17c993ee5570ef",
+  "cain/meta_evo_v10/observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5",
+  "cain/meta_evo_v10/probe_policy.py": "c2c8f7dc2aba74cf8c7c93b0df6e90e22ecf02d98321fdb699df923ca08a8cce",
+  "cain/meta_evo_v10/separating_certificate.py": "f8e7b633725a32a28250e554bb76e549d7ef7da94fd21d513039c4c144d8fba6",
+  "cain/meta_evo_v10/query_or_invent.py": "3e42e12ce3ae9ebe4f9fcebeceaa4f1a5fe58668c940ccf9b0a61882f11a229d"
+ }
+}
