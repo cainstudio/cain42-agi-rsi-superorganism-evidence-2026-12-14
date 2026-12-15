@@ -2,6 +2,16 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## Corrections — 2026-12-15
+
+Additive; no original evidence, recorded result or status changed. See [`corrections-2026-12-15/`](corrections-2026-12-15/README.md).
+
+- Added a cause for each of the 22 sealed-bundle checks that did not pass. The recorded 749 of 771 is unchanged.
+- EXTBENCH-RSI-1 H2 should be read as inconclusive: it met its rule, but its interval includes zero.
+- KSR-81R: no second-order gain at equal compute (KSR-143R, +0.0433 against a 0.05 bar).
+- HDA-1: the missing preregistration and timestamp were added to its repository. Its verifier now reports 16 of 17.
+- Added a draft evidence-level table with its scorer, a preflight gate, and a single starting point for replicators.
+
 ## v1.0.0 — 2026-12-15
 
 First release. Evidence cutoff: 2026-12-14.
