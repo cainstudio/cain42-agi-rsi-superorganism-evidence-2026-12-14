@@ -1,0 +1,279 @@
+[
+ {
+  "study": "RSI-LINEAGE-1b (retrospective)",
+  "per_endpoint_alpha_bonferroni": 0.025,
+  "endpoints": {
+   "H5 inheritance ablation": {
+    "decision": "BLOCK",
+    "gates": [
+     {
+      "gate": "G3_ARMS_DIFFER",
+      "ok": false,
+      "blocking": true,
+      "detail": "treatment and control execute THE SAME procedure; only the random draws differ"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=12 is 0.000244; per-endpoint alpha 0.025"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": false,
+      "blocking": true,
+      "detail": "pilot differences have zero variance: power is undefined, check G1"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   },
+   "H7 tier-5 transfer": {
+    "decision": "BLOCK",
+    "gates": [
+     {
+      "gate": "G1_RESPONSIVE",
+      "ok": false,
+      "blocking": true,
+      "detail": "range over all reachable options 0.0000 vs SESOI 0.03"
+     },
+     {
+      "gate": "G2_HEADROOM",
+      "ok": false,
+      "blocking": true,
+      "detail": "control leaves 0.0000 headroom vs SESOI 0.03"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=12 is 0.000244; per-endpoint alpha 0.025"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": false,
+      "blocking": true,
+      "detail": "pilot differences have zero variance: power is undefined, check G1"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   }
+  },
+  "decision": "BLOCK"
+ },
+ {
+  "study": "RSI-LINEAGE-2 (retrospective)",
+  "per_endpoint_alpha_bonferroni": 0.025,
+  "endpoints": {
+   "H5 inheritance ablation": {
+    "decision": "BLOCK",
+    "gates": [
+     {
+      "gate": "G4_FAIR_START",
+      "ok": false,
+      "blocking": true,
+      "detail": "control starts +0.0692 relative to treatment (tolerance 0.015)"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=12 is 0.000244; per-endpoint alpha 0.025"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": true,
+      "blocking": true,
+      "detail": "power 0.99 at n=12, planning SD 0.0232; n needed 6"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   },
+   "H7 tier-5 transfer": {
+    "decision": "BLOCK",
+    "gates": [
+     {
+      "gate": "G1_RESPONSIVE",
+      "ok": false,
+      "blocking": true,
+      "detail": "range over all reachable options 0.0000 vs SESOI 0.03"
+     },
+     {
+      "gate": "G2_HEADROOM",
+      "ok": false,
+      "blocking": true,
+      "detail": "control leaves 0.0000 headroom vs SESOI 0.03"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=12 is 0.000244; per-endpoint alpha 0.025"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": false,
+      "blocking": true,
+      "detail": "pilot differences have zero variance: power is undefined, check G1"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   }
+  },
+  "decision": "BLOCK"
+ },
+ {
+  "study": "RSI-LINEAGE-3 (retrospective)",
+  "per_endpoint_alpha_bonferroni": 0.0125,
+  "endpoints": {
+   "H1 inherited vs human strategy": {
+    "decision": "OK",
+    "gates": [
+     {
+      "gate": "G2_HEADROOM",
+      "ok": true,
+      "blocking": true,
+      "detail": "control leaves 0.0604 headroom vs SESOI 0.02"
+     },
+     {
+      "gate": "G4_FAIR_START",
+      "ok": true,
+      "blocking": true,
+      "detail": "control starts +0.0000 relative to treatment (tolerance 0.01)"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=48 is 3.55e-15; per-endpoint alpha 0.0125"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": true,
+      "blocking": true,
+      "detail": "power 0.99 at n=48, planning SD 0.0291; n needed 21"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   },
+   "H2 strategy without genome": {
+    "decision": "OK",
+    "gates": [
+     {
+      "gate": "G4_FAIR_START",
+      "ok": true,
+      "blocking": true,
+      "detail": "control starts +0.0000 relative to treatment (tolerance 0.01)"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=48 is 3.55e-15; per-endpoint alpha 0.0125"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": true,
+      "blocking": true,
+      "detail": "power 1.00 at n=48, planning SD 0.0247; n needed 15"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   },
+   "inheritance vs NO_INHERIT": {
+    "decision": "BLOCK",
+    "gates": [
+     {
+      "gate": "G4_FAIR_START",
+      "ok": false,
+      "blocking": true,
+      "detail": "control starts +0.0667 relative to treatment (tolerance 0.01)"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=48 is 3.55e-15; per-endpoint alpha 0.0125"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": true,
+      "blocking": true,
+      "detail": "power 0.92 at n=48, planning SD 0.0383; n needed 35"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   },
+   "H6 tier-5 transfer": {
+    "decision": "BLOCK",
+    "gates": [
+     {
+      "gate": "G1_RESPONSIVE",
+      "ok": false,
+      "blocking": true,
+      "detail": "range over all reachable options 0.0000 vs SESOI 0.02"
+     },
+     {
+      "gate": "G2_HEADROOM",
+      "ok": false,
+      "blocking": true,
+      "detail": "control leaves 0.0000 headroom vs SESOI 0.02"
+     },
+     {
+      "gate": "G5_P_REACHABLE",
+      "ok": true,
+      "blocking": true,
+      "detail": "smallest attainable exact p at n=48 is 3.55e-15; per-endpoint alpha 0.0125"
+     },
+     {
+      "gate": "G6_POWER",
+      "ok": false,
+      "blocking": true,
+      "detail": "pilot differences have zero variance: power is undefined, check G1"
+     },
+     {
+      "gate": "G7_STRONG_BASELINE",
+      "ok": false,
+      "blocking": false,
+      "detail": "no declaration that the control is the strongest non-inheriting method"
+     }
+    ]
+   }
+  },
+  "decision": "BLOCK"
+ }
+]

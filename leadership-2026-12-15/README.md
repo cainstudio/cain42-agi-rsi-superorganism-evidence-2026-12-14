@@ -10,7 +10,7 @@ CAIN-42 is not the leading RSI platform today. It has no independent replication
 
 ## 1. Current standing
 
-CAIN-42 has internal, preregistered evidence of small second-order gains inside its own synthetic program language. It has no evidence of leadership in any of four separate senses:
+CAIN-42 has mixed internal evidence of small second-order gains inside its own synthetic program language: one study supports them, and another found none that met its bar at equal compute. It has no evidence of leadership in any of four separate senses:
 
 - **Research capability:** behind. Competitors improve agents on real software and machine-learning tasks.
 - **Production deployment:** behind. No measured use of CAIN's self-improvement in a production workload was found.
@@ -22,7 +22,7 @@ The registry holds 264 studies: 126 positive, 66 negative, 34 partial, 20 unveri
 | Claim class | Best evidence | Standing |
 | --- | --- | --- |
 | First-order improvement | Stream V2: +0.150 over human design at 0.67× compute, 30 seeds | Supported internally |
-| Second-order improvement | RSI-SO-2: +0.040 [0.013, 0.067] over first-order at 1.006× compute, 24 seeds | Supported internally, small |
+| Second-order improvement | RSI-SO-2: +0.040 [0.013, 0.067] over first-order at 1.006× compute, 24 seeds | Mixed. KSR-143R, against a frozen improver at equal compute, found +0.043 [0.021, 0.066], below its 0.05 bar, and −0.007 when the control had 1.16× the budget ([details](../corrections-2026-12-15/README.md#3-ksr-81r)) |
 | Second-order transfer to the unseen `dynamic` domain | RSI-SO-2: +0.017 [−0.029, 0.063] | Not established |
 | Third-order improvement | RSI-SO-3: +0.010 [−0.002, 0.023], 16 seeds | Not established |
 | Compounding of the improver | RSI-SO-2: generation 6 vs 1, +0.023 [−0.021, 0.067] | Not established |
@@ -38,8 +38,8 @@ Everything here is internal checking. None of it counts as independent replicati
 
 - **Evidence is intact.** All 10,404 baseline files are present and 10,392 are byte-identical. The other 12 are explained: 9 belong to a README commit made at 03:27 UTC on 15 December, and 3 are live databases.
 - **Verifiers pass.** SO-2/SO-3 (17/17), HO-7 (17/17), EXTBENCH (13/13), KSR-81R frozen files (10/10), and all SO-4 verifiers.
-- **KSR-81R reproduces on a live re-run.** All 40 seeds were re-executed and 14 of 14 primary claims passed ([evaluator output](evidence/ksr81r_internal_rerun_evaluation.json)). This was an internal run.
-- **One verifier fails, for a packaging reason.** The HDA-1 repository scores 15/16 because its preregistration file is missing. A copy in another CAIN repository verifies, timestamped 11 December 20:57 UTC.
+- **KSR-81R reproduces on a live re-run.** All 40 seeds were re-executed and 14 of 14 primary claims passed ([evaluator output](evidence/ksr81r_internal_rerun_evaluation.json)). This was an internal run. Reproducing the numbers does not repair the design: three of those claims used controls that reset their library, so they [do not show a gain at equal compute](../corrections-2026-12-15/README.md#3-ksr-81r).
+- **One verifier fails.** The HDA-1 repository scored 15/16 because its preregistration file was missing. The file has since been added and its timestamp verifies, but a newly enabled check needs three source files that are not public, so it now [scores 16/17](../corrections-2026-12-15/README.md#4-hda-1-timestamp-files).
 - **Headline numbers reproduce from raw rows** for SO-2, SO-4 and EXTBENCH.
 
 The recomputation also found problems that the public pages do not state:
@@ -76,6 +76,8 @@ The closest rival is AIDE², which ran the same decisive test CAIN needs and cal
 
 ### Leadership scorecard
 
+A separate [evidence-level table](../corrections-2026-12-15/evidence-levels/README.md) uses a different 0 to 5 scale and different dimensions. The numbers are not interchangeable, and neither table is a ranking.
+
 CAIN leads on none of the 14 dimensions. Scores are the auditing agent's judgement under this fixed rule, and there is deliberately no overall total:
 
 - **0** none
@@ -89,7 +91,7 @@ CAIN leads on none of the 14 dimensions. Scores are the auditing agent's judgeme
 | Dimension | CAIN | Best public evidence | Threshold to claim the lead |
 | --- | --- | --- | --- |
 | A. Novel invention | 2 | AlphaEvolve, 3 | Outside experts confirm novelty against the literature |
-| B. Improving the discovery process | 2 | HyperAgents, 3 | Gain over a frozen improver on unseen families, replicated |
+| B. Improving the discovery process | 2 (mixed) | HyperAgents, 3 | Gain over a frozen improver on unseen families, replicated |
 | C. Higher-order improvement | 1 | None found | A third-order gain with its own ablation |
 | D. Multi-generation compounding | 1 | Unresolved for all; AIDE² and HyperAgents both inconclusive | Last improver beats the first improved one at equal compute |
 | E. Transfer | 1 | HyperAgents, AIDE², 3 | Three unseen families, each above the smallest effect of interest |
@@ -208,7 +210,7 @@ Five kinds of check are counted separately. Only the last counts as scientific r
 | 4. Live engine reproduction | 0 outside |
 | 5. Unaffiliated scientific replication | **0** |
 
-**Order of invitations:** KSR-81R first, because it runs in minutes. Then the negative inheritance results (LINEAGE), since confirming a failure builds trust. IGNITION-1 comes last, once it is frozen. Any payment must be fixed in advance, not depend on the outcome, and be disclosed.
+**Order of invitations:** [LINEAGE-3](../corrections-2026-12-15/START_HERE.md) first: it is short, complete and a null result, so nobody is asked to endorse a success. KSR-81R follows, with its control problem disclosed. IGNITION-1 comes last, once it is frozen. Any payment must be fixed in advance, not depend on the outcome, and be disclosed.
 
 ## 10. Public leadership strategy
 
@@ -255,7 +257,7 @@ Before day 90, add a separate research machine of about 8 cores, 32 GB of memory
 
 - Re-hashed the 10,404-file evidence baseline: nothing missing, 12 explained changes.
 - Re-ran the public verifiers and recomputed SO-2, SO-4 and EXTBENCH from raw rows.
-- Re-ran the KSR-81R engine on all 40 seeds. Its evaluator returned REPRODUCED: 14 of 14 primary claims, 0 mismatches across 15 fixed arms, and 6 disclosed deviations in one secondary control. **This was an internal run, so it does not count as independent replication.**
+- Re-ran the KSR-81R engine on all 40 seeds. Its evaluator returned REPRODUCED: 14 of 14 primary claims, 0 mismatches across 15 fixed arms, and 6 disclosed deviations in one secondary control. **This was an internal run, so it does not count as independent replication**, and the [known control problem](../corrections-2026-12-15/README.md#3-ksr-81r) remains.
 - Reviewed 14 competitor groups and scored 14 leadership dimensions.
 - Built the IGNITION-1 engine, analysis, verifier, tamper tests and replication kit, and ran a 24-lineage pilot.
 - Wrote eight corrections, a 16-claim evidence matrix and a replication report form.

@@ -2,13 +2,23 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
-## Unreleased — leadership audit, 2026-12-15
+## Leadership audit — 2026-12-15
 
 - Added [`leadership-2026-12-15/`](leadership-2026-12-15/README.md): standing, competitor matrix, 14-dimension scorecard, ranked portfolio and roadmap. No status changes.
 - Added eight [corrections and clarifications](leadership-2026-12-15/CORRECTIONS.md), including EXTBENCH-RSI-1 H2, the RSI-SO-2 unseen domain and the RSI-SO-4 interpretation. Original files are unchanged.
 - Added a draft preregistration, engine and replication kit for IGNITION-1. The 24-lineage dev-only pilot is included; it failed its equal-cost gate and shows no evidence of compounding. **The confirmatory experiment is not frozen and not run.**
 - Added the evaluator output of an internal live re-run of KSR-81R (14 of 14 primary claims). Not an independent replication.
 - Added an issue form for replication reports.
+
+## Corrections — 2026-12-15
+
+Additive; no original evidence, recorded result or status changed. See [`corrections-2026-12-15/`](corrections-2026-12-15/README.md).
+
+- Added a cause for each of the 22 sealed-bundle checks that did not pass. The recorded 749 of 771 is unchanged.
+- EXTBENCH-RSI-1 H2 should be read as inconclusive: it met its rule, but its interval includes zero.
+- KSR-81R: no second-order gain at equal compute (KSR-143R, +0.0433 against a 0.05 bar).
+- HDA-1: the missing preregistration and timestamp were added to its repository. Its verifier now reports 16 of 17.
+- Added a draft evidence-level table with its scorer, a preflight gate, and a single starting point for replicators.
 
 ## v1.0.0 — 2026-12-15
 

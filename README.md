@@ -22,6 +22,8 @@ This repository is the first single place where the whole CAIN-42 research recor
 
 Every number on this page links to the package that produced it.
 
+> **Corrections, 15 December 2026.** KSR-81R shows no second-order gain at equal compute, EXTBENCH-RSI-1 H2 is inconclusive, and the 22 unpassed bundle checks are explained. [Read them](corrections-2026-12-15/README.md). Want to test us? [Start here](corrections-2026-12-15/START_HERE.md).
+
 ## Navigate
 
 | | Section | What you will find |
