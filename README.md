@@ -16,6 +16,8 @@
 > ## Central evidence hub
 > **Start with [AGI_RSI_EVIDENCE_HUB.md](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** for a single GitHub entry point to the public research HQ, audit snapshot, decisive study families, negative results, reproduction kits, and verifiers.
 >
+> **NEW (15 December 2026) — [DISCOP-1 Autonomous Discovery Qualification Record](https://github.com/cainstudio/cain42-discop1-qualification):** Frozen 24-seed development pilot (28,080 evals), 20-arm causal ablation matrix, 4-seed standard-library learning failure diagnosis, 500-sample operator provenance & exactness audit, offline verifier (`verify_offline.py`), and Gate A–H ledger (`A/B/C/H: PARTIAL`, `D/F: FAILED`, `E/G: NOT STARTED`). LIB-2 remains strictly on hold.
+>
 > Current **RSI leadership qualification: NOT ACHIEVED** ([eight-gate matrix](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/qualification-2026-12-15/README.md)). Negative and null results stay beside positive results.
 
 This repository is the first single place where the whole CAIN-42 research record, up to the December 14, 2026 cutoff, can be read, checked and challenged. It is built from the original artifacts:
