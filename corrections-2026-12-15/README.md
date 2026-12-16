@@ -1,6 +1,6 @@
 # Corrections and additions, 15 December 2026
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; run output not public yet). Neither covers the studies on this page, which are internal studies**
 
 Six additive items. No original evidence file, recorded result or status has changed. This was internal work by FIRME AI CORPORATION, not an independent review.
 

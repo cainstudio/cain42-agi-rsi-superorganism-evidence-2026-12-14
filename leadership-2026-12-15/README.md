@@ -2,7 +2,7 @@
 
 **15 December 2026. Written by an AI agent (Claude) working for the project, so this is an internal audit, not an independent review.**
 
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; run output not public yet). Neither covers the studies on this page, which are internal studies
 
 CAIN-42 is not the leading RSI platform today. It has no independent replication, and others show self-improvement on real software tasks. Its realistic opening is a question the field has left unresolved: whether a self-improved improver is better at improving.
 

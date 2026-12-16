@@ -1,6 +1,6 @@
 # Ninth correction: recursive studies compared with everything switched on
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; run output not public yet). Neither covers the studies on this page, which are internal studies**
 
 RSI-SO-2 to RSI-HO-10 (V4 to V9) start from an engine whose hand-written improvements, called levers, are switched off. The recursive system then searches for which ones to switch on. Their reports do not compare against the obvious fixed alternative: switch all of them on and skip the recursion.
 

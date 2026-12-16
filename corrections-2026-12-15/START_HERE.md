@@ -1,6 +1,6 @@
 # Start here: replicate or refute LINEAGE-3
 
-**Independent external replications so far: 0.** One honest run by someone unaffiliated with us would be the first, whether or not it agrees.
+**Nobody outside has repeated LINEAGE-3 yet.** One honest run by someone unaffiliated with us would be the first for this study, whether or not it agrees. [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) and [Darla Brown](https://zenodo.org/records/25246277) have checked other parts of CAIN-42.
 
 **The claim:** letting a system inherit its search strategy did **not** help. The difference was +0.0011, 95% interval −0.0076 to +0.0095, over 48 replicates. Verdict `NO_EFFECT`.
 
