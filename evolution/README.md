@@ -52,6 +52,8 @@ The main results as numbers with intervals, for charts: [effects.json](effects.j
 
 There is no overall intelligence score, because these measures cannot be added up.
 
+**[Project Genesis acceptance registry](acceptance/README.md)**: 17 criteria, with 1 pass, 13 partial and 3 not tested on 16 December 2026.
+
 ## Rules
 - Finished entries are never edited. A correction is a new entry that names the old one.
 - Failed studies are entered in the same way as successful ones.

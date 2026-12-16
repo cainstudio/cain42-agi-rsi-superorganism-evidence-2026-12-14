@@ -23,6 +23,8 @@ We do not yet know what decides this. One idea is that learning pays when many t
 
 **[Evolution ledger and daily scorecard](evolution/README.md)**: which study came from which, what each showed, and whether learning repaid its compute.
 
+**[Project Genesis acceptance registry](evolution/acceptance/README.md)**: where each of 17 criteria stands. On 16 December 2026: 1 pass, 13 partial, 3 not tested.
+
 <!-- PINNED-EVIDENCE:BEGIN -->
 ## 📌 Pinned: newest CAIN-42 AGI–RSI superorganism evidence (16 December 2026)
 
