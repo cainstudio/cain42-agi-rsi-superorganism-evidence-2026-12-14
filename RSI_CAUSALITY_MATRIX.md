@@ -1,6 +1,6 @@
 # RSI causal evidence matrix (cutoff 2026-12-14)
 
-✅ = supported by a preregistered, verifier-backed internal result · ◐ = partial or mixed · ❌ = tested and not supported · — = not tested. *Every* cell is internal: there are 0 independent replications.
+✅ = supported by a preregistered, verifier-backed internal result · ◐ = partial or mixed · ❌ = tested and not supported · — = not tested. *Every* cell is internal, and there are 0 independent scientific replications. The one signed external reproduction, by [Darla Brown](https://zenodo.org/records/25246277), is of the frozen KSR-81R engine.
 
 | Row | Status | Best supporting study | Strongest control | Effect (95% CI) | Compute | Counter-evidence | Independent replication |
 |---|:---:|---|---|---|---|---|:---:|
@@ -16,4 +16,4 @@
 | Compounding | ❌ | RSI-SO-2 E3 | G6 vs G1 paired | +0.023 [−0.021, +0.067] | — | Every arm declines across generations | 0 |
 | Third-order / open-ended | ❌ | RSI-SO-3, PRIM-30, SO3R audit | Q0 | +0.010 [−0.002, +0.023] | 0.858× | `THIRD_ORDER_E2E_NOT_ESTABLISHED` | 0 |
 | Multi-agent superorganism | ❌ | E155 | Single lineages | NOT_TESTABLE | — | 0 accepted, 0 exchanges | 0 |
-| Independent replication | ❌ | — | — | — | — | Reproduction kits exist (EXTERNAL_REPRO_KIT v1–v4, HO-33/34/35); none has been run by an outside party | **0** |
+| Independent replication | ❌ | — | — | — | — | Reproduction kits exist (EXTERNAL_REPRO_KIT v1–v4, HO-33/34/35); none of these has been run by an outside party. A separate kit has: [Darla Brown](https://zenodo.org/records/25246277) signed a run of frozen KSR-81R (run output not public yet) | **0** |
