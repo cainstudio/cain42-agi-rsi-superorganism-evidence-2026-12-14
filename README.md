@@ -21,6 +21,8 @@
 
 We do not yet know what decides this. One idea is that learning pays when many tasks share its cost. A study to test that is being planned. This is learning from experience, not evidence of recursive self-improvement.
 
+**[Evolution ledger and daily scorecard](evolution/README.md)**: which study came from which, what each showed, and whether learning repaid its compute.
+
 <!-- PINNED-EVIDENCE:BEGIN -->
 ## 📌 Pinned: newest CAIN-42 AGI–RSI superorganism evidence (16 December 2026)
 
