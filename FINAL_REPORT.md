@@ -3,6 +3,8 @@
 **FIRME AI CORPORATION · Experimental AGI–RSI Research Superorganism**
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · INDEPENDENT EXTERNAL REPLICATIONS: 0**
 
+> Update, 16 December 2026: [Darla Brown](https://zenodo.org/records/25246277) published a signed report on 15 December 2026 of running the frozen KSR-81R engine on their own device and getting the same result (14 of 14 main checks). The run output is not public yet. It covers KSR-81R only.
+
 Prepared on 2026-12-15 from artifacts that existed by the 2026-12-14 cutoff. Artifacts dated after the cutoff are named and excluded.
 
 ## Claims table

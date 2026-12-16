@@ -2,7 +2,7 @@
 
 1. **Constructed domains.** Every benchmark (KSR-81R, Micro-IR, `bool` / `opt`, the bench-v1 tiers, the five "domains") was built by the same organization. No external benchmark result is part of any RSI verdict. E155 lists "external benchmarks BLOCKED".
 2. **One team, one host, one model family.** All candidate code comes from `claude-haiku-5-5`. There has been no outside reviewer.
-3. **Zero independent replications.** Reproduction kits exist (EXTERNAL_REPRO_KIT v1–v4, HO-33/34/35), but none has been run by an unaffiliated party.
+3. **Zero independent scientific replications.** One outside person, [Darla Brown](https://zenodo.org/records/25246277), published a signed report of rerunning the frozen KSR-81R engine (15 December 2026; run output not public yet). For the other studies: Reproduction kits exist (EXTERNAL_REPRO_KIT v1–v4, HO-33/34/35), but none has been run by an unaffiliated party.
 4. **Closed substrates.** The post-LINEAGE-3 forensics (after the cutoff) found that bench-v1 has a closed candidate space: every target is already in the candidate sets, with 4,914 behaviourally distinct genomes on dev. Results on such substrates cannot show open-ended invention.
 5. **Compute confounds.** HDA-1 needed 1.87× compute. LINEAGE-1's gain came with 2.66× ops. LINEAGE-1 bench's verdict is `C_COMPUTE`. Every claim here is reported with its compute ratio.
 6. **Design vs discovery.** Several "inventions" are hand-specified templates with fitted parameters (INV-1, grade C). Several "learned" components lose to fixed designs (HO-59A, HO-59 static-short).
