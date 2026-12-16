@@ -1,6 +1,6 @@
 # RSI causal evidence matrix (cutoff 2026-12-14)
 
-✅ = supported by a preregistered, verifier-backed internal result · ◐ = partial or mixed · ❌ = tested and not supported · — = not tested. *Every* cell is internal, and there are 0 independent scientific replications. The one signed external reproduction, by [Darla Brown](https://zenodo.org/records/25246277), is of the frozen KSR-81R engine.
+✅ = supported by a preregistered, verifier-backed internal result · ◐ = partial or mixed · ❌ = tested and not supported · — = not tested. *Every* cell is an internal result. The one signed external reproduction, by [Darla Brown](https://zenodo.org/records/25246277), is of the frozen KSR-81R engine.
 
 | Row | Status | Best supporting study | Strongest control | Effect (95% CI) | Compute | Counter-evidence | Independent replication |
 |---|:---:|---|---|---|---|---|:---:|

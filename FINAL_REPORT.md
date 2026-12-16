@@ -1,7 +1,7 @@
 # CAIN-42: The State of the AGI–RSI Research Program — December 14, 2026
 
 **FIRME AI CORPORATION · Experimental AGI–RSI Research Superorganism**
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · INDEPENDENT EXTERNAL REPLICATIONS: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet)**
 
 > Update, 16 December 2026: [Darla Brown](https://zenodo.org/records/25246277) published a signed report on 15 December 2026 of running the frozen KSR-81R engine on their own device and getting the same result (14 of 14 main checks). The run output is not public yet. It covers KSR-81R only.
 

@@ -2,7 +2,7 @@
 
 **External reproductions to date: 1 signed and published** (Darla Brown, frozen KSR-81R engine, 15 December 2026, [Zenodo 25246277](https://zenodo.org/records/25246277)).
 
-**Independent scientific replications to date: 0.**
+**External verification: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet). An independent scientific replication, meaning a new implementation on fresh data, is still open.**
 
 On its face, Darla Brown's report describes what the list below asks for: they declare that they are unaffiliated, ran the engine on their own device, and disclosed the differences they saw. It cannot be fully confirmed until the logs and raw output are public.
 

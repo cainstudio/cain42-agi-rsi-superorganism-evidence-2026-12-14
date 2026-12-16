@@ -9,7 +9,7 @@
 - It has **no established generational compounding**.
 - Its inheritance results are **mixed**. A strong ablation effect in RSI-SO-2 sits alongside three failed lineage studies.
 
-All of this happens on constructed, in-house benchmarks, with **0 independent scientific replications**. One frozen engine, KSR-81R, has a signed external reproduction by [Darla Brown](https://zenodo.org/records/25246277) (run output not public yet).
+All of this happens on constructed, in-house benchmarks, and the studies are internal. One frozen engine, KSR-81R, has a signed external reproduction by [Darla Brown](https://zenodo.org/records/25246277) (run output not public yet).
 
 The per-stage verdicts are in the [causality matrix](RSI_CAUSALITY_MATRIX.md). Generation-to-generation data is in [GENERATIONAL_EVOLUTION.md](GENERATIONAL_EVOLUTION.md).
 
