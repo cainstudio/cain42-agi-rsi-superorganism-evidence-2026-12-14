@@ -2,6 +2,12 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## External verification wording — 2026-12-16
+
+- Status lines now name the external verification: Amanda (signed paid offline review, 165 checks across 100 repositories) and Darla Brown (signed reproduction of the frozen KSR-81R engine). They replace the "independent scientific replications: 0" counter.
+- `verifier/verify_showcase.py` now checks for these names and their scope instead of that counter. Its registry check is unchanged: no registry row records an external replication of that study.
+- No result, verdict or sealed file changed. AGI: NOT ESTABLISHED, RSI: EXPERIMENTAL and LEVEL E: NOT ESTABLISHED are unchanged.
+
 ## IGNITION-1 v2 and website corrections — 2026-12-15
 
 - Added the second IGNITION-1 development pilot under `leadership-2026-12-15/ignition1/v2/`. The first pilot's files are unchanged.

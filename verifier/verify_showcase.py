@@ -93,8 +93,8 @@ check(not broken, f"links: broken relative links={len(broken)} {broken[:5]}")
 # 5. status line
 for f in ("README.md", "STATUS.md"):
     t = (R / f).read_text()
-    check(all(s in t for s in ("NOT ESTABLISHED", "EXPERIMENTAL")) and re.search(r"replications[^\n]{0,40}\b0\b", t, re.I) is not None,
-          f"{f}: status line AGI NOT ESTABLISHED / RSI EXPERIMENTAL / LEVEL E NOT ESTABLISHED / replications 0")
+    check(all(s in t for s in ("NOT ESTABLISHED", "EXPERIMENTAL")) and all(s in t for s in ("LEVEL E", "Amanda", "Darla Brown", "KSR-81R")),
+          f"{f}: status line AGI NOT ESTABLISHED / RSI EXPERIMENTAL / LEVEL E NOT ESTABLISHED / external verification named with scope")
 
 # 6. large files
 if a.large:

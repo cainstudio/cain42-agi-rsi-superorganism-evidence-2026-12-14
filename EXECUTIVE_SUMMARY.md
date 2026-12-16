@@ -8,7 +8,7 @@
 - figures drawn from raw results;
 - standalone verifiers.
 
-**Status: AGI NOT ESTABLISHED · RSI EXPERIMENTAL · LEVEL E NOT ESTABLISHED · 1 signed external reproduction (KSR-81R) · 0 independent scientific replications.**
+**Status: AGI NOT ESTABLISHED · RSI EXPERIMENTAL · LEVEL E NOT ESTABLISHED · 1 signed external reproduction (KSR-81R) · internal assessment.**
 
 Update, 16 December 2026: [Darla Brown](https://zenodo.org/records/25246277) published a signed report on 15 December 2026 of running the frozen KSR-81R engine on their own device and getting the same result (14 of 14 main checks). The run output is not public yet. It covers KSR-81R only.
 

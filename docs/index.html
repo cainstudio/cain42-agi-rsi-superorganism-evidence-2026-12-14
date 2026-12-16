@@ -50,7 +50,7 @@ a{color:var(--series-1)}
     <div class="badge"><b>RSI</b>EXPERIMENTAL</div>
     <div class="badge"><b>LEVEL E</b>NOT ESTABLISHED</div>
     <div class="badge"><b>Signed external reproductions</b>1 (<a href="https://zenodo.org/records/25246277">Darla Brown</a>, KSR-81R; run output not public yet)</div>
-    <div class="badge"><b>Independent scientific replications</b>0</div>
+    <div class="badge"><b>External offline review</b>1 signed (Amanda, paid)</div>
   </div>
   <div class="doctrine">AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS · NO AUTHORIZATION → NO EXECUTION</div>
 </header>
@@ -112,7 +112,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 Promise.all([fetch('data/registry.json').then(r=>r.json()),fetch('data/registry_stats.json').then(r=>r.json())]).then(([rows,st])=>{
   const d=st.by_direction;
   const tiles=[[st.vault_packages,'sealed RSI packages in the vault'],[st.rows_at_cutoff,'registry rows at cutoff'],[d.positive||0,'supported / positive (own gates)'],
-    [d.partial||0,'partial'],[d.negative||0,'not supported / null'],[st.with_preregistration,'preregistered packages'],[st.with_rfc3161,'RFC-3161 timestamped'],[1,'signed external reproduction (KSR-81R)'],[0,'independent scientific replications']];
+    [d.partial||0,'partial'],[d.negative||0,'not supported / null'],[st.with_preregistration,'preregistered packages'],[st.with_rfc3161,'RFC-3161 timestamped'],[1,'signed external reproduction (KSR-81R)'],[1,'signed external offline review (Amanda, paid)']];
   document.getElementById('tiles').innerHTML=tiles.map(([v,l])=>`<div class="tile"><div class="v">${esc(v)}</div><div class="l">${esc(l)}</div></div>`).join('');
   const fs=document.getElementById('fs'),fc=document.getElementById('fc');
   [...new Set(rows.map(r=>r.audit_status))].sort().forEach(s=>fs.add(new Option(s,s)));
