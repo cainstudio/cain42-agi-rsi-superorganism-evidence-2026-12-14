@@ -1,8 +1,12 @@
 # Independent replication
 
-**Independent external replications to date: 0.**
+**External reproductions to date: 1 signed and published** (Darla Brown, frozen KSR-81R engine, 15 December 2026, [Zenodo 25246277](https://zenodo.org/records/25246277)).
 
-Everything in this repository was verified by CAIN-42 or by this audit, which ran on CAIN-42's own infrastructure. A replication counts as **independent** only when all of the following hold:
+**Independent scientific replications to date: 0.**
+
+On its face, Darla Brown's report describes what the list below asks for: they declare that they are unaffiliated, ran the engine on their own device, and disclosed the differences they saw. It cannot be fully confirmed until the logs and raw output are public.
+
+Everything else in this repository was verified by CAIN-42 or by this audit, which ran on CAIN-42's own infrastructure. A replication counts as **independent** only when all of the following hold:
 1. It is run by a person or organization unaffiliated with FIRME AI CORPORATION.
 2. It runs on their own hardware, from a fresh download of a tagged release.
 3. It re-executes the experiment, not just its verifier, under the package's preregistered decision rule.

@@ -5,7 +5,8 @@
 | **AGI** | **NOT ESTABLISHED** | Every benchmark is a constructed, in-house micro-domain. There is no broad-capability evaluation. |
 | **RSI** | **EXPERIMENTAL** | First-order gains are preregistered. Second-order RSI is *partially* supported (RSI-SO-1, RSI-SO-2: 3 of 4 endpoints). Generational compounding is NOT established. |
 | **LEVEL E** | **NOT ESTABLISHED** | No qualifying evidence. |
-| **Independent external replications** | **0** | Every verifier, seal, ledger and reproduction in this repository was produced by CAIN-42 itself. |
+| **External reproductions (signed)** | **1** | Added 16 December 2026: Darla Brown published a signed report on 15 December of running the frozen KSR-81R engine on their own device ([Zenodo 25246277](https://zenodo.org/records/25246277)). Run output not public yet. |
+| **Independent scientific replications** | **0** | Apart from that report, every verifier, seal, ledger and reproduction in this repository was produced by CAIN-42 itself. |
 | **External long-horizon rank** | **UNRANKED** | No METR-style time-horizon evaluation has been run. The E124 12-hour run is a local operational record, not a ranking. |
 | **"Superorganism" designation** | Program name only | E155's preregistered NAME_RULE was **not met**. |
 

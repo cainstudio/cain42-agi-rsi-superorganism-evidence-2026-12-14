@@ -2,9 +2,9 @@
 
 ### Experimental AGI–RSI Research Superorganism · FIRME AI CORPORATION · evidence cutoff **December 14, 2026**
 
-| AGI | RSI | LEVEL E | Independent external replications |
-|:---:|:---:|:---:|:---:|
-| **NOT ESTABLISHED** | **EXPERIMENTAL** | **NOT ESTABLISHED** | **0** |
+| AGI | RSI | LEVEL E | External reproductions (signed) | Independent scientific replications |
+|:---:|:---:|:---:|:---:|:---:|
+| **NOT ESTABLISHED** | **EXPERIMENTAL** | **NOT ESTABLISHED** | **1** (Darla Brown, frozen KSR-81R, [Zenodo 25246277](https://zenodo.org/records/25246277); run output not public yet) | **0** |
 
 **AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS.**
 **NO AUTHORIZATION → NO EXECUTION. NO EVIDENCE → NO CLAIM.**
@@ -14,10 +14,11 @@
 <!-- PINNED-EVIDENCE:BEGIN -->
 ## 📌 Pinned: newest CAIN-42 AGI–RSI superorganism evidence (16 December 2026)
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine) · Independent scientific replications: 0**
 
 | Study | What it found | Commit |
 |---|---|---|
+| **[External reproduction by Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown)** | **An outside person ran a CAIN engine and reports the same result.** On 15 December 2026 Darla Brown published a signed statement that they ran the frozen KSR-81R engine on their own Android device: 14 of 14 main checks reproduced, with 6 secondary differences disclosed. The signature is valid. The run logs and raw output are not public yet, so others cannot check the run itself. It covers KSR-81R only, not V6-V14, AGI or RSI. | [Zenodo 25246277](https://zenodo.org/records/25246277) |
 | **[MERT-2: working backwards through two-input operations](https://github.com/cainstudio/cain42-mert2-targetpool-meta-rsi)** | Reports 7 of 10 planned tests supported. Its new step beat V13 on logic circuits (+12.8 points) and on a new arithmetic domain (+9.3), with fewer operations. **Caution:** the text and grid gains over "equal-ledger" search (+37.0, +15.0) use a baseline with duplicate removal switched off, the weakness found in the V13 audit. Reported by its own authors; not yet audited. | [`c05eb42`](https://github.com/cainstudio/cain42-mert2-targetpool-meta-rsi/tree/c05eb42c913139d547ba1d00f4b3af91d236cee2) |
 | **[HIERCOMP-1: layered composition](https://github.com/cainstudio/cain42-hiercomp-1-rsi-study)** | Reports 2 of 10 planned tests supported: +22.0 points on Boolean circuits over a baseline that does remove duplicates. **Extra improvement rounds added nothing**, and transfer to two other domains got worse (-9.0, -4.4). Reported by its own authors; not yet audited. | [`6a0481f`](https://github.com/cainstudio/cain42-hiercomp-1-rsi-study/tree/6a0481f832084af1dd938244137eeb03c1c16698) |
 | **[Learning on the job (development log)](https://github.com/cainstudio/cain42-learning-on-the-job-devlog)** | **Not confirmed: one or two seeds per setting.** Learning which operations to try first, from its own finished work, solved more tasks in all six settings. The recursive loop did not clearly help. Evolving the learning rule itself (META-1) showed no useful room above the human-set rule. | [`1f51e2c`](https://github.com/cainstudio/cain42-learning-on-the-job-devlog/tree/1f51e2ca66b2fb42e5b235533bafd74c1084a21a) |
