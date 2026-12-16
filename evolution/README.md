@@ -30,6 +30,8 @@ One place to see which study came from which, what each showed, and whether lear
 
 "Plan and results published together" means outsiders cannot confirm that the plan came first. "Came from" is the engine or study it directly extends; "new line" means its own files name no direct parent.
 
+The main results as numbers with intervals, for charts: [effects.json](effects.json).
+
 ## Under way
 - **SEQREC-2** (in development): Is it repetition that helps, or the timing of a single update?
 - **PROOF-1** (in development): Do facts the engine invents help prove more theorems?
