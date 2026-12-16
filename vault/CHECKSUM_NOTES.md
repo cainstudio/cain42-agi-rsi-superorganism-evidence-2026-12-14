@@ -110,4 +110,36 @@ Hash `773b57aa407db7a56d12368fa0ef19ea49f777ca5784416c5fb16bbf5fbbdeef`, availab
 - `CAIN42_RSI_OW4_OBSERVABILITY_2026-12-12`
 - `CAIN42_RSI_OW5_UCB_2026-12-12`
 
+## JSON manifests in this repository
+
+A second check on 16 December 2026 also covered the JSON manifests (files such as `MERKLE_MANIFEST.json`). No file here differs from a JSON manifest, but 150 entries name files that are not in this repository:
+
+| Entries | Where the file is |
+|---:|---|
+| 92 | In the [release download](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/releases/tag/v1.0.0) |
+| 50 | In another public CAIN-42 repository |
+| 8 | No public copy found: seven from `data/traces/e124/MANIFEST.json`, and `cain/rsi_bench_v1/bench.py` from `vault/CAIN42_RSI_BENCH1_2026-12-14/G0_MANIFEST.json` |
+
+Every entry is in [CHECKSUM_GAPS_MANIFESTS.csv](CHECKSUM_GAPS_MANIFESTS.csv).
+
+## The same check across all public CAIN-42 repositories
+
+We checked 9,044 checksum lists with 188,256 entries in 935 public repositories. These totals count every copy of a list, so the same gap can appear several times. They leave out `cain42-onjob-1-learning-study`, which was still running when it was checked.
+
+| Finding | Entries |
+|---|---:|
+| File present, but different from its listed checksum | 172 |
+| of these, the listed version was not found anywhere (unresolved) | 58 |
+| File not in that repository, but public in another one | 2,560 |
+| File not in that repository, but in the release download | 162 |
+| No public copy found | 2,172 |
+
+98 other repositories now have a `CHECKSUM_NOTES.md` with their own gaps. Three more have gaps, but their verifiers reject added files, so they are recorded here instead:
+
+- [`cain42-ksr81r-engine-replay`](https://github.com/cainstudio/cain42-ksr81r-engine-replay): `README.md` no longer matches `MANIFEST.sha256`. It matched at commit `c99a68f` and was corrected later (latest change `48dc42a`, 15 December 2026). `verify_ksr84r_offline.py` therefore reports a failure for that file.
+- [`cain43-rsi-kit4`](https://github.com/cainstudio/cain43-rsi-kit4): 18 listed files are not in the repository.
+- [`cain42-superorganism-v6-v7-audit-2026-12-15`](https://github.com/cainstudio/cain42-superorganism-v6-v7-audit-2026-12-15): `Darla_Brown_DIGEST.sha256` lists 50 files from Darla Brown's own KSR-81R run. That output is not public yet. This is not a fault in the signed reproduction.
+
+This was an internal check. It compares checksums and does not test whether any result is correct.
+
 A matching hash shows that a file has not changed since it was listed. It does not show that a scientific claim is true.

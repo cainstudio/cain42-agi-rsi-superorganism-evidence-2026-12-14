@@ -2,6 +2,12 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## Checksum check of all public repositories — 2026-12-16
+
+- Extended `vault/CHECKSUM_NOTES.md` with the JSON manifests in this repository and the totals for all 935 public repositories. Added `vault/CHECKSUM_GAPS_MANIFESTS.csv`.
+- 172 entries across the project differ from their listed checksum. For 58 of them the listed version was not found.
+- No sealed file, checksum list, result or verdict changed.
+
 ## Package checksum notes — 2026-12-16
 
 - Added `vault/CHECKSUM_NOTES.md`. It explains 181 entries, in 94 vault packages, that fail the package's own checksum list: 179 listed files stored elsewhere or left out, and 2 that do not match. The listed version of one, `EVIDENCE_COMMIT.json`, has not been found.
