@@ -8,9 +8,9 @@ We checked every `SHA256SUMS.txt` at the top of a package in this folder: 226 li
 |---|---|---|
 | 106 data files | Too large for the repository, so they are in the [release download](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/releases/tag/v1.0.0) | Yes. All 106 are in it and match their listed hashes |
 | 61 public signing keys | Listed, but not stored in that package | Yes. The identical key is elsewhere in this folder (see below) |
-| 4 public signing keys | Listed, but not found anywhere in this repository | **No** |
+| 4 public signing keys | Listed, but not in this repository | Yes. Each is in another public CAIN-42 repository and matches its listed hash (see below) |
 | 8 compiled Python files (`.pyc`) | Build by-products of `CAIN42_RSI_RESID3_2026-12-13` | No, and they are not evidence |
-| 2 publication records | Present, but **do not match** their listed hashes | **No** (see below) |
+| 2 publication records | Present, but **do not match** their listed hashes | One yes, from its earlier version; **one no** (see below) |
 
 ## The large data files
 Download `cain42-vault-large-raw-rows-2026-12-14.tar.gz` from the release, then unpack it from the top of this repository:
@@ -29,17 +29,17 @@ Both are in `CAIN42_RSI_2026-12-12`. They are records about publishing, not resu
 | `EVIDENCE_COMMIT.json` | `9515ea486b444a0fc945450eb9c2698d958c7f664e063f0501af864afbc58db4` | `4d7d5cb036f16a63dc6de629b8b0ed20d64e326c3e868bebb4b46878dbb8416d` |
 | `PUBLICATION_MANIFEST.json` | `da3c5e9f33d268ac8117dd6cf315eaf6d8ef8ffbf703d476f8354155bd172260` | `58e9385914075457111e76b5667aed08fa80f73a9845c39e873417122c2b3ded` |
 
-The same two files differ in the [original repository](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12). There, `PUBLICATION_MANIFEST.json` matched at first and was updated on 11 December 2026, after the list was made. `EVIDENCE_COMMIT.json` has not matched since it was first published there, and we do not know why.
+The same two files differ in the [original repository](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12). There, `PUBLICATION_MANIFEST.json` matched at first (commit [`ad6bbeb`](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12/commit/ad6bbeb)) and was updated on 11 December 2026, after the list was made. `EVIDENCE_COMMIT.json` has not matched since it was first published there, and we do not know why.
 
-## Keys not found in this repository
-Without these, the signature in that package cannot be checked from this repository alone.
+## Keys published in other repositories
+These four keys are not in this repository. Each was found in another public CAIN-42 repository on 16 December 2026, and its hash matches the list. They are published by the same project, so a valid signature shows a file is unchanged, not that an outside party checked it.
 
-| Package | File | Listed hash |
+| Package | Where the key is | Listed hash |
 |---|---|---|
-| `CAIN42_RSI_HO10_V9_2026-12-12` | `V9_SIGNING_PUBLIC_KEY.pem` | `033c00dba98195e94b5b8389043137eebf59cccc7ec3c78d951207904df2456e` |
-| `CAIN42_RSI_HO7_2026-12-12` | `SIGNING_PUBLIC_KEY.pem` | `e01ba4ad8a6c6b00ed3fdb791f4567d743a6164de1b1705cd546398133fe64d7` |
-| `CAIN42_RSI_HO8_V7_2026-12-12` | `V7_SIGNING_PUBLIC_KEY.pem` | `d0b8141afbbfc0c9767c673a382336c546b8b8011c86b397832a82a7fff727cd` |
-| `CAIN42_RSI_HO9_V8_2026-12-12` | `V8_SIGNING_PUBLIC_KEY.pem` | `26618dd83f862a2a36221ac9e6e45ea7ff44d23704ba2ceb9d8dfdc136d86c8a` |
+| `CAIN42_RSI_HO10_V9_2026-12-12` | [`V9_SIGNING_PUBLIC_KEY.pem`](https://github.com/cainstudio/cain42-rsi-ho10-v9-continuous-ood-rsi/blob/HEAD/CAIN42_RSI_HO10_V9_2026-12-12/V9_SIGNING_PUBLIC_KEY.pem) | `033c00dba98195e94b5b8389043137eebf59cccc7ec3c78d951207904df2456e` |
+| `CAIN42_RSI_HO7_2026-12-12` | [`SIGNING_PUBLIC_KEY.pem`](https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/blob/HEAD/CAIN42_RSI_HO7_2026-12-12/SIGNING_PUBLIC_KEY.pem) | `e01ba4ad8a6c6b00ed3fdb791f4567d743a6164de1b1705cd546398133fe64d7` |
+| `CAIN42_RSI_HO8_V7_2026-12-12` | [`V7_SIGNING_PUBLIC_KEY.pem`](https://github.com/cainstudio/cain42-rsi-ho8-v7-multimodal-rsi/blob/HEAD/CAIN42_RSI_HO8_V7_2026-12-12/V7_SIGNING_PUBLIC_KEY.pem) | `d0b8141afbbfc0c9767c673a382336c546b8b8011c86b397832a82a7fff727cd` |
+| `CAIN42_RSI_HO9_V8_2026-12-12` | [`V8_SIGNING_PUBLIC_KEY.pem`](https://github.com/cainstudio/cain42-rsi-ho9-v8-compositional-rsi/blob/HEAD/CAIN42_RSI_HO9_V8_2026-12-12/V8_SIGNING_PUBLIC_KEY.pem) | `26618dd83f862a2a36221ac9e6e45ea7ff44d23704ba2ceb9d8dfdc136d86c8a` |
 
 ## Keys stored in another package
 

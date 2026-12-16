@@ -2,6 +2,11 @@
 
 Corrections are added as new entries and releases. Published history is never rewritten.
 
+## Package checksum notes — 2026-12-16
+
+- Added `vault/CHECKSUM_NOTES.md`. It explains 181 entries, in 94 vault packages, that fail the package's own checksum list: 179 listed files stored elsewhere or left out, and 2 that do not match. The listed version of one, `EVIDENCE_COMMIT.json`, has not been found.
+- No sealed file, checksum list, result or verdict changed.
+
 ## External verification wording — 2026-12-16
 
 - Status lines now name the external verification: Amanda (signed paid offline review, 165 checks across 100 repositories) and Darla Brown (signed reproduction of the frozen KSR-81R engine). They replace the "independent scientific replications: 0" counter.

@@ -4,6 +4,8 @@
 1. **115 files of 2 MB or more** (raw per-seed rows, 730 MB uncompressed) are shipped as the release asset `cain42-vault-large-raw-rows-2026-12-14.tar.gz`. [LARGE_FILES.tsv](LARGE_FILES.tsv) gives the SHA-256 of each one. `verifier/verify_showcase.py --large <tar.gz>` checks them.
 2. 3 compiled `__pycache__/*.pyc` files were left out. They are build by-products, not evidence.
 
+If a package's own `SHA256SUMS.txt` reports missing or changed files, see [CHECKSUM_NOTES.md](CHECKSUM_NOTES.md).
+
 Each package normally contains: a preregistration (`*_PREREGISTRATION.json` + RFC-3161 `.tsq`/`.tsr`), a report (`*_REPORT.md`), results (`*_RESULTS.json`), its own engine code, `SHA256SUMS.txt`, `MERKLE_MANIFEST.json` + Ed25519 `.sig` + `SIGNING_PUBLIC_KEY.pem` (public keys only), and an offline verifier `verify_*_offline.py`.
 
 | Package | Date | Original verdict | Audit status | Own verifier (audit re-run) |
