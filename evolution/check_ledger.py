@@ -10,7 +10,7 @@ for e in L:
     if f"{e['id']}" not in R: bad.append(e['id']+' missing from README')
     if e['status']=='finished':
         if not re.fullmatch('[0-9a-f]{40}',e['commit']): bad.append(e['id']+' commit')
-        if e['repository'] not in snap: bad.append(e['id']+' repository not in snapshot')
+        if e['repository'] not in snap and not e.get('created_after_snapshot'): bad.append(e['id']+' repository not in snapshot')
         if e['commit'] not in R: bad.append(e['id']+' commit missing from README')
         if '--online' in sys.argv:
             u=f"https://github.com/cainstudio/{e['repository']}/commit/{e['commit']}"
