@@ -13,6 +13,14 @@
 
 **New here? Start with the [research overview](https://github.com/cainstudio)** (Omega Prime, 16 December 2026). It links to [every main claim with the evidence against it](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md), the [research index](https://github.com/cainstudio/cainstudio/blob/main/RESEARCH_INDEX.md) and [how to check or challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md). It is a guide to the evidence, not a new result.
 
+**Does learning from its own discoveries pay for itself? Sometimes.** This counts the cost of practice, not just the gain.
+
+- **It did in [SEQREC-1](https://github.com/cainstudio/cain42-seqrec-1-self-training).** At equal total steps, practice included, an engine that learned from its own finds answered 2,075 number sequences correctly (242 wrong), against 461 (62 wrong) for the same engine spending every step on the test. It won on all ten seeds and used about the same processor time. We compared this exact pair afterwards; a very similar planned comparison also passed (3.93 times the score).
+- **It did in [ONJOB-1](https://github.com/cainstudio/cain42-onjob-1-learning-study).** Learning during normal work solved 9 to 14 more tasks per 100 with 8% to 25% fewer operations, where tasks shared structure. On number sequences that shared nothing, it solved 5 fewer.
+- **It did not in [MERT-3](https://github.com/cainstudio/cain42-mert-3-feedback-study), [V12](https://github.com/cainstudio/cain42-superorganism-v12-compounding-study), [SCI-1](https://github.com/cainstudio/cain42-sci-1-physics-law-study) or the [V13 audit](https://github.com/cainstudio/cain42-v13-fair-baseline-audit).** There, spending the practice compute directly on the test did as well or better.
+
+We do not yet know what decides this. One idea is that learning pays when many tasks share its cost. A study to test that is being planned. This is learning from experience, not evidence of recursive self-improvement.
+
 <!-- PINNED-EVIDENCE:BEGIN -->
 ## 📌 Pinned: newest CAIN-42 AGI–RSI superorganism evidence (16 December 2026)
 
