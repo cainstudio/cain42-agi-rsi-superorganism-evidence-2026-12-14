@@ -23,6 +23,8 @@ We do not yet know what decides this. One idea is that learning pays when many t
 
 **[Evolution ledger and daily scorecard](evolution/README.md)**: which study came from which, what each showed, and whether learning repaid its compute.
 
+**[RSI growth registry](evolution/growth/README.md)**: is CAIN-42 getting better at improving itself? Not established so far. The starting point for ten abilities and six levels, with the evidence for each.
+
 **[Project Genesis acceptance registry](evolution/acceptance/README.md)**: where each of 17 criteria stands. On 16 December 2026: 1 pass, 13 partial, 3 not tested.
 
 <!-- PINNED-EVIDENCE:BEGIN -->

@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-16",
+ "recorded_utc": "2026-12-16T22:01Z",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "note": "Starting point, recorded before the CIE-1 inheritance study was scored. No combined score.",
+ "sources": {
+  "All-on correction": "../../corrections-2026-12-15/all-options-on/README.md",
+  "HIERCOMP-2": "https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi/tree/33013f09d90c8bfe539893e081b22204faf7045a",
+  "KSR-81R correction": "../../corrections-2026-12-15/README.md#3-ksr-81r",
+  "MERT-3": "https://github.com/cainstudio/cain42-mert-3-feedback-study/tree/a659ba261b917ee8dd82a37e8a5b4b5b9c7fd144",
+  "MERT2-HC1-AUDIT": "https://github.com/cainstudio/cain42-mert2-hiercomp-fair-baseline-audit/tree/f1c12b6d1867b57b057078e0c44f5d31841ebdc7",
+  "ONJOB-1": "https://github.com/cainstudio/cain42-onjob-1-learning-study/tree/41aee07f6873789cd6ab8fbb39165c4961b9e423",
+  "PROOFOPT-1": "https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651",
+  "RSE-2": "https://github.com/cainstudio/cain42-rse-2-logiccirc-study/tree/620d498066c3f594b07ffbc507ec4b00eb54e3b5",
+  "RSI-LINEAGE-1 2b": "https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14/tree/f8a489eb4f759dca6f5175414a27585fe793391d",
+  "RSI-LINEAGE-2": "https://github.com/cainstudio/cain42-rsi-lineage2-2026-12-15/tree/ce1511fa86cc6875f9497d6d3646a2231f4e8527",
+  "RSI-LINEAGE-3": "https://github.com/cainstudio/cain42-rsi-lineage3-2026-12-15/tree/6213cff5e109541dc07e4aa8d1f744d9e31611b3",
+  "RSI-SO-2": "https://github.com/cainstudio/cain42-meta-evolution-rsi-so2-so3/tree/1d1c1d45e9fe3848b44f8f284c3e6cc7405d3aed",
+  "SCI-1": "https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/949dad8b98542c99afe1664e61dc50cfddca70c8",
+  "SEQREC-1": "https://github.com/cainstudio/cain42-seqrec-1-self-training/tree/0e8417b7bbc600c47eed68a15fb863c5b93e0cb4",
+  "V12": "https://github.com/cainstudio/cain42-superorganism-v12-compounding-study/tree/76043cc1d42374fe90bf3925e10769ecaa94a9fb",
+  "V13-AUDIT": "https://github.com/cainstudio/cain42-v13-fair-baseline-audit/tree/95d75af94bf165b31ccba802376c7f435ff6c865",
+  "V14": "https://github.com/cainstudio/cain42-superorganism-v14-answer-judgment/tree/7eedf33f617e23ba99cdad27ab6e7866afda8f6c"
+ },
+ "abilities": [
+  {
+   "id": 1,
+   "ability": "Discover useful improvements",
+   "verdict": "PARTIAL",
+   "starting_point": "Learning from its own finds helped in planned tests of five studies, for example +8.8 to +13.8 points in ONJOB-1. Elsewhere it hurt: -5.1 in PROOFOPT-1.",
+   "sources": [
+    "V12",
+    "ONJOB-1",
+    "MERT-3",
+    "SEQREC-1",
+    "SCI-1",
+    "PROOFOPT-1"
+   ]
+  },
+  {
+   "id": 2,
+   "ability": "Invent genuinely new mechanisms",
+   "verdict": "PARTIAL",
+   "starting_point": "Engines join steps into operations they were not given, and this helped in SEQREC-1 (1.18 times). None has been shown to be new to science, and the method is a known one.",
+   "sources": [
+    "SEQREC-1",
+    "HIERCOMP-2"
+   ]
+  },
+  {
+   "id": 3,
+   "ability": "Diagnose its own failures",
+   "verdict": "PARTIAL",
+   "starting_point": "It tells its right answers from its wrong ones better than chance: 0.721, where 0.5 is guessing. AI agents, not CAIN, work out why a study failed.",
+   "sources": [
+    "V14"
+   ]
+  },
+  {
+   "id": 4,
+   "ability": "Generate executable improvements",
+   "verdict": "PARTIAL",
+   "starting_point": "It learns libraries and search orders that run. It has not changed its own program code.",
+   "sources": [
+    "SEQREC-1",
+    "ONJOB-1"
+   ]
+  },
+  {
+   "id": 5,
+   "ability": "Judge proposed improvements accurately",
+   "verdict": "FAIL",
+   "starting_point": "A change chosen for scoring 1.000 in development scored 0.125 on protected tasks; the baseline scored 0.625.",
+   "sources": [
+    "RSI-LINEAGE-1 2b"
+   ]
+  },
+  {
+   "id": 6,
+   "ability": "Select improvements that survive independent testing",
+   "verdict": "PARTIAL",
+   "starting_point": "In fair-baseline audits the V13 grid gain survived (+8.8) and its text gains did not; 1 of 8 later tests survived. The audits were internal.",
+   "sources": [
+    "V13-AUDIT",
+    "MERT2-HC1-AUDIT"
+   ]
+  },
+  {
+   "id": 7,
+   "ability": "Transfer to unseen tasks and domains",
+   "verdict": "PARTIAL",
+   "starting_point": "Yes in SCI-1, ONJOB-1, MERT-3 and SEQREC-1. No or worse in PROOFOPT-1, HIERCOMP-2 and RSE-2.",
+   "sources": [
+    "SCI-1",
+    "ONJOB-1",
+    "MERT-3",
+    "SEQREC-1",
+    "PROOFOPT-1",
+    "HIERCOMP-2",
+    "RSE-2"
+   ]
+  },
+  {
+   "id": 8,
+   "ability": "Preserve useful discoveries across generations",
+   "verdict": "PARTIAL",
+   "starting_point": "V12 gained 1.06 points by letting each version teach the next, then levelled off. In RSI-LINEAGE-2 the later generation was better, but inheritance was not the cause.",
+   "sources": [
+    "V12",
+    "RSI-LINEAGE-2"
+   ]
+  },
+  {
+   "id": 9,
+   "ability": "Improve the machinery that discovers improvements",
+   "verdict": "FAIL",
+   "starting_point": "The test closest to this inherited a learned search strategy: +0.11 points, against a pass mark of 2.",
+   "sources": [
+    "RSI-LINEAGE-3"
+   ]
+  },
+  {
+   "id": 10,
+   "ability": "Gain improvement capacity without more compute",
+   "verdict": "FAIL",
+   "starting_point": "At equal compute the recursive KSR-81R engine beat its frozen improver by 4.3 points [2.1, 6.6], under its pass mark of 5. Given 16% more compute the gain was gone (-0.7). Random search with twice the compute beat the RSI-LINEAGE-3 lineage.",
+   "sources": [
+    "KSR-81R correction",
+    "RSI-LINEAGE-3"
+   ]
+  }
+ ],
+ "kinds_of_growth": [
+  {
+   "kind": "Task capability",
+   "status": "Supported in some worlds",
+   "measured": "ONJOB-1: +13.8 text, +12.7 grids, +8.8 number sequences; -5.0 where tasks share nothing",
+   "sources": [
+    "ONJOB-1"
+   ]
+  },
+  {
+   "kind": "Research productivity",
+   "status": "Not measured",
+   "measured": "No study counts verified improvements per unit of compute",
+   "sources": []
+  },
+  {
+   "kind": "Improvement procedure",
+   "status": "Tested, not shown",
+   "measured": "Inherited search strategy +0.11 points [-0.76, +0.95]",
+   "sources": [
+    "RSI-LINEAGE-3"
+   ]
+  },
+  {
+   "kind": "Meta-improvement",
+   "status": "Tested, not shown",
+   "measured": "Reading practice with the improved library: +0.28 points [-0.26, +0.84]",
+   "sources": [
+    "PROOFOPT-1"
+   ]
+  },
+  {
+   "kind": "Recursive self-improvement",
+   "status": "Not established",
+   "measured": "V12: +1.06 points [0.76, 1.36], then +0.07 [-0.17, +0.31] after generation 3",
+   "sources": [
+    "V12"
+   ]
+  },
+  {
+   "kind": "Cross-domain transfer",
+   "status": "Mixed",
+   "measured": "SEQREC-1: seven updates scored 1.61 times one update on a field never practised. PROOFOPT-1: -5.1 points on unfamiliar formulas",
+   "sources": [
+    "SEQREC-1",
+    "PROOFOPT-1"
+   ]
+  },
+  {
+   "kind": "Efficiency, learning cost included",
+   "status": "Mixed",
+   "measured": "SEQREC-1: 3.93 times an engine that never learns, at equal steps. V12: direct search solved more, 43.3% v 41.8%",
+   "sources": [
+    "SEQREC-1",
+    "V12"
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": 0,
+   "name": "Baseline capability",
+   "requires": "Performs its research and improvement tasks",
+   "verdict": "PASS",
+   "basis": "Studies run from start to finish, with scripts that recheck them.",
+   "missing": "",
+   "sources": [
+    "ONJOB-1",
+    "SEQREC-1"
+   ]
+  },
+  {
+   "level": 1,
+   "name": "Self-improvement",
+   "requires": "Discovers, implements and validates improvements to its own capabilities",
+   "verdict": "PARTIAL",
+   "basis": "It discovers and applies improvements.",
+   "missing": "AI agents design the engines and tests, and decide what is accepted.",
+   "sources": [
+    "ONJOB-1",
+    "SEQREC-1"
+   ]
+  },
+  {
+   "level": 2,
+   "name": "Improvement-capacity growth",
+   "requires": "An evolved improver out-improves the original under matched conditions",
+   "verdict": "FAIL",
+   "basis": "For: at equal compute the recursive KSR-81R engine gained 4.3 points, under its pass mark of 5. Against: in RSI-LINEAGE-3 an inherited search strategy gained 0.11 against a pass mark of 2. RSI-SO-2 gained 4.0 points over a first-order system, but the same engine with every supplied option on beat it.",
+   "missing": "A full swap test has not been run: both improvers, same starting state, same budget.",
+   "sources": [
+    "KSR-81R correction",
+    "RSI-LINEAGE-3",
+    "RSI-SO-2",
+    "All-on correction"
+   ]
+  },
+  {
+   "level": 3,
+   "name": "Repeated recursive improvement",
+   "requires": "Several rounds each make the improver better",
+   "verdict": "FAIL",
+   "basis": "V12 gained 1.06 points from repeated rounds, then levelled off after generation 3. A second round added nothing in HIERCOMP-2 (-0.21), and recursion cost 1.3 points in ONJOB-1.",
+   "missing": "Needs Level 2 first.",
+   "sources": [
+    "V12",
+    "HIERCOMP-2",
+    "ONJOB-1"
+   ]
+  },
+  {
+   "level": 4,
+   "name": "Robust transferable RSI",
+   "requires": "The improvement capacity carries over to protected domains and lineages",
+   "verdict": "NOT TESTED",
+   "basis": "There is no demonstrated improvement capacity to transfer.",
+   "missing": "Needs Levels 2 and 3 first.",
+   "sources": []
+  },
+  {
+   "level": 5,
+   "name": "Independently replicated RSI",
+   "requires": "Outside researchers reproduce the central results",
+   "verdict": "NOT TESTED",
+   "basis": "There is no RSI result to replicate. Darla Brown signed a reproduction of the frozen KSR-81R engine, which is a different matter: that engine did not meet its pass mark for a second-order gain at equal compute.",
+   "missing": "Needs Levels 2 to 4 first.",
+   "sources": [
+    "KSR-81R correction"
+   ]
+  }
+ ]
+}

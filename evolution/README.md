@@ -52,6 +52,8 @@ The main results as numbers with intervals, for charts: [effects.json](effects.j
 
 There is no overall intelligence score, because these measures cannot be added up.
 
+**[RSI growth registry](growth/README.md)**: the recorded starting point for ten abilities and six levels. Only level 0, baseline capability, is met; level 1 is partial.
+
 **[Project Genesis acceptance registry](acceptance/README.md)**: 17 criteria, with 1 pass, 13 partial and 3 not tested on 16 December 2026.
 
 ## Rules
