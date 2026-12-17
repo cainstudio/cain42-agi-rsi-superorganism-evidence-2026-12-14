@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "about": "Effects as published in each repository, for charts. points = percentage points of tasks solved, 0 means no difference. ratio = score divided by the score of the comparison, 1 means no difference. Never put both on one axis. low95 and high95 are null where this file does not carry an interval. \"exploratory\" means no planned verdict. A selection of main tests, not every test. Status: AGI NOT ESTABLISHED, RSI EXPERIMENTAL, LEVEL E NOT ESTABLISHED.",
  "effects": [
   {
@@ -521,6 +521,71 @@
    "pass_mark": 3.0,
    "verdict": "not supported",
    "url": "https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651"
+  },
+  {
+   "study": "CIE-1",
+   "test": "T1",
+   "question": "Does inheriting help the next generations where nothing changes?",
+   "kind": "inheritance",
+   "effect": 12.89,
+   "low95": 11.59,
+   "high95": 14.3,
+   "unit": "points",
+   "pass_mark": 3.0,
+   "verdict": "supported",
+   "url": "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+  },
+  {
+   "study": "CIE-1",
+   "test": "T3",
+   "question": "Does it repay its cost at equal total work?",
+   "kind": "learning",
+   "effect": 18.88,
+   "low95": 17.44,
+   "high95": 20.38,
+   "unit": "points",
+   "pass_mark": 3.0,
+   "verdict": "supported",
+   "url": "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+  },
+  {
+   "study": "CIE-1",
+   "test": "T4",
+   "question": "Does inheriting help in an unseen domain (grids)?",
+   "kind": "inheritance",
+   "effect": 14.82,
+   "low95": 12.7,
+   "high95": 17.21,
+   "unit": "points",
+   "pass_mark": 3.0,
+   "verdict": "supported",
+   "url": "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+  },
+  {
+   "study": "CIE-1",
+   "test": "T9",
+   "question": "Does inheriting trust in the learning methods help?",
+   "kind": "second-order",
+   "effect": 0.28,
+   "low95": -0.06,
+   "high95": 0.62,
+   "unit": "points",
+   "pass_mark": 1.0,
+   "verdict": "not supported",
+   "url": "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+  },
+  {
+   "study": "CIE-1",
+   "test": "T11",
+   "question": "Is it harmless where tasks share nothing?",
+   "kind": "learning",
+   "effect": -2.88,
+   "low95": -3.18,
+   "high95": -2.58,
+   "unit": "points",
+   "pass_mark": -1.0,
+   "verdict": "not supported",
+   "url": "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
   }
  ]
 }

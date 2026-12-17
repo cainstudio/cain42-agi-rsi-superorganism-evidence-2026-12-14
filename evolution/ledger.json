@@ -267,10 +267,34 @@
    "created_after_snapshot": true
   },
   {
+   "id": "CIE-1",
+   "parent": "HEARTBEAT (engine HEART-1)",
+   "repository": "cain42-cie-1-inheritance-study",
+   "plan_published_first": "yes",
+   "first_order_gain": "yes where tasks share structure; worse where they share nothing",
+   "second_order_gain": "no (+0.28, pass mark 1)",
+   "transfer": "worked in an unseen domain; nothing was carried between domains",
+   "learning_repaid_its_cost": "yes where nothing changes (+18.9 points at equal total work); no where tasks share nothing",
+   "result": "An engine that inherits what earlier generations found solved 12.9 points more tasks than the same engine inheriting nothing, and the gain still rose after generation 2. With one block changing each generation, the advantage of passing on every find was gone by generation 5. 9 of 13 planned tests supported.",
+   "commit": "9c325586505c6f3e0a73f303c389846ba9795660",
+   "status": "finished",
+   "recorded": "2026-12-17",
+   "created_after_snapshot": true
+  },
+  {
    "id": "HEARTBEAT",
    "parent": "SEQREC-1, ONJOB-1",
    "status": "planning",
    "question": "How many tasks must share the cost of learning before it pays?"
+  },
+  {
+   "id": "IMPROVER-1",
+   "parent": "CIE-1",
+   "repository": "cain42-improver-1-self-improvement-test",
+   "plan_published_first": "yes",
+   "plan_commit": "47b0169a8cf665d26926dda14c40a78b3ccee483",
+   "status": "final runs under way",
+   "question": "From the same start and at equal compute, does an improver that improved itself make better improvements than the original?"
   }
  ]
 }

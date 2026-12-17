@@ -4,7 +4,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
 One place to see which study came from which, what each showed, and whether learning repaid its compute. The first version covers the studies from V12 on; older ones are in the [registry](../RESEARCH_REGISTRY.md). Full results and limits are in [ledger.json](ledger.json) and in each repository.
 
-**Biggest open question: when does learning pay for itself?** It did in SEQREC-1 and ONJOB-1, and did not in V12, MERT-3, SCI-1, PROOFOPT-1 or the V13 audit. HEARTBEAT is being planned to find out why.
+**Biggest open question: when does learning pay for itself?** It did in SEQREC-1, ONJOB-1 and, where nothing changes, CIE-1. It did not in V12, MERT-3, SCI-1, PROOFOPT-1 or the V13 audit. HEARTBEAT is being planned to find out why.
 
 ## Finished studies
 
@@ -28,6 +28,7 @@ One place to see which study came from which, what each showed, and whether lear
 | [RSE-4](https://github.com/cainstudio/cain42-rse-4-exact-state-dp-study/tree/4f0070a4d1dd961c7c4db1ac72b011af4747c31d) | RSE-3 | plan and results published together | no | not tested | no, worse | not tested |
 | [CHOOSER-1](https://github.com/cainstudio/cain42-rse-2-logiccirc-study/tree/620d498066c3f594b07ffbc507ec4b00eb54e3b5) | RSE-2 | no | no | not tested | no | not tested |
 | [PROOFOPT-1](https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651) | new line | yes | no, worse | no (+0.28) | no, worse | no |
+| [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660) | HEART-1 (HEARTBEAT) | yes | yes where tasks share structure; worse where they share nothing | no (+0.28) | worked in an unseen domain; nothing carried between domains | yes where nothing changes; no where tasks share nothing |
 
 "Plan and results published together" means outsiders cannot confirm that the plan came first. "Came from" is the engine or study it directly extends; "new line" means its own files name no direct parent.
 
@@ -37,16 +38,19 @@ The main results as numbers with intervals, for charts: [effects.json](effects.j
 - **SEQREC-2** (in development): Is it repetition that helps, or the timing of a single update?
 - **PROOF-1** (in development): Do facts the engine invents help prove more theorems?
 - **HEARTBEAT** (planning): How many tasks must share the cost of learning before it pays?
+- **IMPROVER-1** (final runs under way, [plan public first](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/47b0169a8cf665d26926dda14c40a78b3ccee483)): From the same start and at equal compute, does an improver that improved itself make better improvements than the original?
 
-## Scorecard, 16 December 2026
+**[Project Genesis Omega](https://github.com/cainstudio/cain42-project-genesis-omega/tree/3c226c5acbc753d568dc2397c7a887784dc265aa)**: mission, competitor report with primary sources, known weaknesses, and the independent scorer for IMPROVER-1.
+
+## Scorecard, 17 December 2026
 
 | Measure | Today |
 |---|---|
-| Learning helped | Supported by planned tests in V12, ONJOB-1, MERT-3, SEQREC-1 and SCI-1 |
-| Learning repaid its compute | In SEQREC-1 and ONJOB-1. In ONJOB-1's shared-structure worlds it was ahead for good after 26 to 34 tasks in the median seed (worked out afterwards) |
-| Improving the improver | Not established. V12 found a small gain that stopped after generation 3; ONJOB-1, HIERCOMP-1, HIERCOMP-2, SCI-1 and PROOFOPT-1 found none |
+| Learning helped | Supported by planned tests in V12, ONJOB-1, MERT-3, SEQREC-1, SCI-1 and CIE-1 |
+| Learning repaid its compute | In SEQREC-1, ONJOB-1 and CIE-1's unchanging worlds. In ONJOB-1's shared-structure worlds it was ahead for good after 26 to 34 tasks in the median seed (worked out afterwards) |
+| Improving the improver | Not established. V12 found a small gain that stopped after generation 3; ONJOB-1, HIERCOMP-1, HIERCOMP-2, SCI-1, PROOFOPT-1 and CIE-1 found none |
 | Inventing useful parts | Mixed. Learned libraries helped in SEQREC-1 (1.18 times) and on HIERCOMP-2's circuits, and hurt on its other two fields |
-| Got worse | PROOFOPT-1 on unfamiliar formulas (-5.1 points), ONJOB-1 on unrelated sequences (-5.0 points), RSE-4 on text (-18.6), SCI-1's own experiments (-3.6) |
+| Got worse | CIE-1 where tasks share nothing (-2.9 points), PROOFOPT-1 on unfamiliar formulas (-5.1 points), ONJOB-1 on unrelated sequences (-5.0 points), RSE-4 on text (-18.6), SCI-1's own experiments (-3.6) |
 | Checks by outsiders | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger): signed paid offline review, 165 checks across 100 repositories. [Darla Brown](https://zenodo.org/records/25246277): signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; run output not public yet. Neither covers the studies in this ledger, which are internal |
 | Not measured yet | Net value per discovery, reuse counts and memory use across studies |
 
@@ -54,7 +58,7 @@ There is no overall intelligence score, because these measures cannot be added u
 
 **[RSI growth registry](growth/README.md)**: the recorded starting point for ten abilities and six levels. Only level 0, baseline capability, is met; level 1 is partial.
 
-**[Project Genesis acceptance registry](acceptance/README.md)**: 17 criteria, with 1 pass, 13 partial and 3 not tested on 16 December 2026.
+**[Project Genesis acceptance registry](acceptance/README.md)**: 17 criteria. The newest dated file shows where each stands.
 
 ## Rules
 - Finished entries are never edited. A correction is a new entry that names the old one.
