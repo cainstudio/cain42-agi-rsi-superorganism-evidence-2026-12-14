@@ -293,8 +293,15 @@
    "repository": "cain42-improver-1-self-improvement-test",
    "plan_published_first": "yes",
    "plan_commit": "47b0169a8cf665d26926dda14c40a78b3ccee483",
-   "status": "final runs under way",
-   "question": "From the same start and at equal compute, does an improver that improved itself make better improvements than the original?"
+   "first_order_gain": "not the question",
+   "second_order_gain": "yes for improving solvers (+4.4 and +5.1); not shown for making improvers (+0.9992 and +1.31, pass mark 1.0 in both)",
+   "transfer": "yes for improving solvers, on three sealed kinds; not shown for making improvers",
+   "learning_repaid_its_cost": "no at making improvers: the original given all the compute did as well",
+   "result": "An improver that upgraded itself eight times became better at improving solvers, but the original making the same rounds of edits did as well. Supported by both scorings: 3 of 9 planned tests, one of them a check of the test itself.",
+   "commit": "d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc",
+   "status": "finished",
+   "recorded": "2026-12-17",
+   "created_after_snapshot": true
   }
  ]
 }

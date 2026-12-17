@@ -49,7 +49,7 @@ So the coding ability belongs to the model. In the Sonnet run a repair counted o
 | 13 | [Experimental design](#13-experimental-design) | DEMONSTRATED, NARROW | +8.8 points [+3.8, +14.3]; 3.8 points behind once practice was charged [-9.5, +1.0] | Chooses among supplied experiments. With practice charged, random order did as well or better. |
 | 14 | [Autonomous research](#14-autonomous-research) | IMPLEMENTED | Studies run from plan to public evidence, with people directing | AI agents (Claude) design the studies, write the code and judge results. This is not an ability of CAIN's own engines. |
 | 15 | [Meta-learning](#15-meta-learning) | OPEN | +0.28 points [-0.06, +0.62]: not supported | Inheriting trust in learning methods added 0.28 points, under its pass mark of 1. |
-| 16 | [Recursive improvement](#16-recursive-improvement) | OPEN | No result yet | No test has met its pass mark. A matched test is running. |
+| 16 | [Recursive improvement](#16-recursive-improvement) | OPEN | Making better improvers: +0.9992 and +1.31 points in two scorings, pass mark 1.0 in both: not supported | The evolved improver was better at improving solvers (+4.4 and +5.1 points), but an improver upgraded by the original did as well. Small made-up worlds. |
 | 17 | [Self-evaluation and error correction](#17-self-evaluation-and-error-correction) | DEMONSTRATED, NARROW | 0.721 against 0.660 for program cost alone: +0.062 [+0.039, +0.086] | Small effect, and voting did not pick better answers. People and AI agents still find the causes of failure. |
 | 18 | [Tool use and environmental interaction](#18-tool-use-and-environmental-interaction) | IMPLEMENTED | MCPGate blocked 12 of 12 attacks | The control layer is tested. How well agents complete tool tasks is not. |
 | 19 | [Multimodal capabilities](#19-multimodal-capabilities) | OPEN | None | Nothing measured. CAIN's own engines work on text, numbers and grids. |
@@ -221,11 +221,11 @@ So the coding ability belongs to the model. In the Sonnet run a repair counted o
 ### 16. Recursive improvement
 **OPEN.** An improver that improves itself becomes a better improver, at equal compute.
 
-- **Evaluation:** IMPROVER-1, 24 lineages, plan public before the runs
+- **Evaluation:** IMPROVER-1, 24 lineages, plan public before the runs, two scorings
 - **Baseline:** The original improver with the same start and compute
-- **Result:** No result yet
-- **Limitations:** No test has met its pass mark. A matched test is running.
-- **Evidence:** [IMPROVER-1 plan](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/262548269f24e7b2b8c2bc97766d3721d5dd3a94)
+- **Result:** Making better improvers: +0.9992 and +1.31 points in two scorings, pass mark 1.0 in both: not supported
+- **Limitations:** The evolved improver was better at improving solvers (+4.4 and +5.1 points), but an improver upgraded by the original did as well. Small made-up worlds.
+- **Evidence:** [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc)
 
 ### 17. Self-evaluation and error correction
 **DEMONSTRATED, NARROW.** Tells its right answers from its wrong ones.

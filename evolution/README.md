@@ -29,6 +29,7 @@ One place to see which study came from which, what each showed, and whether lear
 | [CHOOSER-1](https://github.com/cainstudio/cain42-rse-2-logiccirc-study/tree/620d498066c3f594b07ffbc507ec4b00eb54e3b5) | RSE-2 | no | no | not tested | no | not tested |
 | [PROOFOPT-1](https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651) | new line | yes | no, worse | no (+0.28) | no, worse | no |
 | [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660) | HEART-1 (HEARTBEAT) | yes | yes where tasks share structure; worse where they share nothing | no (+0.28) | worked in an unseen domain; nothing carried between domains | yes where nothing changes; no where tasks share nothing |
+| [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc) | CIE-1 | yes | not the question | at improving solvers yes (+4.4, +5.1); at making improvers not shown; improving itself was not the cause | at improving solvers yes, to three sealed kinds | no |
 
 "Plan and results published together" means outsiders cannot confirm that the plan came first. "Came from" is the engine or study it directly extends; "new line" means its own files name no direct parent.
 
@@ -38,7 +39,6 @@ The main results as numbers with intervals, for charts: [effects.json](effects.j
 - **SEQREC-2** (in development): Is it repetition that helps, or the timing of a single update?
 - **PROOF-1** (in development): Do facts the engine invents help prove more theorems?
 - **HEARTBEAT** (planning): How many tasks must share the cost of learning before it pays?
-- **IMPROVER-1** (final runs under way, [plan public first](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/47b0169a8cf665d26926dda14c40a78b3ccee483)): From the same start and at equal compute, does an improver that improved itself make better improvements than the original?
 
 **[Project Genesis Omega](https://github.com/cainstudio/cain42-project-genesis-omega/tree/3c226c5acbc753d568dc2397c7a887784dc265aa)**: mission, competitor report with primary sources, known weaknesses, and the independent scorer for IMPROVER-1.
 
@@ -48,7 +48,7 @@ The main results as numbers with intervals, for charts: [effects.json](effects.j
 |---|---|
 | Learning helped | Supported by planned tests in V12, ONJOB-1, MERT-3, SEQREC-1, SCI-1 and CIE-1 |
 | Learning repaid its compute | In SEQREC-1, ONJOB-1 and CIE-1's unchanging worlds. In ONJOB-1's shared-structure worlds it was ahead for good after 26 to 34 tasks in the median seed (worked out afterwards) |
-| Improving the improver | Not established. V12 found a small gain that stopped after generation 3; ONJOB-1, HIERCOMP-1, HIERCOMP-2, SCI-1, PROOFOPT-1 and CIE-1 found none |
+| Improving the improver | Not established. V12 found a small gain that stopped after generation 3; ONJOB-1, HIERCOMP-1, HIERCOMP-2, SCI-1, PROOFOPT-1 and CIE-1 found none. IMPROVER-1: better at improving solvers, but not because it improved itself |
 | Inventing useful parts | Mixed. Learned libraries helped in SEQREC-1 (1.18 times) and on HIERCOMP-2's circuits, and hurt on its other two fields |
 | Got worse | CIE-1 where tasks share nothing (-2.9 points), PROOFOPT-1 on unfamiliar formulas (-5.1 points), ONJOB-1 on unrelated sequences (-5.0 points), RSE-4 on text (-18.6), SCI-1's own experiments (-3.6) |
 | Checks by outsiders | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger): signed paid offline review, 165 checks across 100 repositories. [Darla Brown](https://zenodo.org/records/25246277): signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; run output not public yet. Neither covers the studies in this ledger, which are internal |
@@ -56,7 +56,7 @@ The main results as numbers with intervals, for charts: [effects.json](effects.j
 
 There is no overall intelligence score, because these measures cannot be added up.
 
-**[RSI growth registry](growth/README.md)**: the recorded starting point for ten abilities and six levels. Only level 0, baseline capability, is met; level 1 is partial.
+**[RSI growth registry](growth/README.md)**: ten abilities and six levels. Only level 0, baseline capability, is met; levels 1 and 2 are partial. **[Full report, 13 questions](growth/GENERATIONAL_EVIDENCE_REPORT.md)**.
 
 **[Project Genesis acceptance registry](acceptance/README.md)**: 17 criteria. The newest dated file shows where each stands.
 

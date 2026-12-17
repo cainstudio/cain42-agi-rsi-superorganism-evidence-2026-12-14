@@ -300,14 +300,14 @@
    "name": "Recursive improvement",
    "definition": "An improver that improves itself becomes a better improver, at equal compute.",
    "status": "OPEN",
-   "limitations": "No test has met its pass mark. A matched test is running.",
-   "evaluation": "IMPROVER-1, 24 lineages, plan public before the runs",
+   "limitations": "The evolved improver was better at improving solvers (+4.4 and +5.1 points), but an improver upgraded by the original did as well. Small made-up worlds.",
+   "evaluation": "IMPROVER-1, 24 lineages, plan public before the runs, two scorings",
    "baseline": "The original improver with the same start and compute",
-   "result": "No result yet",
+   "result": "Making better improvers: +0.9992 and +1.31 points in two scorings, pass mark 1.0 in both: not supported",
    "evidence": [
     [
-     "IMPROVER-1 plan",
-     "https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/262548269f24e7b2b8c2bc97766d3721d5dd3a94"
+     "IMPROVER-1",
+     "https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc"
     ]
    ]
   },
