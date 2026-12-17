@@ -9,6 +9,8 @@
 **AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS.**
 **NO AUTHORIZATION → NO EXECUTION. NO EVIDENCE → NO CLAIM.**
 
+**AGI Research & Development Platform.** An evidence-producing platform for building, evaluating, and advancing general intelligence and recursive self-improvement. AGI is what it is pursuing, not something it has achieved. **[The platform, its five milestones and where each one stands](PLATFORM.md)**
+
 "AGI–RSI superorganism" is the name of this research program and the goal it is working towards. It is **not** a classification that has been scientifically established. CAIN-42's own preregistered superorganism test (E155) did **not** meet its naming rule. That result is shown on this page, not hidden.
 
 **New here? Start with the [research overview](https://github.com/cainstudio)** (Omega Prime, 16 December 2026). It links to [every main claim with the evidence against it](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md), the [research index](https://github.com/cainstudio/cainstudio/blob/main/RESEARCH_INDEX.md) and [how to check or challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md). It is a guide to the evidence, not a new result.
@@ -24,6 +26,8 @@ We do not yet know what decides this. One idea is that learning pays when many t
 **[Evolution ledger and daily scorecard](evolution/README.md)**: which study came from which, what each showed, and whether learning repaid its compute.
 
 **[RSI growth registry](evolution/growth/README.md)**: is CAIN-42 getting better at improving itself? Not established so far. The starting point for ten abilities and six levels, with the evidence for each.
+
+**[Capability ledger](evolution/capabilities/README.md)**: what CAIN-42 can do, what the language model does, and how we know. 7 of 20 general abilities are demonstrated, all in narrow settings.
 
 **[Project Genesis acceptance registry](evolution/acceptance/README.md)**: where each of 17 criteria stands. On 16 December 2026: 1 pass, 13 partial, 3 not tested.
 

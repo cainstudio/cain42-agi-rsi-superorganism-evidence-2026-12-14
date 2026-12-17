@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-17",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "summary": "What can CAIN-42 actually do, and how do we know? **7 of 20 general abilities are demonstrated, all in narrow settings. None is shown to be general, and none has been reproduced by outsiders.** Recorded 17 December 2026 from published studies; abilities with no test are listed too.",
+ "statuses": {
+  "IMPLEMENTED": "It exists and runs. How well it works as an ability is not measured.",
+  "DEMONSTRATED, NARROW": "A controlled test supports it, only in the setting tested.",
+  "GENERALIZED": "Demonstrated in materially different domains, including outside tasks.",
+  "REPRODUCED OUTSIDE": "An outside person repeated the result with their own run.",
+  "OPEN": "Not tested, or tested and not supported."
+ },
+ "attribution": [
+  [
+   "HumanEval, Claude Opus 4.6",
+   "164 of 164",
+   "164 of 164",
+   "Nothing"
+  ],
+  [
+   "HumanEval, Claude Sonnet 4.6",
+   "162 of 164",
+   "163 of 164",
+   "1 task"
+  ]
+ ],
+ "attribution_note": "So the coding ability belongs to the model. In the Sonnet run a repair counted only if it passed the official tests, so that one extra task is not evidence of a general gain. In a partial ARC-AGI-1 run, Claude Sonnet 5.5 answered 29 of 150 tasks correctly where CAIN's own engine solved 4 of the same 150; 82 of the model's tasks never ran and 26 answers were cut off.",
+ "outside_tests": [
+  [
+   "ARC-AGI-1, public evaluation",
+   "10 of 400 (2.5%)",
+   "ARC-AGI-1 ledger",
+   "https://github.com/cainstudio/cain-42-arc-results-ledger/tree/dbed845e5f64d592238b78aaff95569f3c2a78d3"
+  ],
+  [
+   "ARC-AGI-2, public evaluation",
+   "0 of 120",
+   "ARC2-1",
+   "https://github.com/cainstudio/cain-42-frontier-arc2-1/tree/4124eded159d1b99b73b2c70b05f546298091f3f"
+  ],
+  [
+   "ARC-AGI-2, training set",
+   "47 of 1,000 (4.7%)",
+   "ARC2-1",
+   "https://github.com/cainstudio/cain-42-frontier-arc2-1/tree/4124eded159d1b99b73b2c70b05f546298091f3f"
+  ]
+ ],
+ "capabilities": [
+  {
+   "name": "General reasoning",
+   "definition": "Solves unfamiliar puzzles of many kinds from a few examples.",
+   "status": "OPEN",
+   "limitations": "CAIN's own search solves almost none of the outside puzzles. No test of a complete CAIN system with a current model exists.",
+   "evaluation": "ARC-AGI-1 and ARC-AGI-2 public sets, exact match",
+   "baseline": "None matched",
+   "result": "ARC-AGI-1: 10 of 400. ARC-AGI-2 public evaluation: 0 of 120",
+   "failure_rate": "97.5% and 100%",
+   "evidence": [
+    [
+     "ARC-AGI-1 ledger",
+     "https://github.com/cainstudio/cain-42-arc-results-ledger/tree/dbed845e5f64d592238b78aaff95569f3c2a78d3"
+    ],
+    [
+     "ARC2-1",
+     "https://github.com/cainstudio/cain-42-frontier-arc2-1/tree/4124eded159d1b99b73b2c70b05f546298091f3f"
+    ]
+   ]
+  },
+  {
+   "name": "Mathematical reasoning",
+   "definition": "Finds a program that continues a whole-number sequence from its first terms.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "One kind of mathematics. The best version solved only 2.8% of the sequences.",
+   "evaluation": "Sealed sequences from the public OEIS database, equal compute steps",
+   "baseline": "The same engine with one self-training update",
+   "test_distribution": "OEIS sequences held out from training",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "Seven self-training updates scored 43% higher than one [37%, 49%]",
+   "failure_rate": "97.2% of sequences unsolved by the best version",
+   "transfer": "Not tested outside sequences",
+   "reproducibility": "Public code and verifier. Not reproduced by outsiders",
+   "evidence": [
+    [
+     "SEQREC-1",
+     "https://github.com/cainstudio/cain42-seqrec-1-self-training/tree/1610a2938784d1e492ee2d72e8475b00c9b56eb4"
+    ]
+   ]
+  },
+  {
+   "name": "Scientific reasoning",
+   "definition": "Finds the law behind simulated physical systems from measurements.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "Simulated systems built by us. Practice did not repay its own cost.",
+   "evaluation": "Laws found within 400 measurements",
+   "baseline": "Experiments tried in random order",
+   "test_distribution": "Simulated physics systems, fresh test set",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "Learned order of experiments: +8.8 points [+3.8, +14.3]",
+   "failure_rate": "See the study; with practice charged, the learned order was 3.8 points behind",
+   "transfer": "Not shown outside the simulator",
+   "reproducibility": "Public code and verifier. Not reproduced by outsiders",
+   "evidence": [
+    [
+     "SCI-1",
+     "https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/949dad8b98542c99afe1664e61dc50cfddca70c8"
+    ]
+   ]
+  },
+  {
+   "name": "Algorithmic discovery",
+   "definition": "Finds reusable operations it was not given, and uses them to solve more tasks.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "The operations are joined steps, a known method. None is shown to be new to science.",
+   "evaluation": "New tasks solved in small puzzle worlds",
+   "baseline": "The same engine without invention",
+   "test_distribution": "Puzzle worlds built from repeated blocks, which favours the method",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "Inventing operations added 5.4 points in CIE-1",
+   "failure_rate": "Where tasks share nothing the engine did 2.9 points worse than never learning",
+   "transfer": "Worked in one kind of world it had not run on, learning from scratch there",
+   "reproducibility": "Public code, raw answers and verifier. Not reproduced by outsiders",
+   "evidence": [
+    [
+     "CIE-1",
+     "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+    ]
+   ]
+  },
+  {
+   "name": "Software engineering",
+   "definition": "Writes and repairs real programs.",
+   "status": "OPEN",
+   "limitations": "The coding scores belong to the language model. CAIN added 0 and 1 solved tasks in two complete runs.",
+   "evaluation": "HumanEval, 164 tasks",
+   "baseline": "The same model without CAIN",
+   "result": "Opus 4.6: 164 with or without CAIN. Sonnet 4.6: 162 alone, 163 with CAIN",
+   "evidence": [
+    [
+     "HumanEval, Opus 4.6",
+     "https://github.com/cainstudio/cain-42-humaneval-opus-4-6/tree/e50c755de4717a81e8a970f271a616e27972031b"
+    ],
+    [
+     "HumanEval, Sonnet 4.6",
+     "https://github.com/cainstudio/cain-42-humaneval-sonnet-4-6/tree/745f04cf0b12765122551ac46f5429ce9958ac24"
+    ]
+   ]
+  },
+  {
+   "name": "Planning and decision-making",
+   "definition": "Chooses a sequence of actions that reaches a distant goal.",
+   "status": "OPEN",
+   "limitations": "No controlled test on an outside planning benchmark is recorded here."
+  },
+  {
+   "name": "Long-term memory",
+   "definition": "Keeps verified records across sessions and agents, and uses them in later tasks.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "Constructed tasks with scripted agents. One agent with the same total experience did as well.",
+   "evaluation": "Tasks solved, of 40",
+   "baseline": "Isolated agents; one agent with equal experience",
+   "test_distribution": "Constructed tasks",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "31 more tasks of 40 than isolated agents; level with one agent of equal experience",
+   "failure_rate": "0 and 2 of 40 tasks left unsolved in the two comparisons",
+   "transfer": "Not tested on outside tasks",
+   "reproducibility": "Public records and verifier; the engine source is withheld",
+   "evidence": [
+    [
+     "Governed memory",
+     "https://github.com/cainstudio/cain-42-claim-governed-memory/tree/ed8c34c5c015743681515e77f95867675c1d4593"
+    ]
+   ]
+  },
+  {
+   "name": "Continual learning",
+   "definition": "Gets better from its own finished work, learning cost included.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "Helps only while tasks share structure. One changed block per generation removed the advantage by generation 5.",
+   "evaluation": "New tasks solved over eight generations",
+   "baseline": "The same engine starting fresh; an engine that never learns, at equal total work",
+   "test_distribution": "Puzzle worlds that stay the same, drift or switch",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "+12.9 points [+11.6, +14.3] over starting fresh; +18.9 over never learning",
+   "failure_rate": "In changing worlds inheriting did not help, and after a full change it hurt",
+   "transfer": "Nothing was carried from one domain to another",
+   "reproducibility": "Public code, raw answers and verifier; a fresh copy passed. Not reproduced by outsiders",
+   "evidence": [
+    [
+     "CIE-1",
+     "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+    ],
+    [
+     "ONJOB-1",
+     "https://github.com/cainstudio/cain42-onjob-1-learning-study/tree/41aee07f6873789cd6ab8fbb39165c4961b9e423"
+    ]
+   ]
+  },
+  {
+   "name": "Knowledge integration",
+   "definition": "Combines facts from different sources into an answer none of them holds.",
+   "status": "OPEN",
+   "limitations": "Not measured on outside knowledge tasks."
+  },
+  {
+   "name": "Cross-domain transfer",
+   "definition": "Uses something learned in one domain to do better in a different one.",
+   "status": "OPEN",
+   "limitations": "Methods have worked in several domains, but each time they learned from scratch. Carrying knowledge across has no positive test here.",
+   "evaluation": "See continual learning",
+   "result": "No positive matched test",
+   "evidence": [
+    [
+     "CIE-1",
+     "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+    ]
+   ]
+  },
+  {
+   "name": "Abstraction and conceptual reasoning",
+   "definition": "Forms a general concept from examples and applies it to new cases.",
+   "status": "OPEN",
+   "limitations": "The closest outside test is ARC, where CAIN's own engine scored 0 of 120 on the newer set.",
+   "evaluation": "ARC-AGI-2 public evaluation, exact match",
+   "result": "0 of 120",
+   "failure_rate": "100%",
+   "evidence": [
+    [
+     "ARC2-1",
+     "https://github.com/cainstudio/cain-42-frontier-arc2-1/tree/4124eded159d1b99b73b2c70b05f546298091f3f"
+    ]
+   ]
+  },
+  {
+   "name": "Hypothesis generation",
+   "definition": "Proposes explanations that turn out right more often than a simple rule would.",
+   "status": "OPEN",
+   "limitations": "Experiments the engine built for itself did not find more laws than the ones it was given (SCI-1).",
+   "evidence": [
+    [
+     "SCI-1",
+     "https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/949dad8b98542c99afe1664e61dc50cfddca70c8"
+    ]
+   ]
+  },
+  {
+   "name": "Experimental design",
+   "definition": "Chooses which experiment to run next better than chance.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "Chooses among supplied experiments. With practice charged, random order did as well or better.",
+   "evaluation": "Laws found within 400 measurements",
+   "baseline": "Random order",
+   "test_distribution": "Simulated physics systems",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "+8.8 points [+3.8, +14.3]; 3.8 points behind once practice was charged [-9.5, +1.0]",
+   "failure_rate": "Lead fell to 2.2 points with 3,000 measurements",
+   "transfer": "Not shown outside the simulator",
+   "reproducibility": "Public code and verifier. Not reproduced by outsiders",
+   "evidence": [
+    [
+     "SCI-1",
+     "https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/949dad8b98542c99afe1664e61dc50cfddca70c8"
+    ]
+   ]
+  },
+  {
+   "name": "Autonomous research",
+   "definition": "Plans, runs and reports studies within authorised limits.",
+   "status": "IMPLEMENTED",
+   "limitations": "AI agents (Claude) design the studies, write the code and judge results. This is not an ability of CAIN's own engines.",
+   "evaluation": "None",
+   "baseline": "None",
+   "test_distribution": "None",
+   "evaluator": "None",
+   "result": "Studies run from plan to public evidence, with people directing",
+   "failure_rate": "Not measured",
+   "transfer": "Not measured",
+   "reproducibility": "Each study has its own verifier",
+   "evidence": [
+    [
+     "CIE-1",
+     "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+    ]
+   ]
+  },
+  {
+   "name": "Meta-learning",
+   "definition": "Gets better at learning itself.",
+   "status": "OPEN",
+   "limitations": "Inheriting trust in learning methods added 0.28 points, under its pass mark of 1.",
+   "evaluation": "CIE-1, test T9",
+   "baseline": "The same engine starting its trust afresh",
+   "result": "+0.28 points [-0.06, +0.62]: not supported",
+   "evidence": [
+    [
+     "CIE-1",
+     "https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660"
+    ]
+   ]
+  },
+  {
+   "name": "Recursive improvement",
+   "definition": "An improver that improves itself becomes a better improver, at equal compute.",
+   "status": "OPEN",
+   "limitations": "No test has met its pass mark. A matched test is running.",
+   "evaluation": "IMPROVER-1, 24 lineages, plan public before the runs",
+   "baseline": "The original improver with the same start and compute",
+   "result": "No result yet",
+   "evidence": [
+    [
+     "IMPROVER-1 plan",
+     "https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/262548269f24e7b2b8c2bc97766d3721d5dd3a94"
+    ]
+   ]
+  },
+  {
+   "name": "Self-evaluation and error correction",
+   "definition": "Tells its right answers from its wrong ones.",
+   "status": "DEMONSTRATED, NARROW",
+   "limitations": "Small effect, and voting did not pick better answers. People and AI agents still find the causes of failure.",
+   "evaluation": "Chance of ranking a right answer above a wrong one, where 0.5 is guessing",
+   "baseline": "Program cost alone",
+   "test_distribution": "Small constructed program tasks",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "0.721 against 0.660 for program cost alone: +0.062 [+0.039, +0.086]",
+   "failure_rate": "About 28% of right and wrong pairs ranked the wrong way",
+   "transfer": "Three later attempts on logic puzzles failed",
+   "reproducibility": "Public code and verifier. Not reproduced by outsiders",
+   "evidence": [
+    [
+     "V14",
+     "https://github.com/cainstudio/cain42-superorganism-v14-answer-judgment/tree/faf571eca2d2f74e21138c6cf149da66007ca9fb"
+    ]
+   ]
+  },
+  {
+   "name": "Tool use and environmental interaction",
+   "definition": "Uses outside tools to complete tasks, and is stopped when not authorised.",
+   "status": "IMPLEMENTED",
+   "limitations": "The control layer is tested. How well agents complete tool tasks is not.",
+   "evaluation": "Attacks on the control layer",
+   "baseline": "None",
+   "test_distribution": "12 attacks chosen by us",
+   "evaluator": "Internal. Code and tests were written by AI agents (Claude); a second scorer, where there is one, is the same AI model.",
+   "result": "MCPGate blocked 12 of 12 attacks",
+   "failure_rate": "0 of 12 in that test",
+   "transfer": "Not tested on outside attack sets here",
+   "reproducibility": "Public records. No outside security review",
+   "evidence": [
+    [
+     "MCPGate",
+     "https://github.com/cainstudio/cain-42-mcpgate/tree/21e91b8cec4ba55513f9ff7a1ee65ad42057318d"
+    ]
+   ]
+  },
+  {
+   "name": "Multimodal capabilities",
+   "definition": "Works with images, sound or video as well as text.",
+   "status": "OPEN",
+   "limitations": "Nothing measured. CAIN's own engines work on text, numbers and grids."
+  },
+  {
+   "name": "Uncertainty and calibrated reasoning",
+   "definition": "Gives confidence levels that match how often it is right.",
+   "status": "OPEN",
+   "limitations": "Ranking answers is measured (see ability 17). Calibration is not."
+  }
+ ]
+}
