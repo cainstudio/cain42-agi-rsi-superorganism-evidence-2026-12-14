@@ -15,7 +15,7 @@
 
 **Investors, customers and reviewers: [start with the platform overview](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW).** It explains the platform in 30 seconds, with demos to run, milestones and the business case.
 
-**Researchers: [the RSI evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas)** (v1.0.0, 17 December 2026) puts every RSI claim from 954 public repositories (756 claims) in one registry, each linked to its source and commit and placed in one of 7 classes. Verified bounded RSI: **none**. Partially verified: 5. Failed or contradicted: 183, all kept. It is an index of the evidence, not a new result.
+**Researchers: [the RSI evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas)** (v1.0.1, 17 December 2026) puts every RSI claim from 954 public repositories (757 claims) in one registry, each linked to its source and commit and placed in one of 7 classes. Verified bounded RSI: **none**. Partially verified: 5. Failed or contradicted: 183, all kept. It is an index of the evidence, not a new result.
 
 **New here? Start with the [research overview](https://github.com/cainstudio)** (Omega Prime, 16 December 2026). It links to [every main claim with the evidence against it](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md), the [research index](https://github.com/cainstudio/cainstudio/blob/main/RESEARCH_INDEX.md) and [how to check or challenge a result](https://github.com/cainstudio/cainstudio/blob/main/RESEARCHERS.md). It is a guide to the evidence, not a new result.
 
