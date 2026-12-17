@@ -9,6 +9,25 @@
 **AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS.**
 **NO AUTHORIZATION → NO EXECUTION. NO EVIDENCE → NO CLAIM.**
 
+## 📌 LATEST RESEARCH: KSR-147 (17 December 2026) — statistical correction
+
+The KSR-146 R7 reliability-gate method (design-effect-adjusted Clopper–Pearson with a **+0.2 ICC margin**) has been **independently verified NOT to generalize**. Three independent engines converge: at ICC 0.5 coverage falls to **0.920**, at ICC 0.6 to **0.876** (required: 0.95). The permutation/cluster-t safeguard adds **no measurable coverage**. The conservative ICC floor 0.5 is valid only up to ICC 0.5 and has **zero gate power**.
+
+| Research dimension | Current status |
+|---|---|
+| First-order self-improvement | NOT ESTABLISHED by SELFMOD-1 |
+| Second-order RSI | NOT ESTABLISHED |
+| R6 statistical method | DISPROVEN |
+| KSR-146 R7 calibration | NOT VALIDATED FOR GENERAL USE |
+| R7 independent generalization | FAILED UNDER TESTED CONDITIONS |
+| Conservative ICC floor | PROMISING, POWER COST DISCLOSED |
+| Improvement mechanisms A–J | DESIGNED, NOT EXPERIMENTALLY VALIDATED |
+| External replication | 0 / NOT OBTAINED |
+| AGI | NOT ESTABLISHED |
+| LEVEL E | NOT ESTABLISHED |
+
+→ **[KSR-147 evidence](research/KSR-147/)** · [generalization disclosure](research/KSR-147/KSR147_R7_INDEPENDENT_GENERALIZATION_DISCLOSURE.md) · [correction register](SCIENTIFIC_CORRECTIONS.md) · [research index](research/index.md) · [research history KSR-144 → KSR-147](research/index.md)
+
 **AGI Research & Development Platform.** An evidence-producing platform for building, evaluating, and advancing general intelligence and recursive self-improvement. AGI is what it is pursuing, not something it has achieved. **[The platform, its five milestones and where each one stands](PLATFORM.md)**
 
 "AGI–RSI superorganism" is the name of this research program and the goal it is working towards. It is **not** a classification that has been scientifically established. CAIN-42's own preregistered superorganism test (E155) did **not** meet its naming rule. That result is shown on this page, not hidden.
