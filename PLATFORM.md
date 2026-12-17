@@ -8,8 +8,8 @@
 |---|---|---|
 | **Core technology: general intelligence** | Reasoning, learning, planning, abstraction and transfer | Separate research engines. [7 of 20 general abilities are demonstrated, all in narrow settings](evolution/capabilities/README.md). One integrated system is being built |
 | **Evolution engine: recursive improvement** | Experiments, invention, evaluation and inheritance | [Inheritance pays while the world stays the same](https://github.com/cainstudio/cain42-cie-1-inheritance-study). Improving the improver has not been shown; [a matched test is running](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) |
-| **Platform: CAIN Studio** | Where people will build agents, run experiments and compare systems | [A public website](https://cainstudio.online/). The full research workspace is a goal |
-| **Trust layer: MCPGate and ClawX** | Controlled execution, approvals and evidence | [MCPGate blocked 12 of 12 attacks we chose](https://github.com/cainstudio/cain-42-mcpgate). No outside security review yet |
+| **Platform: CAIN Studio** | Where people will build agents, run experiments and compare systems | [A hosted service](https://cainstudio.online/) with [published plans](https://cainstudio.online/pricing), focused today on authorization and audit for AI agents. The full research workspace is a goal |
+| **Trust layer: MCPGate and ClawX** | Controlled execution, approvals and evidence | [MCPGate blocked 12 of 12 attacks we chose](https://github.com/cainstudio/cain-42-mcpgate). No outside security review yet. In the hosted product, [enforcement is off by default and chosen per customer](https://cainstudio.online/not-yet) |
 
 **AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → SYSTEM EXECUTES → EVIDENCE REMEMBERS.**
 
