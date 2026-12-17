@@ -29,6 +29,8 @@ We do not yet know what decides this. One idea is that learning pays when many t
 
 **[RSI growth registry](evolution/growth/README.md)**: is CAIN-42 getting better at improving itself? Not established so far. The starting point for ten abilities and six levels, with the evidence for each.
 
+**[Generation registry](https://github.com/cainstudio/CAIN42-GENERATIONAL-RSI)** ([dashboard](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/)): is each generation better at solving, and at improving? Solving rose from 13.1% to 30.4% over seven generations while the world stayed the same, with smaller steps later on. It fell when the world changed. Improving is not measured yet.
+
 **[Five-loop research plan](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS)**: how the loops will be tested, one at a time. It starts with [a check of older headline numbers](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS/blob/main/stage0/BASELINE_CHECK.md), which found that Stream V2 learned and was scored on the same 30 tasks, and [a check of V13](https://github.com/cainstudio/CAIN42-OMEGA-ULTIMATE-RSI-INTELLIGENCE-LOOPS/blob/main/stage0/FRONTIER_CHECK.md), which found that its +15.77 came from a weak rival.
 
 **[Capability ledger](evolution/capabilities/README.md)**: what CAIN-42 can do, what the language model does, and how we know. 7 of 20 general abilities are demonstrated, all in narrow settings.
