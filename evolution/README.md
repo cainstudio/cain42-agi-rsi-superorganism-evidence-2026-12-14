@@ -29,7 +29,7 @@ One place to see which study came from which, what each showed, and whether lear
 | [CHOOSER-1](https://github.com/cainstudio/cain42-rse-2-logiccirc-study/tree/620d498066c3f594b07ffbc507ec4b00eb54e3b5) | RSE-2 | no | no | not tested | no | not tested |
 | [PROOFOPT-1](https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651) | new line | yes | no, worse | no (+0.28) | no, worse | no |
 | [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660) | HEART-1 (HEARTBEAT) | yes | yes where tasks share structure; worse where they share nothing | no (+0.28) | worked in an unseen domain; nothing carried between domains | yes where nothing changes; no where tasks share nothing |
-| [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc) | CIE-1 | yes | not the question | at improving solvers yes (+4.4, +5.1); at making improvers not shown; improving itself was not the cause | at improving solvers yes, to three sealed kinds | no |
+| [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/e3a298f2c0ca1c85c83fdb3740bd4047d5261433) | CIE-1 | yes | not the question | at improving solvers yes (+4.4, +5.1); at making improvers not shown; improving itself was not the cause | at improving solvers yes, to three sealed kinds | no |
 
 "Plan and results published together" means outsiders cannot confirm that the plan came first. "Came from" is the engine or study it directly extends; "new line" means its own files name no direct parent.
 

@@ -6,7 +6,7 @@
 
 What did work is inheritance. An engine that receives what earlier generations found solves 12.9 points more and repays its cost, as long as its world stays the same.
 
-This report covers two new studies: [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660), on inheriting what earlier generations found, and [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc), on whether an improver that improves itself gets better at improving. It also draws on the earlier record in the [growth registry](README.md). Points are percentage points of tasks solved. Square brackets hold 95% intervals.
+This report covers two new studies: [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660), on inheriting what earlier generations found, and [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/e3a298f2c0ca1c85c83fdb3740bd4047d5261433), on whether an improver that improves itself gets better at improving. It also draws on the earlier record in the [growth registry](README.md). Points are percentage points of tasks solved. Square brackets hold 95% intervals.
 
 ## 1. What was CAIN's starting improvement capacity?
 On [16 December 2026](2026-12-16.json), before these studies were scored: level 0 (baseline capability) passed, level 1 (self-improvement) was partial, levels 2 and 3 had been tested and not met, and levels 4 and 5 were untested. The strongest earlier sign was KSR-143R: the recursive engine beat its frozen improver by 4.3 points [2.1, 6.6] at equal compute, under its pass mark of 5, and the lead was gone with a slightly larger budget.
@@ -35,12 +35,12 @@ In CIE-1, inheriting how far each learning method was trusted added 0.28 points 
 
 ## 5. Did that advantage survive equal-compute comparisons?
 - **Inheritance: yes, where nothing changes.** At equal total work, learning included, it beat never learning by 18.9 points [17.4, 20.4]. Charging learning 30 times more still left +12.7.
-- **Improving the improver:** **mostly no.** Each matched test gives both sides the same compute for one upgrade. Counting what it cost to make the evolved improver, the original with all that compute did as well at making improvers (-0.2 and +0.2). At improving *solvers*, the evolved improver did beat one long run of the original by 2.2 to 3.2 points, but that comparison had no planned verdict, and eight short checked rounds by the original did as well.
+- **Improving the improver: mostly no.** Each matched test gives both sides the same compute for one upgrade. Counting what it cost to make the evolved improver, the original with all that compute did as well at making improvers (-0.2 and +0.2). At improving *solvers*, the evolved improver did beat one long run of the original by 2.2 to 3.2 points, but that comparison had no planned verdict, gave the evolved side about 9% more compute once its checks are counted, and eight short checked rounds by the original did as well.
 
 ## 6. Did it persist across successive generations?
 - **Inheritance: yes, in an unchanging world.** The share solved rose from 13.1% in generation 0 to 30.4% in generation 7, and the gain from inheriting still rose by 1.35 points a generation after generation 2.
 - **No, when the world changed.** With one building block changing each generation, the advantage was gone by generation 5. When every block changed, inheriting hurt in every generation.
-- **Improving the improver:** **not shown.** Scores at improving solvers rose in every one of the eight rounds. For making improvers, generation 8 beat generation 4 by +0.53 and +0.65 points; the two scorings disagree on whether that passes, so it does not.
+- **Improving the improver: not shown.** Scores at improving solvers rose in every one of the eight rounds. For making improvers, generation 8 beat generation 4 by +0.53 and +0.65 points; the two scorings disagree on whether that passes, so it does not.
 
 ## 7. Did it transfer to protected, unseen domains?
 - CIE-1 worked in a domain it had never run on (+14.8 points [12.7, 17.2]), but nothing was carried from one domain to another.
@@ -90,7 +90,7 @@ From the [growth registry](README.md), updated with this report:
 | 5. Independently replicated RSI | NOT TESTED |
 
 ## Evidence
-- [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/d2add6bc9e1f8d1dff807cd5f9636ad470f9cedc): plan, code, every improver, both scorings, verifier. [Independent scorer](https://github.com/cainstudio/cain42-project-genesis-omega/tree/0257e88f355c54a16d5207c99f41ae1fc6828e84/reviews/rescore).
+- [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/e3a298f2c0ca1c85c83fdb3740bd4047d5261433): plan, code, every improver, both scorings, verifier. [Independent scorer](https://github.com/cainstudio/cain42-project-genesis-omega/tree/0257e88f355c54a16d5207c99f41ae1fc6828e84/reviews/rescore).
 - [CIE-1](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660).
 - [Growth registry](README.md), [evolution ledger](../README.md), [acceptance registry](../acceptance/README.md), [every claim with the evidence against it](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md).
 
